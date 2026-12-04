@@ -1,0 +1,63 @@
+slug: cinnamon_stars
+pack: christmas
+cuisine: german_alpine
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 45
+cook_min: 10
+servings: 40
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Star-shaped cinnamon almond cookies with a smooth white meringue top.
+ingredients:
+- ingredient: flour_almond
+  qty: 300
+  unit: g
+  note_cs: mleté mandle
+  note_en: ground almonds
+- ingredient: powdered_sugar
+  qty: 250
+  unit: g
+- ingredient: egg_white
+  qty: 3
+  unit: ks
+- ingredient: cinnamon
+  qty: 2
+  unit: lzicka
+- ingredient: lemon
+  qty: 1
+  unit: ks
+  note_cs: pár kapek šťávy
+  note_en: a few drops of juice
+cs:
+  title: Skořicové hvězdičky
+  summary: 'Německé Zimtsterne: mandlové hvězdičky se skořicí bez mouky, s bílou sněhovou polevou. Měkké uvnitř, křupavé navrchu.'
+  steps:
+  - text: Bílky s kapkou citronu ušlehej do tuhého sněhu a po lžících zašlehej moučkový cukr.
+  - text: Odeber 5 lžic sněhu na polevu a přikryj ho.
+  - text: Do zbytku vmíchej mleté mandle a skořici, vznikne lepivé těsto. Nech ho 30 minut v lednici.
+    timer_sec: 1800
+  - text: Předehřej troubu na 150 °C a plech vylož pečicím papírem.
+  - text: Těsto rozválej mezi dvěma papíry na pečení na 1 cm a vykrajuj hvězdičky. Vykrajovátko namáčej do vody.
+  - text: Hvězdičky potři navrchu odloženým sněhem.
+  - text: Peč 8–10 minut. Poleva má zůstat bílá, nesmí zhnědnout.
+    timer_sec: 540
+  - text: Nech je vychladnout na plechu.
+  tips: Hvězdičky vytahuj, dokud jsou zespodu ještě měkké, při chladnutí ztuhnou. Bez mouky jsou vhodné i bez lepku.
+en:
+  title: Cinnamon stars
+  summary: 'German Zimtsterne: flourless almond and cinnamon stars with a white meringue top. Soft inside, crisp on top.'
+  steps:
+  - text: Whisk the egg whites with a drop of lemon to stiff peaks and beat in the powdered sugar a spoonful at a time.
+  - text: Set aside 5 tablespoons of the meringue for the topping and cover it.
+  - text: Stir the ground almonds and cinnamon into the rest to make a sticky dough. Chill it for 30 minutes.
+    timer_sec: 1800
+  - text: Preheat the oven to 150 °C and line a baking tray with parchment paper.
+  - text: Roll the dough 1 cm thick between two sheets of parchment and cut out stars, dipping the cutter in water.
+  - text: Spread the tops with the reserved meringue.
+  - text: Bake for 8–10 minutes. The topping should stay white, not brown.
+    timer_sec: 540
+  - text: Let them cool on the tray.
+  tips: Take them out while still soft underneath; they firm up as they cool. Without flour they are also gluten-free.

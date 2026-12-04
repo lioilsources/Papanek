@@ -1,0 +1,73 @@
+slug: iced_sugar_cookies
+pack: christmas
+cuisine: british_american
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 12
+servings: 12
+tags:
+  - baking
+  - dessert
+  - kids
+  - no_oven
+image_prompt: Round sugar cookies decorated with white icing and colorful sprinkles arranged on a white plate.
+ingredients:
+  - ingredient: butter
+    qty: 125
+    unit: g
+    note_cs: změkčené
+    note_en: softened
+  - ingredient: sugar
+    qty: 100
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: powdered_sugar
+    qty: 150
+    unit: g
+    note_cs: na polevu
+    note_en: for icing
+  - ingredient: milk
+    qty: 2
+    unit: lzicka
+    note_cs: na polevu
+    note_en: for icing
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Zdobené máslové sušenky
+  summary: Křehké máslové sušenky s vanilkovou příchutí, které jsou ideální pro začátečníky. Hotové sušenky poleješ jednoduchou bílou polevou a ozdobíš podle chuti.
+  steps:
+    - text: V míse vyšlehej změkčené máslo s cukrem a špetkou soli do světlé a nadýchané hmoty.
+    - text: Přidej vejce a vanilkový extrakt a dále šlehej, dokud se suroviny propojí.
+    - text: Přisypávej hladkou mouku po částech a míchej lžící, až vznikne hladké těsto.
+    - text: Těsto zabal do potravinářské fólie a dej na 30 minut chladit do lednice, aby se lépe formovalo.
+    - text: Troubu předehřej na 180 °C a plech vylož pečicím papírem.
+    - text: Z těsta tvoř malé koule, klaď je na plech a mírně je zplošť lžící nebo dlaní.
+    - text: Peč cca 12 minut, dokud okraje sušenek nezezlátnou a střed zůstane měkký.
+    - text: Nech sušenky na plechu vychladnout alespoň 10 minut, než je budeš polevat.
+    - text: Moučkový cukr smíchej s mlékem na hladkou polevu a sušenky polej.
+  tips: Těsto musí být po vytažení z lednice dostatečně studené, jinak se sušenky na plechu roztečou. Pokud poleva stuhne příliš rychle, přidej kapku mléka.
+en:
+  title: Iced sugar cookies
+  summary: Soft butter cookies with vanilla flavor, perfect for beginners. The finished cookies are covered with a simple white icing and decorated to your liking.
+  steps:
+    - text: In a bowl, beat softened butter with sugar and a pinch of salt until light and fluffy.
+    - text: Add the egg and vanilla extract and continue beating until the ingredients are combined.
+    - text: Gradually add the flour and mix with a spoon until a smooth dough forms.
+    - text: Wrap the dough in plastic wrap and refrigerate for 30 minutes to make it easier to shape.
+    - text: Preheat the oven to 180 °C and line a baking sheet with parchment paper.
+    - text: Form small balls from the dough, place them on the baking sheet, and slightly flatten them with a spoon or palm.
+    - text: Bake for about 12 minutes until the edges of the cookies turn golden and the center remains soft.
+    - text: Let the cookies cool on the baking sheet for at least 10 minutes before icing.
+    - text: Mix powdered sugar with milk to make a smooth icing and drizzle it over the cookies.
+  tips: The dough must be sufficiently cold when taken out of the fridge, otherwise the cookies will spread on the baking sheet. If the icing sets too quickly, add a drop of milk.

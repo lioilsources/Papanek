@@ -4812,6 +4812,29 @@
     - hot curry powder
     - curry spice
     - curry
+- slug: custard_powder
+  cs: vanilkový pudinkový prášek
+  en: custard powder
+  cat: sladidla
+  unit: balicek
+  gpp: 37
+  shelf: 730
+  al_cs:
+    - vanilkový pudink
+    - vanilkového pudinku
+    - vanilkovým pudinkem
+    - pudinkový prášek
+    - pudinkového prášku
+    - pudinkovým práškem
+    - prášek na pudink
+    - pudink
+    - pudinku
+  al_en:
+    - custard powder
+    - vanilla pudding mix
+    - vanilla pudding powder
+    - pudding mix
+    - instant custard
 - slug: daikon
   cs: bílá ředkev
   en: daikon

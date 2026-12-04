@@ -1,0 +1,82 @@
+slug: pineapple_tarts
+pack: christmas
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 60
+cook_min: 60
+servings: 30
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Small golden buttery tarts topped with a ball of sticky pineapple jam.
+ingredients:
+- ingredient: pineapple
+  qty: 1
+  unit: ks
+  note_cs: zralý
+  note_en: ripe
+- ingredient: sugar
+  qty: 120
+  unit: g
+- ingredient: cinnamon_stick
+  qty: 1
+  unit: ks
+- ingredient: cloves
+  qty: 2
+  unit: ks
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: butter
+  qty: 170
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: powdered_sugar
+  qty: 30
+  unit: g
+- ingredient: egg_yolk
+  qty: 2
+  unit: ks
+  note_cs: 1 do těsta, 1 na potření
+  note_en: 1 for the dough, 1 for brushing
+- ingredient: cornstarch
+  qty: 2
+  unit: lzice
+- ingredient: salt
+  qty: 1
+  unit: stipka
+cs:
+  title: Ananasové košíčky nastar
+  summary: Máslové košíčky s hustým ananasovým džemem. V Indonésii a Malajsii se pečou k Novému roku, Vánocům i ramadánu.
+  steps:
+  - text: Ananas oloupej, odstraň tvrdý střed a dužinu nastrouhej nebo rozmixuj.
+  - text: Ananas dej do hrnce se skořicí a hřebíčkem a vař za občasného míchání asi 30 minut, než se odpaří šťáva.
+    timer_sec: 1800
+  - text: Přidej cukr a vař a míchej dalších 20–30 minut, dokud džem nezhoustne a netáhne se. Vyndej koření a nech vychladnout.
+    timer_sec: 1500
+  - text: Mouku, škrob, moučkový cukr a sůl smíchej, přidej máslo a jeden žloutek a vypracuj měkké těsto.
+  - text: Předehřej troubu na 170 °C a plech vylož pečicím papírem.
+  - text: Těsto rozválej na 5 mm a vykrajuj kolečka. Z džemu tvoř kuličky velké jako lískový ořech a polož je doprostřed.
+  - text: Okraje potři rozšlehaným žloutkem.
+  - text: Peč 15–18 minut dozlatova a nech vychladnout na plechu.
+    timer_sec: 1020
+  tips: Džem uvař den předem, vychladlý se lépe tvaruje. Místo čerstvého ananasu můžeš použít dvě konzervy, dobře okapané.
+en:
+  title: Pineapple tarts
+  summary: Buttery little tarts with thick pineapple jam, baked in Indonesia and Malaysia for New Year, Christmas and Eid.
+  steps:
+  - text: Peel the pineapple, remove the hard core and grate or blend the flesh.
+  - text: Put the pineapple in a pot with the cinnamon and cloves and cook, stirring now and then, for about 30 minutes until the juice evaporates.
+    timer_sec: 1800
+  - text: Add the sugar and keep cooking and stirring for another 20–30 minutes until the jam is thick and sticky. Remove the spices and let it cool.
+    timer_sec: 1500
+  - text: Mix the flour, cornstarch, powdered sugar and salt, add the butter and one egg yolk and work into a soft dough.
+  - text: Preheat the oven to 170 °C and line a baking tray with parchment paper.
+  - text: Roll the dough 5 mm thick and cut out rounds. Shape hazelnut-sized balls of jam and put one in the middle of each.
+  - text: Brush the edges with the beaten egg yolk.
+  - text: Bake for 15–18 minutes until golden and let them cool on the tray.
+    timer_sec: 1020
+  tips: Make the jam a day ahead; it is easier to shape when cold. You can use two drained cans of pineapple instead of fresh.

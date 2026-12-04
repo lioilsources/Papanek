@@ -1,0 +1,93 @@
+slug: filled_walnut_cookies
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 3
+prep_min: 75
+cook_min: 15
+servings: 25
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Walnut-shaped cookie halves joined with cream filling, looking like real whole walnuts, on a plate.
+ingredients:
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: butter
+  qty: 300
+  unit: g
+  note_cs: 150 g do těsta, 150 g na krém, obojí změklé
+  note_en: 150 g for the dough, 150 g for the cream, both softened
+- ingredient: powdered_sugar
+  qty: 100
+  unit: g
+- ingredient: walnuts
+  qty: 100
+  unit: g
+  note_cs: jemně umleté
+  note_en: finely ground
+- ingredient: egg
+  qty: 1
+  unit: ks
+- ingredient: cocoa_powder
+  qty: 1
+  unit: lzice
+- ingredient: milk
+  qty: 250
+  unit: ml
+  note_cs: na krém
+  note_en: for the cream
+- ingredient: custard_powder
+  qty: 1
+  unit: balicek
+  note_cs: vanilkový
+  note_en: vanilla
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: do krému
+  note_en: for the cream
+- ingredient: rum
+  qty: 1
+  unit: lzice
+  optional: true
+  note_cs: do krému
+  note_en: for the cream
+cs:
+  title: Plněné ořechy
+  summary: Půlky „ořechů“ pečené ve formičkách a slepené vanilkovým krémem, takže vypadají jako celé vlašské ořechy. Potřebuješ formičky na ořechy.
+  steps:
+  - text: Smíchej mouku, mleté ořechy, moučkový cukr a kakao. Přidej změklé máslo a vejce a vypracuj hladké těsto.
+  - text: Těsto zabal a nech ho 30 minut v lednici.
+    timer_sec: 1800
+  - text: Předehřej troubu na 170 °C. Formičky vymaž máslem.
+  - text: Do formiček vtlač tenkou vrstvu těsta a přebytek seřízni do roviny s okrajem.
+  - text: Formičky polož na plech a peč 10–12 minut.
+    timer_sec: 720
+  - text: Půlky ořechů vyklep z formiček, dokud jsou teplé, a nech je vychladnout.
+  - text: Z mléka, pudinkového prášku a cukru uvař hustý pudink a nech ho pod fólií úplně vychladnout.
+    timer_sec: 3600
+  - text: Změklé máslo vyšlehej do pěny a po lžících zašlehej vychladlý pudink a rum.
+  - text: Krémem naplň dutinu poloviny skořápek a přiklop je druhými půlkami.
+  - text: Hotové ořechy ulož do chladu, aby krém ztuhl.
+  tips: Krém dávej jen do dutiny, přebytek by se při slepení vytlačil ven. Plněné ořechy vydrží v chladu asi týden.
+en:
+  title: Filled walnut cookies
+  summary: Walnut-shaped cookie halves baked in moulds and joined with vanilla cream so they look like whole walnuts. You will need walnut moulds.
+  steps:
+  - text: Mix the flour, ground walnuts, powdered sugar and cocoa. Add the softened butter and egg and knead into a smooth dough.
+  - text: Wrap the dough and chill it for 30 minutes.
+    timer_sec: 1800
+  - text: Preheat the oven to 170 °C. Grease the moulds with butter.
+  - text: Press a thin layer of dough into the moulds and trim it level with the rim.
+  - text: Set the moulds on a tray and bake for 10–12 minutes.
+    timer_sec: 720
+  - text: Tap the halves out of the moulds while warm and let them cool.
+  - text: Cook a thick pudding from the milk, custard powder and sugar and let it cool completely under cling film.
+    timer_sec: 3600
+  - text: Beat the softened butter until fluffy, then beat in the cooled pudding a spoonful at a time and the rum.
+  - text: Fill half of the shells with cream and press the other halves on top.
+  - text: Keep the finished walnuts cool so the cream sets.
+  tips: Fill only the hollow; any excess squeezes out when you join the halves. They keep in a cool place for about a week.

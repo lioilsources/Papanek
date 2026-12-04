@@ -1,0 +1,75 @@
+slug: rum_balls
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 0
+servings: 40
+tags:
+- dessert
+- no_oven
+- vegetarian
+image_prompt: Small dark chocolate rum balls rolled in desiccated coconut and cocoa, in paper cases.
+ingredients:
+- ingredient: ladyfingers
+  qty: 200
+  unit: g
+  note_cs: piškoty, rozdrcené
+  note_en: crushed
+- ingredient: walnuts
+  qty: 100
+  unit: g
+  note_cs: umleté
+  note_en: ground
+- ingredient: butter
+  qty: 100
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: powdered_sugar
+  qty: 80
+  unit: g
+- ingredient: cocoa_powder
+  qty: 3
+  unit: lzice
+- ingredient: rum
+  qty: 50
+  unit: ml
+- ingredient: milk
+  qty: 2
+  unit: lzice
+  optional: true
+  note_cs: podle potřeby
+  note_en: if needed
+- ingredient: coconut_desiccated
+  qty: 50
+  unit: g
+  note_cs: na obalení
+  note_en: for coating
+cs:
+  title: Rumové kuličky
+  summary: Nepečené kuličky z piškotů, ořechů, kakaa a rumu obalené v kokosu. Hotové za půl hodiny, bez trouby.
+  steps:
+  - text: Piškoty rozdrť v sáčku válečkem nebo v mixéru na jemnou drť.
+  - text: V míse smíchej piškotovou drť, mleté ořechy, moučkový cukr a kakao.
+  - text: Přidej změklé máslo a rum a rukama vypracuj hmotu. Když je moc suchá, přidej lžíci mléka.
+  - text: Hmotu nech 15 minut ztuhnout v lednici.
+    timer_sec: 900
+  - text: Vlhkýma rukama tvoř kuličky velké jako vlašský ořech.
+  - text: Kuličky obal v kokosu a dej je do papírových košíčků.
+  - text: Ulož je do lednice, aby ztuhly a rum se rozležel.
+  tips: Pro děti nahraď rum stejným množstvím mléka a kapkou rumového aroma. Kuličky vydrží v lednici asi dva týdny.
+en:
+  title: Rum balls
+  summary: No-bake balls of sponge fingers, walnuts, cocoa and rum, rolled in coconut. Ready in half an hour without an oven.
+  steps:
+  - text: Crush the sponge fingers in a bag with a rolling pin or in a food processor to fine crumbs.
+  - text: In a bowl, mix the crumbs, ground walnuts, powdered sugar and cocoa.
+  - text: Add the softened butter and rum and knead with your hands. If the mixture is too dry, add a spoonful of milk.
+  - text: Chill the mixture for 15 minutes to firm up.
+    timer_sec: 900
+  - text: With damp hands, roll walnut-sized balls.
+  - text: Roll the balls in coconut and put them in paper cases.
+  - text: Keep them in the fridge so they firm up and the rum flavour mellows.
+  tips: For children, replace the rum with the same amount of milk and a drop of rum extract. They keep in the fridge for about two weeks.

@@ -1,0 +1,70 @@
+slug: vaniljekranse
+pack: christmas
+cuisine: nordic
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 40
+cook_min: 10
+servings: 40
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Piped ring-shaped Danish butter cookies with a ridged pattern, pale golden.
+ingredients:
+- ingredient: butter
+  qty: 200
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: sugar
+  qty: 125
+  unit: g
+- ingredient: vanilla_pod
+  qty: 1
+  unit: ks
+  note_cs: nebo 2 balíčky vanilkového cukru
+  note_en: or 2 sachets of vanilla sugar
+- ingredient: egg
+  qty: 1
+  unit: ks
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: almonds
+  qty: 60
+  unit: g
+  note_cs: loupané, jemně umleté
+  note_en: blanched, finely ground
+cs:
+  title: Dánské vanilkové věnečky
+  summary: 'Dánské vaniljekranse: máslové věnečky stříkané přes zdobicí špičku, s vanilkou a mandlemi. Ty pravé jsou v modrých plechovkách.'
+  steps:
+  - text: Vanilkový lusk podélně rozřízni a vyškrab semínka.
+  - text: Máslo s cukrem a vanilkou vyšlehej do pěny a přidej vejce.
+  - text: Vmíchej mouku a mleté mandle. Těsto má být měkké, aby šlo stříkat.
+  - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+  - text: Těsto dej do pevného sáčku s hvězdicovou špičkou a stříkej proužky dlouhé asi 10 cm.
+  - text: Konce každého proužku spoj do věnečku.
+  - text: Věnečky nech 15 minut v lednici, aby si při pečení udržely vzor.
+    timer_sec: 900
+  - text: Peč 8–10 minut, dokud okraje lehce nezezlátnou.
+    timer_sec: 540
+  - text: Nech je vychladnout na plechu.
+  tips: Když je těsto na stříkání moc tuhé, prohřej sáček chvíli v dlaních. Věnečky vydrží v krabici tři týdny.
+en:
+  title: Vaniljekranse
+  summary: 'Danish vanilla rings: buttery piped rings with vanilla and almonds, the cookies famous from the blue tins.'
+  steps:
+  - text: Split the vanilla pod lengthways and scrape out the seeds.
+  - text: Beat the butter with the sugar and vanilla until fluffy and add the egg.
+  - text: Stir in the flour and ground almonds. The dough should be soft enough to pipe.
+  - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+  - text: Put the dough in a sturdy piping bag with a star nozzle and pipe strips about 10 cm long.
+  - text: Join the ends of each strip into a ring.
+  - text: Chill the rings for 15 minutes so they keep their pattern while baking.
+    timer_sec: 900
+  - text: Bake for 8–10 minutes until the edges are lightly golden.
+    timer_sec: 540
+  - text: Let them cool on the tray.
+  tips: If the dough is too stiff to pipe, warm the bag in your hands for a moment. The rings keep in a tin for three weeks.

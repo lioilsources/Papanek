@@ -1,0 +1,70 @@
+slug: chin_chin
+pack: christmas
+cuisine: africa_oceania
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 10
+servings: 4
+tags:
+  - snack
+  - quick
+  - no_oven
+image_prompt: A pile of golden brown crispy chin chin cubes on a white plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 250
+    unit: g
+  - ingredient: sugar
+    qty: 50
+    unit: g
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: milk
+    qty: 30
+    unit: ml
+    optional: true
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: sunflower_oil
+    note_cs: na smažení
+    note_en: for frying
+cs:
+  title: Chin chin
+  summary: Křupavé africké smažené kostičky z těsta, které jsou skvělou rychlou svačinou nebo dezertem.
+  steps:
+    - text: V míse smíchej hladkou mouku, cukr, sůl a rozpuštěné máslo. Vše důkladně promíchej prsty, dokud nevznikne drobivá směs.
+    - text: Přidej vejce a míchej, dokud se směs nespojí. Pokud je těsto příliš suché, přilij mléko po lžících.
+    - text: Vypracuj hladké těsto na pomoučeném povrchu. Těsto by se nemělo lepit na ruce.
+    - text: Vyválej těsto na válečku na plát silný přibližně 0,5 cm.
+    - text: Nakrájej plát na malé kostičky o straně asi 2 cm.
+    - text: Rozpal slunečnicový olej na střední plamen v hlubší pánvi. Olej musí být dostatečně horký, ale ne kouřit.
+    - text: Vkládej kostičky po menších dávkách do horkého oleje. Nedávej jich naráz moc, jinak se slepí.
+    - text: Smaž kostičky dozlatova za občasného míchání. Jsou hotové, když jsou pevné a křupavé.
+      timer_sec: 300
+    - text: Vyndej kostičky naběračkou s otvory a polož je na papírovou utěrku, aby odsály tuk.
+    - text: Nech je zcela vychladnout. Po vychladnutí budou křupavější.
+      timer_sec: 600
+  tips: Smaž na středním plameni, aby se kostičky propekly a zvenku příliš nezhnědly. Do těsta můžeš přidat špetku skořice pro zajímavější chuť.
+en:
+  title: Chin chin
+  summary: Crispy African fried dough cubes, perfect as a quick snack or dessert.
+  steps:
+    - text: In a bowl, mix flour, sugar, salt, and melted butter. Rub together with your fingers until it forms a crumbly mixture.
+    - text: Add the egg and mix until the mixture starts to clump. If the dough is too dry, add milk spoonful by spoonful.
+    - text: Knead a smooth dough on a floured surface. The dough should not stick to your hands.
+    - text: Roll out the dough with a rolling pin into a sheet about 0.5 cm thick.
+    - text: Cut the sheet into small cubes about 2 cm in size.
+    - text: Heat sunflower oil in a deep pan over medium heat. The oil must be hot but not smoking.
+    - text: Add the cubes in small batches to the hot oil. Do not overcrowd the pan, or they will stick together.
+    - text: Fry the cubes until golden brown, stirring occasionally. They are done when they are firm and crispy.
+      timer_sec: 300
+    - text: Remove the cubes with a slotted spoon and place them on a paper towel to drain excess oil.
+    - text: Let them cool completely. They will become crunchier after cooling.
+      timer_sec: 600
+  tips: Fry on low heat so the cubes cook through inside without browning too quickly on the outside. You can add a pinch of cinnamon to the dough for a more interesting flavor.

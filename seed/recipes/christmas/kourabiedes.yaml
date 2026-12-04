@@ -1,0 +1,57 @@
+slug: kourabiedes
+pack: christmas
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 15
+servings: 12
+tags:
+  - dessert
+  - baking
+image_prompt: Small round butter cookies covered in white powdered sugar on a white plate
+ingredients:
+  - ingredient: butter
+    qty: 125
+    unit: g
+    note_cs: změkčené
+    note_en: softened
+  - ingredient: powdered_sugar
+    qty: 100
+    unit: g
+    note_cs: na těsto
+    note_en: for dough
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: almonds
+    qty: 50
+    unit: g
+    note_cs: jemně mleté
+    note_en: finely ground
+cs:
+  title: Kourabiedes
+  summary: Tradiční řecké máslové sušenky s mandlemi, které se po upečení obalují v cukru. Jsou křehké, voňavé a připomínají sníh.
+  steps:
+    - text: Troubu předehřej na 180 °C a plech vylož pečicím papírem.
+    - text: Změklé máslo vyšlehej s 100 g moučkového cukru do světlé a nadýchané hmoty.
+    - text: Přidej mleté mandle a krátce promíchej.
+    - text: Přisypávej hladkou mouku a míchej, až vznikne hladké těsto. Nesmí se lepít na ruce.
+    - text: Z těsta tvoř malé kuličky o velikosti vlašského ořechu a klaď je na plech s odstupem.
+    - text: Peč 12–15 minut, dokud nejsou sušenky na okrajích lehce zlatavé.
+      timer_sec: 900
+    - text: Horké sušenky ihned obal v moučkovém cukru a nech zchladnout.
+  tips: Mandle si můžeš namlít sám v mixéru, ale pozor, aby z nich nevzniklo máslo. Sušenky chutnají nejlépe druhý den, kdy prolnou chutě.
+en:
+  title: Kourabiedes
+  summary: Traditional Greek butter cookies with almonds, coated in powdered sugar. They are crumbly, fragrant, and resemble snow.
+  steps:
+    - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+    - text: Beat the softened butter with 100 g of powdered sugar until light and fluffy.
+    - text: Add the ground almonds and mix briefly.
+    - text: Sift in the plain flour and mix until a smooth dough forms. It should not stick to your hands.
+    - text: Roll the dough into small balls the size of a walnut and place them on the tray with some space between.
+    - text: Bake for 12–15 minutes until the edges of the cookies are lightly golden.
+      timer_sec: 900
+    - text: Roll the hot cookies in the powdered sugar and let them cool.
+  tips: You can grind the almonds yourself in a blender, but be careful not to turn them into almond butter. The cookies taste best the next day when the flavors have melded.

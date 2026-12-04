@@ -1,0 +1,72 @@
+slug: maamoul
+pack: christmas
+cuisine: middle_east
+model: bench-qwen36
+difficulty: 2
+prep_min: 30
+cook_min: 20
+servings: 12
+tags:
+  - baking
+  - dessert
+  - snack
+image_prompt: Golden semicircular Middle Eastern pastries with intricate patterns on top, arranged on a white plate with powdered sugar dusting.
+ingredients:
+  - ingredient: flour_plain
+    qty: 300
+    unit: g
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: rozpuštěné a mírně vychladlé
+    note_en: melted and slightly cooled
+  - ingredient: powdered_sugar
+    qty: 50
+    unit: g
+    note_cs: do těsta
+    note_en: for dough
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: orange_blossom_water
+    qty: 2
+    unit: lzicka
+    optional: true
+    note_cs: můžeš vynechat nebo nahradit vodou
+    note_en: can be omitted or replaced with water
+  - ingredient: walnuts
+    qty: 150
+    unit: g
+    note_cs: mleté
+    note_en: ground
+  - ingredient: cinnamon
+    qty: 1
+    unit: lzicka
+cs:
+  title: Maamoul
+  summary: Tradiční arabské sladké koláčky s křehkým těstem a sladkou ořechovou náplní. Jsou ideální k čaji nebo kávě.
+  steps:
+    - text: V míse smíchej hladkou mouku, 50 g moučkového cukru a špetku soli.
+    - text: Přidej rozpuštěné máslo, vanilkový extrakt a pomerančovou květovou vodu.
+    - text: Vypracuj hladké těsto, zabal ho do fólie a nech 30 minut odpočívat v lednici.
+    - text: Mezitím smíchej mleté vlašské ořechy, 150 g moučkového cukru a skořici na náplň.
+    - text: Z těsta odtrhni kousky o velikosti vlašského ořechu a z každého vyválej tenkou placku.
+    - text: Na střed placky dej lžičku ořechové náplně a těsto kolem ní uzavři do kuličky.
+    - text: Kuličku obal v moučkovém cukru a přitiskni ji do formy na maamoul nebo do síta.
+    - text: Peč na 180 °C po dobu 15–20 minut, dokud nejsou koláčky světle zlaté.
+    - text: Horké koláčky hojně posyp zbylým moučkovým cukrem.
+  tips: Těsto musí být hladké a nepraskat. Pokud je příliš suché, přidej kapku vody. Náplň můžeš nahradit datlemi nebo sušenými meruňkami.
+en:
+  title: Maamoul
+  summary: Traditional Arabic sweet pastries with shortcrust dough and sweet nut filling. Perfect with tea or coffee.
+  steps:
+    - text: In a bowl, mix flour, 50g powdered sugar, and a pinch of salt.
+    - text: Add melted butter, vanilla extract, and orange blossom water.
+    - text: Knead into a smooth dough, wrap in foil, and let rest in the fridge for 30 minutes.
+    - text: Meanwhile, mix ground walnuts, 150g powdered sugar, and cinnamon for the filling.
+    - text: Tear off walnut-sized pieces of dough and roll each into a thin disc.
+    - text: Place a teaspoon of nut filling in the center and seal the dough around it into a ball.
+    - text: Roll the ball in powdered sugar and press it into a maamoul mold or a sieve.
+    - text: Bake at 180°C for 15–20 minutes until the pastries are lightly golden.
+    - text: Dust the hot pastries generously with the remaining powdered sugar.
+  tips: The dough should be smooth and not crack. If too dry, add a drop of water. You can replace the filling with dates or dried apricots.

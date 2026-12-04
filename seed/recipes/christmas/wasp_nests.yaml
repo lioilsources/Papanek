@@ -1,0 +1,93 @@
+slug: wasp_nests
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 60
+cook_min: 15
+servings: 30
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Small striped cone-shaped cookies filled with light vanilla cream, arranged upright on a plate.
+ingredients:
+- ingredient: flour_plain
+  qty: 200
+  unit: g
+- ingredient: butter
+  qty: 250
+  unit: g
+  note_cs: 100 g do těsta, 150 g na krém, obojí změklé
+  note_en: 100 g for the dough, 150 g for the cream, both softened
+- ingredient: powdered_sugar
+  qty: 80
+  unit: g
+- ingredient: walnuts
+  qty: 100
+  unit: g
+  note_cs: jemně umleté
+  note_en: finely ground
+- ingredient: cocoa_powder
+  qty: 2
+  unit: lzice
+- ingredient: egg
+  qty: 1
+  unit: ks
+- ingredient: milk
+  qty: 250
+  unit: ml
+  note_cs: na krém
+  note_en: for the cream
+- ingredient: custard_powder
+  qty: 1
+  unit: balicek
+  note_cs: vanilkový
+  note_en: vanilla
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: do krému
+  note_en: for the cream
+- ingredient: egg_liqueur
+  qty: 3
+  unit: lzice
+  optional: true
+  note_cs: do krému
+  note_en: for the cream
+cs:
+  title: Vosí hnízda
+  summary: Kakaovo-ořechové košíčky pečené ve formičkách tvaru vosího hnízda, plněné vanilkovým krémem. Potřebuješ formičky na vosí hnízda.
+  steps:
+  - text: Smíchej mouku, mleté ořechy, moučkový cukr a kakao. Přidej změklé máslo a vejce a vypracuj hladké těsto.
+  - text: Těsto zabal do fólie a nech ho 30 minut v lednici.
+    timer_sec: 1800
+  - text: Předehřej troubu na 170 °C.
+  - text: Formičky vymaž máslem. Do každé vtlač kousek těsta tak, aby po stěnách vznikla vrstva silná asi 3 mm a uprostřed zůstala dutina.
+  - text: Formičky polož na plech a peč 12–15 minut.
+    timer_sec: 840
+  - text: Hnízda nech chvíli zchladnout a ještě vlažná je vyklep z formiček. Úplně vychladlá se lámou.
+  - text: Z mléka, pudinkového prášku a cukru uvař hustý pudink. Přikryj ho fólií přímo na povrchu a nech úplně vychladnout.
+    timer_sec: 3600
+  - text: Změklé máslo vyšlehej do pěny a po lžících do něj zašlehej vychladlý pudink a vaječný likér.
+  - text: Krém dej do sáčku se špičkou a hnízda jím naplň.
+  - text: Hnízda ulož do chladu, krém v nich ztuhne.
+  tips: Máslo i pudink musí mít stejnou pokojovou teplotu, jinak se krém srazí. Plněná hnízda skladuj v chladu, vydrží asi týden.
+en:
+  title: Wasp nests
+  summary: Cocoa and walnut cookie cones baked in special wasp-nest moulds and filled with vanilla cream. You will need wasp-nest moulds.
+  steps:
+  - text: Mix the flour, ground walnuts, powdered sugar and cocoa. Add the softened butter and egg and knead into a smooth dough.
+  - text: Wrap the dough and chill it for 30 minutes.
+    timer_sec: 1800
+  - text: Preheat the oven to 170 °C.
+  - text: Grease the moulds. Press a piece of dough into each so the walls are about 3 mm thick and the middle stays hollow.
+  - text: Put the moulds on a tray and bake for 12–15 minutes.
+    timer_sec: 840
+  - text: Let the nests cool briefly and tap them out of the moulds while still warm; fully cooled ones break.
+  - text: Cook a thick pudding from the milk, custard powder and sugar. Cover it with cling film touching the surface and let it cool completely.
+    timer_sec: 3600
+  - text: Beat the softened butter until fluffy, then beat in the cooled pudding a spoonful at a time, followed by the egg liqueur.
+  - text: Put the cream in a piping bag and fill the nests.
+  - text: Keep the nests in a cool place so the cream sets.
+  tips: The butter and pudding must both be at room temperature or the cream will curdle. Store the filled nests in a cool place; they keep for about a week.

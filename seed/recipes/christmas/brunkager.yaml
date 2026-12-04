@@ -1,0 +1,82 @@
+slug: brunkager
+pack: christmas
+cuisine: nordic
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 8
+servings: 60
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Very thin crisp brown spiced cookies, each topped with a half almond, on a plate.
+ingredients:
+- ingredient: butter
+  qty: 125
+  unit: g
+- ingredient: brown_sugar
+  qty: 125
+  unit: g
+- ingredient: golden_syrup
+  qty: 4
+  unit: lzice
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: baking_soda
+  qty: 1
+  unit: lzicka
+- ingredient: cinnamon
+  qty: 2
+  unit: lzicka
+- ingredient: ground_ginger
+  qty: 1
+  unit: lzicka
+- ingredient: cloves
+  qty: 3
+  unit: ks
+  note_cs: umleté
+  note_en: ground
+- ingredient: candied_peel
+  qty: 30
+  unit: g
+  note_cs: jemně nasekaná
+  note_en: finely chopped
+- ingredient: almonds
+  qty: 50
+  unit: g
+  note_cs: loupané půlky
+  note_en: blanched halves
+cs:
+  title: Dánské brunkager
+  summary: Tenoučké křupavé dánské sušenky se sirupem, kořením a mandlemi. Těsto se tvaruje do válečku a krájí na plátky.
+  steps:
+  - text: V kastrůlku rozehřej máslo, hnědý cukr a sirup, jen až se cukr rozpustí. Nech vychladnout.
+  - text: Smíchej mouku, jedlou sodu, skořici, zázvor, mletý hřebíček a kandovanou kůru.
+  - text: Vlij máslovou směs a vypracuj hladké těsto.
+  - text: Těsto vyválej do dvou válečků o průměru 4 cm, zabal je a nech přes noc v lednici.
+    timer_sec: 7200
+  - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+  - text: Ostrým nožem krájej válečky na co nejtenčí plátky, asi 2 mm.
+  - text: Na každý plátek přitiskni půlku mandle.
+  - text: Peč 5–7 minut, dokud nezhnědnou. Rychle se připalují, hlídej je.
+    timer_sec: 360
+  - text: Nech je vychladnout na mřížce, teprve pak zkřupnou.
+  tips: Čím tenčí plátky, tím křupavější sušenky. V plechové krabici vydrží měsíc.
+en:
+  title: Brunkager
+  summary: Wafer-thin crisp Danish cookies with syrup, spices and almonds. The dough is shaped into a log and sliced.
+  steps:
+  - text: Warm the butter, brown sugar and syrup in a saucepan just until the sugar dissolves. Let it cool.
+  - text: Mix the flour, baking soda, cinnamon, ginger, ground cloves and candied peel.
+  - text: Pour in the butter mixture and knead into a smooth dough.
+  - text: Roll the dough into two logs about 4 cm across, wrap them and chill overnight.
+    timer_sec: 7200
+  - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+  - text: With a sharp knife, slice the logs as thin as you can, about 2 mm.
+  - text: Press half an almond onto each slice.
+  - text: Bake for 5–7 minutes until browned. They burn quickly, so watch them.
+    timer_sec: 360
+  - text: Let them cool on a rack; they only crisp up once cool.
+  tips: The thinner the slices, the crisper the cookies. They keep for a month in a tin.

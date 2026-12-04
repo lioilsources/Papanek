@@ -1,0 +1,87 @@
+slug: kulkuls
+pack: christmas
+cuisine: asian
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - snack
+  - no_oven
+  - kids
+image_prompt: Golden brown twisted fried dough snacks piled on a white plate with a small bowl of sugar for dipping.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+    note_cs: hladká mouka
+    note_en: plain flour
+  - ingredient: sugar
+    qty: 50
+    unit: g
+    note_cs: krupicový cukr
+    note_en: granulated sugar
+  - ingredient: butter
+    qty: 30
+    unit: g
+    note_cs: rozpuštěné a mírně vychladlé
+    note_en: melted and slightly cooled
+  - ingredient: egg
+    qty: 1
+    unit: ks
+    note_cs: vejce
+    note_en: egg
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+    note_cs: vanilkový extrakt
+    note_en: vanilla extract
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+    note_cs: špetka soli
+    note_en: pinch of salt
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: hrnek
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: powdered_sugar
+    qty: 50
+    unit: g
+    optional: true
+    note_cs: na obalení hotových kulkulů
+    note_en: for coating
+cs:
+  title: Kulkuls
+  summary: Tradiční indické smažené sladké pečivo ve tvaru květiny. Jsou křehká, voňavá a ideální k čaji nebo kávě.
+  steps:
+    - text: Do mísy prosej 200 g hladké mouky, přidej 50 g cukru, špetku soli a promíchej.
+    - text: Přidej 30 g rozpuštěného másla, 1 vejce a 1 lžičku vanilkového extraktu.
+    - text: Vypracuj hladké, nelepivé těsto. Pokud je příliš suché, přidej lžíci vody, pokud je lepkavé, přidej trochu mouky.
+    - text: Těsto rozválej na pomoučeném vále na tenký plát o tloušťce cca 2 mm.
+    - text: Nakrájej plát na proužky široké 2 cm a dlouhé 10 cm.
+    - text: Vezmi jeden proužek, udělej ve středu podélný řez hluboký asi 2 cm.
+    - text: Prostrč jeden konec proužku tímto řezem a jemně vytvaruj květ.
+    - text: Rozpal slunečnicový olej v hluboké pánvi na středně vysokou teplotu. Olej musí být dostatečně horký, aby se těsto rychle zlatilo.
+    - text: Smaž kulkuly po několika kusech dozlatova, občas je obracej. Smažení trvá cca 2–3 minuty.
+    - text: Vyndej je naběračkou s otvory na olej a polož na papírovou utěrku, aby okapaly.
+    - text: Dokud jsou kulkuly ještě teplé, obal je v moučkovém cukru.
+  tips: Těsto musí být pevné, aby si při smažení udrželo tvar. Pokud se tvar rozpadá, těsto je příliš řídké. Olej musí být horký, jinak kulkuly nasají tuk a budou tučné.
+en:
+  title: Kulkuls
+  summary: Traditional Indian fried sweet pastry in flower shape. They are crisp, fragrant, and perfect with tea or coffee.
+  steps:
+    - text: Sift 200 g of plain flour into a bowl, add 50 g of sugar, a pinch of salt, and mix.
+    - text: Add 30 g of melted butter, 1 egg, and 1 teaspoon of vanilla extract.
+    - text: Knead into a smooth, non-sticky dough. If too dry, add a tablespoon of water; if too sticky, add a little flour.
+    - text: Roll out the dough on a floured surface into a thin sheet about 2 mm thick.
+    - text: Cut the sheet into strips 2 cm wide and 10 cm long.
+    - text: Take one strip and make a longitudinal cut in the center about 2 cm deep.
+    - text: Thread one end of the strip through this cut and gently shape it into a flower.
+    - text: Heat sunflower oil in a deep pan over medium-high heat. The oil must be hot enough for the dough to turn golden quickly.
+    - text: Fry the kulkuls in batches until golden brown, turning occasionally. Frying takes about 2–3 minutes.
+    - text: Remove with a slotted spoon and place on a paper towel to drain excess oil.
+    - text: While still warm, roll them in powdered sugar.
+  tips: The dough must be firm so it holds its shape during frying. If it falls apart, the dough is too wet. The oil must be hot, otherwise the kulkuls will absorb too much fat and become greasy.

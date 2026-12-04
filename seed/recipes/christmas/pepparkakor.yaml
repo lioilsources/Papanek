@@ -1,0 +1,90 @@
+slug: pepparkakor
+pack: christmas
+cuisine: nordic
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 10
+servings: 20
+tags:
+  - baking
+  - snack
+  - kids
+  - budget
+image_prompt: A plate of thin, dark brown Swedish pepparkakor cookies with white icing decorations.
+ingredients:
+  - ingredient: butter
+    qty: 150
+    unit: g
+    note_cs: změkčené
+    note_en: softened
+  - ingredient: sugar
+    qty: 150
+    unit: g
+  - ingredient: brown_sugar
+    qty: 50
+    unit: g
+  - ingredient: water
+    qty: 3
+    unit: lzice
+  - ingredient: flour_plain
+    qty: 300
+    unit: g
+  - ingredient: baking_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: cinnamon
+    qty: 2
+    unit: lzicka
+  - ingredient: ground_ginger
+    qty: 1
+    unit: lzicka
+  - ingredient: allspice
+    qty: 0.5
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: 0.25
+    unit: lzicka
+    note_cs: jemně mletý
+    note_en: finely ground
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: powdered_sugar
+    qty: 100
+    unit: g
+    optional: true
+    note_cs: na polevu
+    note_en: for icing
+cs:
+  title: Švédské perníčky pepparkakor
+  summary: Křehké, tenké a voňavé švédské perníčky s kořeněnou chutí. Ideální ke kávě nebo jako dárek pod stromeček.
+  steps:
+    - text: V míse vyšlehej změkčené máslo s bílým a hnědým cukrem do hladka.
+    - text: Přidej vodu a stále míchej, až vznikne hladká hmota.
+    - text: V jiné misce smíchej hladkou mouku, kypřicí prášek, skořici, mletý zázvor, nové koření, pepř a sůl.
+    - text: Suchou směs přidej k máslové a rukama nebo vařečkou zpracuj na hladké těsto.
+    - text: Těsto zabal do potravinářské fólie a dej na alespoň 2 hodiny chladit do lednice.
+    - text: Troubu předehřej na 175 °C.
+    - text: Vytažené těsto rozválej na pomoučeném vále na velmi tenkou vrstvu (cca 2–3 mm).
+    - text: Vykrajuj vykrajovátky tvary a vkládej je na plech vyložený pečicím papírem.
+    - text: Peč cca 8–10 minut, dokud nejsou okraje zlatavé a střed ještě měkký.
+    - text: Horké perníčky vyndej z trouby a nech je na plechu zcela zchladnout a ztvrdnout.
+    - text: Pro polevu smíchej moučkový cukr s vodou na hustou pastu, dej do sáčku s ustřiženým rohem a vyzdob chladné perníčky.
+  tips: Těsto musí být po chladnutí dostatečně studené, aby se dobře válelo a nelepilo. Pokud se těsto po vytažení z lednice příliš láme, nech ho 5 minut při pokojové teplotě.
+en:
+  title: Pepparkakor
+  summary: Thin, crisp, and aromatic Swedish spice cookies. Perfect with coffee or as a holiday gift.
+  steps:
+    - text: In a bowl, beat softened butter with white and brown sugar until smooth.
+    - text: Add water and mix until the mixture is homogeneous.
+    - text: In another bowl, combine flour, baking powder, cinnamon, ground ginger, allspice, pepper, and salt.
+    - text: Add the dry ingredients to the butter mixture and knead into a smooth dough.
+    - text: Wrap the dough in plastic wrap and refrigerate for at least 2 hours.
+    - text: Preheat the oven to 175 °C.
+    - text: On a floured surface, roll out the chilled dough very thinly (about 2–3 mm).
+    - text: Cut out shapes with cookie cutters and place them on a baking sheet lined with parchment paper.
+    - text: Bake for about 8–10 minutes until the edges are golden and the center is still soft.
+    - text: Remove hot cookies from the oven and let them cool completely on the baking sheet to harden.
+    - text: For icing, mix powdered sugar with water to form a thick paste, put it in a piping bag, and decorate the cooled cookies.
+  tips: The dough must be cold enough when rolling to prevent sticking. If the dough cracks after taking it out of the fridge, let it sit at room temperature for 5 minutes.

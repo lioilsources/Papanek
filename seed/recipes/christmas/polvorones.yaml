@@ -1,0 +1,62 @@
+slug: polvorones
+pack: christmas
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - snack
+  - budget
+  - no_oven
+image_prompt: A pile of small, white, powdery Spanish shortbread cookies on a wooden plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: butter
+    qty: 150
+    unit: g
+    note_cs: pouze studené
+    note_en: only cold
+  - ingredient: powdered_sugar
+    qty: 100
+    unit: g
+  - ingredient: almonds
+    qty: 50
+    unit: g
+    note_cs: jemně mleté
+    note_en: finely ground
+  - ingredient: sugar
+    qty: 50
+    unit: g
+    note_cs: na obalení
+    note_en: for coating
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Polvorones
+  summary: Křehké, drobivé španělské sušenky plné másla a mandlí, které se v ústech doslova rozplývají. Jsou jednoduché na přípravu a nepotřebují kynutí.
+  steps:
+    - text: Do mísy prosij 200 g hladké mouky, přidej 50 g jemně mletých mandlí a špetku soli. Všechno důkladně promíchej vidličkou.
+    - text: Přidej 150 g velmi studeného másla nakrájeného na malé kostičky. Prsty ho rychle zapracuj do mouky, dokud nevznikne drobivá struktura připomínající hrubou strouhanku. Těsto nesmí změknout.
+    - text: Přidej 100 g moučkového cukru a ještě krátce promíchej, až se těsto začne spojovat.
+    - text: Těsto rozděl na dva pláty o tloušťce cca 1 cm. Zabal je do fólie a dej na 30 minut ztuhnout do lednice.
+    - text: Plech vylož pečicím papírem. Z chladného těsta vykrajuj kolečka nebo malé hranolky.
+    - text: Peč v předehřáté troubě na 170 °C po dobu 12–15 minut. Sušenky nesmí zezlátnout, pouze lehce ztvrdnou na okrajích.
+    - text: Vychladlé sušenky obal v moučkovém cukru a nech na mřížce zcela vychladnout. Cukr na nich vytvoří typickou bílou vrstvu.
+  tips: Máslo je hlavní chuť, nešetři na něm. Těsto pracuj co nejrychleji, aby máslo nezměklo. Pokud se těsto při vykrajování drolí příliš, přidej kapku vody, ale opatrně.
+en:
+  title: Polvorones
+  summary: Crumbly, melt-in-your-mouth Spanish cookies rich in butter and almond. They are simple to make and require no rising time.
+  steps:
+    - text: Sift 200 g of plain flour into a bowl. Add 50 g of finely ground almonds and a pinch of salt. Mix everything well with a fork.
+    - text: Add 150 g of very cold butter cut into small cubes. Quickly work the butter into the flour with your fingers until it resembles coarse breadcrumbs. Do not let the dough soften.
+    - text: Add 100 g of powdered sugar and mix briefly until the dough starts to clump together.
+    - text: Shape the dough into two flat discs about 1 cm thick. Wrap in plastic film and refrigerate for 30 minutes to firm up.
+    - text: Line a baking sheet with parchment paper. Cut out circles or small rectangles from the cold dough.
+    - text: Bake in a preheated oven at 170 °C for 12–15 minutes. The cookies should not turn golden brown, only firm slightly at the edges.
+    - text: While still hot, roll the cookies in 50 g of granulated sugar and let them cool completely on a wire rack. The sugar will form a characteristic white coating.
+  tips: Do not skimp on the butter, it is the main flavor component. Work the dough as quickly as possible so the butter does not melt. If the dough crumbles too much when cutting, add a drop of water, but be careful.

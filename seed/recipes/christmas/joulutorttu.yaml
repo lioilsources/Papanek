@@ -1,0 +1,85 @@
+slug: joulutorttu
+pack: christmas
+cuisine: nordic
+model: bench-qwen36
+difficulty: 2
+prep_min: 30
+cook_min: 15
+servings: 4
+tags:
+  - baking
+  - dessert
+  - snack
+  - no_oven
+image_prompt: Four golden-brown star-shaped Finnish pastries with a jam filling arranged on a white plate with a dusting of powdered sugar.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+    note_cs: hladká mouka
+    note_en: plain flour
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: zchladlá, nakrájená na kostičky
+    note_en: cold butter, cut into cubes
+  - ingredient: sugar
+    qty: 50
+    unit: g
+    note_cs: krupice
+    note_en: granulated sugar
+  - ingredient: egg
+    qty: 1
+    unit: ks
+    note_cs: velikost M
+    note_en: size M
+  - ingredient: apricot_jam
+    qty: 4
+    unit: lzice
+    note_cs: meruňkový džem
+    note_en: apricot jam
+  - ingredient: powdered_sugar
+    qty: 20
+    unit: g
+    optional: true
+    note_cs: na posypání
+    note_en: for dusting
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Finské hvězdičky joulutorttu
+  summary: Tradiční finské vánoční sušenky ve tvaru hvězdy s křehkým těstem a náplní z meruňkového džemu. Jednoduché na přípravu a skvělé k kávě.
+  steps:
+    - text: V míse smíchej hladkou mouku, cukr a špetku soli.
+    - text: Přidej vychlazené máslo nakrájené na kostičky a rukama nebo vařečkou ho zapracuj do mouky, dokud nevznikne drobivá struktura.
+    - text: Přilij vejce a rychle vše promíchej na hladké těsto. Nesmí být příliš měkké.
+    - text: Těsto zabal do fólie a dej na 30 minut odpočinout do lednice, aby bylo pevné.
+      timer_sec: 1800
+    - text: Rozehřej troubu na 200 °C. Těsto rozválej na pomoučeném vále na tloušťku cca 3 mm.
+    - text: Vykrajuj hvězdičky formičkou nebo nožem. Na střed každé hvězdy dej lžičku džemu.
+    - text: Překryj vrchní cípy těsta přes džem tak, aby vznikl vzor, ale džem nevytekl.
+    - text: Peč na plechu vyloženém pečicím papírem 12–15 minut, dokud nejsou okraje zlatohnědé.
+      timer_sec: 900
+    - text: Po upečení nech na plechu 5 minut zchladnout, pak přenes na mřížku.
+      timer_sec: 300
+    - text: Po úplném vychladnutí je podle chuti posyp moučkovým cukrem.
+  tips: Těsto musí být chladné, jinak se bude lepít. Pokud je příliš měkké, vrať ho na 10 minut zpátky do lednice. Místo meruňkového džemu můžeš použít švestková povidla, ve Finsku nejtradičnější.
+en:
+  title: Joulutorttu
+  summary: Traditional Finnish star-shaped pastries with a shortcrust pastry and apricot jam filling. Simple to make and perfect with coffee.
+  steps:
+    - text: In a bowl, mix plain flour, sugar, and a pinch of salt.
+    - text: Add the cold cubed butter and work it into the flour with your hands or a fork until it resembles coarse crumbs.
+    - text: Pour in the egg and quickly mix everything into a smooth dough. It should not be too soft.
+    - text: Wrap the dough in foil and refrigerate for 30 minutes to firm up.
+      timer_sec: 1800
+    - text: Preheat the oven to 200 °C. Roll out the dough on a floured surface to about 3 mm thickness.
+    - text: Cut out star shapes using a cookie cutter or knife. Place a teaspoon of jam in the center of each star.
+    - text: Fold the top points of the star over the jam to create a pattern, ensuring the jam does not leak out.
+    - text: Bake on a baking sheet lined with parchment paper for 12–15 minutes until the edges are golden brown.
+      timer_sec: 900
+    - text: Let them cool on the baking sheet for 5 minutes, then transfer to a wire rack.
+      timer_sec: 300
+    - text: Once completely cooled, dust with powdered sugar if desired.
+  tips: The dough must be cold, or it will stick. If it gets too soft, put it back in the fridge for 10 minutes. You can substitute the jam with apricot jam or marmalade.

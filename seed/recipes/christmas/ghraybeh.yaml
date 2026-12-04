@@ -1,0 +1,57 @@
+slug: ghraybeh
+pack: christmas
+cuisine: middle_east
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 12
+tags:
+  - snack
+  - budget
+  - no_oven
+image_prompt: Small round powdered sugar cookies arranged on a white plate with a cup of tea nearby
+ingredients:
+  - ingredient: flour_cake
+    qty: 200
+    unit: g
+    note_cs: nejlépe prosátá
+    note_en: sifted
+  - ingredient: powdered_sugar
+    qty: 100
+    unit: g
+    note_cs: do těsta
+    note_en: for the dough
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: měkká, pokojová teplota
+    note_en: softened to room temperature
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+    optional: true
+cs:
+  title: Ghraybeh
+  summary: Tradiční arabské sušenky, které se taví v ústech. Jsou křehké, sladké a voní po vanilce. Příprava je rychlá a zvládne ji každý začátečník.
+  steps:
+    - text: Měkké máslo vyšlehej s 100 g moučkového cukru a vanilkou do hladka a světlé barvy.
+    - text: Přidej prosátou dortovou mouku a míchej, dokud nevznikne hladké, nelepivé těsto.
+    - text: Opatrně tvaruj malé kuličky o velikosti vlašského ořechu a polož je na plech vyložený pečicím papírem.
+    - text: Předehřej troubu na 160 °C a peč sušenky zhruba 12–15 minut, dokud nejsou jen lehce zbarvené po okrajích.
+      timer_sec: 900
+    - text: Horké sušenky ihned po vytažení z trouby obal v moučkovém cukru.
+    - text: Nech je zcela vychladnout na mřížce, než je naložíš do krabice.
+  tips: Těsto musí být pevné, ale ne suché. Pokud praská, přidej kapku másla. Sušenky jsou křehké, takže s nimi zacházej opatrně, dokud úplně nevychladnou.
+en:
+  title: Ghraybeh
+  summary: Traditional Arab cookies that melt in your mouth. They are crumbly, sweet, and fragrant with vanilla. Easy to make for beginners.
+  steps:
+    - text: Beat the softened butter with 100 g powdered sugar and vanilla until light and fluffy.
+    - text: Add the sifted cake flour and mix until a smooth, non-greasy dough forms.
+    - text: Carefully roll small balls the size of a walnut and place them on a baking sheet lined with parchment paper.
+    - text: Preheat the oven to 160 °C and bake for about 12–15 minutes, until just lightly colored at the edges.
+      timer_sec: 900
+    - text: Roll the hot cookies immediately in the powdered sugar.
+    - text: Let them cool completely on a wire rack before storing them in a container.
+  tips: The dough should be firm but not dry. If it cracks, add a drop of butter. Handle the cookies gently until they cool completely.

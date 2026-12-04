@@ -1,0 +1,73 @@
+slug: serinakaker
+pack: christmas
+cuisine: nordic
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 25
+cook_min: 12
+servings: 35
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Round pale butter cookies with a fork pattern, egg-glazed and sprinkled with chopped almonds and sugar.
+ingredients:
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: butter
+  qty: 150
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: sugar
+  qty: 110
+  unit: g
+  note_cs: 100 g do těsta, 10 g na posypání
+  note_en: 100 g for the dough, 10 g for sprinkling
+- ingredient: egg
+  qty: 2
+  unit: ks
+  note_cs: 1 do těsta, 1 na potření
+  note_en: 1 for the dough, 1 for brushing
+- ingredient: baking_powder
+  qty: 1
+  unit: lzicka
+- ingredient: vanilla_sugar
+  qty: 1
+  unit: balicek
+- ingredient: almonds
+  qty: 40
+  unit: g
+  note_cs: nasekané
+  note_en: chopped
+cs:
+  title: Norské serinakaker
+  summary: Jednoduché norské máslové sušenky s otiskem vidličky, mandlemi a cukrem. Patří mezi sedm druhů norského vánočního cukroví.
+  steps:
+  - text: Máslo s cukrem a vanilkovým cukrem vyšlehej do pěny a přidej jedno vejce.
+  - text: Vmíchej mouku s práškem do pečiva a vypracuj těsto. Nech ho 30 minut v lednici.
+    timer_sec: 1800
+  - text: Předehřej troubu na 180 °C a plech vylož pečicím papírem.
+  - text: Tvoř kuličky velké jako vlašský ořech a klaď je na plech s mezerou.
+  - text: Každou kuličku zmáčkni vidličkou, aby vznikl rýhovaný vzor.
+  - text: Potři je rozšlehaným vejcem a posyp mandlemi a trochou cukru.
+  - text: Peč 10–12 minut, dokud okraje nezezlátnou.
+    timer_sec: 660
+  - text: Nech je vychladnout na mřížce.
+  tips: Sušenky se při pečení roztečou, proto mezi nimi nech dost místa. Vydrží v krabici tři týdny.
+en:
+  title: Serinakaker
+  summary: Simple Norwegian butter cookies marked with a fork and topped with almonds and sugar. One of the seven classic Norwegian Christmas cookies.
+  steps:
+  - text: Beat the butter with the sugar and vanilla sugar until fluffy and add one egg.
+  - text: Stir in the flour and baking powder to make a dough. Chill it for 30 minutes.
+    timer_sec: 1800
+  - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+  - text: Shape walnut-sized balls and place them on the tray with space between them.
+  - text: Flatten each ball with a fork to make a ridged pattern.
+  - text: Brush them with beaten egg and sprinkle with almonds and a little sugar.
+  - text: Bake for 10–12 minutes until the edges are golden.
+    timer_sec: 660
+  - text: Let them cool on a rack.
+  tips: The cookies spread while baking, so leave plenty of room. They keep in a tin for three weeks.

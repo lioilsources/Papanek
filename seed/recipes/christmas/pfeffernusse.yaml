@@ -1,0 +1,74 @@
+slug: pfeffernusse
+pack: christmas
+cuisine: german_alpine
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 15
+servings: 12
+tags:
+  - baking
+  - snack
+  - kids
+image_prompt: Small round dark spiced cookies covered in white powdered sugar arranged on a white plate
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: změkčené
+    note_en: softened
+  - ingredient: sugar
+    qty: 100
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: honey
+    qty: 50
+    unit: g
+  - ingredient: baking_powder
+    qty: 5
+    unit: g
+  - ingredient: cinnamon
+    qty: 5
+    unit: g
+  - ingredient: gingerbread_spice
+    qty: 5
+    unit: g
+  - ingredient: black_pepper
+    qty: 1
+    unit: stipka
+    note_cs: jemně mletý, typická chuť
+    note_en: finely ground, typical flavor
+  - ingredient: powdered_sugar
+    qty: 100
+    unit: g
+    note_cs: na obalení
+    note_en: for coating
+cs:
+  title: Pfeffernüsse
+  summary: Tradiční německé kořeněné perníčkové koule s typickou špetkou černého pepře. Jsou měkké uvnitř a pokryté vrstvou cukru.
+  steps:
+    - text: V míse vyšlehej měkké máslo s cukrem do světlé a nadýchané hmoty.
+    - text: Postupně přidej vejce a med a stále míchej, až vznikne hladká směs.
+    - text: Přidej hladkou mouku, kypřicí prášek, skořici, perníkové koření a špetku černého pepře. Vymíchej těsto.
+    - text: Z těsta tvoř malé koule o velikosti vlašského ořechu a pokládej je na plech vyložený pečicím papírem.
+    - text: Peč v předehřáté troubě na 180 °C přibližně 12–15 minut, dokud nejsou povrchově suché a lehce zlatavé.
+      timer_sec: 900
+    - text: Horké perníčky ihned po vytažení z trouby obal v moučkovém cukru, který na nich rychle přilne.
+  tips: Těsto může být lepivé, proto si ruce navlhči vodou nebo popraš moukou. Nepeč je příliš dlouho, aby zůstaly vláčné.
+en:
+  title: Pfeffernüsse
+  summary: Traditional German spiced gingerbread balls with a typical pinch of black pepper. They are soft inside and coated in powdered sugar.
+  steps:
+    - text: Beat the softened butter and sugar in a bowl until light and fluffy.
+    - text: Gradually add the egg and honey, mixing continuously until a smooth mixture forms.
+    - text: Add the flour, baking powder, cinnamon, gingerbread spice, and a pinch of black pepper. Knead into a dough.
+    - text: Roll the dough into small balls the size of a walnut and place them on a baking sheet lined with parchment paper.
+    - text: Bake in a preheated oven at 180 °C for about 12–15 minutes, until the surface is dry and lightly golden.
+      timer_sec: 900
+    - text: Immediately roll the hot cookies in powdered sugar so it sticks to them while they are still warm.
+  tips: The dough may be sticky, so wet your hands with water or dust them with flour. Do not bake them too long to keep them moist.

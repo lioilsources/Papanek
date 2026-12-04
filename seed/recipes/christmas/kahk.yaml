@@ -1,0 +1,73 @@
+slug: kahk
+pack: christmas
+cuisine: middle_east
+model: bench-qwen36
+difficulty: 2
+prep_min: 45
+cook_min: 15
+servings: 4
+tags:
+  - dessert
+  - baking
+  - kids
+  - budget
+image_prompt: Golden Egyptian kahk cookies dusted with powdered sugar arranged on a white plate
+ingredients:
+  - ingredient: flour_plain
+    qty: 300
+    unit: g
+    note_cs: hladká mouka
+    note_en: plain flour
+  - ingredient: butter
+    qty: 150
+    unit: g
+    note_cs: měkké
+    note_en: softened
+  - ingredient: powdered_sugar
+    qty: 100
+    unit: g
+    note_cs: do těsta
+    note_en: for dough
+  - ingredient: egg_yolk
+    qty: 1
+    unit: ks
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: baking_powder
+    qty: 1
+    unit: lzicka
+cs:
+  title: Egyptské kahk
+  summary: Křehké a voňavé egyptské cukroví plněné vlašskými ořechy nebo pistáciemi. Klasika k svátkům, která se připraví snadno.
+  steps:
+    - text: V míse vyšlehej měkké máslo s 100 g moučkového cukru do světlé a nadýchané hmoty.
+    - text: Přidej vaječný žloutek, vanilkový extrakt a špetku soli. Dále promíchej.
+    - text: Přidej prosátou hladkou mouku s kypřicím práškem. Míchej, až vznikne hladké těsto.
+    - text: Těsto zabal do fólie a dej na 30 minut odpočinout do lednice.
+      timer_sec: 1800
+    - text: 'Mezitím si připrav náplň: nasekej vlašské ořechy nebo pistácie na drobné kousky a promíchej s lžičkou cukru.'
+    - text: Z těsta odtrhuj kousky o velikosti vlašského ořechu a rozválej je na tenké placky.
+    - text: Do středu každé placky dej lžičku náplně a těsto pevně uzavři do koule.
+    - text: Koule shora ozdob vidličkou nebo pinzetou, aby na povrchu zůstaly vzory.
+    - text: Plech vylož pečicím papírem. Peč při 180 °C asi 12–15 minut, dokud nezezlátnou.
+      timer_sec: 900
+    - text: Horké kahk obal v moučkovém cukru. Nech vychladnout.
+  tips: Těsto musí být dostatečně studené, aby se snadno tvarovalo. Pokud se lepí, přidej trochu mouky. Kahk vydrží v uzavřené krabici až týden.
+en:
+  title: Kahk
+  summary: Soft and aromatic Egyptian cookies filled with walnuts or pistachios. A classic holiday treat that is easy to make.
+  steps:
+    - text: In a bowl, beat the softened butter with 100g powdered sugar until light and fluffy.
+    - text: Add the egg yolk, vanilla extract, and a pinch of salt. Mix well.
+    - text: Add the sifted plain flour and baking powder. Mix until a smooth dough forms.
+    - text: Wrap the dough in plastic wrap and refrigerate for 30 minutes.
+      timer_sec: 1800
+    - text: 'Meanwhile, prepare the filling: chop walnuts or pistachios into small pieces and mix with a teaspoon of sugar.'
+    - text: Take small pieces of dough the size of a walnut and roll them out into thin discs.
+    - text: Place a teaspoon of filling in the center of each disc and seal the dough tightly into a ball.
+    - text: Gently press the balls with a fork to create patterns on the surface.
+    - text: Lightly grease the baking sheet with a little butter and line with parchment paper. Bake at 180°C for about 12–15 minutes until lightly golden.
+      timer_sec: 900
+    - text: Roll the warm kahk in powdered sugar. Let them cool completely.
+  tips: The dough must be sufficiently cold to shape easily. If it sticks, add a little flour. Kahk will keep in an airtight container for up to a week.
