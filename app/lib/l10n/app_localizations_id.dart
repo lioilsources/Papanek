@@ -321,4 +321,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get comicPictures => 'Gambar komik';
+
+  @override
+  String get christmasBannerTitle => 'Kue Natal';
+
+  @override
+  String get christmasBannerBody =>
+      'Kue klasik Ceko dan kue kering dari seluruh dunia';
 }

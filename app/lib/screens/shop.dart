@@ -58,7 +58,7 @@ class _ShopScreenState extends State<ShopScreen> {
                 subtitle: Text(l.allPacksBody),
               ),
             ),
-            Padding(padding: const EdgeInsets.only(top: 8, bottom: 16), child: _BuyButton(allPack, owned: false)),
+            Padding(padding: const EdgeInsets.only(top: 8, bottom: 16), child: BuyButton(allPack, owned: false)),
           ],
           for (final p in paid) ...[_PackTile(p, owned: s.ownsPack(p.id)), const SizedBox(height: 12)],
         ],
@@ -105,7 +105,7 @@ class _PackTile extends StatelessWidget {
                 ],
               ),
             ),
-            _BuyButton(pack.id, owned: owned),
+            BuyButton(pack.id, owned: owned),
           ],
         ),
       ),
@@ -113,8 +113,8 @@ class _PackTile extends StatelessWidget {
   }
 }
 
-class _BuyButton extends StatelessWidget {
-  const _BuyButton(this.packId, {required this.owned});
+class BuyButton extends StatelessWidget {
+  const BuyButton(this.packId, {super.key, required this.owned});
   final String packId;
   final bool owned;
 

@@ -330,4 +330,11 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get comicPictures => 'Imagini în stil benzi desenate';
+
+  @override
+  String get christmasBannerTitle => 'Fursecuri de Crăciun';
+
+  @override
+  String get christmasBannerBody =>
+      'Clasice cehești și fursecuri din toată lumea';
 }

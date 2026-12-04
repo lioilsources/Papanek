@@ -321,4 +321,11 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get comicPictures => 'Gambar komik';
+
+  @override
+  String get christmasBannerTitle => 'Biskut Krismas';
+
+  @override
+  String get christmasBannerBody =>
+      'Biskut klasik Czech dan biskut dari seluruh dunia';
 }

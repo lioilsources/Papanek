@@ -325,4 +325,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get comicPictures => 'Comic pictures';
+
+  @override
+  String get christmasBannerTitle => 'Christmas cookies';
+
+  @override
+  String get christmasBannerBody =>
+      'Czech classics and cookies from all over the world';
 }

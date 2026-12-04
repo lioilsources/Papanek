@@ -324,4 +324,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get comicPictures => 'رسوم كرتونية';
+
+  @override
+  String get christmasBannerTitle => 'كعك عيد الميلاد';
+
+  @override
+  String get christmasBannerBody =>
+      'حلويات تشيكية تقليدية وكعك من كل أنحاء العالم';
 }

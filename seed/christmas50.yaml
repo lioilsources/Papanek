@@ -1,0 +1,63 @@
+# Vánoční balíček (prosinec 2026): 10 nejznámějších českých druhů cukroví a po pěti
+# druzích cukroví z každého koutu světa, i z míst, kde se Vánoce neslaví (tam
+# sváteční cukroví k jiným svátkům). Jen cukroví: žádné dorty, pudinky, nápoje ani hlavní jídla. Jen názvy jídel; recepty se píšou od nuly (plán §5).
+# level: 1 = zvládne každý, 2 = potřebuje trochu pozornosti, 3 = náročnější
+czech:
+  - {cs: Vanilkové rohlíčky, en: Vanilla crescents, level: 1}
+  - {cs: Linecké cukroví, en: Linzer cookies, level: 2}
+  - {cs: Perníčky, en: Czech gingerbread cookies, level: 2}
+  - {cs: Vosí hnízda, en: Wasp nests, level: 2}
+  - {cs: Kokosky, en: Coconut macaroons, level: 1}
+  - {cs: Pracny, en: Pracny spiced nut cookies, level: 2}
+  - {cs: Medvědí tlapky, en: Bear paws, level: 2}
+  - {cs: Rumové kuličky, en: Rum balls, level: 1}
+  - {cs: Ischelské dortíčky, en: Ischl tartlets, level: 2}
+  - {cs: Plněné ořechy, en: Filled walnut cookies, level: 3}
+german_alpine:
+  - {cs: Skořicové hvězdičky, en: Cinnamon stars, level: 2}
+  - {cs: Spekulatius, en: Spekulatius spiced biscuits, level: 2}
+  - {cs: Pfeffernüsse, en: Pfeffernüsse, level: 1}
+  - {cs: Bethmännchen, en: Bethmännchen marzipan cookies, level: 1}
+  - {cs: Anýzové springerle, en: Springerle anise cookies, level: 2}
+nordic:
+  - {cs: Švédské perníčky pepparkakor, en: Pepparkakor, level: 2}
+  - {cs: Finské hvězdičky joulutorttu, en: Joulutorttu, level: 2}
+  - {cs: Dánské vanilkové věnečky, en: Vaniljekranse, level: 2}
+  - {cs: Dánské brunkager, en: Brunkager, level: 1}
+  - {cs: Norské serinakaker, en: Serinakaker, level: 1}
+mediterranean:
+  - {cs: Panforte, en: Panforte, level: 2}
+  - {cs: Melomakarona, en: Melomakarona, level: 2}
+  - {cs: Kourabiedes, en: Kourabiedes, level: 1}
+  - {cs: Polvorones, en: Polvorones, level: 1}
+  - {cs: Mandlové ricciarelli, en: Ricciarelli, level: 2}
+british_american:
+  - {cs: Mince pies, en: Mince pies, level: 2}
+  - {cs: Skotské máslové sušenky shortbread, en: Scottish shortbread, level: 1}
+  - {cs: Zdobené máslové sušenky, en: Iced sugar cookies, level: 2}
+  - {cs: Mátová čokoláda peppermint bark, en: Peppermint bark, level: 1}
+  - {cs: Snickerdoodles, en: Snickerdoodles, level: 1}
+latin_american:
+  - {cs: Buñuelos, en: Buñuelos, level: 2}
+  - {cs: Brigadeiros, en: Brigadeiros, level: 1}
+  - {cs: Alfajores, en: Alfajores, level: 2}
+  - {cs: Bizcochitos, en: Bizcochitos, level: 1}
+  - {cs: Kokosové cocadas, en: Cocadas, level: 1}
+asian:
+  - {cs: Kulkuls, en: Kulkuls, level: 2}
+  - {cs: Nankhatai, en: Nankhatai, level: 1}
+  - {cs: Goanské neureos, en: Neureos, level: 2}
+  - {cs: Ananasové košíčky nastar, en: Pineapple tarts, level: 2}
+  - {cs: Sýrové kastengel, en: Kastengel cheese cookies, level: 1}
+middle_east:
+  - {cs: Maamoul, en: Maamoul, level: 2}
+  - {cs: Ghraybeh, en: Ghraybeh, level: 1}
+  - {cs: Baklava, en: Baklava, level: 2}
+  - {cs: Sezamové barazek, en: Barazek, level: 1}
+  - {cs: Egyptské kahk, en: Kahk, level: 2}
+africa_oceania:
+  - {cs: Chin chin, en: Chin chin, level: 1}
+  - {cs: Melting moments, en: Melting moments, level: 1}
+  - {cs: Anzac sušenky, en: Anzac biscuits, level: 1}
+  - {cs: Jihoafrické soetkoekies, en: Soetkoekies, level: 1}
+  - {cs: Hertzoggies, en: Hertzoggies, level: 2}
