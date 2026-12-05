@@ -1,0 +1,85 @@
+slug: melomakarona
+pack: christmas
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 20
+servings: 4
+tags:
+  - dessert
+  - no_oven
+  - baking
+image_prompt: Greek melomakarona cookies covered in powdered sugar and walnuts arranged on a white plate.
+ingredients:
+  - ingredient: flour_semi
+    qty: 300
+    unit: g
+  - ingredient: sugar
+    qty: 100
+    unit: g
+  - ingredient: honey
+    qty: 100
+    unit: g
+  - ingredient: orange_juice
+    qty: 150
+    unit: ml
+  - ingredient: orange
+    qty: 1
+    unit: ks
+    note_cs: nastrouhej kůru
+    note_en: zest only
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: baking_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: cinnamon
+    qty: 2
+    unit: lzicka
+  - ingredient: cloves
+    qty: 1
+    unit: stipka
+  - ingredient: walnuts
+    qty: 50
+    unit: g
+    note_cs: hrubě nasekané
+    note_en: coarsely chopped
+  - ingredient: powdered_sugar
+    qty: 50
+    unit: g
+    note_cs: na obalení
+    note_en: for coating
+cs:
+  title: Melomakarona
+  summary: Měkké, kořeněné medové koláčky s příchutí pomeranče a skořice. Jsou tradičním řeckým dezertem, který je skvělý ke kávě.
+  steps:
+    - text: Do velkého hrnce dej pomerančovou šťávu, med, cukr a nastrouhanou pomerančovou kůru. Přiveď k varu a nech 5 minut mírně probublat, aby se cukr rozpustil a chutě spojily. Nech vychladnout na pokojovou teplotu.
+      timer_sec: 300
+    - text: Do vychladlé tekutiny přidej vanilkový extrakt, skořici, hřebíček a kypřicí prášek. Dobře promíchej.
+    - text: Přidej polohrubou mouku a míchej, až vznikne hladké, měkké těsto. Pokud je příliš lepivé, přidej lžíci mouky. Nech těsto 10 minut odpočívat.
+      timer_sec: 600
+    - text: Z těsta vykrajuj nebo tvaruj malé válečky dlouhé asi 5 cm. Prsty uprostřed každého kousku udělej hluboký důlek.
+    - text: Plech vylož pečicím papírem. Koláčky vkládej na plech s odstupem, protože se trochu rozšíří. Peč v předehřáté troubě na 180 °C asi 15–20 minut, dokud nezezlátnou.
+      timer_sec: 1200
+    - text: Horké koláčky vyndej z trouby a okamžitě je obal v moučkovém cukru. Nech je zcela vychladnout na mřížce.
+    - text: Vychladlé koláčky lehce potři medem a obal je v nasekaných vlašských ořeších. Nech 24 hodin odležet, aby změkly.
+      timer_sec: 86400
+  tips: Nejlepší chuť mají po 24 hodinách odležení, kdy med těsto promočí. Pokud nemáš čas čekat, sněz je teplé, budou křehčí.
+en:
+  title: Melomakarona
+  summary: Soft, spiced honey cookies with orange and cinnamon flavor. A traditional Greek dessert perfect with coffee.
+  steps:
+    - text: In a saucepan, combine orange juice, honey, sugar, and orange zest. Bring to a simmer and cook for 5 minutes to dissolve sugar and blend flavors. Let cool to room temperature.
+      timer_sec: 300
+    - text: Stir vanilla extract, cinnamon, cloves, and baking powder into the cooled liquid mixture.
+    - text: Add semi-flour and mix until a smooth, soft dough forms. If too sticky, add a spoonful of flour. Let the dough rest for 10 minutes.
+      timer_sec: 600
+    - text: Roll the dough into small cylinders about 5 cm long. Press a deep indentation into the center of each piece with your finger.
+    - text: Line a baking sheet with parchment paper. Place cookies with spacing as they will spread slightly. Bake in a preheated oven at 180°C for 15–20 minutes until lightly golden.
+      timer_sec: 1200
+    - text: Remove hot cookies from the oven and immediately roll them in powdered sugar. Let them cool completely on a wire rack.
+    - text: Brush the cooled cookies lightly with honey and roll them in chopped walnuts. Let them rest for 24 hours to soften.
+      timer_sec: 86400
+  tips: They taste best after 24 hours of resting when the honey softens the cookie. If you cannot wait, eat them warm for a crispier texture.

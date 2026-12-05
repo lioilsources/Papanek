@@ -1,0 +1,74 @@
+slug: thumbprint_cookies
+pack: christmas
+cuisine: british_american
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 12
+servings: 12
+tags:
+  - snack
+  - baking
+  - kids
+  - budget
+image_prompt: Golden brown thumbprint cookies with jam centers arranged on a white plate
+ingredients:
+  - ingredient: butter
+    qty: 125
+    unit: g
+    note_cs: změkčené
+    note_en: softened
+  - ingredient: sugar
+    qty: 100
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+    note_cs: velikost M
+    note_en: size M
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: jam
+    qty: 100
+    unit: g
+    note_cs: např. meruňkový nebo malinový
+    note_en: e.g. apricot or raspberry
+  - ingredient: salt
+    optional: true
+    note_cs: špetka
+    note_en: pinch
+cs:
+  title: Sušenky s džemem
+  summary: Jednoduché britsko-americké sušenky s důlkem plněným džemem. Jsou měkké, máslové a ideální ke kávě.
+  steps:
+    - text: Troubu předehřej na 180 °C a vylož plech pečicím papírem.
+    - text: V míse vyšlehej změkčené máslo s cukrem a špetkou soli do světlé a nadýchané hmoty.
+    - text: Přidej vejce a důkladně zamíchej, až se spojí s máslem.
+    - text: Přisypávej hladkou mouku a míchej, dokud nevznikne hladké těsto, které se drží pohromadě.
+    - text: Z těsta odtrhávej malé kousky a tvaruj je na kuličky o velikosti vlašského ořechu.
+    - text: Kuličky klad na plech s odstupem alespoň 3 cm, protože se budou mírně rozlézat.
+    - text: Prstem nebo rukojetí lžíce udělej v každé kuličce hluboký důlek.
+    - text: Do každého důlku dej lžičkou trochu džemu.
+    - text: Peč v troubě 10–12 minut, dokud okraje nezezlátnou a střed zůstane světlý.
+      timer_sec: 720
+    - text: Nech sušenky na plechu 5 minut vychladnout, poté je přendej na mřížku.
+      timer_sec: 300
+  tips: Těsto můžeš před pečením 30 minut chladit v lednici, bude se lépe tvarovat. Džem můžeš nahradit čokoládovými kapkami pro jinou chuť.
+en:
+  title: Thumbprint cookies
+  summary: Simple British-American cookies with a jam-filled center. They are buttery, soft, and perfect with coffee.
+  steps:
+    - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+    - text: In a bowl, beat the softened butter, sugar, and a pinch of salt until light and fluffy.
+    - text: Add the egg and mix thoroughly until combined with the butter.
+    - text: Gradually add the plain flour and stir until a smooth dough forms that holds together.
+    - text: Take small pieces of dough and roll them into walnut-sized balls.
+    - text: Place the balls on the tray with at least 3 cm spacing, as they will spread slightly.
+    - text: Make a deep indentation in the center of each ball using your finger or the handle of a spoon.
+    - text: Fill each indentation with a small amount of jam using a teaspoon.
+    - text: Bake in the oven for 10–12 minutes until the edges are golden and the center remains light.
+      timer_sec: 720
+    - text: Let the cookies cool on the tray for 5 minutes, then transfer them to a wire rack.
+      timer_sec: 300
+  tips: Chill the dough for 30 minutes before baking for easier shaping. You can substitute the jam with chocolate chips for a different flavor.

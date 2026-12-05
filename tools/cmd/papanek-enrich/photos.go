@@ -107,9 +107,22 @@ func heroPhotoPrompt(r content.Recipe) string {
 		p = "a plate of " + r.EN.Title
 	}
 	surface := surfaces[seedFor(r.Slug)%int64(len(surfaces))]
+	if r.Pack == "christmas" {
+		// Cukroví na vánočním stole: talíř, ne porce.
+		surface = festive[seedFor(r.Slug)%int64(len(festive))]
+		return "Close-up photo of homemade Christmas cookies, " + r.EN.Title + ": " + p + hints(p+" "+r.EN.Title) +
+			". The cookies fill most of the frame, shot from a 45 degree angle, arranged on a plate on " + surface +
+			", warm cosy Christmas evening light, blurred background with soft fairy lights, " + photoStyle
+	}
 	return "Close-up photo of the finished dish " + r.EN.Title + ": " + p + hints(p+" "+r.EN.Title) +
 		". The food fills most of the frame, shot from a 45 degree angle, freshly served and appetising, " +
 		"home-style portion on " + surface + ", blurred background, " + photoStyle
+}
+
+// Vánoční stůl pod cukrovím.
+var festive = []string{
+	"a wooden table with fir branches and a red ribbon", "a white linen tablecloth with pine cones", "a dark wooden table with cinnamon sticks and star anise",
+	"a red checked tablecloth with fir sprigs", "a rustic table with walnuts and a candle", "a light table with dried orange slices and fir branches",
 }
 
 // Povrchy pod talířem, aby jídla nevypadala jako z jednoho focení.

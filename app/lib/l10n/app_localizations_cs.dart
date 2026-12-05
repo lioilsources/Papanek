@@ -330,4 +330,10 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get comicPictures => 'Komiksové obrázky';
+
+  @override
+  String get christmasBannerTitle => 'Vánoční cukroví';
+
+  @override
+  String get christmasBannerBody => 'České klasiky a cukroví z celého světa';
 }

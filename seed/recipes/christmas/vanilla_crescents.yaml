@@ -1,0 +1,76 @@
+slug: vanilla_crescents
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 12
+servings: 40
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Small crescent-shaped butter cookies thickly dusted with vanilla sugar on a plate.
+ingredients:
+- ingredient: flour_plain
+  qty: 210
+  unit: g
+- ingredient: butter
+  qty: 200
+  unit: g
+  note_cs: studené
+  note_en: cold
+- ingredient: walnuts
+  qty: 70
+  unit: g
+  note_cs: jemně umleté
+  note_en: finely ground
+- ingredient: powdered_sugar
+  qty: 170
+  unit: g
+  note_cs: 70 g do těsta, 100 g na obalení
+  note_en: 70 g for the dough, 100 g for coating
+- ingredient: egg_yolk
+  qty: 1
+  unit: ks
+- ingredient: vanilla_sugar
+  qty: 2
+  unit: balicek
+  note_cs: na obalení
+  note_en: for coating
+cs:
+  title: Vanilkové rohlíčky
+  summary: Křehké rohlíčky z máslového těsta s mletými ořechy, obalené ve vanilkovém cukru. Bez nich si české Vánoce neumíme představit.
+  steps:
+  - text: Do mísy dej mouku, mleté ořechy a 70 g moučkového cukru a promíchej.
+  - text: Přidej studené máslo nakrájené na kostičky a žloutek. Rychle vypracuj hladké těsto, nehněť ho dlouho, jinak se máslo rozteče.
+  - text: Těsto zabal do fólie a nech ho hodinu odpočinout v lednici.
+    timer_sec: 3600
+  - text: Předehřej troubu na 170 °C a plech vylož pečicím papírem.
+  - text: Odtrhávej kousky těsta velké jako lískový ořech, vyválej z nich na dlani váleček se ztenčenými konci a ohni ho do rohlíčku.
+  - text: Rohlíčky klaď na plech s mezerou asi 2 cm.
+  - text: Peč 10–12 minut. Hotové jsou, když mají světle zlaté konečky; nesmí zhnědnout.
+    timer_sec: 720
+  - text: Smíchej 100 g moučkového cukru s vanilkovým cukrem.
+  - text: Nech rohlíčky 2 minuty zchladnout a ještě teplé je opatrně obaluj v cukru, jsou křehké.
+    timer_sec: 120
+  - text: Nech je úplně vychladnout a ulož do plechové krabice.
+  tips: Místo vlašských ořechů můžeš použít mleté mandle nebo lískové ořechy. Rohlíčky vydrží v krabici dva až tři týdny.
+en:
+  title: Vanilla crescents
+  summary: Tender crescents of buttery dough with ground walnuts, rolled in vanilla sugar. The best-loved Czech Christmas cookie.
+  steps:
+  - text: Put the flour, ground walnuts and 70 g of powdered sugar in a bowl and mix.
+  - text: Add the cold butter cut into cubes and the egg yolk. Quickly work it into a smooth dough; do not knead it for long or the butter will melt.
+  - text: Wrap the dough in cling film and let it rest in the fridge for an hour.
+    timer_sec: 3600
+  - text: Preheat the oven to 170 °C and line a baking tray with parchment paper.
+  - text: Pinch off hazelnut-sized pieces, roll each into a little log with thinner ends between your palms and bend it into a crescent.
+  - text: Place the crescents on the tray about 2 cm apart.
+  - text: Bake for 10–12 minutes. They are done when the tips are pale golden; they must not brown.
+    timer_sec: 720
+  - text: Mix 100 g of powdered sugar with the vanilla sugar.
+  - text: Let the crescents cool for 2 minutes, then carefully roll them in the sugar while still warm; they break easily.
+    timer_sec: 120
+  - text: Let them cool completely and store them in a tin.
+  tips: You can use ground almonds or hazelnuts instead of walnuts. The crescents keep in a tin for two to three weeks.

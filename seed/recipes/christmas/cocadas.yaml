@@ -1,0 +1,67 @@
+slug: cocadas
+pack: christmas
+cuisine: latin_american
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 15
+servings: 4
+tags:
+  - vegetarian
+  - snack
+  - no_oven
+  - quick
+image_prompt: Small white coconut macaroons arranged on a wooden board with scattered coconut flakes.
+ingredients:
+  - ingredient: coconut_desiccated
+    qty: 200
+    unit: g
+    note_cs: strouhaný kokos
+    note_en: desiccated coconut
+  - ingredient: condensed_milk
+    qty: 1
+    unit: plechovka
+    note_cs: slazené kondenzované mléko
+    note_en: sweetened condensed milk
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+    optional: true
+    note_cs: vanilkový extrakt
+    note_en: vanilla extract
+  - ingredient: salt
+    optional: true
+    note_cs: špetka soli pro kontrast
+    note_en: pinch of salt
+cs:
+  title: Kokosové cocadas
+  summary: Tradiční latinskoamerická pochoutka z kokosu a slazeného kondenzovaného mléka. Jednoduché na přípravu, bez pečení, s karamelovou chutí.
+  steps:
+    - text: Na střední plamen postav malý hrnec a přidej do něj strouhaný kokos a slazené kondenzované mléko.
+    - text: Přidej vanilkový extrakt a špetku soli, pokud ji používáš.
+    - text: Za stálého míchání sniž plamen na mírný a vař směs. Míchání je důležité, aby se kokos nespálil.
+    - text: Vař přibližně 10–15 minut, dokud směs nezhoustne a nezačne se oddělovat od dna hrnce.
+      timer_sec: 900
+    - text: Směs by měla mít konzistenci husté pasty, která drží tvar, ale stále je vlhká.
+    - text: Odstav z plotny a nech směs 5 minut vychladnout, aby byla bezpečná na manipulaci.
+      timer_sec: 300
+    - text: Mokrýma rukama tvaruj malé koule nebo hrbolky a kladej je na plech vyložený pečicím papírem.
+    - text: Nech cocadas zcela zchladnout a ztuhnout při pokojové teplotě.
+      timer_sec: 600
+  tips: Pokud se směs zdá příliš řídká po 15 minutách, vař ji ještě pár minut. Ruce si před tvarováním navlhči vodou, aby se směs nelepila.
+en:
+  title: Cocadas
+  summary: Traditional Latin American treat made from coconut and sweetened condensed milk. Simple to prepare, no baking required, with a caramelized flavor.
+  steps:
+    - text: Place a small saucepan on medium heat and add the desiccated coconut and sweetened condensed milk.
+    - text: Add the vanilla extract and a pinch of salt if using.
+    - text: Reduce heat to low and stir constantly while cooking. Stirring is important to prevent the coconut from burning.
+    - text: Cook for approximately 10–15 minutes until the mixture thickens and starts to pull away from the bottom of the pan.
+      timer_sec: 900
+    - text: The mixture should have a thick paste consistency that holds its shape but remains moist.
+    - text: Remove from heat and let the mixture cool for 5 minutes to make it safe to handle.
+      timer_sec: 300
+    - text: With wet hands, shape small balls or mounds and place them on a baking sheet lined with parchment paper.
+    - text: Let the cocadas cool completely and set at room temperature.
+      timer_sec: 600
+  tips: If the mixture seems too runny after 15 minutes, cook it for a few more minutes. Wet your hands before shaping to prevent the mixture from sticking.

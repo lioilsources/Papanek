@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../data/app_state.dart';
 import '../l10n/app_localizations.dart';
 import '../main.dart';
+import 'pack.dart';
 import 'recipe.dart';
 import 'widgets.dart';
 
@@ -39,6 +40,7 @@ class CookList extends StatelessWidget {
           ? Center(child: Text(l.noRecipes))
           : CustomScrollView(
               slivers: [
+                const SliverToBoxAdapter(child: ChristmasBanner()),
                 if (s.pantry.isEmpty)
                   SliverToBoxAdapter(
                     child: Padding(

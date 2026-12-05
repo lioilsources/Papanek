@@ -315,6 +315,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get comicPictures => '漫画插图';
+
+  @override
+  String get christmasBannerTitle => '圣诞饼干';
+
+  @override
+  String get christmasBannerBody => '捷克经典与世界各地的饼干';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -628,6 +634,12 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get comicPictures => '漫画插图';
+
+  @override
+  String get christmasBannerTitle => '圣诞饼干';
+
+  @override
+  String get christmasBannerBody => '捷克经典与世界各地的饼干';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -941,4 +953,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get comicPictures => '漫畫插圖';
+
+  @override
+  String get christmasBannerTitle => '聖誕餅乾';
+
+  @override
+  String get christmasBannerBody => '捷克經典與世界各地的餅乾';
 }

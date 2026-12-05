@@ -1,0 +1,85 @@
+slug: czech_gingerbread_cookies
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 60
+cook_min: 10
+servings: 40
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Shaped honey gingerbread cookies (stars, hearts, little houses) decorated with white icing lines.
+ingredients:
+- ingredient: flour_plain
+  qty: 500
+  unit: g
+- ingredient: powdered_sugar
+  qty: 400
+  unit: g
+  note_cs: 200 g do těsta, 200 g na polevu
+  note_en: 200 g for the dough, 200 g for icing
+- ingredient: honey
+  qty: 3
+  unit: lzice
+- ingredient: butter
+  qty: 70
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: egg
+  qty: 3
+  unit: ks
+  note_cs: 2 ks do těsta, 1 ks na potření
+  note_en: 2 pcs for the dough, 1 pcs for brushing
+- ingredient: gingerbread_spice
+  qty: 2
+  unit: lzicka
+- ingredient: baking_soda
+  qty: 1
+  unit: lzicka
+- ingredient: egg_white
+  qty: 1
+  unit: ks
+  note_cs: na polevu
+  note_en: for icing
+- ingredient: lemon
+  qty: 1
+  unit: ks
+  note_cs: pár kapek šťávy do polevy
+  note_en: a few drops of juice for the icing
+cs:
+  title: Perníčky
+  summary: Medové perníčky vykrajované do tvarů a zdobené bílou bílkovou polevou. Upeč je aspoň dva týdny před Vánoci, ať změknou.
+  steps:
+  - text: Med a máslo dej do malého kastrůlku a na mírném ohni zahřej, jen až se spojí. Nech vychladnout.
+  - text: V míse smíchej mouku, moučkový cukr, perníkové koření a jedlou sodu.
+  - text: Přidej vychladlý med s máslem a 2 vejce a vypracuj tužší hladké těsto.
+  - text: Těsto zabal do fólie a nech ho aspoň 2 hodiny, nejlépe přes noc, odpočinout v lednici.
+    timer_sec: 7200
+  - text: Předehřej troubu na 180 °C a plech vylož pečicím papírem.
+  - text: Těsto rozválej na plát silný 3–4 mm a vykrajuj tvary.
+  - text: Perníčky klaď na plech a potři je rozšlehaným vejcem.
+  - text: Peč 7–10 minut, dokud nezhnědnou. Delším pečením ztvrdnou.
+    timer_sec: 540
+  - text: Na polevu šlehej bílek s moučkovým cukrem a pár kapkami citronové šťávy, dokud poleva nezhoustne a nedrží tvar.
+  - text: Polevu dej do sáčku s ustřiženým rohem a vychladlé perníčky jí nazdob. Nech polevu zaschnout.
+  tips: Perníčky ulož do krabice s plátkem jablka, do týdne změknou. Polevu zakryj vlhkou utěrkou, jinak zaschne.
+en:
+  title: Czech gingerbread cookies
+  summary: Honey gingerbread cut into shapes and decorated with white royal icing. Bake them two weeks before Christmas so they soften.
+  steps:
+  - text: Warm the honey and butter in a small saucepan over low heat just until combined. Let it cool.
+  - text: In a bowl, mix the flour, powdered sugar, gingerbread spice and baking soda.
+  - text: Add the cooled honey and butter and 2 eggs and knead into a firm smooth dough.
+  - text: Wrap the dough and let it rest in the fridge for at least 2 hours, ideally overnight.
+    timer_sec: 7200
+  - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+  - text: Roll the dough out 3–4 mm thick and cut out shapes.
+  - text: Place them on the tray and brush with beaten egg.
+  - text: Bake for 7–10 minutes until browned. Longer baking makes them hard.
+    timer_sec: 540
+  - text: For the icing, beat the egg white with the powdered sugar and a few drops of lemon juice until thick enough to hold its shape.
+  - text: Put the icing in a bag with a snipped corner and decorate the cooled cookies. Let the icing set.
+  tips: Store the gingerbread in a tin with a slice of apple; it softens within a week. Keep the icing covered with a damp cloth or it dries out.

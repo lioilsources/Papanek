@@ -1,0 +1,71 @@
+slug: anzac_biscuits
+pack: christmas
+cuisine: africa_oceania
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 15
+servings: 12
+tags:
+  - vegetarian
+  - snack
+  - kids
+  - baking
+image_prompt: Golden brown Anzac biscuits with oats and coconut arranged on a rustic wooden plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 175
+    unit: g
+  - ingredient: oats_rolled
+    qty: 200
+    unit: g
+  - ingredient: coconut_desiccated
+    qty: 75
+    unit: g
+  - ingredient: sugar
+    qty: 150
+    unit: g
+  - ingredient: butter
+    qty: 125
+    unit: g
+  - ingredient: golden_syrup
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 4
+    unit: lzice
+    note_cs: pro rozpuštění sody
+    note_en: to dissolve soda
+  - ingredient: baking_soda
+    qty: 1
+    unit: lzicka
+cs:
+  title: Anzac sušenky
+  summary: Tradiční australské sušenky z ovesných vloček a kokosu. Jsou křehké, vonné a snadno se připravují bez kypřicích prášků.
+  steps:
+    - text: Troubu předehřej na 160 °C a vymaž plech nebo vylož pečicím papírem.
+    - text: Do velké mísy dej hladkou mouku, ovesné vločky, kokos a cukr. Vše důkladně promíchej.
+    - text: V hrnci na mírném ohni rozpusť máslo se zlatým sirupem. Nech mírně zchladnout.
+      timer_sec: 120
+    - text: Do malé misky dej jedlou sodu a zalij ji dvěma lžícemi vroucí vody. Nech chvíli bublat.
+      timer_sec: 30
+    - text: Rozpuštěné máslo přelij k suchým surovinám. Přidej rozpuštěnou sodu a vše promíchej do hladkého těsta.
+    - text: Lžičkou vykrajuj malé kopečky těsta a klaď je na plech s odstupem, protože se sušenky rozlévají.
+    - text: Peč přibližně 15 minut, dokud nejsou sušenky zlatavé. Nech je na plechu 5 minut zchladnout, pak je opatrně sundej.
+      timer_sec: 900
+  tips: Těsto může být trochu lepivé, to je v pořádku. Sušenky ztvrdnou až po úplném vychladnutí na mřížce.
+en:
+  title: Anzac biscuits
+  summary: Traditional Australian biscuits made with oats and coconut. They are crisp, fragrant, and easy to make without chemical raising agents.
+  steps:
+    - text: Preheat the oven to 160 °C and grease a baking tray or line it with parchment paper.
+    - text: In a large bowl, combine plain flour, rolled oats, desiccated coconut, and sugar. Mix well.
+    - text: In a small saucepan over low heat, melt the butter with golden syrup. Let it cool slightly.
+      timer_sec: 120
+    - text: Place baking soda in a small cup and pour two tablespoons of boiling water over it. Let it fizz.
+      timer_sec: 30
+    - text: Pour the melted butter mixture into the dry ingredients. Add the dissolved soda and mix everything into a uniform dough.
+    - text: Spoon small mounds of dough onto the tray, leaving space between them as the biscuits will spread.
+    - text: Bake for about 15 minutes until golden brown. Let them cool on the tray for 5 minutes before transferring to a wire rack.
+      timer_sec: 900
+  tips: The dough may be slightly sticky, which is normal. The biscuits will firm up completely once cooled on a rack.

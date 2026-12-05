@@ -1,0 +1,88 @@
+slug: neureos
+pack: christmas
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 60
+cook_min: 20
+servings: 20
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Golden half-moon fried pastries with crimped edges, filled with coconut, on a plate.
+ingredients:
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: butter
+  qty: 30
+  unit: g
+  note_cs: rozpuštěné
+  note_en: melted
+- ingredient: salt
+  qty: 1
+  unit: stipka
+- ingredient: water
+  qty: 120
+  unit: ml
+  note_cs: vlažná
+  note_en: lukewarm
+- ingredient: coconut_desiccated
+  qty: 150
+  unit: g
+- ingredient: sugar
+  qty: 80
+  unit: g
+- ingredient: cardamom
+  qty: 0.5
+  unit: lzicka
+- ingredient: raisins
+  qty: 30
+  unit: g
+  optional: true
+- ingredient: cashews
+  qty: 30
+  unit: g
+  optional: true
+  note_cs: nasekané
+  note_en: chopped
+- ingredient: sunflower_oil
+  qty: 500
+  unit: ml
+  note_cs: na smažení
+  note_en: for frying
+cs:
+  title: Goanské neureos
+  summary: Smažené taštičky z Goy plněné sladkým kokosem s kardamomem. Indičtí křesťané je pečou na Vánoce.
+  steps:
+  - text: Na náplň dej kokos a cukr do pánve a na mírném ohni míchej, dokud se cukr nerozpustí a kokos lehce nezezlátne.
+    timer_sec: 300
+  - text: Vmíchej kardamom, rozinky a ořechy a náplň nech vychladnout.
+  - text: Mouku se solí a rozpuštěným máslem promnou mezi prsty, přilij vodu a vypracuj hladké pevné těsto.
+  - text: Těsto přikryj a nech 20 minut odpočinout.
+    timer_sec: 1200
+  - text: Těsto rozválej na tenký plát a vykrajuj kolečka o průměru asi 9 cm.
+  - text: Na polovinu každého kolečka dej lžičku náplně, přeložej ho na půlměsíc a okraj pevně přitiskni vidličkou.
+  - text: V hlubokém hrnci rozehřej olej. Je dost horký, když kousek těsta hned vyplave a začne bublat.
+  - text: Smaž po několika kusech dozlatova, asi 2 minuty z každé strany. Pozor na horký olej.
+    timer_sec: 240
+  - text: Vyndej je děrovanou lžící na papírovou utěrku a nech vychladnout.
+  tips: Okraje dobře přitiskni, jinak se v oleji otevřou. Vychladlé vydrží v krabici asi týden.
+en:
+  title: Neureos
+  summary: Fried Goan pastries filled with sweet coconut and cardamom, made by Indian Christians for Christmas.
+  steps:
+  - text: For the filling, put the coconut and sugar in a pan and stir over low heat until the sugar melts and the coconut turns lightly golden.
+    timer_sec: 300
+  - text: Stir in the cardamom, raisins and nuts and let the filling cool.
+  - text: Rub the flour, salt and melted butter between your fingers, add the water and knead into a smooth firm dough.
+  - text: Cover the dough and let it rest for 20 minutes.
+    timer_sec: 1200
+  - text: Roll the dough out thin and cut out rounds about 9 cm across.
+  - text: Put a teaspoon of filling on half of each round, fold it into a half-moon and press the edge firmly with a fork.
+  - text: Heat the oil in a deep pot. It is hot enough when a scrap of dough floats up at once and sizzles.
+  - text: Fry a few at a time until golden, about 2 minutes per side. Be careful with the hot oil.
+    timer_sec: 240
+  - text: Lift them out with a slotted spoon onto paper towels and let them cool.
+  tips: Seal the edges well or they will open in the oil. Once cool, they keep in a tin for about a week.

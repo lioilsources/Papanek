@@ -1,0 +1,81 @@
+slug: pracny_spiced_nut_cookies
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 40
+cook_min: 15
+servings: 40
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Small fluted shell-shaped spiced nut cookies dusted with powdered sugar.
+ingredients:
+- ingredient: flour_plain
+  qty: 280
+  unit: g
+- ingredient: butter
+  qty: 200
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: powdered_sugar
+  qty: 180
+  unit: g
+  note_cs: 150 g do těsta, 30 g na posypání
+  note_en: 150 g for the dough, 30 g for dusting
+- ingredient: walnuts
+  qty: 140
+  unit: g
+  note_cs: jemně umleté
+  note_en: finely ground
+- ingredient: egg
+  qty: 1
+  unit: ks
+- ingredient: cocoa_powder
+  qty: 1
+  unit: lzice
+- ingredient: cinnamon
+  qty: 1
+  unit: lzicka
+- ingredient: cloves
+  qty: 3
+  unit: ks
+  note_cs: umleté
+  note_en: ground
+- ingredient: lemon
+  qty: 1
+  unit: ks
+  note_cs: nastrouhaná kůra
+  note_en: grated zest
+cs:
+  title: Pracny
+  summary: Kořeněné ořechové cukroví pečené v rýhovaných formičkách. Voní skořicí a hřebíčkem. Potřebuješ formičky na pracny.
+  steps:
+  - text: Smíchej mouku, mleté ořechy, moučkový cukr, kakao, skořici, mletý hřebíček a citronovou kůru.
+  - text: Přidej změklé máslo a vejce a vypracuj hladké těsto.
+  - text: Těsto zabal a nech ho přes noc v lednici, koření se v něm rozvoní.
+    timer_sec: 7200
+  - text: Předehřej troubu na 170 °C. Formičky vymaž máslem a vysyp moukou.
+  - text: Do formiček vtlač kousky těsta, vrstva po stěnách má mít asi 3 mm.
+  - text: Formičky polož na plech a peč 12–15 minut.
+    timer_sec: 840
+  - text: Pracny vyklep z formiček, dokud jsou teplé.
+  - text: Vychladlé pracny posyp moučkovým cukrem.
+  tips: Když se pracny nechtějí pustit, poklep formičkou o stůl. Uložené v krabici vydrží několik týdnů.
+en:
+  title: Pracny spiced nut cookies
+  summary: Spiced walnut cookies baked in little fluted moulds, fragrant with cinnamon and cloves. You will need pracny moulds.
+  steps:
+  - text: Mix the flour, ground walnuts, powdered sugar, cocoa, cinnamon, ground cloves and lemon zest.
+  - text: Add the softened butter and egg and knead into a smooth dough.
+  - text: Wrap the dough and chill it overnight so the spices develop.
+    timer_sec: 7200
+  - text: Preheat the oven to 170 °C. Grease the moulds with butter and dust them with flour.
+  - text: Press pieces of dough into the moulds, about 3 mm thick along the sides.
+  - text: Set the moulds on a tray and bake for 12–15 minutes.
+    timer_sec: 840
+  - text: Tap the cookies out of the moulds while they are still warm.
+  - text: Dust the cooled cookies with powdered sugar.
+  tips: If the cookies stick, tap the mould on the table. Stored in a tin they keep for several weeks.

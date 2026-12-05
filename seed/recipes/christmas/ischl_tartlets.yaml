@@ -1,0 +1,76 @@
+slug: ischl_tartlets
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 60
+cook_min: 10
+servings: 25
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Round sandwich cookies filled with jam, the tops covered in glossy dark chocolate, each with half a walnut.
+ingredients:
+- ingredient: flour_plain
+  qty: 200
+  unit: g
+- ingredient: butter
+  qty: 180
+  unit: g
+  note_cs: 150 g studené, 30 g do polevy
+  note_en: 150 g cold, 30 g for the glaze
+- ingredient: walnuts
+  qty: 130
+  unit: g
+  note_cs: 100 g jemně umletých do těsta, asi 25 půlek na ozdobu
+  note_en: 100 g finely ground for the dough, about 25 halves to decorate
+- ingredient: powdered_sugar
+  qty: 70
+  unit: g
+- ingredient: egg_yolk
+  qty: 1
+  unit: ks
+- ingredient: cinnamon
+  qty: 0.5
+  unit: lzicka
+- ingredient: jam
+  qty: 150
+  unit: g
+  note_cs: rybízový nebo meruňkový
+  note_en: redcurrant or apricot
+- ingredient: dark_chocolate
+  qty: 150
+  unit: g
+cs:
+  title: Ischelské dortíčky
+  summary: Ořechová kolečka slepená džemem a polepená čokoládou. Malé dortíčky, které na vánočním talíři nesmí chybět.
+  steps:
+  - text: Smíchej mouku, mleté ořechy, moučkový cukr a skořici. Přidej studené máslo na kostičky a žloutek a rychle vypracuj těsto.
+  - text: Těsto zabal a nech ho hodinu v lednici.
+    timer_sec: 3600
+  - text: Předehřej troubu na 170 °C a plech vylož pečicím papírem.
+  - text: Těsto rozválej na plát silný 3 mm a vykrajuj kolečka o průměru asi 4 cm.
+  - text: Peč 8–10 minut, dokud okraje nezezlátnou. Nech vychladnout na plechu.
+    timer_sec: 600
+  - text: Polovinu koleček potři džemem a přiklop druhou polovinou.
+  - text: Čokoládu s máslem rozpusť nad hrncem s horkou vodou a promíchej do hladka.
+  - text: Dortíčky namáčej horní stranou do čokolády a polož je na papír.
+  - text: Dokud je čokoláda měkká, přitiskni na každý půlku ořechu. Nech polevu ztuhnout.
+  tips: Slepené dortíčky nech přes noc odležet, změknou. Uchovávej je v chladu, ať čokoláda nezmatní.
+en:
+  title: Ischl tartlets
+  summary: Walnut shortbread rounds sandwiched with jam and topped with chocolate. Little cakes no Czech Christmas plate is complete without.
+  steps:
+  - text: Mix the flour, ground walnuts, powdered sugar and cinnamon. Add the cold butter in cubes and the yolk and quickly work into a dough.
+  - text: Wrap the dough and chill it for an hour.
+    timer_sec: 3600
+  - text: Preheat the oven to 170 °C and line a baking tray with parchment paper.
+  - text: Roll the dough out 3 mm thick and cut out rounds about 4 cm across.
+  - text: Bake for 8–10 minutes until the edges turn golden. Let them cool on the tray.
+    timer_sec: 600
+  - text: Spread half of the rounds with jam and cover with the other half.
+  - text: Melt the chocolate with the butter over a pan of hot water and stir until smooth.
+  - text: Dip the top of each tartlet in the chocolate and set it on parchment paper.
+  - text: While the chocolate is soft, press a walnut half on each. Let the glaze set.
+  tips: Let the filled tartlets rest overnight to soften. Keep them cool so the chocolate stays glossy.

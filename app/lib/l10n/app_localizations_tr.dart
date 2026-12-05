@@ -325,4 +325,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get comicPictures => 'Çizgi roman görselleri';
+
+  @override
+  String get christmasBannerTitle => 'Noel kurabiyeleri';
+
+  @override
+  String get christmasBannerBody =>
+      'Çek klasikleri ve dünyanın dört bir yanından kurabiyeler';
 }

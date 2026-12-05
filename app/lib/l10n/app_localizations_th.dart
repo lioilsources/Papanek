@@ -319,4 +319,10 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get comicPictures => 'ภาพการ์ตูน';
+
+  @override
+  String get christmasBannerTitle => 'คุกกี้คริสต์มาส';
+
+  @override
+  String get christmasBannerBody => 'ขนมคลาสสิกของเช็กและคุกกี้จากทั่วโลก';
 }
