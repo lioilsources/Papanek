@@ -71,8 +71,23 @@ Apple kontroluje obvykle 1–2 dny. Google Play dává promo obsah do kontroly i
 - olin.now: stránka appky s vánočním bannerem a odkazem na custom product page a Play listing.
 - Release notes v1.0.3 ve všech jazycích: „50 receptů na vánoční cukroví z celého světa“.
 
-## 6. Co potřebuju od Olina
+## 6. Podklady (připravené 5. 12.)
 
-1. Souhlas se seznamem cukroví (`seed/christmas50.yaml`), hlavně se zástupci za Asii, Blízký východ a Afriku.
-2. Povolit, abych v ASC a Play založil IAP `pack.christmas` a vytvořil In-App Event a Promotional content jako koncept.
+- Texty ve 45 jazycích: `app/fastlane/christmas.yaml`, limity hlídá `tools/check_christmas_texts.py`.
+  - Název nákupu a eventu: `christmasBannerTitle` z ARB.
+  - `iap`: popis IAP.
+  - `short` a `long`: popisy In-App Eventu a Play promo obsahu.
+  - `promo`: Promotional Text na 12. 12.–6. 1.
+- Poznámky k verzi 1.0.3: `app/fastlane/metadata/ios/*/release_notes.txt`.
+- Obrázky v `app/fastlane/christmas_images/`:
+  - karta eventu 1920×1080;
+  - detail eventu 1080×1920;
+  - propagovaný IAP 1024×1024;
+  - Play feature graphic 1024×500.
+- Screenshoty a review screenshot IAP: handoff `Prompts/02-VANOCE_SCREENSHOTS_HANDOFF.md` pro MacBook.
+
+## 7. Co potřebuju od Olina
+
+1. ~~Souhlas se seznamem cukroví a povolení založit IAP a koncepty eventů~~: odsouhlaseno 5. 12.
+2. Přihlásit mě v Chromu do ASC a Play Console.
 3. „Odešli“ pro verzi 1.0.3, IAP, event a promo obsah, ideálně 8. 12.
