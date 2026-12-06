@@ -86,7 +86,21 @@ Apple kontroluje obvykle 1–2 dny. Google Play dává promo obsah do kontroly i
   - Play feature graphic 1024×500.
 - Screenshoty a review screenshot IAP: handoff `Prompts/02-VANOCE_SCREENSHOTS_HANDOFF.md` pro MacBook.
 
-## 7. Co potřebuju od Olina
+## 7. Stav v obchodech (6. 12.)
+
+- App Store Connect, vše jako koncept, nic není odesláno:
+  - IAP `pack.christmas`: non-consumable, $0,99, 175 zemí, cs + en-US, obrázek 1024 a poznámka pro review. Chybí review screenshot z MacBooku.
+  - In-App Event „Christmas cookies 2026“: Special Event, 12. 12. 0:00–6. 1. 23:30, publikace od 9. 12., deep link, vyžaduje IAP, en-US + cs, oba obrázky.
+- Pozor: Papánek 1.0.0 ještě nebyl v App Storu odeslán ke kontrole. První non-consumable IAP musí jít s verzí, takže 8. 12. se odesílá celá appka a 9 IAP najednou.
+- Google Play (účet organizace):
+  - jednorázový produkt `com.ol1n.papanek.pack.christmas` je koncept, $0,99, 174 zemí, cs + en-US, zpětně kompatibilní nákup `buy`;
+  - ostatních 8 balíčků na Play vůbec není;
+  - Propagační obsah Papánek v menu nemá, nejspíš na něj zatím nemá nárok.
+- Zbývá:
+  - IAP a event do dalších 43 jazyků (texty jsou v `christmas.yaml`);
+  - nominace na featuring.
+
+## 8. Co potřebuju od Olina
 
 1. ~~Souhlas se seznamem cukroví a povolení založit IAP a koncepty eventů~~: odsouhlaseno 5. 12.
 2. Přihlásit mě v Chromu do ASC a Play Console.
