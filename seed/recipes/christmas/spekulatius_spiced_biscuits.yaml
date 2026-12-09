@@ -1,0 +1,73 @@
+slug: spekulatius_spiced_biscuits
+pack: christmas
+cuisine: german_alpine
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - baking
+  - snack
+  - kids
+  - budget
+image_prompt: Golden brown spekulatius cookies with embossed patterns arranged on a wooden board with powdered sugar dusting.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: měkké
+    note_en: softened
+  - ingredient: powdered_sugar
+    qty: 100
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: cinnamon
+    qty: 2
+    unit: lzicka
+  - ingredient: gingerbread_spice
+    qty: 1
+    unit: lzicka
+  - ingredient: baking_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Spekulatius
+  summary: Tradiční německé kořeněné sušenky s chutí skořice a zázvoru. Jsou křehké, voňavé a skvělé k čaji nebo kávě.
+  steps:
+    - text: V míse vyšlehej měkké máslo s moučkovým cukrem do světlé a nadýchané hmoty.
+    - text: Přidej vejce a stále šlehej, dokud se nespojí s máslem.
+    - text: Přidej hladkou mouku, skořici, perníkové koření, kypřicí prášek a špetku soli. Smíchej lžící, dokud nevznikne hladké těsto.
+    - text: Těsto zabal do fólie a dej na 30 minut chladit do lednice, aby se lépe tvarovalo.
+      timer_sec: 1800
+    - text: Troubu předehřej na 180 °C. Plech vylož pečicím papírem.
+    - text: Z těsta vykrajuj kolečka o průměru cca 5 cm a pokládej je na plech s odstupem.
+    - text: Peč cca 10–12 minut, dokud nejsou okraje zlatavé. Střed by měl zůstat světlejší.
+      timer_sec: 720
+    - text: Nech sušenky na plechu 5 minut zchladnout, pak je přendej na mřížku.
+      timer_sec: 300
+  tips: Těsto musí být po vytažení z lednice dostatečně studené, jinak se sušenky při pečení roztečou. Pokud nemáš perníkové koření, můžeš použít směs skořice, zázvoru a hřebíčku.
+en:
+  title: Spekulatius
+  summary: Traditional German spiced biscuits with notes of cinnamon and ginger. They are crisp, aromatic, and perfect with tea or coffee.
+  steps:
+    - text: In a bowl, beat the softened butter with powdered sugar until light and fluffy.
+    - text: Add the egg and continue beating until well combined.
+    - text: Add the plain flour, cinnamon, gingerbread spice, baking powder, and a pinch of salt. Mix with a spoon until a smooth dough forms.
+    - text: Wrap the dough in foil and refrigerate for 30 minutes to make it easier to shape.
+      timer_sec: 1800
+    - text: Preheat the oven to 180 °C. Line a baking sheet with parchment paper.
+    - text: Cut out circles about 5 cm in diameter from the dough and place them on the sheet with some space between.
+    - text: Bake for about 10–12 minutes until the edges are golden brown. The center should remain lighter.
+      timer_sec: 720
+    - text: Let the cookies cool on the baking sheet for 5 minutes, then transfer them to a wire rack.
+      timer_sec: 300
+  tips: The dough must be sufficiently cold when taken out of the fridge, otherwise the cookies will spread while baking. If you don't have gingerbread spice, you can use a mix of cinnamon, ginger, and cloves.

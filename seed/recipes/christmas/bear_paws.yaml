@@ -1,0 +1,81 @@
+slug: bear_paws
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 40
+cook_min: 15
+servings: 35
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Dark brown paw-shaped spiced nut cookies baked in moulds, rolled in powdered sugar.
+ingredients:
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: butter
+  qty: 180
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: powdered_sugar
+  qty: 200
+  unit: g
+  note_cs: 100 g do těsta, 100 g na obalení
+  note_en: 100 g for the dough, 100 g for coating
+- ingredient: walnuts
+  qty: 100
+  unit: g
+  note_cs: jemně umleté
+  note_en: finely ground
+- ingredient: cocoa_powder
+  qty: 2
+  unit: lzice
+- ingredient: egg_yolk
+  qty: 2
+  unit: ks
+- ingredient: cinnamon
+  qty: 1
+  unit: lzicka
+- ingredient: cloves
+  qty: 3
+  unit: ks
+  note_cs: umleté
+  note_en: ground
+- ingredient: vanilla_sugar
+  qty: 1
+  unit: balicek
+  note_cs: na obalení
+  note_en: for coating
+cs:
+  title: Medvědí tlapky
+  summary: Kakaovo-ořechové cukroví pečené ve formičkách tvaru tlapky a obalené ve vanilkovém cukru. Potřebuješ formičky na medvědí tlapky.
+  steps:
+  - text: Smíchej mouku, mleté ořechy, moučkový cukr, kakao, skořici a mletý hřebíček.
+  - text: Přidej změklé máslo a žloutky a vypracuj hladké těsto.
+  - text: Těsto zabal a nech ho aspoň hodinu v lednici.
+    timer_sec: 3600
+  - text: Předehřej troubu na 170 °C. Formičky vymaž máslem a vysyp moukou.
+  - text: Do formiček vtlač těsto a přebytek seřízni nožem, aby měly tlapky rovné dno.
+  - text: Formičky polož na plech a peč 12–15 minut.
+    timer_sec: 840
+  - text: Smíchej moučkový a vanilkový cukr.
+  - text: Tlapky vyklep z formiček a ještě teplé je obal v cukru.
+  tips: Těsto do formiček tlač jen tenkou vrstvou, tlusté tlapky se špatně propečou. Hotové vydrží v krabici několik týdnů.
+en:
+  title: Bear paws
+  summary: Cocoa and walnut cookies baked in paw-shaped moulds and rolled in vanilla sugar. You will need bear-paw moulds.
+  steps:
+  - text: Mix the flour, ground walnuts, powdered sugar, cocoa, cinnamon and ground cloves.
+  - text: Add the softened butter and egg yolks and knead into a smooth dough.
+  - text: Wrap the dough and chill it for at least an hour.
+    timer_sec: 3600
+  - text: Preheat the oven to 170 °C. Grease the moulds with butter and dust them with flour.
+  - text: Press dough into the moulds and trim the excess with a knife so the paws have a flat base.
+  - text: Set the moulds on a tray and bake for 12–15 minutes.
+    timer_sec: 840
+  - text: Mix the powdered and vanilla sugar.
+  - text: Tap the paws out of the moulds and roll them in the sugar while still warm.
+  tips: Press only a thin layer of dough into the moulds; thick paws do not bake through. They keep in a tin for several weeks.

@@ -326,4 +326,11 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get comicPictures => 'Εικόνες κόμικ';
+
+  @override
+  String get christmasBannerTitle => 'Χριστουγεννιάτικα μπισκότα';
+
+  @override
+  String get christmasBannerBody =>
+      'Τσέχικα κλασικά και μπισκότα από όλο τον κόσμο';
 }

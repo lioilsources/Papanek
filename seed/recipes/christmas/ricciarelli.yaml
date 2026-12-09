@@ -1,0 +1,56 @@
+slug: ricciarelli
+pack: christmas
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 2
+prep_min: 30
+cook_min: 15
+servings: 20
+tags:
+  - dessert
+  - baking
+  - no_oven
+image_prompt: White almond cookies dusted with powdered sugar arranged on a wooden board
+ingredients:
+  - ingredient: almonds
+    qty: 200
+    unit: g
+    note_cs: mleté
+    note_en: ground
+  - ingredient: powdered_sugar
+    qty: 200
+    unit: g
+  - ingredient: egg_white
+    qty: 2
+    unit: ks
+  - ingredient: almond_extract
+    qty: 1
+    unit: lzicka
+cs:
+  title: Ricciarelli
+  summary: Křehké italské mandlové cukroví s křehkou slupkou a vláčným středem. Jednoduchý recept bez mouky.
+  steps:
+    - text: Troubu předehřej na 160 °C. Plech vylož pečicím papírem.
+    - text: Mandle a 200 g moučkového cukru rozmixuj na velmi jemnou moučku. Musí být hladká a bez hrudek.
+    - text: Bílky vyšlehej do tuha. Přidej mandlové aroma a opatrně vmíchej mandlovou směs.
+    - text: Z těsta formuj malé kulaté placičky o průměru 3 cm. Ruce si navlhči vodou, aby se těsto nelepilo.
+    - text: Placičky obal ve zbylém moučkovém cukru. Musí být bílé a pokryté cukrem.
+    - text: Peč je 12–15 minut. Okraje musí být jen mírně zlatavé, střed zůstane měkký.
+      timer_sec: 900
+    - text: Nech cukroví na plechu zcela vychladnout. Ztuhnou až po vychladnutí.
+      timer_sec: 1800
+  tips: Těsto se lepí, proto si ruce navlhči vodou nebo namaž olejem. Ricciarelli jsou nejlepší druhý den, kdy se chutě propojí.
+en:
+  title: Ricciarelli
+  summary: Crunchy Italian almond cookies with a crisp shell and soft center. Simple flourless recipe.
+  steps:
+    - text: Preheat oven to 160 °C. Line a baking sheet with parchment paper.
+    - text: Grind almonds and 200 g powdered sugar into a very fine flour. It must be smooth and lump-free.
+    - text: Whip egg whites until stiff. Add almond extract and gently fold in the almond mixture.
+    - text: Shape small flat cookies about 3 cm in diameter. Wet your hands with water to prevent sticking.
+    - text: Roll the cookies in the remaining powdered sugar. They must be white and fully coated.
+    - text: Bake for 12–15 minutes. Edges should be slightly golden, center remains soft.
+      timer_sec: 900
+    - text: Let cookies cool completely on the sheet. They firm up only after cooling.
+      timer_sec: 1800
+  tips: Dough sticks, so wet your hands with water or oil. Ricciarelli taste best the next day after maturing.

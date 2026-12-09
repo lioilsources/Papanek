@@ -6,6 +6,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'data/app_state.dart';
 import 'l10n/app_localizations.dart';
 import 'screens/cook_list.dart';
+import 'screens/pack.dart';
 import 'screens/pantry.dart';
 import 'screens/shop.dart';
 import 'screens/shopping.dart';
@@ -75,6 +76,7 @@ class PapanekApp extends StatelessWidget {
           theme: theme(Brightness.light),
           darkTheme: theme(Brightness.dark),
           home: const Home(),
+          onGenerateRoute: packRoute,
         ),
       ),
     );

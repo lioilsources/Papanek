@@ -327,6 +327,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get comicPictures => 'Imagens em quadrinhos';
+
+  @override
+  String get christmasBannerTitle => 'Biscoitos de Natal';
+
+  @override
+  String get christmasBannerBody =>
+      'Clássicos tchecos e biscoitos do mundo todo';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -652,6 +659,13 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get comicPictures => 'Imagens em quadrinhos';
+
+  @override
+  String get christmasBannerTitle => 'Biscoitos de Natal';
+
+  @override
+  String get christmasBannerBody =>
+      'Clássicos tchecos e biscoitos do mundo todo';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -977,4 +991,11 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get comicPictures => 'Imagens em banda desenhada';
+
+  @override
+  String get christmasBannerTitle => 'Bolachas de Natal';
+
+  @override
+  String get christmasBannerBody =>
+      'Clássicos checos e bolachas de todo o mundo';
 }

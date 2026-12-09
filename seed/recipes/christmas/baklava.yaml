@@ -1,0 +1,85 @@
+slug: baklava
+pack: christmas
+cuisine: middle_east
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 45
+cook_min: 45
+servings: 30
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Diamond-cut pieces of golden layered phyllo baklava with walnuts and pistachios, glistening with syrup.
+ingredients:
+- ingredient: phyllo
+  qty: 400
+  unit: g
+- ingredient: butter
+  qty: 200
+  unit: g
+  note_cs: rozpuštěné
+  note_en: melted
+- ingredient: walnuts
+  qty: 200
+  unit: g
+  note_cs: nasekané
+  note_en: chopped
+- ingredient: pistachios
+  qty: 100
+  unit: g
+  note_cs: nasekané
+  note_en: chopped
+- ingredient: cinnamon
+  qty: 1
+  unit: lzicka
+- ingredient: sugar
+  qty: 250
+  unit: g
+  note_cs: na sirup
+  note_en: for the syrup
+- ingredient: water
+  qty: 200
+  unit: ml
+- ingredient: honey
+  qty: 3
+  unit: lzice
+- ingredient: lemon
+  qty: 1
+  unit: ks
+  note_cs: šťáva
+  note_en: juice
+cs:
+  title: Baklava
+  summary: Vrstvy tenkého těsta fíla s ořechy, polité medovým sirupem. Na Blízkém východě nesmí chybět na žádné slavnosti.
+  steps:
+  - text: Na sirup povař cukr s vodou 10 minut, vmíchej med a citronovou šťávu a nech úplně vychladnout.
+    timer_sec: 600
+  - text: Předehřej troubu na 170 °C. Ořechy smíchej se skořicí.
+  - text: Zapékací mísu vymaž máslem. Vrstvi do ní třetinu plátů fíla a každý potři máslem.
+  - text: Posyp polovinou ořechů, přidej další třetinu plátů s máslem a zbytek ořechů.
+  - text: Nahoru dej poslední pláty, každý potři máslem, a vrch potři zbytkem másla.
+  - text: Ostrým nožem nakrájej baklavu před pečením až na dno na kosočtverce.
+  - text: Peč 45 minut dozlatova.
+    timer_sec: 2700
+  - text: Horkou baklavu hned zalij studeným sirupem.
+  - text: Nech ji aspoň 4 hodiny nasáknout, nejlépe přes noc.
+    timer_sec: 14400
+  tips: Fílo se rychle vysušuje, přikryj ho vlhkou utěrkou. Sirup musí být studený a baklava horká, jinak rozmokne.
+en:
+  title: Baklava
+  summary: Layers of thin phyllo with nuts, soaked in honey syrup. No feast in the Middle East is complete without it.
+  steps:
+  - text: For the syrup, simmer the sugar and water for 10 minutes, stir in the honey and lemon juice and let it cool completely.
+    timer_sec: 600
+  - text: Preheat the oven to 170 °C. Mix the nuts with the cinnamon.
+  - text: Butter a baking dish. Layer a third of the phyllo sheets in it, brushing each with butter.
+  - text: Sprinkle with half the nuts, add another third of the sheets with butter, then the rest of the nuts.
+  - text: Top with the last sheets, buttering each, and brush the top with the remaining butter.
+  - text: With a sharp knife, cut the baklava into diamonds right to the bottom before baking.
+  - text: Bake for 45 minutes until golden.
+    timer_sec: 2700
+  - text: Pour the cold syrup over the hot baklava straight away.
+  - text: Let it soak for at least 4 hours, ideally overnight.
+    timer_sec: 14400
+  tips: Phyllo dries out quickly, so keep it under a damp cloth. The syrup must be cold and the baklava hot or it turns soggy.

@@ -327,4 +327,11 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get comicPictures => 'Sarjakuvakuvat';
+
+  @override
+  String get christmasBannerTitle => 'Joulupikkuleivät';
+
+  @override
+  String get christmasBannerBody =>
+      'Tšekkiläisiä klassikoita ja pikkuleipiä ympäri maailmaa';
 }

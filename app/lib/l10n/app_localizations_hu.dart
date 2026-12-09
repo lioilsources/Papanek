@@ -326,4 +326,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get comicPictures => 'Képregényes képek';
+
+  @override
+  String get christmasBannerTitle => 'Karácsonyi aprósütemények';
+
+  @override
+  String get christmasBannerBody =>
+      'Cseh klasszikusok és sütemények a világ minden tájáról';
 }

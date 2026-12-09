@@ -2420,6 +2420,36 @@
     - soft-ripened cheese
     - white mold cheese
     - double cream brie
+- slug: candied_peel
+  cs: kandovaná kůra
+  en: candied peel
+  cat: susene_plody
+  unit: g
+  shelf: 365
+  al_cs:
+    - kandovaná kůra
+    - kandované kůry
+    - kandovanou kůrou
+    - kandované ovoce
+    - kandovaného ovoce
+    - kandovaným ovocem
+    - sukáty
+    - sukátů
+    - kandovaná pomerančová kůra
+    - kandovaná citronová kůra
+    - citronát
+    - citronátu
+    - oranžát
+    - oranžátu
+  al_en:
+    - candied peel
+    - mixed peel
+    - candied orange peel
+    - candied lemon peel
+    - candied citrus peel
+    - candied fruit
+    - glacé fruit
+    - citron peel
 - slug: canned_corn
   cs: kukuřice v plechovce
   en: canned corn
@@ -4782,6 +4812,29 @@
     - hot curry powder
     - curry spice
     - curry
+- slug: custard_powder
+  cs: vanilkový pudinkový prášek
+  en: custard powder
+  cat: sladidla
+  unit: balicek
+  gpp: 37
+  shelf: 730
+  al_cs:
+    - vanilkový pudink
+    - vanilkového pudinku
+    - vanilkovým pudinkem
+    - pudinkový prášek
+    - pudinkového prášku
+    - pudinkovým práškem
+    - prášek na pudink
+    - pudink
+    - pudinku
+  al_en:
+    - custard powder
+    - vanilla pudding mix
+    - vanilla pudding powder
+    - pudding mix
+    - instant custard
 - slug: daikon
   cs: bílá ředkev
   en: daikon
@@ -6182,6 +6235,24 @@
     - maize flour
     - masa harina
     - yellow corn flour
+- slug: flour_glutinous_rice
+  cs: lepkavá rýžová mouka
+  en: glutinous rice flour
+  cat: mouka
+  unit: g
+  shelf: 365
+  al_cs:
+    - lepkavá rýžová mouka
+    - lepkavé rýžové mouky
+    - lepkavou rýžovou moukou
+    - mouka z lepkavé rýže
+    - mochiko
+  al_en:
+    - glutinous rice flour
+    - sweet rice flour
+    - sticky rice flour
+    - mochiko
+    - mochi flour
 - slug: flour_plain
   cs: hladká mouka
   en: all-purpose flour
@@ -11181,6 +11252,19 @@
     - blood oranges
     - seville orange
     - seville oranges
+- slug: orange_blossom_water
+  cs: pomerančová květová voda
+  en: orange blossom water
+  cat: sladidla
+  unit: ml
+  al_cs:
+    - pomerančová květová voda
+    - pomerančové květové vody
+    - pomerančovou květovou vodou
+    - voda z pomerančových květů
+  al_en:
+    - orange blossom water
+    - orange flower water
 - slug: orange_juice
   cs: pomerančový džus
   en: orange juice
@@ -17292,6 +17376,28 @@
     - vodkou
   al_en:
     - vodka
+- slug: wafers
+  cs: oplatky
+  en: wafers
+  cat: pecivo
+  unit: g
+  shelf: 365
+  allergens:
+    - lepek
+  al_cs:
+    - oplatky
+    - oplatek
+    - oplatkami
+    - oplatka
+    - oplatku
+    - vánoční oplatky
+    - lázeňské oplatky
+    - oplatkové plátky
+  al_en:
+    - wafers
+    - wafer sheets
+    - wafer
+    - oblaten
 - slug: walnut_oil
   cs: vlašský olej
   en: walnut oil

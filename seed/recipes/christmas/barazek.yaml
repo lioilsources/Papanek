@@ -1,0 +1,70 @@
+slug: barazek
+pack: christmas
+cuisine: middle_east
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 25
+cook_min: 15
+servings: 30
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Thin round crisp cookies covered in toasted sesame on top and chopped pistachios underneath.
+ingredients:
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: butter
+  qty: 120
+  unit: g
+  note_cs: rozpuštěné
+  note_en: melted
+- ingredient: sugar
+  qty: 100
+  unit: g
+- ingredient: baking_powder
+  qty: 1
+  unit: lzicka
+- ingredient: milk
+  qty: 60
+  unit: ml
+- ingredient: sesame_seeds
+  qty: 100
+  unit: g
+- ingredient: honey
+  qty: 2
+  unit: lzice
+- ingredient: pistachios
+  qty: 60
+  unit: g
+  note_cs: nasekané
+  note_en: chopped
+cs:
+  title: Sezamové barazek
+  summary: Tenké křupavé sušenky ze Sýrie a Libanonu, nahoře se sezamem a medem, zespodu s pistáciemi. Pečou se ke svátkům.
+  steps:
+  - text: Smíchej mouku, cukr a prášek do pečiva, přilij rozpuštěné máslo a mléko a vypracuj měkké těsto.
+  - text: Předehřej troubu na 180 °C a plech vylož pečicím papírem.
+  - text: Sezam promíchej s medem v jedné misce, nasekané pistácie dej do druhé.
+  - text: Z těsta tvoř kuličky velké jako vlašský ořech.
+  - text: Každou kuličku přitiskni jednou stranou do pistácií a druhou do sezamu a rozmáčkni na tenký placek.
+  - text: Klaď je na plech sezamem nahoru.
+  - text: Peč 12–15 minut, dokud sezam nezezlátne.
+    timer_sec: 840
+  - text: Nech je vychladnout na plechu, pak teprve ztvrdnou a zkřupnou.
+  tips: Čím tenčí placky, tím křupavější sušenky. Vydrží v krabici dva týdny.
+en:
+  title: Barazek
+  summary: Thin crisp cookies from Syria and Lebanon, with honeyed sesame on top and pistachios underneath. Baked for every feast.
+  steps:
+  - text: Mix the flour, sugar and baking powder, add the melted butter and milk and work into a soft dough.
+  - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+  - text: Mix the sesame with the honey in one bowl and put the chopped pistachios in another.
+  - text: Shape the dough into walnut-sized balls.
+  - text: Press one side of each ball into the pistachios and the other into the sesame, flattening it into a thin disc.
+  - text: Place them on the tray sesame side up.
+  - text: Bake for 12–15 minutes until the sesame is golden.
+    timer_sec: 840
+  - text: Let them cool on the tray; they crisp up as they cool.
+  tips: The thinner the discs, the crisper the cookies. They keep in a tin for two weeks.

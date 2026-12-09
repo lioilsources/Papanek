@@ -1,0 +1,61 @@
+slug: kastengel_cheese_cookies
+pack: christmas
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 20
+servings: 40
+tags:
+- snack
+- baking
+- vegetarian
+image_prompt: Short golden cheese cookie sticks topped with grated cheese.
+ingredients:
+- ingredient: flour_plain
+  qty: 200
+  unit: g
+- ingredient: butter
+  qty: 150
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: gouda
+  qty: 120
+  unit: g
+  note_cs: jemně nastrouhaná, 30 g na posypání
+  note_en: finely grated, 30 g for topping
+- ingredient: egg_yolk
+  qty: 2
+  unit: ks
+  note_cs: 1 do těsta, 1 na potření
+  note_en: 1 for the dough, 1 for brushing
+- ingredient: cornstarch
+  qty: 2
+  unit: lzice
+cs:
+  title: Sýrové kastengel
+  summary: Slané sýrové tyčinky z Indonésie, kde se pečou k Vánocům i ramadánu. Mezi sladkým cukrovím příjemné osvěžení.
+  steps:
+  - text: Máslo s jedním žloutkem vyšlehej do pěny.
+  - text: Přidej 90 g nastrouhaného sýra, mouku a škrob a vypracuj měkké těsto.
+  - text: Předehřej troubu na 160 °C a plech vylož pečicím papírem.
+  - text: Těsto rozválej na 1 cm a nakrájej tyčinky dlouhé asi 4 cm a široké 1 cm.
+  - text: Tyčinky potři rozšlehaným žloutkem a posyp zbylým sýrem.
+  - text: Peč 18–20 minut dozlatova.
+    timer_sec: 1140
+  - text: Nech je vychladnout na plechu, teplé se lámou.
+  tips: Nejlepší je tvrdší vyzrálý sýr, například eidam nebo gouda. Vydrží v krabici dva týdny.
+en:
+  title: Kastengel cheese cookies
+  summary: Savoury cheese sticks from Indonesia, baked for Christmas and Eid. A nice break from all the sweets.
+  steps:
+  - text: Beat the butter with one egg yolk until fluffy.
+  - text: Add 90 g of the grated cheese, the flour and cornstarch and work into a soft dough.
+  - text: Preheat the oven to 160 °C and line a baking tray with parchment paper.
+  - text: Roll the dough 1 cm thick and cut sticks about 4 cm long and 1 cm wide.
+  - text: Brush the sticks with the beaten yolk and sprinkle with the remaining cheese.
+  - text: Bake for 18–20 minutes until golden.
+    timer_sec: 1140
+  - text: Let them cool on the tray; they break while warm.
+  tips: A harder aged cheese such as Edam or Gouda works best. They keep in a tin for two weeks.

@@ -326,4 +326,11 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get comicPictures => 'Tegneseriebilder';
+
+  @override
+  String get christmasBannerTitle => 'Julekaker';
+
+  @override
+  String get christmasBannerBody =>
+      'Tsjekkiske klassikere og småkaker fra hele verden';
 }

@@ -1,0 +1,73 @@
+slug: hertzoggies
+pack: christmas
+cuisine: africa_oceania
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 40
+cook_min: 20
+servings: 24
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Small golden tartlets filled with apricot jam and topped with a coconut meringue.
+ingredients:
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: butter
+  qty: 125
+  unit: g
+  note_cs: studené
+  note_en: cold
+- ingredient: sugar
+  qty: 200
+  unit: g
+  note_cs: 30 g do těsta, 170 g do sněhu
+  note_en: 30 g for the pastry, 170 g for the topping
+- ingredient: baking_powder
+  qty: 1
+  unit: lzicka
+- ingredient: egg
+  qty: 3
+  unit: ks
+  note_cs: rozdělená na žloutky a bílky
+  note_en: separated
+- ingredient: apricot_jam
+  qty: 150
+  unit: g
+- ingredient: coconut_desiccated
+  qty: 120
+  unit: g
+cs:
+  title: Hertzoggies
+  summary: Jihoafrické košíčky s meruňkovým džemem a kokosovou sněhovou čepičkou. Pečou se na Vánoce i na svatby.
+  steps:
+  - text: Mouku, 30 g cukru a prášek do pečiva smíchej a rozmělni s máslem na drobenku.
+  - text: Přidej žloutky a 2–3 lžíce studené vody a spoj v těsto. Nech ho 20 minut v lednici.
+    timer_sec: 1200
+  - text: Předehřej troubu na 180 °C a vymaž formu na muffiny.
+  - text: Těsto rozválej na 3 mm, vykrajuj kolečka a vlož je do důlků formy.
+  - text: Do každého košíčku dej lžičku džemu.
+  - text: Bílky ušlehej do tuhého sněhu, po lžících zašlehej 170 g cukru a vmíchej kokos.
+  - text: Na džem dej kopeček kokosového sněhu, aby ho zakryl.
+  - text: Peč 18–20 minut, dokud sníh lehce nezezlátne.
+    timer_sec: 1140
+  - text: Nech je vychladnout ve formě a pak je opatrně vyndej.
+  tips: Džemu dávej jen trochu, při pečení by vytekl. Vydrží v krabici asi týden.
+en:
+  title: Hertzoggies
+  summary: South African tartlets with apricot jam and a coconut meringue cap, baked for Christmas and weddings.
+  steps:
+  - text: Mix the flour, 30 g of sugar and the baking powder and rub in the butter until crumbly.
+  - text: Add the egg yolks and 2–3 tablespoons of cold water and bring into a dough. Chill for 20 minutes.
+    timer_sec: 1200
+  - text: Preheat the oven to 180 °C and grease a muffin tin.
+  - text: Roll the pastry 3 mm thick, cut out rounds and press them into the cups of the tin.
+  - text: Put a teaspoon of jam in each case.
+  - text: Whisk the egg whites to stiff peaks, beat in 170 g of sugar a spoonful at a time and fold in the coconut.
+  - text: Top the jam with a mound of coconut meringue so it is covered.
+  - text: Bake for 18–20 minutes until the meringue is lightly golden.
+    timer_sec: 1140
+  - text: Let them cool in the tin, then lift them out carefully.
+  tips: Use only a little jam or it will bubble out. They keep in a tin for about a week.

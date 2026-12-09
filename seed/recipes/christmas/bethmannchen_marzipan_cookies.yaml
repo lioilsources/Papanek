@@ -1,0 +1,71 @@
+slug: bethmannchen_marzipan_cookies
+pack: christmas
+cuisine: german_alpine
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 25
+cook_min: 15
+servings: 25
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Small round marzipan cookies with three almond halves pressed on the sides, lightly golden.
+ingredients:
+- ingredient: marzipan
+  qty: 200
+  unit: g
+- ingredient: flour_almond
+  qty: 60
+  unit: g
+  note_cs: mleté mandle
+  note_en: ground almonds
+- ingredient: powdered_sugar
+  qty: 50
+  unit: g
+- ingredient: flour_plain
+  qty: 20
+  unit: g
+- ingredient: egg_white
+  qty: 1
+  unit: ks
+- ingredient: egg_yolk
+  qty: 1
+  unit: ks
+  note_cs: na potření
+  note_en: for brushing
+- ingredient: almonds
+  qty: 40
+  unit: g
+  note_cs: loupané půlky
+  note_en: blanched halves
+- ingredient: rose_water
+  qty: 1
+  unit: lzicka
+  optional: true
+cs:
+  title: Bethmännchen
+  summary: Frankfurtské marcipánové kuličky se třemi půlkami mandlí. Hotové za půl hodiny a voní růžovou vodou.
+  steps:
+  - text: Předehřej troubu na 160 °C a plech vylož pečicím papírem.
+  - text: Marcipán rozdrob a prohněť s mletými mandlemi, moučkovým cukrem, moukou, bílkem a růžovou vodou.
+  - text: Tvoř kuličky velké jako vlašský ořech.
+  - text: Na každou kuličku přitiskni ze tří stran půlku mandle, špičkami nahoru.
+  - text: Potři je rozšlehaným žloutkem.
+  - text: Peč 12–15 minut, dokud lehce nezezlátnou.
+    timer_sec: 840
+  - text: Nech je vychladnout na plechu.
+  tips: Mandle spař vroucí vodou, slupka pak jde snadno stáhnout a mandle rozdělit na půlky.
+en:
+  title: Bethmännchen marzipan cookies
+  summary: Frankfurt marzipan balls with three almond halves, ready in half an hour and scented with rose water.
+  steps:
+  - text: Preheat the oven to 160 °C and line a baking tray with parchment paper.
+  - text: Crumble the marzipan and knead it with the ground almonds, powdered sugar, flour, egg white and rose water.
+  - text: Shape walnut-sized balls.
+  - text: Press three almond halves onto the sides of each ball, points up.
+  - text: Brush them with beaten egg yolk.
+  - text: Bake for 12–15 minutes until lightly golden.
+    timer_sec: 840
+  - text: Let them cool on the tray.
+  tips: Pour boiling water over the almonds; the skins slip off easily and the nuts split into halves.

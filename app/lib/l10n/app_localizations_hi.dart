@@ -326,4 +326,11 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get comicPictures => 'कॉमिक चित्र';
+
+  @override
+  String get christmasBannerTitle => 'क्रिसमस कुकीज़';
+
+  @override
+  String get christmasBannerBody =>
+      'चेक पारंपरिक मिठाइयाँ और दुनिया भर की कुकीज़';
 }

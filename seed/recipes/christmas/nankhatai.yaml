@@ -1,0 +1,69 @@
+slug: nankhatai
+pack: christmas
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 20
+servings: 12
+tags:
+  - baking
+  - no_oven
+  - snack
+  - budget
+image_prompt: Golden brown round Indian shortbread cookies dusted with powdered sugar on a white plate
+ingredients:
+  - ingredient: flour_cake
+    qty: 200
+    unit: g
+    note_cs: hladká mouka
+    note_en: plain flour
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: rozpuštěná a mírně vychladlá
+    note_en: melted and slightly cooled
+  - ingredient: powdered_sugar
+    qty: 50
+    unit: g
+    note_cs: moučkový cukr
+    note_en: powdered sugar
+  - ingredient: cardamom
+    qty: 1
+    unit: lzicka
+    note_cs: mletý
+    note_en: ground
+  - ingredient: baking_powder
+    qty: 2
+    unit: stipka
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: stipka
+cs:
+  title: Nankhatai
+  summary: Tradiční křehké indické sušenky s vůní kardamomu, které se připravují bez kynutí. Jsou ideální k čaji nebo kávě.
+  steps:
+    - text: V míse smíchej hladkou mouku, moučkový cukr, mletý kardamom a špetku jedlé sody.
+    - text: Přidej rozpuštěné máslo a vanilkový extrakt. Rukama nebo vařečkou zpracuj těsto, dokud nebude hladké.
+    - text: Z těsta odtrhuj malé kousky o velikosti vlašského ořechu a tvaruj z nich malé koule.
+    - text: Koule mírně zapichuj vidličkou, aby na povrchu vznikly praskliny, které jsou pro Nankhatai typické.
+    - text: Předehřej troubu na 160 °C. Plech vylož pečicím papírem.
+    - text: Upeč sušenky dozlatova, což trvá přibližně 15 až 20 minut. Dávej pozor, aby příliš nezhnědly.
+      timer_sec: 1200
+    - text: Nech sušenky na plechu zcela vychladnout. Teprve po vychladnutí budou křehké.
+      timer_sec: 600
+  tips: Máslo musí být rozpuštěné, ale ne horké, jinak se těsto rozteče. Pokud nemáš moučkový cukr, můžeš běžný cukr rozmixovat na prášek.
+en:
+  title: Nankhatai
+  summary: Traditional crisp Indian cookies with cardamom flavor, made without yeast. Perfect for tea or coffee.
+  steps:
+    - text: In a bowl, mix plain flour, powdered sugar, ground cardamom, and a pinch of baking soda.
+    - text: Add melted butter and vanilla extract. Knead with hands or a spoon until the dough is smooth and starts to come together.
+    - text: Pinch off small pieces of dough the size of a walnut and roll them into small balls.
+    - text: Gently press the tops of the balls with a fork to create the characteristic cracks on the surface.
+    - text: Preheat the oven to 160 °C. Line a baking sheet with parchment paper.
+    - text: Bake the cookies until golden brown, which takes about 15 to 20 minutes. Be careful not to let them burn.
+      timer_sec: 1200
+    - text: Let the cookies cool completely on the baking sheet. They will become crisp only after cooling.
+      timer_sec: 600
+  tips: The butter must be melted but not hot, otherwise the cookies will spread too much. If you don't have powdered sugar, you can grind regular sugar in a blender.
