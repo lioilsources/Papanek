@@ -106,6 +106,10 @@ class Content {
   final Map<int, Ingredient> ingredients;
   final List<Pack> packs; // podle sort
   int recipeCount(String pack) => recipes.where((r) => r.pack == pack).length;
+
+  /// Paid packs the shop offers: only those that already have recipes, so nobody
+  /// pays for an empty pack.
+  List<Pack> get packsForSale => [for (final p in packs) if (!p.free && recipeCount(p.id) > 0) p];
   final List<Recipe> recipes;
   final Map<String, Unit> units;
   final List<Alias> aliases;

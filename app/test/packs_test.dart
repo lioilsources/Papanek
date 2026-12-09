@@ -38,4 +38,14 @@ void main() {
     await s.grant('czech');
     expect(s.matches().map((m) => m.recipe.id), [1, 2]); // pak rozhoduje čas, tady stejný → původní pořadí
   });
+
+  test('obchod nabízí jen placené balíčky s recepty', () {
+    final packs = [
+      Pack(freePack, 'Zdarma', 'Free', null, null, 0),
+      Pack('czech', 'Česká', 'Czech', 'p.czech', 'p.czech', 1),
+      Pack('italian', 'Italská', 'Italian', 'p.italian', 'p.italian', 2),
+    ];
+    final c = Content.test({egg.id: egg}, [locked, free], const [], packs);
+    expect(c.packsForSale.map((p) => p.id), ['czech']);
+  });
 }
