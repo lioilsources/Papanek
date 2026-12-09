@@ -27,6 +27,9 @@ void main() {
   Future<void> shot(String name) => binding.takeScreenshot('$lang/${device}_${(++n).toString().padLeft(2, '0')}_$name');
 
   testWidgets('store screenshots', (tester) async {
+    // UI language follows the system locale; pin it to the screenshot language.
+    binding.platformDispatcher.localesTestValue = [Locale(lang, lang == 'cs' ? 'CZ' : 'US')];
+    addTearDown(binding.platformDispatcher.clearLocalesTestValue);
     final state = await AppState.load(lang);
     await state.setLang(lang);
     const have = ['egg', 'butter', 'parmesan', 'spaghetti', 'garlic', 'chilli_flakes', 'potato', 'onion',
@@ -52,6 +55,7 @@ void main() {
     await shot('cook'); // Christmas banner on top in December
 
     await tester.tap(find.byType(ChristmasBanner));
+    await settleImages(tester);
     await settleImages(tester);
     await shot('christmas_pack'); // also the IAP review screenshot
     _home(tester);
@@ -109,6 +113,6 @@ ProductDetails _product(String id, double price) => ProductDetails(
 /// Asset images decode asynchronously; pumpAndSettle does not wait for them.
 Future<void> settleImages(WidgetTester tester) async {
   await tester.pumpAndSettle();
-  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 1500)));
+  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 3000)));
   await tester.pumpAndSettle();
 }
