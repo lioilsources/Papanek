@@ -25,7 +25,7 @@ class _ShopScreenState extends State<ShopScreen> {
         if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(l.purchaseFailed(err))));
       });
     }
-    final paid = s.content.packs.where((p) => !p.free).toList();
+    final paid = s.content.packsForSale;
     final ownsAll = s.owned.contains(allPack) || paid.every((p) => s.owned.contains(p.id));
     return Scaffold(
       appBar: AppBar(
@@ -48,7 +48,8 @@ class _ShopScreenState extends State<ShopScreen> {
             _Banner(l.storeUnavailable)
           else if (shop.loading)
             _Banner(l.storeLoading),
-          if (!ownsAll && shop?.products[allPack] != null) ...[
+          // "All" only makes sense once there is more than one pack to buy.
+          if (!ownsAll && paid.length > 1 && shop?.products[allPack] != null) ...[
             Card(
               color: Theme.of(context).colorScheme.primaryContainer,
               child: ListTile(
