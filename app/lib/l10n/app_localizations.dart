@@ -567,6 +567,18 @@ abstract class AppLocalizations {
   /// In cs, this message translates to:
   /// **'Komiksové obrázky'**
   String get comicPictures;
+
+  /// Banner vánočního balíčku cukroví na záložce Recepty (prosinec až Tři králové)
+  ///
+  /// In cs, this message translates to:
+  /// **'Vánoční cukroví'**
+  String get christmasBannerTitle;
+
+  /// Podtitulek banneru: české klasiky a cukroví z celého světa
+  ///
+  /// In cs, this message translates to:
+  /// **'České klasiky a cukroví z celého světa'**
+  String get christmasBannerBody;
 }
 
 class _AppLocalizationsDelegate

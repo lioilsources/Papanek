@@ -333,4 +333,11 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get comicPictures => 'Strip slike';
+
+  @override
+  String get christmasBannerTitle => 'Božićni kolačići';
+
+  @override
+  String get christmasBannerBody =>
+      'Češki klasici i kolačići iz cijelog svijeta';
 }

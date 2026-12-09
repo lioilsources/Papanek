@@ -1,0 +1,64 @@
+slug: coconut_macaroons
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 30
+tags:
+- dessert
+- baking
+- vegetarian
+- budget
+image_prompt: Small pale golden coconut macaroon mounds on baking wafers.
+ingredients:
+- ingredient: egg_white
+  qty: 3
+  unit: ks
+- ingredient: powdered_sugar
+  qty: 180
+  unit: g
+- ingredient: coconut_desiccated
+  qty: 180
+  unit: g
+- ingredient: vanilla_sugar
+  qty: 1
+  unit: balicek
+- ingredient: lemon
+  qty: 1
+  unit: ks
+  note_cs: pár kapek šťávy
+  note_en: a few drops of juice
+- ingredient: wafers
+  qty: 1
+  unit: balicek
+  optional: true
+  note_cs: kulaté oplatky na podklad
+  note_en: round wafer bases
+cs:
+  title: Kokosky
+  summary: Sněhové kokosové kopečky, zvenku lehce zlatavé a uvnitř vláčné. Stačí bílky, cukr a kokos.
+  steps:
+  - text: Předehřej troubu na 140 °C a plech vylož pečicím papírem nebo na něj rozlož oplatky.
+  - text: Bílky s kapkou citronové šťávy ušlehej do tuhého sněhu.
+  - text: Za stálého šlehání po lžících přisypávej moučkový a vanilkový cukr. Sníh musí být lesklý a pevný.
+  - text: Kokos do sněhu opatrně vmíchej stěrkou, aby sníh nespadl.
+  - text: Dvěma lžičkami tvoř malé kopečky a klaď je na plech nebo na oplatky.
+  - text: Spíš suš než peč, 20–25 minut. Hotové jsou, když jsou na povrchu suché a lehce nažloutlé.
+    timer_sec: 1380
+  - text: Nech je vychladnout na plechu, pak je sundej.
+  tips: Mísa i metla musí být úplně čisté a suché, jinak se sníh neušlehá. Zbylé žloutky využij na linecké nebo vanilkové rohlíčky.
+en:
+  title: Coconut macaroons
+  summary: Little coconut and meringue mounds, lightly golden outside and chewy inside. Just egg whites, sugar and coconut.
+  steps:
+  - text: Preheat the oven to 140 °C and line a tray with parchment paper or lay out the wafers.
+  - text: Whisk the egg whites with a drop of lemon juice to stiff peaks.
+  - text: Keep whisking while adding the powdered and vanilla sugar a spoonful at a time. The meringue should be glossy and firm.
+  - text: Gently fold the coconut into the meringue with a spatula so it does not deflate.
+  - text: Use two teaspoons to form small mounds on the tray or the wafers.
+  - text: Dry rather than bake them for 20–25 minutes. They are done when the surface is dry and slightly golden.
+    timer_sec: 1380
+  - text: Let them cool on the tray before lifting them off.
+  tips: The bowl and whisk must be spotless and dry or the whites will not whip. Use the leftover yolks for Linzer cookies or vanilla crescents.

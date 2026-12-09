@@ -320,4 +320,10 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get comicPictures => '만화 그림';
+
+  @override
+  String get christmasBannerTitle => '크리스마스 쿠키';
+
+  @override
+  String get christmasBannerBody => '체코 전통 쿠키와 세계 각국의 쿠키';
 }

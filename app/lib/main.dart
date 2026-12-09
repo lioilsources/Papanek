@@ -8,6 +8,7 @@ import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'data/app_state.dart';
 import 'l10n/app_localizations.dart';
 import 'screens/cook_list.dart';
+import 'screens/pack.dart';
 import 'screens/pantry.dart';
 import 'screens/shop.dart';
 import 'screens/shopping.dart';
@@ -84,6 +85,7 @@ class PapanekApp extends StatelessWidget {
           darkTheme: theme(Brightness.dark),
           navigatorObservers: [PapanekNavigatorObserver()],
           home: const Home(),
+          onGenerateRoute: packRoute,
         ),
       ),
     );

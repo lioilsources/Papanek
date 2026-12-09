@@ -336,4 +336,11 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get comicPictures => 'కామిక్ చిత్రాలు';
+
+  @override
+  String get christmasBannerTitle => 'క్రిస్మస్ కుకీలు';
+
+  @override
+  String get christmasBannerBody =>
+      'చెక్ సంప్రదాయ తీపి వంటకాలు, ప్రపంచవ్యాప్త కుకీలు';
 }

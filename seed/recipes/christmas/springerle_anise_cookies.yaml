@@ -1,0 +1,75 @@
+slug: springerle_anise_cookies
+pack: christmas
+cuisine: german_alpine
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 15
+servings: 12
+tags:
+  - baking
+  - snack
+  - kids
+image_prompt: Anise springerle cookies with embossed patterns arranged on a white plate
+ingredients:
+  - ingredient: flour_plain
+    qty: 300
+    unit: g
+    note_cs: prosypaná
+    note_en: sifted
+  - ingredient: sugar
+    qty: 150
+    unit: g
+  - ingredient: egg
+    qty: 3
+    unit: ks
+    note_cs: velikost M, pokojová teplota
+    note_en: size M, room temperature
+  - ingredient: anise_seed
+    qty: 2
+    unit: lzicka
+    note_cs: celá, lehce rozdržená
+    note_en: whole, lightly crushed
+  - ingredient: baking_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: lemon_juice_bottled
+    qty: 1
+    unit: lzicka
+  - ingredient: egg_white
+    qty: 1
+    unit: ks
+    note_cs: na potření
+    note_en: for brushing
+cs:
+  title: Anýzové springerle
+  summary: Tradiční německé perníčkové sušenky s výraznou chutí anýzu a ozdobným reliéfním vzorem. Jsou pevné, křehké a dokonale voní.
+  steps:
+    - text: V míse smíchej prosátou hladkou mouku, prášek do pečiva a drcený anýz.
+    - text: V jiné míse vyšlehej vajíčka s cukrem do světlé a nadýchané pěny, přidej citronovou šťávu.
+    - text: Suchou směs postupně zapracuj do vaječné směsi, aby vzniklo hladké a tužší těsto.
+    - text: Těsto přendej na pomoučený povrch a vyválej na tloušťku přibližně 5 milimetrů.
+    - text: Vzorovaným válečkem nebo formičkami vytlač na těsto obrázky, vykrájej je a nech je 24 hodin vyschnout na vzduchu.
+      timer_sec: 86400
+    - text: Troubu předehřej na 170 °C a plech vylož pečicím papírem.
+    - text: Sušenky jemně potři rozšlehaným bílkem a lehce posyp cukrem.
+    - text: Peč v troubě 12 až 15 minut, dokud nejsou světle zlaté.
+      timer_sec: 900
+    - text: Po upečení nech sušenky na plechu zcela vychladnout, než je sundáš.
+  tips: Těsto musí být tužší než na běžné sušenky, aby se vzor nezkazil. Sušenky po upečení ztvrdnou, takže je nepeč příliš měkké.
+en:
+  title: Springerle
+  summary: Traditional German anise cookies with a distinct flavor and embossed pattern. They are firm, crisp, and wonderfully aromatic.
+  steps:
+    - text: In a bowl, mix sifted flour, baking powder, and lightly crushed anise seeds.
+    - text: In another bowl, beat eggs with sugar until light and fluffy, then add lemon juice.
+    - text: Gradually incorporate the dry mixture into the egg mixture to form a firm dough.
+    - text: Turn the dough onto a floured surface and roll it out to about 5 millimeters thick.
+    - text: Press patterns into the dough using a springerle roller or molds and let them dry for 24 hours.
+      timer_sec: 86400
+    - text: Preheat the oven to 170 degrees Celsius and line a baking sheet with parchment paper.
+    - text: Gently brush the cookies with beaten egg white and sprinkle lightly with sugar.
+    - text: Bake for 12 to 15 minutes until they are lightly golden.
+      timer_sec: 900
+    - text: Let the cookies cool completely on the baking sheet before removing them.
+  tips: The dough must be firmer than usual so the pattern does not blur. The cookies will harden after baking, so do not bake them too soft.

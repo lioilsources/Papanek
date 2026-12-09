@@ -1,0 +1,77 @@
+slug: linzer_cookies
+pack: christmas
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 40
+cook_min: 10
+servings: 30
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Round shortbread sandwich cookies with a heart-shaped cut-out showing red jam, dusted with powdered sugar.
+ingredients:
+- ingredient: flour_plain
+  qty: 300
+  unit: g
+- ingredient: butter
+  qty: 200
+  unit: g
+  note_cs: studené
+  note_en: cold
+- ingredient: powdered_sugar
+  qty: 130
+  unit: g
+  note_cs: 100 g do těsta, 30 g na posypání
+  note_en: 100 g for the dough, 30 g for dusting
+- ingredient: egg_yolk
+  qty: 2
+  unit: ks
+- ingredient: lemon
+  qty: 1
+  unit: ks
+  note_cs: jen nastrouhaná kůra
+  note_en: zest only
+- ingredient: vanilla_sugar
+  qty: 1
+  unit: balicek
+- ingredient: jam
+  qty: 150
+  unit: g
+  note_cs: rybízový nebo jahodový
+  note_en: redcurrant or strawberry
+cs:
+  title: Linecké cukroví
+  summary: Křehká linecká kolečka slepená rybízovým džemem, horní s výkrojkem srdíčka nebo hvězdičky.
+  steps:
+  - text: Do mísy dej mouku, moučkový cukr, vanilkový cukr a nastrouhanou citronovou kůru.
+  - text: Přidej studené máslo na kostičky a žloutky a rychle vypracuj hladké těsto.
+  - text: Těsto zabal do fólie a dej ho na hodinu do lednice.
+    timer_sec: 3600
+  - text: Předehřej troubu na 170 °C a plech vylož pečicím papírem.
+  - text: Na pomoučené desce rozválej těsto na plát silný 2–3 mm. Vždy rozválej jen část, zbytek nech v lednici.
+  - text: Vykrajuj kolečka. U poloviny koleček vykroj uprostřed malé srdíčko nebo hvězdičku.
+  - text: Peč 8–10 minut, dokud okraje lehce nezezlátnou.
+    timer_sec: 600
+  - text: Nech kolečka na plechu vychladnout, za tepla se lámou.
+  - text: Horní kolečka s výkrojkem posyp moučkovým cukrem přes sítko.
+  - text: Spodní kolečka potři tenkou vrstvou džemu a přiklop je horními.
+  tips: Slepené cukroví nech den odležet, změkne a chutná nejlíp. Džem před mazáním krátce prohřej, lépe se roztírá.
+en:
+  title: Linzer cookies
+  summary: Tender shortbread rounds sandwiched with redcurrant jam, the top one with a little heart or star cut-out.
+  steps:
+  - text: Put the flour, powdered sugar, vanilla sugar and grated lemon zest in a bowl.
+  - text: Add the cold butter in cubes and the egg yolks and quickly work into a smooth dough.
+  - text: Wrap the dough in cling film and chill it for an hour.
+    timer_sec: 3600
+  - text: Preheat the oven to 170 °C and line a baking tray with parchment paper.
+  - text: On a floured board, roll the dough out 2–3 mm thick. Roll only a portion at a time and keep the rest in the fridge.
+  - text: Cut out rounds. Cut a small heart or star out of the centre of half of them.
+  - text: Bake for 8–10 minutes until the edges are just turning golden.
+    timer_sec: 600
+  - text: Let the rounds cool on the tray; they break while warm.
+  - text: Dust the tops with the cut-outs with powdered sugar through a sieve.
+  - text: Spread the bottom rounds with a thin layer of jam and cover with the tops.
+  tips: Let the sandwiched cookies rest for a day; they soften and taste best. Warm the jam briefly so it spreads more easily.

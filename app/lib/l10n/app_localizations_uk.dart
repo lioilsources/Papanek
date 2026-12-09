@@ -333,4 +333,10 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get comicPictures => 'Комікс-картинки';
+
+  @override
+  String get christmasBannerTitle => 'Різдвяне печиво';
+
+  @override
+  String get christmasBannerBody => 'Чеська класика та печиво з усього світу';
 }

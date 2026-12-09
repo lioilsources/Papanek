@@ -336,4 +336,10 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get comicPictures => 'કોમિક ચિત્રો';
+
+  @override
+  String get christmasBannerTitle => 'ક્રિસમસ કૂકીઝ';
+
+  @override
+  String get christmasBannerBody => 'ચેક પરંપરાગત મીઠાઈઓ અને દુનિયાભરની કૂકીઝ';
 }

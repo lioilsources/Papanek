@@ -1,0 +1,73 @@
+slug: bizcochitos
+pack: christmas
+cuisine: latin_american
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 12
+servings: 40
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Small anise shortbread cookies in star and fleur-de-lis shapes coated in cinnamon sugar.
+ingredients:
+- ingredient: flour_plain
+  qty: 300
+  unit: g
+- ingredient: lard
+  qty: 170
+  unit: g
+  note_cs: nebo máslo, změklé
+  note_en: or butter, softened
+- ingredient: sugar
+  qty: 170
+  unit: g
+  note_cs: 70 g do těsta, 100 g na obalení
+  note_en: 70 g for the dough, 100 g for coating
+- ingredient: egg
+  qty: 1
+  unit: ks
+- ingredient: anise_seed
+  qty: 2
+  unit: lzicka
+- ingredient: baking_powder
+  qty: 1
+  unit: lzicka
+- ingredient: orange_juice
+  qty: 2
+  unit: lzice
+- ingredient: cinnamon
+  qty: 2
+  unit: lzicka
+- ingredient: salt
+  qty: 1
+  unit: stipka
+cs:
+  title: Bizcochitos
+  summary: Anýzové sušenky obalené ve skořicovém cukru. Pečou se o Vánocích v Novém Mexiku a v Mexiku.
+  steps:
+  - text: Sádlo s 70 g cukru a anýzem vyšlehej do pěny.
+  - text: Přidej vejce a pomerančovou šťávu a promíchej.
+  - text: Vmíchej mouku, prášek do pečiva a sůl a vypracuj těsto.
+  - text: Předehřej troubu na 180 °C a plech vylož pečicím papírem.
+  - text: Těsto rozválej na 5 mm a vykrajuj hvězdičky nebo jiné tvary.
+  - text: Peč 10–12 minut, dokud spodek lehce nezezlátne.
+    timer_sec: 660
+  - text: Smíchej 100 g cukru se skořicí a teplé sušenky v něm obal.
+  - text: Nech je vychladnout na mřížce.
+  tips: Se sádlem jsou bizcochitos nejkřehčí, s máslem jsou jemnější. Vydrží v krabici dva týdny.
+en:
+  title: Bizcochitos
+  summary: Anise cookies coated in cinnamon sugar, baked at Christmas in New Mexico and Mexico.
+  steps:
+  - text: Beat the lard with 70 g of sugar and the anise seeds until fluffy.
+  - text: Add the egg and orange juice and mix.
+  - text: Stir in the flour, baking powder and salt and bring together into a dough.
+  - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+  - text: Roll the dough 5 mm thick and cut out stars or other shapes.
+  - text: Bake for 10–12 minutes until lightly golden underneath.
+    timer_sec: 660
+  - text: Mix 100 g of sugar with the cinnamon and coat the warm cookies in it.
+  - text: Let them cool on a rack.
+  tips: Lard makes the most tender bizcochitos; butter gives a richer flavour. They keep in a tin for two weeks.

@@ -1,0 +1,278 @@
+# Store texts for the Christmas pack (plan: Prompts/01-VANOCNI_BALICEK_PLAN.md).
+# Keys = app ARB locales. The IAP and event name is christmasBannerTitle from the ARB files.
+# Limits (checked by tools/check_christmas_texts.py):
+#   iap   = IAP description, App Store 45 chars (Play uses it as the product description too)
+#   short = In-App Event short description, 50 chars; Play promo content title uses name
+#   long  = In-App Event long description, 120 chars; Play promo content description
+#   promo = App Store promotional text 12. 12.–6. 1., 170 chars
+#   notes = release notes v1.0.3
+en:
+  iap: 50 Christmas cookies from around the world
+  short: Czech classics and cookies from 9 world regions
+  long: Bake 50 Christmas cookies, 10 Czech classics and 40 treats from Europe, the Americas, Asia, Africa and Oceania.
+  promo: "New: 50 Christmas cookie recipes, from Czech vanilla crescents to Argentine alfajores and maamoul. Step by step, with a photo of every step."
+  notes: "New Christmas Cookies pack: 50 recipes from around the world, with a photo of every step."
+cs:
+  iap: 50 druhů vánočního cukroví z celého světa
+  short: České klasiky a cukroví z 9 koutů světa
+  long: Upeč 50 druhů cukroví, 10 českých klasik a 40 dobrot z Evropy, Ameriky, Asie, Afriky a Oceánie.
+  promo: "Novinka: 50 receptů na vánoční cukroví, od vanilkových rohlíčků po argentinské alfajores a maamoul. Krok za krokem, s fotkou každého kroku."
+  notes: "Nový balíček Vánoční cukroví: 50 receptů z celého světa s fotkou každého kroku."
+sk:
+  iap: 50 druhov vianočného pečiva z celého sveta
+  short: České klasiky a pečivo z 9 kútov sveta
+  long: Upeč 50 druhov pečiva, 10 českých klasík a 40 dobrôt z Európy, Ameriky, Ázie, Afriky a Oceánie.
+  promo: "Novinka: 50 receptov na vianočné pečivo, od vanilkových rožtekov po argentínske alfajores a maamoul. Krok za krokom, s fotkou každého kroku."
+  notes: "Nový balíček Vianočné pečivo: 50 receptov z celého sveta s fotkou každého kroku."
+de:
+  iap: 50 Weihnachtsplätzchen aus aller Welt
+  short: Tschechische Klassiker und Plätzchen der Welt
+  long: Backe 50 Plätzchen, 10 tschechische Klassiker und 40 aus Europa, Amerika, Asien, Afrika und Ozeanien.
+  promo: "Neu: 50 Rezepte für Weihnachtsplätzchen, von Vanillekipferln bis zu argentinischen Alfajores und Maamoul. Schritt für Schritt, mit Foto zu jedem Schritt."
+  notes: "Neues Paket Weihnachtsplätzchen: 50 Rezepte aus aller Welt, mit Foto zu jedem Schritt."
+pl:
+  iap: 50 świątecznych ciasteczek z całego świata
+  short: Czeska klasyka i ciasteczka z 9 regionów świata
+  long: Upiecz 50 ciasteczek, 10 czeskich klasyków i 40 przysmaków z Europy, Ameryk, Azji, Afryki i Oceanii.
+  promo: "Nowość: 50 przepisów na świąteczne ciasteczka, od waniliowych rogalików po argentyńskie alfajores i maamoul. Krok po kroku, ze zdjęciem każdego kroku."
+  notes: "Nowy pakiet Świąteczne ciasteczka: 50 przepisów z całego świata ze zdjęciem każdego kroku."
+fr:
+  iap: 50 biscuits de Noël du monde entier
+  short: Classiques tchèques et biscuits de 9 régions
+  long: Prépare 50 biscuits de Noël, 10 classiques tchèques et 40 douceurs d'Europe, des Amériques, d'Asie et d'Afrique.
+  promo: "Nouveau : 50 recettes de biscuits de Noël, des croissants à la vanille aux alfajores argentins et au maamoul. Étape par étape, avec une photo de chaque étape."
+  notes: "Nouveau pack Biscuits de Noël : 50 recettes du monde entier, avec une photo de chaque étape."
+es:
+  iap: 50 galletas navideñas de todo el mundo
+  short: Clásicos checos y galletas de 9 regiones
+  long: Hornea 50 galletas navideñas, 10 clásicos checos y 40 dulces de Europa, América, Asia, África y Oceanía.
+  promo: "Novedad: 50 recetas de galletas navideñas, desde medialunas de vainilla checas hasta alfajores y maamoul. Paso a paso, con una foto de cada paso."
+  notes: "Nuevo paquete Galletas navideñas: 50 recetas de todo el mundo, con una foto de cada paso."
+it:
+  iap: 50 biscotti di Natale da tutto il mondo
+  short: Classici cechi e biscotti da 9 regioni
+  long: Sforna 50 biscotti di Natale, 10 classici cechi e 40 dolcetti da Europa, Americhe, Asia, Africa e Oceania.
+  promo: "Novità: 50 ricette di biscotti di Natale, dalle mezzelune alla vaniglia agli alfajores argentini e ai maamoul. Passo dopo passo, con una foto per ogni passaggio."
+  notes: "Nuovo pacchetto Biscotti di Natale: 50 ricette da tutto il mondo, con una foto per ogni passaggio."
+pt_BR:
+  iap: 50 biscoitos de Natal do mundo todo
+  short: Clássicos tchecos e biscoitos de 9 regiões
+  long: Faça 50 biscoitos de Natal, 10 clássicos tchecos e 40 doces da Europa, Américas, Ásia, África e Oceania.
+  promo: "Novidade: 50 receitas de biscoitos de Natal, de meias-luas de baunilha a alfajores argentinos e maamoul. Passo a passo, com foto de cada etapa."
+  notes: "Novo pacote Biscoitos de Natal: 50 receitas do mundo todo, com foto de cada etapa."
+pt_PT:
+  iap: 50 bolachas de Natal de todo o mundo
+  short: Clássicos checos e bolachas de 9 regiões
+  long: Faz 50 bolachas de Natal, 10 clássicos checos e 40 doces da Europa, Américas, Ásia, África e Oceânia.
+  promo: "Novidade: 50 receitas de bolachas de Natal, de meias-luas de baunilha a alfajores argentinos e maamoul. Passo a passo, com foto de cada passo."
+  notes: "Novo pacote Bolachas de Natal: 50 receitas de todo o mundo, com foto de cada passo."
+nl:
+  iap: 50 kerstkoekjes uit de hele wereld
+  short: Tsjechische klassiekers en koekjes uit 9 regio's
+  long: Bak 50 kerstkoekjes, 10 Tsjechische klassiekers en 40 lekkernijen uit Europa, Amerika, Azië, Afrika en Oceanië.
+  promo: "Nieuw: 50 recepten voor kerstkoekjes, van vanillekipferl tot Argentijnse alfajores en maamoul. Stap voor stap, met een foto van elke stap."
+  notes: "Nieuw pakket Kerstkoekjes: 50 recepten uit de hele wereld, met een foto van elke stap."
+da:
+  iap: 50 julesmåkager fra hele verden
+  short: Tjekkiske klassikere og småkager fra 9 regioner
+  long: Bag 50 julesmåkager, 10 tjekkiske klassikere og 40 lækkerier fra Europa, Amerika, Asien, Afrika og Oceanien.
+  promo: "Nyt: 50 opskrifter på julesmåkager, fra vaniljehorn til argentinske alfajores og maamoul. Trin for trin, med et foto af hvert trin."
+  notes: "Ny pakke Julesmåkager: 50 opskrifter fra hele verden, med et foto af hvert trin."
+sv:
+  iap: 50 julkakor från hela världen
+  short: Tjeckiska klassiker och kakor från 9 regioner
+  long: Baka 50 julkakor, 10 tjeckiska klassiker och 40 godsaker från Europa, Amerika, Asien, Afrika och Oceanien.
+  promo: "Nytt: 50 recept på julkakor, från vaniljhorn till argentinska alfajores och maamoul. Steg för steg, med ett foto av varje steg."
+  notes: "Nytt paket Julkakor: 50 recept från hela världen, med ett foto av varje steg."
+nb:
+  iap: 50 julekaker fra hele verden
+  short: Tsjekkiske klassikere og kaker fra 9 regioner
+  long: Bak 50 julekaker, 10 tsjekkiske klassikere og 40 godbiter fra Europa, Amerika, Asia, Afrika og Oseania.
+  promo: "Nytt: 50 oppskrifter på julekaker, fra vaniljehorn til argentinske alfajores og maamoul. Steg for steg, med bilde av hvert steg."
+  notes: "Ny pakke Julekaker: 50 oppskrifter fra hele verden, med bilde av hvert steg."
+fi:
+  iap: 50 joulupikkuleipää eri puolilta maailmaa
+  short: Tšekkiläisiä klassikoita ja pikkuleipiä 9 alueelta
+  long: Leivo 50 joulupikkuleipää, 10 tšekkiläistä klassikkoa ja 40 herkkua Euroopasta, Amerikasta, Aasiasta ja Afrikasta.
+  promo: "Uutta: 50 joulupikkuleivän reseptiä, vaniljasarvista argentiinalaisiin alfajoreihin ja maamouliin. Vaihe vaiheelta, jokaisesta vaiheesta kuva."
+  notes: "Uusi paketti Joulupikkuleivät: 50 reseptiä eri puolilta maailmaa, jokaisesta vaiheesta kuva."
+hu:
+  iap: 50 karácsonyi keksz a világ minden tájáról
+  short: Cseh klasszikusok és kekszek 9 régióból
+  long: Süss 50 karácsonyi kekszet, 10 cseh klasszikust és 40 finomságot Európából, Amerikából, Ázsiából és Afrikából.
+  promo: "Újdonság: 50 karácsonyi keksz recept, a vaníliás kifliktől az argentin alfajoresig és a maamoulig. Lépésről lépésre, minden lépésről fotóval."
+  notes: "Új Karácsonyi keksz csomag: 50 recept a világ minden tájáról, minden lépésről fotóval."
+ro:
+  iap: 50 de fursecuri de Crăciun din toată lumea
+  short: Clasice cehești și fursecuri din 9 regiuni
+  long: Coace 50 de fursecuri de Crăciun, 10 clasice cehești și 40 de dulciuri din Europa, Americi, Asia și Africa.
+  promo: "Nou: 50 de rețete de fursecuri de Crăciun, de la cornulețe cu vanilie la alfajores argentiniene și maamoul. Pas cu pas, cu o fotografie la fiecare pas."
+  notes: "Pachet nou Fursecuri de Crăciun: 50 de rețete din toată lumea, cu o fotografie la fiecare pas."
+hr:
+  iap: 50 božićnih kolačića iz cijelog svijeta
+  short: Češki klasici i kolačići iz 9 regija svijeta
+  long: Ispeci 50 božićnih kolačića, 10 čeških klasika i 40 slastica iz Europe, Amerike, Azije, Afrike i Oceanije.
+  promo: "Novo: 50 recepata za božićne kolačiće, od kiflica s vanilijom do argentinskih alfajoresa i maamoula. Korak po korak, s fotografijom svakog koraka."
+  notes: "Novi paket Božićni kolačići: 50 recepata iz cijelog svijeta, s fotografijom svakog koraka."
+sl:
+  iap: 50 božičnih piškotov z vsega sveta
+  short: Češka klasika in piškoti iz 9 regij sveta
+  long: Speci 50 božičnih piškotov, 10 čeških klasik in 40 dobrot iz Evrope, Amerike, Azije, Afrike in Oceanije.
+  promo: "Novo: 50 receptov za božične piškote, od vaniljevih rogljičkov do argentinskih alfajores in maamoula. Korak za korakom, s fotografijo vsakega koraka."
+  notes: "Nov paket Božični piškoti: 50 receptov z vsega sveta, s fotografijo vsakega koraka."
+ca:
+  iap: 50 galetes de Nadal de tot el món
+  short: Clàssics txecs i galetes de 9 regions del món
+  long: Fes 50 galetes de Nadal, 10 clàssics txecs i 40 delícies d'Europa, Amèrica, Àsia, Àfrica i Oceania.
+  promo: "Novetat: 50 receptes de galetes de Nadal, des de llunetes de vainilla fins a alfajores argentins i maamoul. Pas a pas, amb una foto de cada pas."
+  notes: "Nou paquet Galetes de Nadal: 50 receptes de tot el món, amb una foto de cada pas."
+el:
+  iap: 50 χριστουγεννιάτικα μπισκότα του κόσμου
+  short: Τσέχικα κλασικά και μπισκότα από 9 περιοχές
+  long: Ψήσε 50 χριστουγεννιάτικα μπισκότα, 10 τσέχικα κλασικά και 40 λιχουδιές από Ευρώπη, Αμερική, Ασία και Αφρική.
+  promo: "Νέο: 50 συνταγές για χριστουγεννιάτικα μπισκότα, από κουλουράκια βανίλιας ως αργεντίνικα alfajores και μααμούλ. Βήμα βήμα, με φωτογραφία σε κάθε βήμα."
+  notes: "Νέο πακέτο Χριστουγεννιάτικα μπισκότα: 50 συνταγές απ' όλο τον κόσμο, με φωτογραφία σε κάθε βήμα."
+ru:
+  iap: 50 рождественских печений со всего мира
+  short: Чешская классика и печенье из 9 регионов
+  long: Испеки 50 рождественских печений, 10 чешских классик и 40 лакомств из Европы, Америки, Азии и Африки.
+  promo: "Новинка: 50 рецептов рождественского печенья, от ванильных рогаликов до аргентинских альфахорес и маамуля. Шаг за шагом, с фото каждого шага."
+  notes: "Новый набор «Рождественское печенье»: 50 рецептов со всего мира, с фото каждого шага."
+uk:
+  iap: 50 різдвяних печив з усього світу
+  short: Чеська класика і печиво з 9 регіонів світу
+  long: Спечи 50 різдвяних печив, 10 чеських класичних і 40 смаколиків з Європи, Америки, Азії, Африки та Океанії.
+  promo: "Новинка: 50 рецептів різдвяного печива, від ванільних рогаликів до аргентинських альфахорес і маамулю. Крок за кроком, з фото кожного кроку."
+  notes: "Новий набір «Різдвяне печиво»: 50 рецептів з усього світу, з фото кожного кроку."
+tr:
+  iap: Dünyadan 50 Noel kurabiyesi
+  short: Çek klasikleri ve 9 bölgeden kurabiyeler
+  long: 50 Noel kurabiyesi pişir, 10 Çek klasiği ve Avrupa, Amerika, Asya, Afrika ve Okyanusya'dan 40 lezzet.
+  promo: "Yeni: Vanilyalı ay çöreklerinden Arjantin alfajores'e ve maamoul'a 50 Noel kurabiyesi tarifi. Adım adım, her adımın fotoğrafıyla."
+  notes: "Yeni Noel kurabiyeleri paketi: dünyadan 50 tarif, her adımın fotoğrafıyla."
+he:
+  iap: 50 עוגיות חג מכל העולם
+  short: קלאסיקות צ'כיות ועוגיות מ-9 אזורים בעולם
+  long: אפו 50 עוגיות חג, 10 קלאסיקות צ'כיות ו-40 מטעמים מאירופה, אמריקה, אסיה, אפריקה ואוקיאניה.
+  promo: "חדש: 50 מתכונים לעוגיות חג המולד, מסהרוני וניל ועד אלפחורס ארגנטינאיים ומעמול. שלב אחר שלב, עם תמונה לכל שלב."
+  notes: "חבילה חדשה עוגיות חג המולד: 50 מתכונים מכל העולם, עם תמונה לכל שלב."
+ar:
+  iap: 50 بسكويت عيد الميلاد من حول العالم
+  short: كلاسيكيات تشيكية وبسكويت من 9 مناطق
+  long: اخبز 50 نوعًا من البسكويت، 10 كلاسيكيات تشيكية و40 حلوى من أوروبا والأمريكتين وآسيا وأفريقيا وأوقيانوسيا.
+  promo: "جديد: 50 وصفة لبسكويت عيد الميلاد، من هلاليات الفانيليا إلى الألفاخوريس الأرجنتيني والمعمول. خطوة بخطوة مع صورة لكل خطوة."
+  notes: "حزمة جديدة بسكويت عيد الميلاد: 50 وصفة من حول العالم مع صورة لكل خطوة."
+ur:
+  iap: دنیا بھر سے کرسمس کے 50 بسکٹ
+  short: چیک کلاسک اور 9 خطوں کے بسکٹ
+  long: کرسمس کے 50 بسکٹ بنائیں، 10 چیک کلاسک اور یورپ، امریکہ، ایشیا، افریقہ اور اوشیانا کی 40 مٹھائیاں۔
+  promo: "نیا: کرسمس بسکٹ کی 50 ترکیبیں، ونیلا کریسنٹ سے ارجنٹائنی الفاخورس اور معمول تک۔ قدم بہ قدم، ہر قدم کی تصویر کے ساتھ۔"
+  notes: "نیا پیک کرسمس بسکٹ: دنیا بھر سے 50 ترکیبیں، ہر قدم کی تصویر کے ساتھ۔"
+hi:
+  iap: दुनिया भर की 50 क्रिसमस कुकीज़
+  short: चेक क्लासिक और 9 क्षेत्रों की कुकीज़
+  long: 50 क्रिसमस कुकीज़ बनाएँ, 10 चेक क्लासिक और यूरोप, अमेरिका, एशिया, अफ़्रीका व ओशिनिया की 40 मिठाइयाँ।
+  promo: "नया: 50 क्रिसमस कुकी रेसिपी, वनीला क्रेसेंट से अर्जेंटीना के अलफ़ाहोरेस और मामूल तक। कदम दर कदम, हर कदम की फ़ोटो के साथ।"
+  notes: "नया पैक क्रिसमस कुकीज़: दुनिया भर की 50 रेसिपी, हर कदम की फ़ोटो के साथ।"
+bn:
+  iap: সারা বিশ্বের ৫০টি ক্রিসমাস কুকি
+  short: চেক ক্লাসিক আর ৯টি অঞ্চলের কুকি
+  long: ৫০টি ক্রিসমাস কুকি বানাও, ১০টি চেক ক্লাসিক আর ইউরোপ, আমেরিকা, এশিয়া, আফ্রিকা ও ওশেনিয়ার ৪০টি মিষ্টি।
+  promo: "নতুন: ৫০টি ক্রিসমাস কুকির রেসিপি, ভ্যানিলা ক্রিসেন্ট থেকে আর্জেন্টিনার আলফাহোরেস ও মামুল পর্যন্ত। ধাপে ধাপে, প্রতিটি ধাপের ছবি সহ।"
+  notes: "নতুন প্যাক ক্রিসমাস কুকি: সারা বিশ্বের ৫০টি রেসিপি, প্রতিটি ধাপের ছবি সহ।"
+gu:
+  iap: દુનિયાભરની 50 ક્રિસમસ કૂકીઝ
+  short: ચેક ક્લાસિક અને 9 પ્રદેશોની કૂકીઝ
+  long: 50 ક્રિસમસ કૂકીઝ બનાવો, 10 ચેક ક્લાસિક અને યુરોપ, અમેરિકા, એશિયા, આફ્રિકા અને ઓશનિયાની 40 મીઠાઈઓ.
+  promo: "નવું: 50 ક્રિસમસ કૂકી રેસિપી, વેનીલા ક્રેસન્ટથી આર્જેન્ટિનાના અલ્ફાહોરેસ અને મામૂલ સુધી. પગલે પગલે, દરેક પગલાના ફોટા સાથે."
+  notes: "નવું પેક ક્રિસમસ કૂકીઝ: દુનિયાભરની 50 રેસિપી, દરેક પગલાના ફોટા સાથે."
+kn:
+  iap: ಪ್ರಪಂಚದಾದ್ಯಂತದ 50 ಕ್ರಿಸ್ಮಸ್ ಕುಕೀಗಳು
+  short: ಚೆಕ್ ಕ್ಲಾಸಿಕ್ ಮತ್ತು 9 ಪ್ರದೇಶಗಳ ಕುಕೀಗಳು
+  long: 50 ಕ್ರಿಸ್ಮಸ್ ಕುಕೀಗಳನ್ನು ಮಾಡಿ, 10 ಚೆಕ್ ಕ್ಲಾಸಿಕ್ ಮತ್ತು ಯುರೋಪ್, ಅಮೆರಿಕ, ಏಷ್ಯಾ, ಆಫ್ರಿಕಾದ 40 ಸಿಹಿಗಳು.
+  promo: "ಹೊಸದು: 50 ಕ್ರಿಸ್ಮಸ್ ಕುಕೀ ರೆಸಿಪಿಗಳು, ವೆನಿಲ್ಲಾ ಕ್ರೆಸೆಂಟ್‌ನಿಂದ ಅರ್ಜೆಂಟೀನಾದ ಅಲ್ಫಹೋರೆಸ್ ಮತ್ತು ಮಾಮೂಲ್‌ವರೆಗೆ. ಹಂತ ಹಂತವಾಗಿ, ಪ್ರತಿ ಹಂತದ ಫೋಟೋದೊಂದಿಗೆ."
+  notes: "ಹೊಸ ಪ್ಯಾಕ್ ಕ್ರಿಸ್ಮಸ್ ಕುಕೀಗಳು: ಪ್ರಪಂಚದಾದ್ಯಂತದ 50 ರೆಸಿಪಿಗಳು, ಪ್ರತಿ ಹಂತದ ಫೋಟೋದೊಂದಿಗೆ."
+ml:
+  iap: ലോകമെമ്പാടുമുള്ള 50 ക്രിസ്മസ് കുക്കികൾ
+  short: ചെക്ക് ക്ലാസിക്കുകളും 9 മേഖലകളിലെ കുക്കികളും
+  long: 50 ക്രിസ്മസ് കുക്കികൾ ഉണ്ടാക്കൂ, 10 ചെക്ക് ക്ലാസിക്കുകളും യൂറോപ്പ്, അമേരിക്ക, ഏഷ്യ, ആഫ്രിക്കയിലെ 40 പലഹാരങ്ങളും.
+  promo: "പുതിയത്: 50 ക്രിസ്മസ് കുക്കി റെസിപ്പികൾ, വാനില ക്രസന്റ് മുതൽ അർജന്റീനയിലെ അൽഫഹോറസും മാമൂലും വരെ. ഘട്ടം ഘട്ടമായി, ഓരോ ഘട്ടത്തിന്റെയും ഫോട്ടോയോടെ."
+  notes: "പുതിയ പാക്ക് ക്രിസ്മസ് കുക്കികൾ: ലോകമെമ്പാടുമുള്ള 50 റെസിപ്പികൾ, ഓരോ ഘട്ടത്തിന്റെയും ഫോട്ടോയോടെ."
+mr:
+  iap: जगभरातील 50 ख्रिसमस कुकीज
+  short: चेक क्लासिक आणि 9 प्रदेशांच्या कुकीज
+  long: 50 ख्रिसमस कुकीज बनवा, 10 चेक क्लासिक आणि युरोप, अमेरिका, आशिया, आफ्रिका व ओशनियाचे 40 गोड पदार्थ.
+  promo: "नवीन: 50 ख्रिसमस कुकी रेसिपी, व्हॅनिला क्रेसेंटपासून अर्जेंटिनाच्या अल्फाहोरेस आणि मामूलपर्यंत. टप्प्याटप्प्याने, प्रत्येक टप्प्याच्या फोटोसह."
+  notes: "नवीन पॅक ख्रिसमस कुकीज: जगभरातील 50 रेसिपी, प्रत्येक टप्प्याच्या फोटोसह."
+or:
+  iap: ବିଶ୍ୱର 50ଟି କ୍ରିସମାସ କୁକିଜ
+  short: ଚେକ କ୍ଲାସିକ ଓ 9ଟି ଅଞ୍ଚଳର କୁକିଜ
+  long: 50ଟି କ୍ରିସମାସ କୁକିଜ ତିଆରି କରନ୍ତୁ, 10ଟି ଚେକ କ୍ଲାସିକ ଓ ୟୁରୋପ, ଆମେରିକା, ଏସିଆ, ଆଫ୍ରିକାର 40ଟି ମିଠା।
+  promo: "ନୂଆ: 50ଟି କ୍ରିସମାସ କୁକି ରେସିପି, ଭାନିଲା କ୍ରେସେଣ୍ଟରୁ ଆର୍ଜେଣ୍ଟିନାର ଆଲଫାହୋରେସ ଓ ମାମୁଲ ପର୍ଯ୍ୟନ୍ତ। ପଦକ୍ଷେପ ଅନୁସାରେ, ପ୍ରତି ପଦକ୍ଷେପର ଫଟୋ ସହ।"
+  notes: "ନୂଆ ପ୍ୟାକ କ୍ରିସମାସ କୁକିଜ: ବିଶ୍ୱର 50ଟି ରେସିପି, ପ୍ରତି ପଦକ୍ଷେପର ଫଟୋ ସହ।"
+pa:
+  iap: ਦੁਨੀਆ ਭਰ ਦੀਆਂ 50 ਕ੍ਰਿਸਮਸ ਕੁਕੀਜ਼
+  short: ਚੈੱਕ ਕਲਾਸਿਕ ਅਤੇ 9 ਖੇਤਰਾਂ ਦੀਆਂ ਕੁਕੀਜ਼
+  long: 50 ਕ੍ਰਿਸਮਸ ਕੁਕੀਜ਼ ਬਣਾਓ, 10 ਚੈੱਕ ਕਲਾਸਿਕ ਅਤੇ ਯੂਰਪ, ਅਮਰੀਕਾ, ਏਸ਼ੀਆ, ਅਫ਼ਰੀਕਾ ਤੇ ਓਸ਼ੇਨੀਆ ਦੀਆਂ 40 ਮਿਠਾਈਆਂ।
+  promo: "ਨਵਾਂ: 50 ਕ੍ਰਿਸਮਸ ਕੁਕੀ ਰੈਸਿਪੀਆਂ, ਵਨੀਲਾ ਕ੍ਰੈਸੈਂਟ ਤੋਂ ਅਰਜਨਟੀਨਾ ਦੇ ਅਲਫਾਹੋਰੇਸ ਅਤੇ ਮਾਮੂਲ ਤੱਕ। ਕਦਮ ਦਰ ਕਦਮ, ਹਰ ਕਦਮ ਦੀ ਫੋਟੋ ਨਾਲ।"
+  notes: "ਨਵਾਂ ਪੈਕ ਕ੍ਰਿਸਮਸ ਕੁਕੀਜ਼: ਦੁਨੀਆ ਭਰ ਦੀਆਂ 50 ਰੈਸਿਪੀਆਂ, ਹਰ ਕਦਮ ਦੀ ਫੋਟੋ ਨਾਲ।"
+ta:
+  iap: உலகெங்கிலுமிருந்து 50 கிறிஸ்துமஸ் குக்கீகள்
+  short: செக் கிளாசிக் மற்றும் 9 பகுதிகளின் குக்கீகள்
+  long: 50 கிறிஸ்துமஸ் குக்கீகள், 10 செக் கிளாசிக் மற்றும் ஐரோப்பா, அமெரிக்கா, ஆசியா, ஆப்பிரிக்காவின் 40 இனிப்புகள்.
+  promo: "புதியது: 50 கிறிஸ்துமஸ் குக்கீ ரெசிபிகள், வெனிலா கிரசென்ட் முதல் அர்ஜென்டினா அல்ஃபஹோரஸ் மற்றும் மாமூல் வரை. படிப்படியாக, ஒவ்வொரு படியின் புகைப்படத்துடன்."
+  notes: "புதிய தொகுப்பு கிறிஸ்துமஸ் குக்கீகள்: உலகெங்கிலுமிருந்து 50 ரெசிபிகள், ஒவ்வொரு படியின் புகைப்படத்துடன்."
+te:
+  iap: ప్రపంచవ్యాప్తంగా 50 క్రిస్మస్ కుకీలు
+  short: చెక్ క్లాసిక్‌లు, 9 ప్రాంతాల కుకీలు
+  long: 50 క్రిస్మస్ కుకీలు చేయండి, 10 చెక్ క్లాసిక్‌లు, యూరప్, అమెరికా, ఆసియా, ఆఫ్రికాల 40 తీపి వంటకాలు.
+  promo: "కొత్తది: 50 క్రిస్మస్ కుకీ రెసిపీలు, వెనిల్లా క్రెసెంట్ నుండి అర్జెంటీనా అల్ఫహోరెస్, మామూల్ వరకు. దశలవారీగా, ప్రతి దశ ఫోటోతో."
+  notes: "కొత్త ప్యాక్ క్రిస్మస్ కుకీలు: ప్రపంచవ్యాప్తంగా 50 రెసిపీలు, ప్రతి దశ ఫోటోతో."
+th:
+  iap: คุกกี้คริสต์มาส 50 แบบจากทั่วโลก
+  short: คุกกี้คลาสสิกเช็กและคุกกี้จาก 9 ภูมิภาค
+  long: อบคุกกี้คริสต์มาส 50 แบบ คลาสสิกเช็ก 10 แบบ และขนมจากยุโรป อเมริกา เอเชีย แอฟริกา และโอเชียเนีย 40 แบบ
+  promo: "ใหม่: สูตรคุกกี้คริสต์มาส 50 สูตร ตั้งแต่ครัวซองต์วานิลลาไปจนถึงอัลฟาโฮเรสอาร์เจนตินาและมามูล ทำทีละขั้นตอน พร้อมภาพทุกขั้นตอน"
+  notes: "แพ็กใหม่ คุกกี้คริสต์มาส: 50 สูตรจากทั่วโลก พร้อมภาพทุกขั้นตอน"
+vi:
+  iap: 50 loại bánh quy Giáng sinh khắp thế giới
+  short: Bánh Séc kinh điển và bánh quy từ 9 vùng
+  long: Nướng 50 loại bánh quy Giáng sinh, 10 món Séc kinh điển và 40 món từ châu Âu, châu Mỹ, châu Á và châu Phi.
+  promo: "Mới: 50 công thức bánh quy Giáng sinh, từ bánh sừng bò vani đến alfajores Argentina và maamoul. Từng bước một, có ảnh cho mỗi bước."
+  notes: "Gói mới Bánh quy Giáng sinh: 50 công thức từ khắp thế giới, có ảnh cho mỗi bước."
+id:
+  iap: 50 kue Natal dari seluruh dunia
+  short: Klasik Ceko dan kue kering dari 9 wilayah
+  long: Panggang 50 kue Natal, 10 klasik Ceko dan 40 kudapan dari Eropa, Amerika, Asia, Afrika, dan Oseania.
+  promo: "Baru: 50 resep kue Natal, dari kue bulan sabit vanila hingga nastar, kastengel, dan alfajores Argentina. Langkah demi langkah, dengan foto setiap langkah."
+  notes: "Paket baru Kue Natal: 50 resep dari seluruh dunia, dengan foto setiap langkah."
+ms:
+  iap: 50 biskut Krismas dari seluruh dunia
+  short: Klasik Czech dan biskut dari 9 rantau
+  long: Bakar 50 biskut Krismas, 10 klasik Czech dan 40 juadah dari Eropah, Amerika, Asia, Afrika dan Oceania.
+  promo: "Baharu: 50 resipi biskut Krismas, dari biskut bulan sabit vanila hingga tart nanas dan alfajores Argentina. Langkah demi langkah, dengan foto setiap langkah."
+  notes: "Pek baharu Biskut Krismas: 50 resipi dari seluruh dunia, dengan foto setiap langkah."
+ja:
+  iap: 世界のクリスマスクッキー50種
+  short: チェコの定番と世界9地域のクッキー
+  long: クリスマスクッキーを50種。チェコの定番10種と、ヨーロッパ、アメリカ、アジア、アフリカ、オセアニアの40種。
+  promo: "新登場：クリスマスクッキーのレシピ50種。チェコのバニラキプフェルからアルゼンチンのアルファホーレス、マアムールまで。全ステップ写真付き。"
+  notes: "新パック「クリスマスクッキー」：世界のレシピ50種、全ステップ写真付き。"
+ko:
+  iap: 세계의 크리스마스 쿠키 50가지
+  short: 체코 클래식과 세계 9개 지역의 쿠키
+  long: 크리스마스 쿠키 50가지를 구워 보세요. 체코 클래식 10가지와 유럽, 아메리카, 아시아, 아프리카의 40가지.
+  promo: "신규: 크리스마스 쿠키 레시피 50가지. 체코 바닐라 초승달 쿠키부터 아르헨티나 알파호레스와 마물까지. 단계별 사진과 함께."
+  notes: "새 팩 크리스마스 쿠키: 세계의 레시피 50가지, 모든 단계 사진 포함."
+zh_Hans:
+  iap: 来自世界各地的50种圣诞饼干
+  short: 捷克经典和世界9个地区的饼干
+  long: 烤50种圣诞饼干：10种捷克经典，以及来自欧洲、美洲、亚洲、非洲和大洋洲的40种美味。
+  promo: "新上线：50种圣诞饼干食谱，从捷克香草月牙饼干到阿根廷阿法霍雷斯和玛穆尔。分步讲解，每一步都有照片。"
+  notes: "新礼包「圣诞饼干」：来自世界各地的50个食谱，每一步都有照片。"
+zh_Hant:
+  iap: 來自世界各地的50種聖誕餅乾
+  short: 捷克經典和世界9個地區的餅乾
+  long: 烤50種聖誕餅乾：10種捷克經典，以及來自歐洲、美洲、亞洲、非洲和大洋洲的40種美味。
+  promo: "新上線：50種聖誕餅乾食譜，從捷克香草月牙餅乾到阿根廷阿法霍雷斯和瑪穆爾。分步講解，每一步都有照片。"
+  notes: "新禮包「聖誕餅乾」：來自世界各地的50個食譜，每一步都有照片。"

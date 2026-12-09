@@ -1,0 +1,84 @@
+slug: alfajores
+pack: christmas
+cuisine: latin_american
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 45
+cook_min: 120
+servings: 20
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Pairs of pale round cookies sandwiched with thick dulce de leche, edges rolled in coconut, dusted with sugar.
+ingredients:
+- ingredient: condensed_milk
+  qty: 1
+  unit: plechovka
+  note_cs: na dulce de leche
+  note_en: for the dulce de leche
+- ingredient: cornstarch
+  qty: 200
+  unit: g
+- ingredient: flour_plain
+  qty: 100
+  unit: g
+- ingredient: butter
+  qty: 100
+  unit: g
+  note_cs: změklé
+  note_en: softened
+- ingredient: sugar
+  qty: 70
+  unit: g
+- ingredient: egg_yolk
+  qty: 3
+  unit: ks
+- ingredient: baking_powder
+  qty: 1
+  unit: lzicka
+- ingredient: lemon
+  qty: 1
+  unit: ks
+  note_cs: nastrouhaná kůra
+  note_en: grated zest
+- ingredient: coconut_desiccated
+  qty: 40
+  unit: g
+- ingredient: powdered_sugar
+  qty: 20
+  unit: g
+  note_cs: na posypání
+  note_en: for dusting
+cs:
+  title: Alfajores
+  summary: Argentinské sušenky z kukuřičného škrobu, které se rozplývají na jazyku, slepené karamelovým dulce de leche.
+  steps:
+  - text: Neotevřenou plechovku kondenzovaného mléka polož do hrnce, zalij vodou tak, aby byla stále celá ponořená, a vař 2 hodiny. Vodu dolévej.
+    timer_sec: 7200
+  - text: Plechovku nech úplně vychladnout, než ji otevřeš. Horká by mohla vystříknout.
+  - text: Máslo s cukrem vyšlehej do pěny a po jednom přidávej žloutky a citronovou kůru.
+  - text: Vmíchej škrob, mouku a prášek do pečiva a spoj v měkké těsto. Nech ho 30 minut v lednici.
+    timer_sec: 1800
+  - text: Předehřej troubu na 170 °C. Těsto rozválej na 5 mm a vykrajuj kolečka o průměru 5 cm.
+  - text: Peč 10–12 minut. Kolečka mají zůstat světlá.
+    timer_sec: 660
+  - text: Vychladlá kolečka slep po dvou vrstvou dulce de leche.
+  - text: Okraje obal v kokosu a vršky posyp moučkovým cukrem.
+  tips: Hotové dulce de leche koupíš i v obchodě. Sušenky jsou křehké, s kolečky zacházej opatrně.
+en:
+  title: Alfajores
+  summary: Argentinian cornstarch cookies that melt in the mouth, sandwiched with caramel dulce de leche.
+  steps:
+  - text: Put the unopened can of condensed milk in a pot, cover it with water so it stays fully submerged and simmer for 2 hours. Top up the water.
+    timer_sec: 7200
+  - text: Let the can cool completely before opening it. A hot can could spray.
+  - text: Beat the butter and sugar until fluffy and add the yolks one by one with the lemon zest.
+  - text: Stir in the cornstarch, flour and baking powder to make a soft dough. Chill for 30 minutes.
+    timer_sec: 1800
+  - text: Preheat the oven to 170 °C. Roll the dough 5 mm thick and cut out 5 cm rounds.
+  - text: Bake for 10–12 minutes. They should stay pale.
+    timer_sec: 660
+  - text: Sandwich the cooled rounds in pairs with a layer of dulce de leche.
+  - text: Roll the edges in coconut and dust the tops with powdered sugar.
+  tips: You can also buy ready-made dulce de leche. The cookies are fragile, so handle them gently.

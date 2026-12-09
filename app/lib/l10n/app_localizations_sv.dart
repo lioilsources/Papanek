@@ -336,4 +336,11 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get comicPictures => 'Seriebilder';
+
+  @override
+  String get christmasBannerTitle => 'Julkakor';
+
+  @override
+  String get christmasBannerBody =>
+      'Tjeckiska klassiker och kakor från hela världen';
 }

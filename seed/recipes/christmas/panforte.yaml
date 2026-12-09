@@ -1,0 +1,81 @@
+slug: panforte
+pack: christmas
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 35
+servings: 8
+tags:
+  - dessert
+  - baking
+  - no_oven
+image_prompt: A slice of dark dense fruitcake with visible nuts and candied peel dusted with powdered sugar on a white plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 100
+    unit: g
+  - ingredient: honey
+    qty: 200
+    unit: g
+  - ingredient: sugar
+    qty: 50
+    unit: g
+  - ingredient: water
+    qty: 100
+    unit: ml
+  - ingredient: almonds
+    qty: 50
+    unit: g
+  - ingredient: walnuts
+    qty: 50
+    unit: g
+  - ingredient: candied_peel
+    qty: 50
+    unit: g
+  - ingredient: raisins
+    qty: 50
+    unit: g
+  - ingredient: cinnamon
+    qty: 2
+    unit: stipka
+  - ingredient: cloves
+    qty: 2
+    unit: ks
+  - ingredient: powdered_sugar
+    qty: 20
+    unit: g
+cs:
+  title: Panforte
+  summary: Tradiční italská hustá sladkost z medu, ořechů a sušeného ovoce. Je velmi sladká, proto se podává v tenkých plátcích.
+  steps:
+    - text: V hrnci smíchej vodu, med a cukr. Přidej skořici a hřebíček.
+    - text: Zahřívej za stálého míchání, dokud se cukr nerozpustí a směs nezačne lehce vřít. Nech vařit 2 minuty.
+      timer_sec: 120
+    - text: Ořechy nasekej na menší kousky. Sušené ovoce nakrájej na kostičky.
+    - text: Odstraň skořici a hřebíček z medové směsi. Vmíchej mouku a míchej, dokud nevznikne hustá, lepivá hmota.
+    - text: Do horké směsi přidej nakrájené ořechy a ovoce. Důkladně promíchej.
+    - text: Formu na pečení (cca 15x15 cm) vylož pečicím papírem. Nalij do ní těsto a uhlad horní plochu.
+    - text: Peč v předehřáté troubě na 160 °C přibližně 30 minut. Povrch by měl být tmavě hnědý a pevný.
+      timer_sec: 1800
+    - text: Vyndej z trouby a nech zcela vychladnout ve formě. Je důležité, aby ztuhla.
+      timer_sec: 3600
+    - text: Vyndej z formy a posyp moučkovým cukrem. Nakrájej na tenké plátky.
+  tips: Panforte chutná nejlépe druhý den po upečení, kdy se chutě propojí. Uchovávej v uzavíratelné krabici, vydrží několik týdnů.
+en:
+  title: Panforte
+  summary: Traditional Italian dense sweet cake made with honey, nuts, and dried fruit. It is very sweet, so serve in thin slices.
+  steps:
+    - text: In a saucepan, combine water, honey, and sugar. Add cinnamon and cloves.
+    - text: Heat while stirring constantly until the sugar dissolves and the mixture starts to simmer. Let boil for 2 minutes.
+      timer_sec: 120
+    - text: Chop the nuts into smaller pieces. Cut the dried fruit into small cubes.
+    - text: Remove the cinnamon and cloves from the honey mixture. Stir in the flour and mix until a thick, sticky dough forms.
+    - text: Add the chopped nuts and fruit to the hot mixture. Stir thoroughly.
+    - text: Line a baking pan (approx. 15x15 cm) with parchment paper. Pour the dough in and smooth the top.
+    - text: Bake in a preheated oven at 160 °C for about 30 minutes. The top should be dark brown and firm.
+      timer_sec: 1800
+    - text: Remove from the oven and let cool completely in the pan. It is important that it sets.
+      timer_sec: 3600
+    - text: Remove from the pan and dust with powdered sugar. Cut into thin squares.
+  tips: Panforte tastes best the day after baking, when the flavors have melded. Store in an airtight container, it keeps for several weeks.

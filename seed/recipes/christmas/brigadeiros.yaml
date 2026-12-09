@@ -1,0 +1,57 @@
+slug: brigadeiros
+pack: christmas
+cuisine: latin_american
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 4
+tags:
+  - dessert
+  - quick
+  - no_oven
+  - kids
+  - budget
+image_prompt: Small dark brown chocolate truffles rolled in chocolate sprinkles arranged on a white plate
+ingredients:
+  - ingredient: condensed_milk
+    qty: 1
+    unit: plechovka
+    note_cs: slazené
+    note_en: sweetened
+  - ingredient: cocoa_powder
+    qty: 3
+    unit: lzice
+  - ingredient: butter
+    qty: 1
+    unit: lzice
+  - ingredient: chocolate_spread
+    note_cs: na obalení
+    note_en: for coating
+  - ingredient: chocolate_chips
+    note_cs: drobné, na obalení
+    note_en: small sprinkles, for coating
+cs:
+  title: Brigadeiros
+  summary: Brazílská čokoládová sladkost z kondenzovaného mléka, která se dělá na plotně bez pečení. Je krémová, sladká a snadno se tvaruje.
+  steps:
+    - text: Do malého hrnce nalij kondenzované mléko, přidej kakao a máslo.
+    - text: Za stálého míchání vař na středním plameni, dokud směs nezhoustne a nezačne se odlupovat od dna hrnce (trvá to cca 8–10 minut).
+      timer_sec: 600
+    - text: Horkou hmotu přendej na talíř nebo do misky a nech zcela vychladnout a ztuhnout.
+      timer_sec: 1200
+    - text: Vychladlou směs navlhčenýma rukama tvaruj malé koule o velikosti vlašského ořechu.
+    - text: Kuličky obal v nasekaných čokoládových kapkách.
+  tips: Pokud se ti směs lepí na ruce, namoč si prsty do trošky vody nebo promaž máslem. Brigadeiros chutnají nejlépe, když jsou podávány při pokojové teplotě, ne ledově studené.
+en:
+  title: Brigadeiros
+  summary: A Brazilian chocolate treat made from condensed milk, cooked on the stovetop without baking. It is creamy, sweet, and easy to shape.
+  steps:
+    - text: Pour the condensed milk into a small saucepan, add the cocoa powder and butter.
+    - text: Cook over medium heat, stirring constantly, until the mixture thickens and starts to pull away from the bottom of the pan (this takes about 8–10 minutes).
+      timer_sec: 600
+    - text: Transfer the hot mixture to a plate or bowl and let it cool completely until firm.
+      timer_sec: 1200
+    - text: With slightly wet hands, roll the cooled mixture into small balls the size of a walnut.
+    - text: Roll the balls in chocolate spread or small chocolate sprinkles.
+  tips: If the mixture sticks to your hands, wet your fingers slightly with water or grease them with a little butter. Brigadeiros taste best when served at room temperature, not ice-cold.

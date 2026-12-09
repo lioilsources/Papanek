@@ -336,4 +336,11 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get comicPictures => 'ಕಾಮಿಕ್ ಚಿತ್ರಗಳು';
+
+  @override
+  String get christmasBannerTitle => 'ಕ್ರಿಸ್ಮಸ್ ಕುಕೀಸ್';
+
+  @override
+  String get christmasBannerBody =>
+      'ಚೆಕ್ ಸಾಂಪ್ರದಾಯಿಕ ಸಿಹಿಗಳು ಮತ್ತು ಜಗತ್ತಿನಾದ್ಯಂತದ ಕುಕೀಸ್';
 }

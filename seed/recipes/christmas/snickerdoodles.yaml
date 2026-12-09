@@ -1,0 +1,84 @@
+slug: snickerdoodles
+pack: christmas
+cuisine: british_american
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 10
+servings: 20
+tags:
+  - baking
+  - dessert
+  - kids
+  - budget
+image_prompt: Round flat soft cookies with a crackled top, rolled in cinnamon sugar, pale golden with brown cinnamon speckles, no hole and no swirl.
+ingredients:
+  - ingredient: flour_plain
+    qty: 250
+    unit: g
+  - ingredient: baking_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: cream_of_tartar
+    qty: 2
+    unit: lzicka
+  - ingredient: butter
+    qty: 225
+    unit: g
+    note_cs: měkké
+    note_en: softened
+  - ingredient: sugar
+    qty: 300
+    unit: g
+    note_cs: rozděleno (250g do těsta, 50g na obalení)
+    note_en: divided (250g for dough, 50g for coating)
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: cinnamon
+    qty: 2
+    unit: lzicka
+    note_cs: mletá, na obalení
+    note_en: ground, for coating
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Snickerdoodles
+  summary: Křehké americké vanilkové sušenky posypané skořicí a cukrem. Jsou měkké uvnitř a lehce křupavé zvenku.
+  steps:
+    - text: Troubu předehřej na 190 °C a plech vylož pečicím papírem.
+    - text: V míse smíchej hladkou mouku, kypřicí prášek, vinný kámen a špetku soli.
+    - text: V jiné míse vyšlehej měkké máslo s 250 g cukru do světlé a nadýchané hmoty.
+    - text: Po jednom přidávej vejce a vanilkový extrakt, stále šlehej.
+    - text: Postupně přisypávej suchou směs k máslové směsi a míchej, dokud nevznikne hladké těsto.
+    - text: Zbylých 50 g cukru smíchej se skořicí v malé misce.
+    - text: Z těsta tvoř malé kuličky o velikosti vlašského ořechu.
+    - text: Kuličky obaluj v cukru se skořicí, dokud nejsou zcela pokryté.
+    - text: Kuličky polož na plech s odstupem 5 cm, protože se při pečení rozšíří.
+    - text: Peč 8 až 10 minut, dokud nejsou okraje zlatavé, ale střed ještě vypadá měkce.
+      timer_sec: 600
+    - text: Nech sušenky na plechu zchladnout 5 minut, pak je přendej na mřížku.
+      timer_sec: 300
+  tips: Máslo musí být měkké, ale ne rozpuštěné, jinak budou sušenky příliš tenké. Sušenky vypadají v troubě ještě syrově, ale po zchladnutí ztuhnou a budou dokonalé.
+en:
+  title: Snickerdoodles
+  summary: Soft American vanilla cookies coated in cinnamon and sugar. They are tender inside and slightly crisp on the outside.
+  steps:
+    - text: Preheat the oven to 190 °C and line a baking sheet with parchment paper.
+    - text: In a bowl, whisk together the flour, baking powder, cream of tartar, and a pinch of salt.
+    - text: In a separate bowl, beat the softened butter with 250 g of sugar until light and fluffy.
+    - text: Add the eggs one at a time and the vanilla extract, beating well after each addition.
+    - text: Gradually add the dry ingredients to the butter mixture and mix until a smooth dough forms.
+    - text: Mix the remaining 50 g of sugar with the cinnamon in a small bowl.
+    - text: Roll the dough into small balls, about the size of a walnut.
+    - text: Roll the balls in the cinnamon-sugar mixture until completely coated.
+    - text: Place the balls on the baking sheet with 5 cm spacing, as they will spread.
+    - text: Bake for 8 to 10 minutes until the edges are golden but the centers still look soft.
+      timer_sec: 600
+    - text: Let the cookies cool on the baking sheet for 5 minutes, then transfer them to a wire rack.
+      timer_sec: 300
+  tips: The butter must be soft but not melted, or the cookies will be too flat. The cookies may look undercooked in the oven, but they will firm up as they cool.

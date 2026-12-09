@@ -337,4 +337,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get comicPictures => 'Images style BD';
+
+  @override
+  String get christmasBannerTitle => 'Biscuits de Noël';
+
+  @override
+  String get christmasBannerBody =>
+      'Classiques tchèques et biscuits du monde entier';
 }

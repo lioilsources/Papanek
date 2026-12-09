@@ -1,0 +1,97 @@
+slug: mince_pies
+pack: christmas
+cuisine: british_american
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 50
+cook_min: 20
+servings: 12
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: Small round pies with a golden crimped pastry and a pastry star on top, dusted with powdered sugar.
+ingredients:
+- ingredient: flour_plain
+  qty: 250
+  unit: g
+- ingredient: butter
+  qty: 150
+  unit: g
+  note_cs: studené; 125 g do těsta, 25 g do náplně
+  note_en: cold; 125 g for the pastry, 25 g for the filling
+- ingredient: powdered_sugar
+  qty: 40
+  unit: g
+- ingredient: egg
+  qty: 1
+  unit: ks
+  note_cs: na potření
+  note_en: for brushing
+- ingredient: raisins
+  qty: 150
+  unit: g
+- ingredient: candied_peel
+  qty: 50
+  unit: g
+- ingredient: apple
+  qty: 1
+  unit: ks
+  note_cs: nastrouhané
+  note_en: grated
+- ingredient: brown_sugar
+  qty: 60
+  unit: g
+- ingredient: lemon
+  qty: 1
+  unit: ks
+  note_cs: kůra a šťáva
+  note_en: zest and juice
+- ingredient: cinnamon
+  qty: 1
+  unit: lzicka
+- ingredient: nutmeg
+  qty: 1
+  unit: stipka
+- ingredient: brandy
+  qty: 3
+  unit: lzice
+  optional: true
+  note_cs: nebo rum
+  note_en: or rum
+cs:
+  title: Mince pies
+  summary: Britské vánoční košíčky z křehkého těsta s náplní ze sušeného ovoce, jablka a koření.
+  steps:
+  - text: Na náplň smíchej rozinky, kandovanou kůru, nastrouhané jablko, hnědý cukr, citronovou kůru a šťávu, skořici, muškátový oříšek, 25 g rozpuštěného másla a brandy.
+  - text: Náplň nech aspoň hodinu odležet, ovoce nasákne.
+    timer_sec: 3600
+  - text: Mouku s moučkovým cukrem a 125 g studeného másla rozmělni prsty na drobenku, přidej 2–3 lžíce studené vody a spoj v těsto. Nech ho 30 minut v lednici.
+    timer_sec: 1800
+  - text: Předehřej troubu na 200 °C a vymaž formu na muffiny.
+  - text: Těsto rozválej na 3 mm. Vykrajuj kolečka o průměru 8 cm a vlož je do důlků formy.
+  - text: Každý košíček naplň lžící náplně.
+  - text: Ze zbytku těsta vykroj hvězdičky, polož je na náplň a potři vejcem.
+  - text: Peč 18–20 minut dozlatova.
+    timer_sec: 1140
+  - text: Nech je 10 minut vychladnout ve formě a posyp moučkovým cukrem.
+    timer_sec: 600
+  tips: Náplň můžeš připravit i týden předem, v uzavřené sklenici v lednici se jen zlepší.
+en:
+  title: Mince pies
+  summary: British Christmas pies of buttery pastry filled with dried fruit, apple and spices.
+  steps:
+  - text: For the filling, mix the raisins, candied peel, grated apple, brown sugar, lemon zest and juice, cinnamon, nutmeg, 25 g melted butter and the brandy.
+  - text: Let the filling stand for at least an hour so the fruit soaks it up.
+    timer_sec: 3600
+  - text: Rub the flour, powdered sugar and 125 g cold butter into crumbs, add 2–3 tablespoons of cold water and bring into a dough. Chill for 30 minutes.
+    timer_sec: 1800
+  - text: Preheat the oven to 200 °C and grease a muffin tin.
+  - text: Roll the pastry 3 mm thick. Cut 8 cm rounds and press them into the cups of the tin.
+  - text: Fill each case with a spoonful of filling.
+  - text: Cut stars from the leftover pastry, lay them on the filling and brush with egg.
+  - text: Bake for 18–20 minutes until golden.
+    timer_sec: 1140
+  - text: Let them cool in the tin for 10 minutes and dust with powdered sugar.
+    timer_sec: 600
+  tips: You can make the filling a week ahead; in a closed jar in the fridge it only gets better.

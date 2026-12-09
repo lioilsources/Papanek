@@ -1,0 +1,55 @@
+slug: scottish_shortbread
+pack: christmas
+cuisine: british_american
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+  - baking
+  - snack
+  - kids
+  - budget
+image_prompt: Golden Scottish shortbread cookies arranged on a white plate with a dusting of powdered sugar.
+ingredients:
+  - ingredient: butter
+    qty: 115
+    unit: g
+    note_cs: změkčené
+    note_en: softened
+  - ingredient: powdered_sugar
+    qty: 55
+    unit: g
+  - ingredient: flour_plain
+    qty: 170
+    unit: g
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Skotský shortbread
+  summary: Křehké a máslové sušenky, které se dělají bez vajec. Jsou jednoduché na výrobu a chutnají skvěle k čaji nebo kávě.
+  steps:
+    - text: Troubu předehřej na 160 °C a plech vylož pečicím papírem.
+    - text: Měkké máslo vyšlehej s moučkovým cukrem a špetkou soli do hladka.
+    - text: Přidej hladkou mouku a promíchej lžící nebo rukama, dokud nevznikne hladké těsto.
+    - text: Těsto rozválej na pomoučeném vále na tloušťku asi 0,5 cm.
+    - text: Vykrajuj kolečka skleničkou nebo je nakrájej na trojúhelníky.
+    - text: Sušenky přendej na plech a peč je v troubě 20 minut.
+      timer_sec: 1200
+    - text: Hotové sušenky musí být světle zlaté po okrajích. Nech je na plechu chvíli zchladnout, než je sundáš.
+  tips: Máslo musí být měkké, ale ne roztopené, jinak se sušenky budou rozlévat. Těsto můžeš i zchladit v lednici na 30 minut pro snazší krájení.
+en:
+  title: Scottish shortbread
+  summary: Buttery and crumbly cookies made without eggs. They are simple to make and taste great with tea or coffee.
+  steps:
+    - text: Preheat the oven to 160 °C and line a baking tray with parchment paper.
+    - text: Beat the softened butter with powdered sugar and a pinch of salt until smooth.
+    - text: Add the plain flour and mix with a spoon or your hands until a smooth dough forms.
+    - text: Roll out the dough on a floured surface to a thickness of about 0.5 cm.
+    - text: Cut out rounds using a glass or cut into triangles with a knife.
+    - text: Transfer the cookies to the tray and bake in the oven for 20 minutes.
+      timer_sec: 1200
+    - text: The cookies are done when they are lightly golden around the edges. Let them cool on the tray for a moment before removing.
+  tips: The butter should be soft but not melted, otherwise the cookies will spread too much. You can chill the dough in the fridge for 30 minutes for easier cutting.

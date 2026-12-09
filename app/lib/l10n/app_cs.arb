@@ -80,5 +80,9 @@
   "youWillNeed": "Budeš potřebovat",
   "@youWillNeed": {"description": "Nadpis seznamu nástrojů a nádobí u receptu"},
   "comicPictures": "Komiksové obrázky",
-  "@comicPictures": {"description": "Přepínač: obrázky jídel jako komiks místo fotek"}
+  "@comicPictures": {"description": "Přepínač: obrázky jídel jako komiks místo fotek"},
+  "christmasBannerTitle": "Vánoční cukroví",
+  "christmasBannerBody": "České klasiky a cukroví z celého světa",
+  "@christmasBannerTitle": {"description": "Banner vánočního balíčku cukroví na záložce Recepty (prosinec až Tři králové)"},
+  "@christmasBannerBody": {"description": "Podtitulek banneru: české klasiky a cukroví z celého světa"}
 }

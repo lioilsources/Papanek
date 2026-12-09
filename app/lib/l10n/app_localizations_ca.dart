@@ -336,4 +336,10 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get comicPictures => 'Imatges de còmic';
+
+  @override
+  String get christmasBannerTitle => 'Galetes de Nadal';
+
+  @override
+  String get christmasBannerBody => 'Clàssics txecs i galetes de tot el món';
 }

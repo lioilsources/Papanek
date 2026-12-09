@@ -320,4 +320,10 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get comicPictures => 'コミック風イラスト';
+
+  @override
+  String get christmasBannerTitle => 'クリスマスクッキー';
+
+  @override
+  String get christmasBannerBody => 'チェコの定番と世界各地のクッキー';
 }

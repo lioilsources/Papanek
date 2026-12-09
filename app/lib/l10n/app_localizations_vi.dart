@@ -330,4 +330,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get comicPictures => 'Hình truyện tranh';
+
+  @override
+  String get christmasBannerTitle => 'Bánh quy Giáng sinh';
+
+  @override
+  String get christmasBannerBody =>
+      'Bánh truyền thống Séc và bánh quy khắp thế giới';
 }

@@ -1,0 +1,54 @@
+slug: melting_moments
+pack: christmas
+cuisine: africa_oceania
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - snack
+  - baking
+  - no_oven
+image_prompt: Melting moments cookies dusted with powdered sugar on a white plate
+ingredients:
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: změkčené
+    note_en: softened
+  - ingredient: powdered_sugar
+    qty: 50
+    unit: g
+  - ingredient: flour_cake
+    qty: 100
+    unit: g
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+cs:
+  title: Melting moments
+  summary: Jemné máslové sušenky, které doslova tají na jazyku. Jsou jednoduché na přípravu a skvělé k čaji.
+  steps:
+    - text: V míse vyšlehej změkčené máslo s moučkovým cukrem a vanilkovým extraktem do hladka.
+    - text: Postupně přisypávej dortovou mouku a míchej, až vznikne hladké těsto.
+    - text: Z těsta tvaruj malé kuličky o velikosti vlašského ořechu.
+    - text: Kuličky obal v troše moučkového cukru, aby byly krásně bílé.
+    - text: Peč je na plechu vyloženém pečicím papírem při 160 °C asi 12–15 minut, dokud nejsou jen mírně zlatavé.
+      timer_sec: 900
+    - text: Po vytažení nech sušenky na plechu chvíli zchladnout, než je opatrně sundáš.
+      timer_sec: 300
+  tips: Máslo musí být opravdu měkké, jinak se těsto nedá dobře zpracovat. Sušenky jsou křehké, takže s nimi zacházej opatrně, když jsou ještě teplé.
+en:
+  title: Melting moments
+  summary: Delicate butter cookies that literally melt in your mouth. They are simple to make and perfect for a tea break.
+  steps:
+    - text: In a bowl, beat the softened butter with powdered sugar and vanilla extract until smooth.
+    - text: Gradually add the cake flour and mix until a smooth dough forms.
+    - text: Shape the dough into small balls the size of a walnut.
+    - text: Roll the balls in a little powdered sugar to make them white.
+    - text: Bake them on a baking sheet lined with parchment paper at 160 °C for about 12–15 minutes, until they are only slightly golden.
+      timer_sec: 900
+    - text: After taking them out, let the cookies cool on the sheet for a while before carefully removing them.
+      timer_sec: 300
+  tips: The butter must be very soft, otherwise the dough will be hard to work with. The cookies are fragile, so handle them gently while they are still warm.

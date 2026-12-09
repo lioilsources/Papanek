@@ -29,7 +29,7 @@ class _ShopScreenState extends State<ShopScreen> {
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(l.purchaseFailed(err))));
       });
     }
-    final paid = s.content.packs.where((p) => !p.free).toList();
+    final paid = s.content.packsForSale;
     final ownsAll = s.owned.contains(allPack) || paid.every((p) => s.owned.contains(p.id));
     return Scaffold(
       appBar: AppBar(
@@ -52,7 +52,8 @@ class _ShopScreenState extends State<ShopScreen> {
             _Banner(l.storeUnavailable)
           else if (shop.loading)
             _Banner(l.storeLoading),
-          if (!ownsAll && shop?.products[allPack] != null) ...[
+          // "All" only makes sense once there is more than one pack to buy.
+          if (!ownsAll && paid.length > 1 && shop?.products[allPack] != null) ...[
             Card(
               color: Theme.of(context).colorScheme.primaryContainer,
               child: ListTile(
@@ -62,7 +63,7 @@ class _ShopScreenState extends State<ShopScreen> {
                 subtitle: Text(l.allPacksBody),
               ),
             ),
-            Padding(padding: const EdgeInsets.only(top: 8, bottom: 16), child: _BuyButton(allPack, owned: false)),
+            Padding(padding: const EdgeInsets.only(top: 8, bottom: 16), child: BuyButton(allPack, owned: false)),
           ],
           for (final p in paid) ...[_PackTile(p, owned: s.ownsPack(p.id)), const SizedBox(height: 12)],
         ],
@@ -109,7 +110,7 @@ class _PackTile extends StatelessWidget {
                 ],
               ),
             ),
-            _BuyButton(pack.id, owned: owned),
+            BuyButton(pack.id, owned: owned),
           ],
         ),
       ),
@@ -117,8 +118,8 @@ class _PackTile extends StatelessWidget {
   }
 }
 
-class _BuyButton extends StatelessWidget {
-  const _BuyButton(this.packId, {required this.owned});
+class BuyButton extends StatelessWidget {
+  const BuyButton(this.packId, {super.key, required this.owned});
   final String packId;
   final bool owned;
 

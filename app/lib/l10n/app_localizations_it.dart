@@ -337,4 +337,11 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get comicPictures => 'Immagini a fumetti';
+
+  @override
+  String get christmasBannerTitle => 'Biscotti di Natale';
+
+  @override
+  String get christmasBannerBody =>
+      'Classici cechi e biscotti da tutto il mondo';
 }
