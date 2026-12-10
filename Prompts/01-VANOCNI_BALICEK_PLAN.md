@@ -100,6 +100,15 @@ Apple kontroluje obvykle 1–2 dny. Google Play dává promo obsah do kontroly i
   - IAP a event do dalších 43 jazyků (texty jsou v `christmas.yaml`);
   - nominace na featuring.
 
+## 7a. Odesláno 9. 12.
+
+- App Store: verze 1.0.5 (build 9), IAP `pack.christmas` a In-App Event odeslány ke kontrole 9. 12. ráno.
+  - Event je vidět od 10. 12., běží 12. 12.–6. 1.
+  - IAP i event mají všech 50 jazyků. Screenshoty jsou en-US a cs pro iPhone 6,9" a iPad 13", ostatní jazyky používají en-US.
+  - Pevninská Čína je vyřazená z dostupnosti, protože vyžaduje bezpečnostní posouzení a hlášení AIGC.
+  - Ostatních 8 IAP zůstává jako koncept. Obchod v appce od 1.0.5 nabízí jen balíčky, které mají recepty.
+- Google Play: založeno všech 9 produktů jako koncept. Chybí nahrát AAB 1.0.5 do produkce (CI ho na Play nenahrává) a aktivovat `pack.christmas`.
+
 ## 8. Co potřebuju od Olina
 
 1. ~~Souhlas se seznamem cukroví a povolení založit IAP a koncepty eventů~~: odsouhlaseno 5. 12.
