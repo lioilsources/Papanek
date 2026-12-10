@@ -60,15 +60,19 @@ en:
   summary: Simple British-American cookies with a jam-filled center. They are buttery, soft, and perfect with coffee.
   steps:
     - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+      photo: "Close-up of a cook's hands sliding an empty baking tray lined with plain white parchment paper into an empty oven that is heating up, glowing orange heating element, oven temperature dial visible, no food, no dough anywhere."
     - text: In a bowl, beat the softened butter, sugar, and a pinch of salt until light and fluffy.
     - text: Add the egg and mix thoroughly until combined with the butter.
     - text: Gradually add the plain flour and stir until a smooth dough forms that holds together.
     - text: Take small pieces of dough and roll them into walnut-sized balls.
     - text: Place the balls on the tray with at least 3 cm spacing, as they will spread slightly.
+      photo: "Cook's hands placing round balls of pale raw butter cookie dough in rows with spacing on a parchment-lined baking tray, raw dough balls, no frying pan."
     - text: Make a deep indentation in the center of each ball using your finger or the handle of a spoon.
+      photo: "Cook's finger pressing a deep round indentation into the center of a raw round pale cookie dough ball on a parchment-lined baking tray, several dough balls with indentations, no jam yet."
     - text: Fill each indentation with a small amount of jam using a teaspoon.
     - text: Bake in the oven for 10–12 minutes until the edges are golden and the center remains light.
       timer_sec: 720
+      photo: "Cook's hands sliding a baking tray of raw round pale cookie dough balls with jam-filled centers on parchment paper into the oven, tray on rack, heating element glowing."
     - text: Let the cookies cool on the tray for 5 minutes, then transfer them to a wire rack.
       timer_sec: 300
   tips: Chill the dough for 30 minutes before baking for easier shaping. You can substitute the jam with chocolate chips for a different flavor.

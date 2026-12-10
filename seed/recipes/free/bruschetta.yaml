@@ -53,11 +53,13 @@ en:
   summary: An Italian starter of toasted bread, fresh tomatoes and basil. Ready in about 20 minutes.
   steps:
     - text: Preheat the oven to 200 °C.
+      photo: "A hand turning the temperature dial of an empty oven that is heating up, with an empty baking tray lined with parchment paper beside it, no food at all."
     - text: Slice the baguette diagonally into pieces about 1 cm thick and spread them on a baking tray.
     - text: Bake the slices for 8 minutes, turning them over after 4 minutes. They should be golden and crisp.
       timer_sec: 480
     - text: Meanwhile, wash the tomatoes, cut out the stem and dice them into small cubes. Put them in a bowl.
     - text: Tear or chop the basil and add it to the tomatoes along with 1 tablespoon of olive oil, salt and pepper. Stir.
     - text: Peel the garlic clove and cut it in half. Rub the cut side over the still-warm slices of bread.
+      photo: "A hand rubbing the cut side of a halved garlic clove over a golden toasted baguette slice, several warm crisp toasted baguette slices on a wooden board."
     - text: Drizzle the slices with the remaining tablespoon of oil, top each with a spoonful of the tomato mixture and serve right away.
   tips: Mix the tomatoes just before serving and spoon them onto the bread at the last moment, or the bread will go soggy. If the tomatoes are very juicy, let them drain in a sieve for a while before mixing.

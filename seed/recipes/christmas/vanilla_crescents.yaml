@@ -65,10 +65,12 @@ en:
   - text: Wrap the dough in cling film and let it rest in the fridge for an hour.
     timer_sec: 3600
   - text: Preheat the oven to 170 °C and line a baking tray with parchment paper.
+    photo: "Close-up of a cook's hands sliding an empty baking tray lined with plain white parchment paper into an empty oven that is heating up, glowing orange heating element, oven temperature dial visible, no food, no dough anywhere."
   - text: Pinch off hazelnut-sized pieces, roll each into a little log with thinner ends between your palms and bend it into a crescent.
   - text: Place the crescents on the tray about 2 cm apart.
   - text: Bake for 10–12 minutes. They are done when the tips are pale golden; they must not brown.
     timer_sec: 720
+    photo: "Cook's hands sliding a parchment-lined baking tray holding rows of raw pale crescent-shaped walnut dough cookies into the oven, crescents still pale, tray on rack, heating element glowing."
   - text: Mix 100 g of powdered sugar with the vanilla sugar.
   - text: Let the crescents cool for 2 minutes, then carefully roll them in the sugar while still warm; they break easily.
     timer_sec: 120

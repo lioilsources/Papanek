@@ -56,14 +56,17 @@ en:
   summary: A simple, healthy dish where the salmon and vegetables bake on a single tray. Ready in about 40 minutes.
   steps:
     - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+      photo: "A hand turning the temperature dial of an empty oven that is heating up, with an empty baking tray lined with parchment paper beside it, no food at all."
     - text: Slice the zucchini into rounds about 1 cm thick, cut the bell peppers into large pieces and the onion into wedges. Spread the vegetables on the tray.
     - text: Drizzle the vegetables with two tablespoons of olive oil, season with salt and pepper, and toss.
     - text: Roast the vegetables for 10 minutes so they start to soften.
       timer_sec: 600
+      photo: "Chopped raw vegetables such as zucchini, red pepper and red onion in colourful chunks on a parchment-lined baking tray, being placed by oven-gloved hands into an open hot oven."
     - text: Meanwhile, pat the salmon dry with paper towels and cut it into 4 equal portions.
     - text: Slice one lemon into thin rounds.
     - text: Take out the tray, place the salmon on the vegetables, season with salt and pepper, and drizzle with the remaining two tablespoons of oil. Lay the lemon slices on the fish.
     - text: Bake for another 15 minutes, until the salmon is opaque inside and flakes easily with a fork.
       timer_sec: 900
+      photo: "Oven-gloved hands sliding a tray holding a raw pink salmon fillet topped with lemon slices beside softened roasted vegetables into a hot oven, the oven rack visible."
     - text: Drizzle the finished dish with the juice of the second lemon and serve.
   tips: The salmon is done when it flakes apart under a fork and is no longer translucent inside. Check thinner pieces after 12 minutes so they don't dry out.

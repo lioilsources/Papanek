@@ -49,10 +49,12 @@ en:
     - text: Spread a thin layer of softened butter on one side of each bread slice.
     - text: Lay 4 slices buttered side down, divide the cheese among them, and top with the remaining slices, buttered side up.
     - text: Heat a frying pan over medium heat.
+      photo: "A clean empty non-stick frying pan heating on a stove burner over medium heat, no food in the pan, a small knob of butter beside the stove."
     - text: Put 2 sandwiches in the pan and cook for about 3 minutes until the bottom is golden.
       timer_sec: 180
     - text: Carefully flip them with a spatula and cook for another 3 minutes until the cheese melts.
       timer_sec: 180
     - text: Cook the remaining 2 sandwiches the same way.
+      photo: "Two assembled sandwiches of white bread with sliced yellow cheddar cheese between the slices on a cutting board, ready to go into a frying pan, with a finished golden sandwich beside."
     - text: Cut the sandwiches diagonally and serve right away while warm.
   tips: If the outside browns too quickly before the cheese melts, turn down the heat. You can spread a thin layer of mustard on the inside of the bread.

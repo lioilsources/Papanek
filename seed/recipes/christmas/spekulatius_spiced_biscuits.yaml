@@ -61,13 +61,16 @@ en:
   steps:
     - text: In a bowl, beat the softened butter with powdered sugar until light and fluffy.
     - text: Add the egg and continue beating until well combined.
+      photo: "Cook's hand cracking a raw egg into a mixing bowl of creamy pale butter and sugar mixture with an electric mixer, cracked raw egg being added into the bowl of batter, no pan."
     - text: Add the plain flour, cinnamon, gingerbread spice, baking powder, and a pinch of salt. Mix with a spoon until a smooth dough forms.
     - text: Wrap the dough in foil and refrigerate for 30 minutes to make it easier to shape.
       timer_sec: 1800
     - text: Preheat the oven to 180 °C. Line a baking sheet with parchment paper.
+      photo: "Close-up of a cook's hands sliding an empty baking tray lined with plain white parchment paper into an empty oven that is heating up, glowing orange heating element, oven temperature dial visible, no food, no dough anywhere."
     - text: Cut out circles about 5 cm in diameter from the dough and place them on the sheet with some space between.
     - text: Bake for about 10–12 minutes until the edges are golden brown. The center should remain lighter.
       timer_sec: 720
+      photo: "Cook's hands sliding a parchment-lined baking tray of raw rectangular brown spiced spekulatius biscuits with embossed pattern into the oven, tray on oven rack, heating element glowing."
     - text: Let the cookies cool on the baking sheet for 5 minutes, then transfer them to a wire rack.
       timer_sec: 300
   tips: The dough must be sufficiently cold when taken out of the fridge, otherwise the cookies will spread while baking. If you don't have gingerbread spice, you can use a mix of cinnamon, ginger, and cloves.

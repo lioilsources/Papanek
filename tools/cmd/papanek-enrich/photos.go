@@ -64,7 +64,7 @@ func photosCmd(args []string) {
 		jobs = append(jobs, photoJob{"hero/" + r.Slug, *dishModel, heroPhotoPrompt(r), seedFor(r.Slug)})
 		for i, s := range r.EN.Steps {
 			name := fmt.Sprintf("step/%s_%02d", r.Slug, i+1)
-			jobs = append(jobs, photoJob{name, *dishModel, stepPhotoPrompt(r, i, s.Text), seedFor(name)})
+			jobs = append(jobs, photoJob{name, *dishModel, stepPhotoPrompt(r, i, stepScene(s)), seedFor(name)})
 		}
 	}
 	ings, err := ontology.LoadYAML[[]ontology.Ingredient](*ingFile)
@@ -148,6 +148,15 @@ func stepPhotoPrompt(r content.Recipe, i int, text string) string {
 		" on a home kitchen counter or stove, close-up from the cook's point of view."+
 		" Nothing cooked, fried, baked or plated yet unless this step says so, no finished dish anywhere in the frame. %s",
 		ensureDot(text)+hints(text), i+1, n, photoStyle)
+}
+
+// stepScene is what the step photo shows: the hand-written photo description when the
+// step has one, otherwise the step text.
+func stepScene(s content.Step) string {
+	if p := strings.TrimSpace(s.Photo); p != "" {
+		return p
+	}
+	return s.Text
 }
 
 func hints(s string) string {
