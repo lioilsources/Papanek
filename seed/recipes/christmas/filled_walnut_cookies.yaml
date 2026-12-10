@@ -78,10 +78,13 @@ en:
   summary: Walnut-shaped cookie halves baked in moulds and joined with vanilla cream so they look like whole walnuts. You will need walnut moulds.
   steps:
   - text: Mix the flour, ground walnuts, powdered sugar and cocoa. Add the softened butter and egg and knead into a smooth dough.
+    photo: "Hands kneading dark brown cocoa walnut dough with softened butter in a bowl, the smooth dough chocolate brown, ground walnuts and cocoa powder visible."
   - text: Wrap the dough and chill it for 30 minutes.
     timer_sec: 1800
+    photo: "Dark brown cocoa walnut dough ball being wrapped in plastic wrap on a counter, the dough deep chocolate brown."
   - text: Preheat the oven to 170 °C. Grease the moulds with butter.
   - text: Press a thin layer of dough into the moulds and trim it level with the rim.
+    photo: "Fingers pressing a thin layer of dark brown cocoa dough into a metal walnut-shaped mould, a knife trimming the dough level with the rim, more moulds nearby."
   - text: Set the moulds on a tray and bake for 10–12 minutes.
     timer_sec: 720
   - text: Tap the halves out of the moulds while warm and let them cool.

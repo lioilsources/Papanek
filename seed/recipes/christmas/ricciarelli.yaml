@@ -45,12 +45,16 @@ en:
   summary: Crunchy Italian almond cookies with a crisp shell and soft center. Simple flourless recipe.
   steps:
     - text: Preheat oven to 160 °C. Line a baking sheet with parchment paper.
+      photo: "Close-up of a cook's hands sliding an empty baking tray lined with plain white parchment paper into an empty oven that is heating up, glowing orange heating element, oven temperature dial visible, no food, no dough anywhere."
     - text: Grind almonds and 200 g powdered sugar into a very fine flour. It must be smooth and lump-free.
     - text: Whip egg whites until stiff. Add almond extract and gently fold in the almond mixture.
+      photo: "Cook's hands gently folding a pale almond mixture into a bowl of stiff glossy white whipped egg whites with a spatula, white foam peaks, no yolks, no whole eggs."
     - text: Shape small flat cookies about 3 cm in diameter. Wet your hands with water to prevent sticking.
     - text: Roll the cookies in the remaining powdered sugar. They must be white and fully coated.
+      photo: "Cook's hands rolling small oval diamond-shaped lumps of pale sticky almond paste dough in a bowl of white powdered sugar, each raw almond cookie fully coated in white sugar, on a board."
     - text: Bake for 12–15 minutes. Edges should be slightly golden, center remains soft.
       timer_sec: 900
+      photo: "Cook's hands sliding a parchment-lined baking tray of raw small oval diamond-shaped white sugar-coated almond cookies into the oven, tray on rack, glowing heating element."
     - text: Let cookies cool completely on the sheet. They firm up only after cooling.
       timer_sec: 1800
   tips: Dough sticks, so wet your hands with water or oil. Ricciarelli taste best the next day after maturing.

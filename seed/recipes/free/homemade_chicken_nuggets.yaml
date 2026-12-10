@@ -61,8 +61,10 @@ en:
   steps:
     - text: Pat the chicken breasts dry with paper towels and cut them into pieces of about 2–3 cm.
     - text: Season the meat with salt and pepper.
+      photo: "Hands sprinkling salt and pepper over raw pale pink chicken breast pieces cut into bite-sized chunks on a cutting board."
     - text: Set out three plates. Put the flour on the first, beat the egg on the second, and put the breadcrumbs on the third.
     - text: Coat each piece of meat first in flour, then in egg, and finally in breadcrumbs. Press the coating lightly so it sticks.
+      photo: "Hands dipping a raw pale pink chicken breast chunk into flour, then beaten egg, then golden breadcrumbs, three shallow bowls lined up, breaded chicken pieces on a plate."
     - text: Heat the oil in a frying pan over medium heat. It is hot enough when a breadcrumb dropped in starts to sizzle.
     - text: Put the first batch of nuggets in the oil and fry for 3 minutes until the bottom is golden.
       timer_sec: 180

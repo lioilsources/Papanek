@@ -56,11 +56,13 @@ en:
   summary: An Italian oven-baked omelet packed with vegetables. It is quick to make and tastes great warm or cold.
   steps:
     - text: Preheat the oven to 190 °C.
+      photo: "A hand turning the temperature dial of an empty oven that is heating up, with an empty baking tray lined with parchment paper beside it, no food at all."
     - text: Dice the onion, bell pepper, and zucchini into small cubes. Tear the basil into smaller pieces.
     - text: Crack the eggs into a bowl, add the milk, salt, and pepper, and whisk well with a fork.
     - text: Heat the olive oil in an oven-safe pan (about 24 cm) and sauté the vegetables for about 5 minutes until soft.
       timer_sec: 300
     - text: Stir in the basil, spread the vegetables evenly over the pan, and pour the eggs over them.
+      photo: "Beaten raw egg mixture being poured from a bowl over sautéed vegetables with fresh basil in an oven-safe frying pan, the pale yellow liquid egg filling the gaps between the vegetables."
     - text: Put the pan in the oven and bake for 15 minutes, until the frittata is set in the middle and golden on top.
       timer_sec: 900
     - text: Let the frittata rest for 5 minutes, then cut it into wedges.

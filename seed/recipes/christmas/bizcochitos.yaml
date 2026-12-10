@@ -63,11 +63,14 @@ en:
   steps:
   - text: Beat the lard with 70 g of sugar and the anise seeds until fluffy.
   - text: Add the egg and orange juice and mix.
+    photo: "A cracked raw egg and orange juice being added into a mixing bowl of creamy pale butter and sugar mixture with anise seeds, a hand mixing with a wooden spoon."
   - text: Stir in the flour, baking powder and salt and bring together into a dough.
   - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+    photo: "A hand turning the temperature dial of an empty oven that is heating up, with an empty baking tray lined with parchment paper beside it, no food at all."
   - text: Roll the dough 5 mm thick and cut out stars or other shapes.
   - text: Bake for 10–12 minutes until lightly golden underneath.
     timer_sec: 660
+    photo: "Oven-gloved hands sliding a parchment-lined baking tray holding many small separate raw cut-out cookies coated in cinnamon sugar into a hot oven."
   - text: Mix 100 g of sugar with the cinnamon and coat the warm cookies in it.
   - text: Let them cool on a rack.
   tips: Lard makes the most tender bizcochitos; butter gives a richer flavour. They keep in a tin for two weeks.

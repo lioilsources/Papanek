@@ -66,9 +66,11 @@ en:
   - text: Wrap the dough and chill it for an hour.
     timer_sec: 3600
   - text: Preheat the oven to 170 °C and line a baking tray with parchment paper.
+    photo: "A hand turning the temperature dial of an empty oven that is heating up, with an empty baking tray lined with parchment paper beside it, no food at all."
   - text: Roll the dough out 3 mm thick and cut out rounds about 4 cm across.
   - text: Bake for 8–10 minutes until the edges turn golden. Let them cool on the tray.
     timer_sec: 600
+    photo: "Oven-gloved hands sliding a parchment-lined baking tray holding many small separate raw round walnut shortbread dough discs into a hot oven."
   - text: Spread half of the rounds with jam and cover with the other half.
   - text: Melt the chocolate with the butter over a pan of hot water and stir until smooth.
   - text: Dip the top of each tartlet in the chocolate and set it on parchment paper.

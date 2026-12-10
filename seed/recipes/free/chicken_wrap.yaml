@@ -51,6 +51,7 @@ en:
   steps:
     - text: Pat the chicken breasts dry with a paper towel and cut them into strips.
     - text: Season the chicken with salt and pepper.
+      photo: "Hands sprinkling salt and pepper over raw pale pink chicken breast strips on a cutting board, a pepper grinder and small salt dish beside them."
     - text: Heat the oil in a frying pan and fry the chicken over medium-high heat for about 6 minutes, stirring occasionally. It is done when it is golden and no longer pink inside.
       timer_sec: 360
     - text: Wash the lettuce, dry it and slice it into thin strips.

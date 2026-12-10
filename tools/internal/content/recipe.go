@@ -37,6 +37,9 @@ type Text struct {
 type Step struct {
 	Text     string `yaml:"text" json:"text"`
 	TimerSec int    `yaml:"timer_sec,omitempty" json:"timer_sec"`
+	// Photo, when set, replaces Text in the step photo prompt: what is in the frame
+	// right now, named explicitly (step texts like "brush them with egg" drew fried eggs).
+	Photo string `yaml:"photo,omitempty" json:"-"`
 	// Tools doplňuje export z anglického textu kroku (seed/tools.yaml), v YAML není.
 	Tools []string `yaml:"-" json:"tools,omitempty"`
 }
