@@ -1,0 +1,81 @@
+slug: three_color_bean_dessert
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 80
+servings: 4
+tags:
+- dessert
+- vegan
+- vegetarian
+- no_oven
+image_prompt: A tall glass on a plate layered with sweet red adzuki beans, yellow mung bean paste and white coconut cream, topped with crushed ice.
+ingredients:
+- ingredient: adzuki_beans
+  qty: 120
+  unit: g
+- ingredient: mung_beans
+  qty: 120
+  unit: g
+  note_cs: ideálně loupané půlené (žluté)
+  note_en: ideally peeled and split (yellow)
+- ingredient: water
+  qty: 1.5
+  unit: l
+- ingredient: sugar
+  qty: 150
+  unit: g
+  note_cs: 70 g do fazolí, 50 g do mungo, 30 g do kokosového krému
+  note_en: 70 g for the adzuki, 50 g for the mung beans, 30 g for the coconut cream
+- ingredient: salt
+  qty: 2
+  unit: stipka
+- ingredient: coconut_milk
+  qty: 250
+  unit: ml
+- ingredient: tapioca_starch
+  qty: 1
+  unit: lzicka
+- ingredient: ice
+  qty: 400
+  unit: g
+  note_cs: drcený
+  note_en: crushed
+cs:
+  title: Fazolový dezert chè
+  summary: Chè ba màu, vrstvený vietnamský dezert ve sklenici. Sladké červené fazole adzuki, žlutá pasta z munga a hustý kokosový krém, to vše zasypané drceným ledem.
+  steps:
+  - text: Fazole adzuki namoč přes noc do studené vody. Druhý den namoč na 2 hodiny i mungo.
+    timer_sec: 7200
+  - text: Adzuki sceď, zalij litrem vody a vař na mírném plameni 60 minut, až jsou měkké, ale drží tvar. Dolévej vodu, aby byly stále ponořené.
+    timer_sec: 3600
+  - text: Mezitím mungo sceď, zalij 400 ml vody a vař 25 minut, až je úplně měkké a voda se vsákne.
+    timer_sec: 1500
+  - text: Mungo rozmačkej vidličkou nebo tyčovým mixérem na hladkou pastu a vmíchej 50 g cukru a špetku soli.
+  - text: Do uvařených adzuki vmíchej 70 g cukru a vař ještě 10 minut, až se tekutina změní v řídký sirup. Nech vychladnout.
+    timer_sec: 600
+  - text: Kokosové mléko zahřej s 30 g cukru a špetkou soli. Škrob rozmíchej ve 2 lžících studené vody, vlij do mléka a míchej 1 minutu, až zhoustne. Nech vychladnout.
+    timer_sec: 60
+  - text: Do sklenic dej postupně vrstvu adzuki se sirupem, vrstvu munga a navrch drcený led.
+  - text: Zalij kokosovým krémem a podávej s dlouhou lžičkou. Před jídlem se vše promíchá.
+  tips: Ve Vietnamu bývá třetí barvou zelené pandanové želé, tady ho nahrazuje bílý kokosový krém. Všechny složky vydrží v lednici dva dny, led přidávej až těsně před podáváním.
+en:
+  title: Three-color bean dessert
+  summary: Chè ba màu, a layered Vietnamese dessert in a glass. Sweet red adzuki beans, yellow mung bean paste and thick coconut cream, all covered with crushed ice.
+  steps:
+  - text: Soak the adzuki beans overnight in cold water. The next day, soak the mung beans for 2 hours too.
+    timer_sec: 7200
+  - text: Drain the adzuki beans, cover with a litre of water and simmer for 60 minutes, until soft but still holding their shape. Top up the water so they stay covered.
+    timer_sec: 3600
+  - text: Meanwhile, drain the mung beans, cover with 400 ml of water and cook for 25 minutes, until completely soft and the water is absorbed.
+    timer_sec: 1500
+  - text: Mash the mung beans with a fork or stick blender into a smooth paste and stir in 50 g of sugar and a pinch of salt.
+  - text: Stir 70 g of sugar into the cooked adzuki beans and simmer for another 10 minutes, until the liquid turns into a thin syrup. Let them cool.
+    timer_sec: 600
+  - text: Warm the coconut milk with 30 g of sugar and a pinch of salt. Mix the starch with 2 tablespoons of cold water, pour it into the milk and stir for 1 minute, until thickened. Let it cool.
+    timer_sec: 60
+  - text: Layer the glasses with adzuki beans and syrup, then mung bean paste, and top with crushed ice.
+  - text: Pour over the coconut cream and serve with a long spoon. Stir everything together before eating.
+  tips: In Vietnam the third colour is often a green pandan jelly; here white coconut cream takes its place. All parts keep in the fridge for two days; add the ice just before serving.

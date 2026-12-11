@@ -1,0 +1,101 @@
+slug: baked_ziti
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - main
+  - vegetarian
+  - budget
+  - baking
+image_prompt: A portion of baked penne in tomato sauce with melted golden mozzarella and a basil leaf on a plate.
+ingredients:
+  - ingredient: penne
+    qty: 400
+    unit: g
+    note_cs: místo ziti
+    note_en: instead of ziti
+  - ingredient: canned_tomatoes
+    qty: 2
+    unit: plechovka
+    note_cs: krájená, 2 × 400 g
+    note_en: chopped, 2 × 400 g
+  - ingredient: tomato_paste
+    qty: 1
+    unit: lzice
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: ricotta
+    qty: 250
+    unit: g
+  - ingredient: mozzarella
+    qty: 250
+    unit: g
+    note_cs: natrhaná na kousky
+    note_en: torn into pieces
+  - ingredient: parmesan
+    qty: 40
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Zapečené těstoviny
+  summary: Penne v rajčatové omáčce s ricottou, zapečené pod mozzarellou. Sytá a levná večeře pro celou rodinu.
+  steps:
+    - text: Předehřej troubu na 200 °C.
+    - text: Na oleji osmahni cibuli do sklovata, asi 5 minut. Přidej nasekaný česnek a opékej 30 sekund, dokud nezavoní.
+      timer_sec: 330
+    - text: Přidej rajčata, protlak a oregano, osol, opepři a vař 15 minut, dokud omáčka trochu nezhoustne.
+      timer_sec: 900
+    - text: Mezitím uvař těstoviny v osolené vodě o 2 minuty kratší dobu, než píše obal. Dopečou se v troubě. Sceď je.
+      timer_sec: 540
+    - text: Smíchej těstoviny s omáčkou. Polovinu dej do zapékací mísy a poklaď lžičkami ricotty a polovinou mozzarelly.
+    - text: Navrch dej zbylé těstoviny, zbytek mozzarelly a posyp parmazánem.
+    - text: Peč 20 minut, dokud se sýr neroztaví a místy nezezlátne.
+      timer_sec: 1200
+    - text: Nech 5 minut odpočinout, posyp bazalkou a podávej.
+      timer_sec: 300
+  tips: Těstoviny nevař doměkka, v troubě ještě nasáknou omáčku. Mísu můžeš připravit den předem a upéct až před večeří, pec pak o 10 minut déle.
+en:
+  title: Baked ziti
+  summary: Penne in tomato sauce with ricotta, baked under mozzarella. A filling, cheap dinner for the whole family.
+  steps:
+    - text: Preheat the oven to 200 °C.
+    - text: Fry the onion in the oil until translucent, about 5 minutes. Add the chopped garlic and cook for 30 seconds until fragrant.
+      timer_sec: 330
+    - text: Add the tomatoes, tomato paste and oregano, season with salt and pepper and simmer for 15 minutes, until the sauce thickens a little.
+      timer_sec: 900
+    - text: Meanwhile, cook the pasta in salted water 2 minutes less than the packet says. It will finish in the oven. Drain it.
+      timer_sec: 540
+    - text: Mix the pasta with the sauce. Put half into a baking dish and dot it with spoonfuls of ricotta and half of the mozzarella.
+    - text: Top with the rest of the pasta and mozzarella and sprinkle with parmesan.
+    - text: Bake for 20 minutes, until the cheese melts and turns golden in places.
+      timer_sec: 1200
+    - text: Let it rest for 5 minutes, scatter over the basil and serve.
+      timer_sec: 300
+  tips: Do not cook the pasta until soft; it keeps soaking up sauce in the oven. You can assemble the dish a day ahead and bake it before dinner; give it 10 minutes longer.

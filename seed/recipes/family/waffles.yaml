@@ -1,0 +1,79 @@
+slug: waffles
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - breakfast
+  - kids
+  - budget
+  - vegetarian
+  - no_oven
+image_prompt: Golden crisp waffles on a white plate dusted with powdered sugar and topped with fresh strawberries.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: milk
+    qty: 300
+    unit: ml
+  - ingredient: butter
+    qty: 60
+    unit: g
+    note_cs: rozpuštěné a trochu na vaflovač
+    note_en: melted, plus a little for the iron
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+  - ingredient: baking_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+    optional: true
+  - ingredient: powdered_sugar
+    qty: 1
+    unit: lzice
+    optional: true
+    note_cs: na posypání
+    note_en: for dusting
+cs:
+  title: Vafle
+  summary: Zlatavé vafle zvenku křupavé a uvnitř nadýchané. Potřebuješ jen vaflovač a misku těsta.
+  steps:
+    - text: Zapni vaflovač, ať se nahřeje.
+    - text: Ve velké míse smíchej mouku, cukr, kypřicí prášek a sůl.
+    - text: V jiné misce rozšlehej vejce s mlékem, rozpuštěným máslem a vanilkou.
+    - text: Vlij tekutou směs do mouky a metličkou promíchej do hladka. Těsto má hustotu husté smetany.
+    - text: Plotýnky vaflovače potři trochou másla.
+    - text: Nalij doprostřed spodní plotýnky tolik těsta, aby pokrylo asi dvě třetiny plochy, a zavři víko. Zbytek se rozteče sám.
+    - text: Peč 3–4 minuty, dokud z vaflovače nepřestane stoupat pára a vafle nejsou zlatavé.
+      timer_sec: 210
+    - text: Vyndej vafli vidličkou nebo dřevěnou špachtlí a polož ji na mřížku, na talíři by zvlhla. Pokračuj se zbytkem těsta.
+    - text: Podávej teplé, posypané moučkovým cukrem, s ovocem nebo šlehačkou.
+  tips: Víko během pečení neotvírej, vafle by se roztrhla. Hotové vafle udržíš křupavé v troubě na 100 °C, než dopečeš ostatní.
+en:
+  title: Waffles
+  summary: Golden waffles, crisp outside and fluffy inside. All you need is a waffle iron and a bowl of batter.
+  steps:
+    - text: Switch on the waffle iron to heat up.
+    - text: In a large bowl, mix the flour, sugar, baking powder and salt.
+    - text: In another bowl, whisk the eggs with the milk, melted butter and vanilla.
+    - text: Pour the wet mixture into the flour and whisk until smooth. The batter should be like thick cream.
+    - text: Brush the plates of the waffle iron with a little butter.
+    - text: Pour enough batter into the centre of the bottom plate to cover about two thirds of it and close the lid. The rest spreads on its own.
+    - text: Bake for 3–4 minutes until steam stops rising from the iron and the waffle is golden.
+      timer_sec: 210
+    - text: Lift the waffle out with a fork or wooden spatula and place it on a wire rack; on a plate it would go soggy. Carry on with the rest of the batter.
+    - text: Serve warm, dusted with powdered sugar, with fruit or whipped cream.
+  tips: Do not open the lid while baking or the waffle will tear. Keep finished waffles crisp in the oven at 100 °C while you bake the rest.

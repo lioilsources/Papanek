@@ -1,0 +1,91 @@
+slug: one_pan_chicken_and_rice
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - one_pot
+  - main
+  - kids
+image_prompt: A plate of fluffy rice cooked together with golden chicken pieces, carrot rounds and green beans.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+    note_cs: nakrájená na kostky
+    note_en: cut into cubes
+  - ingredient: rice_white
+    qty: 300
+    unit: g
+    note_cs: propláchnutá
+    note_en: rinsed
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced into rounds
+  - ingredient: green_beans
+    qty: 150
+    unit: g
+    note_cs: nakrájené na kousky
+    note_en: cut into pieces
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: stock_cube
+    qty: 1
+    unit: kostka
+    note_cs: kuřecí
+    note_en: chicken
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 600
+    unit: ml
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Kuřecí rýže z jedné pánve
+  summary: Kuře, rýže a zelenina uvařené spolu na jedné hluboké pánvi. Jednoduchá večeře a málo nádobí.
+  steps:
+    - text: Kuřecí kostky osol, opepři a posyp paprikou.
+    - text: V hluboké pánvi s pokličkou rozehřej olej na středním plameni a opékej kuře asi 5 minut, dokud není ze všech stran zlatavé.
+      timer_sec: 300
+    - text: Přidej cibuli a smaž ji 3 minuty, dokud nezesklovatí.
+      timer_sec: 180
+    - text: Přidej mrkev, fazolky a rýži a za míchání opékej 2 minuty, aby se rýže obalila tukem.
+      timer_sec: 120
+    - text: Zalij vodou, rozdrob do ní bujon a přiveď k varu.
+    - text: Přikryj pokličkou, stáhni plamen na minimum a vař 15 minut, dokud rýže nevsákne všechnu vodu. Pokličku během vaření nezvedej.
+      timer_sec: 900
+    - text: Stáhni pánev z plotny a nech ji 5 minut stát pod pokličkou.
+      timer_sec: 300
+    - text: Rýži načechraj vidličkou, ochutnej, případně dosol a podávej.
+  tips: Rýži před vařením propláchni v sítku, bude sypká. Bujon je slaný, proto sol až na konci podle chuti.
+en:
+  title: One-pan chicken and rice
+  summary: Chicken, rice and vegetables cooked together in one deep pan. A simple dinner with little washing up.
+  steps:
+    - text: Season the chicken cubes with salt, pepper and paprika.
+    - text: Heat the oil in a deep pan with a lid over medium heat and fry the chicken for about 5 minutes, until golden on all sides.
+      timer_sec: 300
+    - text: Add the onion and fry for 3 minutes, until translucent.
+      timer_sec: 180
+    - text: Add the carrot, green beans and rice and fry for 2 minutes, stirring, so the rice gets coated in oil.
+      timer_sec: 120
+    - text: Pour in the water, crumble in the stock cube and bring to a boil.
+    - text: Cover with the lid, turn the heat down to the lowest setting and cook for 15 minutes, until the rice has absorbed all the water. Do not lift the lid while it cooks.
+      timer_sec: 900
+    - text: Take the pan off the heat and let it stand covered for 5 minutes.
+      timer_sec: 300
+    - text: Fluff the rice with a fork, taste, add salt if needed and serve.
+  tips: Rinse the rice in a sieve before cooking so it turns out fluffy. The stock cube is salty, so add salt only at the end, to taste.

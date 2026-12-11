@@ -1,0 +1,115 @@
+slug: turmeric_fish_with_dill
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 45
+cook_min: 15
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: Golden turmeric-marinated fish pieces in a pan with lots of fresh dill and spring onion, next to a plate of rice vermicelli, herbs and chopped peanuts.
+ingredients:
+- ingredient: pangasius
+  qty: 600
+  unit: g
+  note_cs: filet, na kusy 4 cm
+  note_en: fillet, cut into 4 cm pieces
+- ingredient: turmeric
+  qty: 2
+  unit: lzicka
+- ingredient: galangal
+  qty: 20
+  unit: g
+  note_cs: nastrouhaný, nebo zázvor
+  note_en: grated, or ginger
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: garlic
+  qty: 3
+  unit: strouzek
+  note_cs: nasekaný, 2 do marinády, 1 do omáčky
+  note_en: minced, 2 for the marinade, 1 for the sauce
+- ingredient: fish_sauce
+  qty: 5
+  unit: lzice
+  note_cs: 2 lžíce do marinády, 3 do omáčky
+  note_en: 2 tbsp for the marinade, 3 for the sauce
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: 1 lžíce do marinády, 2 do omáčky
+  note_en: 1 tbsp for the marinade, 2 for the sauce
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 4
+  unit: lzice
+- ingredient: dill
+  qty: 1
+  unit: svazek
+  note_cs: velký, na kousky 4 cm
+  note_en: large, cut into 4 cm pieces
+- ingredient: spring_onion
+  qty: 4
+  unit: ks
+  note_cs: na kousky 4 cm
+  note_en: cut into 4 cm pieces
+- ingredient: lime
+  qty: 1
+  unit: ks
+  note_cs: šťáva, do omáčky
+  note_en: juice, for the sauce
+- ingredient: water
+  qty: 100
+  unit: ml
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: rice_noodles
+  qty: 300
+  unit: g
+  note_cs: tenké nudle (vermicelli)
+  note_en: thin vermicelli
+- ingredient: peanuts
+  qty: 50
+  unit: g
+  note_cs: pražené, nahrubo nasekané
+  note_en: roasted, roughly chopped
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+cs:
+  title: Ryba v kurkumě s koprem
+  summary: Chả cá, hanojská specialita. Kousky ryby marinované v kurkumě a galgánu, opečené dozlatova a promíchané se spoustou kopru a jarní cibulky. Jí se s rýžovými nudlemi a arašídy.
+  steps:
+  - text: Rybu osuš a promíchej s kurkumou, galgánem, šalotkou, 2 stroužky česneku, 2 lžícemi rybí omáčky, lžící cukru a pepřem. Nech 30 minut marinovat v lednici.
+    timer_sec: 1800
+  - text: Mezitím uvař nudle podle návodu na obalu, propláchni je studenou vodou a nech okapat.
+  - text: Na omáčku smíchej 3 lžíce rybí omáčky, 2 lžíce cukru, limetkovou šťávu, vodu a zbytek česneku.
+  - text: V nepřilnavé pánvi rozehřej 3 lžíce oleje na středně vysoký plamen. Rybu rozlož v jedné vrstvě a 3 minuty s ní nehýbej, ať se opeče.
+    timer_sec: 180
+  - text: Kousky opatrně otoč a opékej další 3 minuty, až jsou zlatavé a uvnitř bílé a neprůhledné.
+    timer_sec: 180
+  - text: Přilij zbylý olej, přidej kopr a jarní cibulku a opatrně promíchávej asi 1 minutu, až bylinky povadnou.
+    timer_sec: 60
+  - text: Rybu s koprem podávej hned na pánvi nebo na talíři. K tomu nudle, koriandr, arašídy a omáčku na zalití.
+  tips: Kopr tu není jen ozdoba, ale zelenina, proto ho dej opravdu hodně. Ryba se v pánvi snadno láme, otáčej ji jednou a jemně, nejlépe obracečkou.
+en:
+  title: Turmeric fish with dill
+  summary: Chả cá, a Hanoi speciality. Pieces of fish marinated in turmeric and galangal, fried until golden and tossed with lots of dill and spring onion. It is eaten with rice noodles and peanuts.
+  steps:
+  - text: Pat the fish dry and mix it with the turmeric, galangal, shallot, 2 cloves of garlic, 2 tablespoons of fish sauce, a tablespoon of sugar and pepper. Let it marinate in the fridge for 30 minutes.
+    timer_sec: 1800
+  - text: Meanwhile, cook the noodles according to the package, rinse them with cold water and let them drain.
+  - text: For the sauce, mix 3 tablespoons of fish sauce, 2 tablespoons of sugar, the lime juice, water and the rest of the garlic.
+  - text: Heat 3 tablespoons of oil in a non-stick pan over medium-high heat. Spread the fish in a single layer and leave it alone for 3 minutes to brown.
+    timer_sec: 180
+  - text: Carefully turn the pieces and fry for another 3 minutes, until golden outside and white and opaque inside.
+    timer_sec: 180
+  - text: Add the remaining oil, the dill and spring onion and gently toss for about 1 minute, until the herbs wilt.
+    timer_sec: 60
+  - text: Serve the fish and dill right away in the pan or on a plate, with the noodles, coriander, peanuts and the sauce to pour over.
+  tips: Here dill is not a garnish but a vegetable, so use a lot of it. The fish breaks easily in the pan; turn it only once and gently, ideally with a spatula.

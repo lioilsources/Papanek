@@ -1,0 +1,72 @@
+slug: sesame_cucumber_salad
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+  - side
+  - quick
+  - vegan
+  - no_oven
+  - budget
+image_prompt: A plate of thinly sliced cucumbers glistening with soy and sesame dressing, sprinkled with toasted sesame seeds.
+ingredients:
+  - ingredient: cucumber
+    qty: 2
+    unit: ks
+    note_cs: středně velké
+    note_en: medium sized
+  - ingredient: sesame_seeds
+    qty: 2
+    unit: lzicka
+    note_cs: pražená
+    note_en: toasted
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzicka
+  - ingredient: rice_vinegar
+    qty: 1
+    unit: lzicka
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+    note_cs: jemně nasekaný
+    note_en: finely chopped
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+cs:
+  title: Okurkový salát se sezamem
+  summary: Rychlý asijský salát z křupavých okurek se sójovým dresinkem a praženým sezamem. Hodí se k rýži, nudlím i masu.
+  steps:
+    - text: Okurky omyj a nakrájej na tenká kolečka.
+    - text: Okurky dej do mísy, osol je a nech 10 minut stát, aby pustily vodu.
+      timer_sec: 600
+    - text: Vodu slij a okurky lehce vymačkej v dlaních, zůstanou křupavé.
+    - text: V malé misce smíchej sójovou omáčku, rýžový ocet, sezamový olej a cukr, dokud se cukr nerozpustí.
+    - text: Přidej jemně nasekaný česnek a promíchej.
+    - text: Okurky přelij dresinkem, přidej sezam a promíchej.
+    - text: Podávej hned, dokud jsou okurky křupavé.
+  tips: Okurky můžeš před solením rozmáčknout plochou stranou nože, lépe nasají dresink. Rýžový ocet nahradíš jemným jablečným.
+en:
+  title: Sesame cucumber salad
+  summary: A quick Asian salad of crunchy cucumbers with a soy dressing and toasted sesame seeds. Goes with rice, noodles and meat.
+  steps:
+    - text: Wash the cucumbers and slice them into thin rounds.
+    - text: Put the cucumbers in a bowl, salt them and leave for 10 minutes to release water.
+      timer_sec: 600
+    - text: Pour off the water and gently squeeze the cucumbers in your hands; they will stay crunchy.
+    - text: In a small bowl, mix soy sauce, rice vinegar, sesame oil, and sugar until the sugar dissolves.
+    - text: Add the finely chopped garlic and stir well.
+    - text: Pour the dressing over the cucumbers, add the sesame seeds and toss.
+    - text: Serve straight away while the cucumbers are crunchy.
+  tips: You can smash the cucumbers with the flat of a knife before salting so they soak up more dressing. Mild apple cider vinegar can replace rice vinegar.

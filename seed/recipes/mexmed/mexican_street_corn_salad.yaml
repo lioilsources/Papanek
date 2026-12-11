@@ -1,0 +1,80 @@
+slug: mexican_street_corn_salad
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 10
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - side
+  - no_oven
+image_prompt: A plate of charred corn kernels in a creamy lime dressing, topped with crumbled white cheese, chilli powder and chopped cilantro.
+ingredients:
+  - ingredient: sweet_corn
+    qty: 4
+    unit: ks
+    note_cs: klasy, nebo 2 plechovky kukuřice
+    note_en: cobs, or 2 cans of corn
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: mayonnaise
+    qty: 2
+    unit: lzice
+  - ingredient: sour_cream
+    qty: 2
+    unit: lzice
+  - ingredient: lime
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+  - ingredient: chilli_powder
+    qty: 0.5
+    unit: lzicka
+  - ingredient: red_onion
+    qty: 0.25
+    unit: ks
+  - ingredient: feta
+    qty: 80
+    unit: g
+    note_cs: místo mexického sýra cotija, který v ontologii nemáme
+    note_en: stands in for cotija cheese
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+  - ingredient: salt
+cs:
+  title: Mexický kukuřičný salát
+  summary: Esquites po mexicku, opečená kukuřice v krémové limetové zálivce s chilli, sýrem a koriandrem. Podává se teplý i studený.
+  steps:
+    - text: Klasy postav na prkénko špičkou nahoru a ostrým nožem odřezávej zrna směrem dolů od sebe. Klas pevně drž.
+    - text: Ve velké pánvi rozehřej olej na vyšším plameni a nasyp zrna v jedné vrstvě.
+    - text: Opékej je 6–8 minut a jen občas promíchej, aby se zrna na několika místech opálila dohněda.
+      timer_sec: 420
+    - text: Přendej kukuřici do mísy a nech ji 5 minut trochu vychladnout.
+      timer_sec: 300
+    - text: Mezitím smíchej majonézu, zakysanou smetanu, šťávu z limety, prolisovaný česnek, polovinu chilli a špetku soli.
+    - text: Cibuli nakrájej najemno a koriandr nasekej.
+    - text: Ke kukuřici přidej zálivku, cibuli a koriandr a promíchej.
+    - text: Navrch rozdrob sýr, posyp zbylým chilli a podávej.
+  tips: Kukuřice z plechovky se musí před opékáním důkladně osušit, jinak se nebude opékat, ale vařit. Feta je slaná, proto salát dosol až po přidání sýra.
+en:
+  title: Mexican street corn salad
+  summary: Mexican-style esquites, charred corn in a creamy lime dressing with chilli, cheese and cilantro. Good warm or cold.
+  steps:
+    - text: Stand each cob upright on a board and cut the kernels off with a sharp knife, slicing down and away from you. Hold the cob firmly.
+    - text: Heat the oil in a large pan over medium-high heat and add the kernels in a single layer.
+    - text: Cook for 6–8 minutes, stirring only now and then, so the kernels char brown in places.
+      timer_sec: 420
+    - text: Transfer the corn to a bowl and let it cool a little for 5 minutes.
+      timer_sec: 300
+    - text: Meanwhile, mix the mayonnaise, sour cream, lime juice, crushed garlic, half of the chilli powder and a pinch of salt.
+    - text: Finely chop the onion and the cilantro.
+    - text: Add the dressing, onion and cilantro to the corn and stir.
+    - text: Crumble the cheese on top, sprinkle with the remaining chilli and serve.
+  tips: Canned corn must be dried thoroughly before frying, or it will steam instead of charring. Feta is salty, so only add more salt after the cheese is in.

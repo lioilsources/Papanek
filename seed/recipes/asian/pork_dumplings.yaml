@@ -1,0 +1,101 @@
+slug: pork_dumplings
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 3
+prep_min: 75
+cook_min: 15
+servings: 4
+tags:
+  - main
+  - meal_prep
+  - no_oven
+image_prompt: A plate of plump boiled crescent-shaped pork dumplings with pleated edges next to a small bowl of soy and chilli oil dipping sauce.
+ingredients:
+  - ingredient: flour_plain
+    qty: 300
+    unit: g
+  - ingredient: water
+    qty: 160
+    unit: ml
+    note_cs: vlažná, na těsto
+    note_en: lukewarm, for the dough
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: ground_pork
+    qty: 400
+    unit: g
+  - ingredient: napa_cabbage
+    qty: 250
+    unit: g
+    note_cs: nakrájené nadrobno
+    note_en: finely chopped
+  - ingredient: spring_onion
+    qty: 3
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: fresh_ginger
+    qty: 15
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: soy_sauce
+    qty: 4
+    unit: lzice
+    note_cs: 2 do náplně, 2 na omáčku
+    note_en: 2 for the filling, 2 for the dip
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzice
+  - ingredient: white_pepper
+    qty: 1
+    unit: stipka
+  - ingredient: rice_vinegar
+    qty: 2
+    unit: lzice
+    note_cs: na omáčku
+    note_en: for the dip
+  - ingredient: chilli_oil
+    qty: 1
+    unit: lzicka
+    optional: true
+    note_cs: na omáčku
+    note_en: for the dip
+cs:
+  title: Knedlíčky jiaozi
+  summary: Čínské vařené taštičky s vepřovou náplní a čínským zelím. Skládání chce trpělivost, ale dají se zamrazit do zásoby.
+  steps:
+    - text: V míse smíchej mouku se špetkou soli a postupně přilévej vlažnou vodu. Prohněť hladké pružné těsto asi 5 minut, přikryj ho a nech 30 minut odpočinout.
+      timer_sec: 1800
+    - text: Zelí posyp zbytkem soli a nech 10 minut stát, aby pustilo vodu. Pak z něj v hrsti vymačkej co nejvíc vody.
+      timer_sec: 600
+    - text: Smíchej maso, zelí, jarní cibulku, zázvor, 2 lžíce sójové omáčky, sezamový olej a pepř. Míchej 2 minuty jedním směrem, dokud náplň nebude lepivá.
+    - text: Těsto rozděl na 4 díly, z každého vyválej váleček a nakrájej na 8 kousků. Kousky zakryj utěrkou, aby neoschly.
+    - text: Každý kousek rozmáčkni dlaní a vyválej na pomoučené desce kolečko o průměru asi 8 cm, okraje tenčí než střed.
+    - text: Doprostřed dej vrchovatou lžičku náplně, přelož kolečko napůl a okraje pevně stiskni. Můžeš na jedné straně udělat pár záhybů.
+    - text: Ve velkém hrnci přiveď k varu hodně vody. Vhoď polovinu knedlíčků a jemně zamíchej, aby se nepřilepily ke dnu.
+    - text: Až voda znovu vře, přilij hrnek studené vody. Opakuj to ještě jednou. Pak vař asi 2 minuty, celkem asi 7 minut, dokud knedlíčky nebudou nafouklé a plavat.
+      timer_sec: 420
+    - text: Jeden rozkroj, maso uvnitř musí být šedé, ne růžové. Vylov je děrovanou lžící a stejně uvař druhou várku.
+    - text: Na omáčku smíchej 2 lžíce sójové omáčky, ocet a chilli olej a podávej ji ke knedlíčkům.
+  tips: Syrové knedlíčky můžeš zamrazit na plechu, pak je přesyp do sáčku. Vaříš je rovnou zmrazené, jen o 2 minuty déle.
+en:
+  title: Pork dumplings
+  summary: Chinese boiled dumplings with a pork and napa cabbage filling. Folding takes patience, but they freeze well.
+  steps:
+    - text: In a bowl, mix the flour with a pinch of salt and gradually pour in the lukewarm water. Knead into a smooth, elastic dough for about 5 minutes, cover and let it rest for 30 minutes.
+      timer_sec: 1800
+    - text: Sprinkle the cabbage with the rest of the salt and leave for 10 minutes to release water. Then squeeze out as much water as you can by hand.
+      timer_sec: 600
+    - text: Mix the pork, cabbage, spring onion, ginger, 2 tablespoons of soy sauce, sesame oil and pepper. Stir in one direction for 2 minutes until the filling is sticky.
+    - text: Divide the dough into 4 pieces, roll each into a log and cut it into 8 pieces. Keep them under a tea towel so they do not dry out.
+    - text: Flatten each piece with your palm and roll it out on a floured board into a circle about 8 cm across, with the edges thinner than the middle.
+    - text: Put a heaped teaspoon of filling in the middle, fold the circle in half and press the edges firmly together. You can make a few pleats along one side.
+    - text: Bring a large pot of water to the boil. Add half the dumplings and stir gently so they do not stick to the bottom.
+    - text: When the water boils again, add a mug of cold water. Repeat once more. Then cook for about 2 minutes, about 7 minutes in total, until the dumplings are puffed and floating.
+      timer_sec: 420
+    - text: Cut one open; the meat inside must be grey, not pink. Lift them out with a slotted spoon and cook the second batch the same way.
+    - text: For the dip, mix 2 tablespoons of soy sauce, the vinegar and the chilli oil and serve it with the dumplings.
+  tips: You can freeze raw dumplings on a tray, then tip them into a bag. Cook them straight from frozen, just 2 minutes longer.

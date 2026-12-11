@@ -1,0 +1,82 @@
+slug: chicken_skewers
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 25
+cook_min: 12
+servings: 4
+tags:
+  - main
+  - kids
+  - no_oven
+image_prompt: Golden chicken skewers with pieces of red pepper and onion on a white plate with lemon wedges.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+    note_cs: nakrájená na kostky 3 cm
+    note_en: cut into 3 cm cubes
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: červená
+    note_en: red
+  - ingredient: red_onion
+    qty: 1
+    unit: ks
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: honey
+    qty: 1
+    unit: lzicka
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: black_pepper
+    qty: 1
+    unit: stipka
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: na měsíčky, k podávání
+    note_en: cut into wedges, to serve
+cs:
+  title: Kuřecí špízy
+  summary: Šťavnaté kousky kuřete se zeleninou na špejlích, naložené v sójové omáčce s česnekem a medem. Děti je rády skládají samy.
+  steps:
+    - text: Pokud máš dřevěné špejle, namoč je na 20 minut do vody, aby se na pánvi nespálily.
+      timer_sec: 1200
+    - text: V míse smíchej 2 lžíce oleje, sójovou omáčku, med, česnek a pepř. Vlož maso, promíchej a nech 15 minut odležet. Sůl nepřidávej, sójová omáčka je slaná.
+      timer_sec: 900
+    - text: Papriku a cibuli nakrájej na kousky velké jako maso.
+    - text: Napichuj na špejle střídavě maso, papriku a cibuli. Kousky nemačkej moc natěsno.
+    - text: Na velké pánvi nebo grilovací pánvi rozehřej zbylý olej na středním plameni.
+    - text: Opékej špízy 10–12 minut a každé 3 minuty je otoč, dokud nejsou zlatavé ze všech stran.
+      timer_sec: 720
+    - text: Rozkroj jeden kousek masa. Musí být uvnitř celý bílý a šťáva čirá, jinak opékej ještě 2 minuty.
+    - text: Podávej s měsíčky citronu.
+  tips: Špízy můžeš upéct i v troubě na 200 °C asi 15 minut, v polovině je otoč. Hodí se k rýži nebo k bramborám.
+en:
+  title: Chicken skewers
+  summary: Juicy chunks of chicken and vegetables on skewers, marinated in soy sauce with garlic and honey. Kids love threading them themselves.
+  steps:
+    - text: If you use wooden skewers, soak them in water for 20 minutes so they do not burn in the pan.
+      timer_sec: 1200
+    - text: In a bowl, mix 2 tablespoons of oil, the soy sauce, honey, garlic and pepper. Add the chicken, stir and leave for 15 minutes. Do not add salt; soy sauce is salty.
+      timer_sec: 900
+    - text: Cut the pepper and onion into pieces the same size as the chicken.
+    - text: Thread the chicken, pepper and onion alternately onto the skewers. Do not pack them too tightly.
+    - text: Heat the remaining oil in a large frying pan or griddle pan over medium heat.
+    - text: Cook the skewers for 10–12 minutes, turning them every 3 minutes, until golden on all sides.
+      timer_sec: 720
+    - text: Cut one piece of chicken open. It must be white all the way through with clear juices; otherwise cook for 2 more minutes.
+    - text: Serve with lemon wedges.
+  tips: You can also bake the skewers in the oven at 200 °C for about 15 minutes, turning them halfway. They go well with rice or potatoes.

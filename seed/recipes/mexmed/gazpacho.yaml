@@ -1,0 +1,78 @@
+slug: gazpacho
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - soup
+  - no_oven
+image_prompt: A plate holding a bowl of smooth cold red gazpacho garnished with diced cucumber, pepper and a drizzle of olive oil.
+ingredients:
+  - ingredient: tomato
+    qty: 1
+    unit: kg
+    note_cs: zralá
+    note_en: ripe
+  - ingredient: cucumber
+    qty: 0.5
+    unit: ks
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: zelená nebo červená
+    note_en: green or red
+  - ingredient: red_onion
+    qty: 0.25
+    unit: ks
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+  - ingredient: bread
+    qty: 1
+    unit: platek
+    note_cs: starší, bez kůrky
+    note_en: stale, crust removed
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+  - ingredient: red_wine_vinegar
+    qty: 2
+    unit: lzice
+    note_cs: místo španělského sherry octa
+    note_en: instead of Spanish sherry vinegar
+  - ingredient: salt
+  - ingredient: water
+    qty: 100
+    unit: ml
+    optional: true
+cs:
+  title: Gazpacho
+  summary: Španělská studená polévka z rozmixovaných zralých rajčat, okurky a papriky. V horkých dnech osvěží a nic se při ní nevaří.
+  steps:
+    - text: Rajčata nakrájej na čtvrtky a vyřízni stopku. Okurku oloupej, papriku zbav semínek a obojí nakrájej nahrubo. Malý kousek okurky a papriky si nech na ozdobu.
+    - text: Cibuli a česnek oloupej. Chleba natrhej na kousky.
+    - text: Všechnu zeleninu a chleba dej do mixéru, přidej ocet a lžičku soli a rozmixuj úplně do hladka.
+    - text: Za stálého mixování přilévej 4 lžíce oleje, polévka zhoustne a zjemní se.
+    - text: Pokud je moc hustá, přilij trochu studené vody. Ochutnej a dosol nebo přidej ocet.
+    - text: Dej polévku aspoň na 2 hodiny do lednice, musí být pořádně studená.
+      timer_sec: 7200
+    - text: Nalij ji do misek a posyp nakrájenou okurkou a paprikou. Pokapej zbylým olejem.
+  tips: Chuť stojí na rajčatech, vyber co nejzralejší. Úplně hladkou polévku získáš, když ji po rozmixování přetřeš přes síto.
+en:
+  title: Gazpacho
+  summary: A Spanish cold soup of blended ripe tomatoes, cucumber and pepper. Refreshing on hot days, with no cooking at all.
+  steps:
+    - text: Quarter the tomatoes and cut out the stems. Peel the cucumber, seed the pepper and chop both roughly. Keep a small piece of cucumber and pepper for garnish.
+    - text: Peel the onion and garlic. Tear the bread into pieces.
+    - text: Put all the vegetables and the bread in a blender, add the vinegar and a teaspoon of salt and blend until completely smooth.
+    - text: With the blender running, pour in 4 tablespoons of oil; the soup will thicken and turn silky.
+    - text: If it is too thick, add a little cold water. Taste and add more salt or vinegar.
+    - text: Chill the soup in the fridge for at least 2 hours; it must be really cold.
+      timer_sec: 7200
+    - text: Pour into bowls and top with the diced cucumber and pepper. Drizzle with the remaining oil.
+  tips: The flavour depends on the tomatoes, so choose the ripest you can find. For a perfectly smooth soup, push it through a sieve after blending.

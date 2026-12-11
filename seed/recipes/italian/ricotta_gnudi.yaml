@@ -1,0 +1,83 @@
+slug: ricotta_gnudi
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 25
+cook_min: 15
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - no_oven
+image_prompt: Soft round ricotta dumplings in golden sage butter with grated parmesan on a plate.
+ingredients:
+  - ingredient: ricotta
+    qty: 500
+    unit: g
+    note_cs: okapaná
+    note_en: drained
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: parmesan
+    qty: 80
+    unit: g
+    note_cs: nastrouhaný, 50 g do těsta a 30 g na posypání
+    note_en: grated, 50 g for the dough and 30 g for sprinkling
+  - ingredient: flour_plain
+    qty: 100
+    unit: g
+    note_cs: 60 g do těsta, zbytek na obalení
+    note_en: 60 g for the dough, the rest for coating
+  - ingredient: nutmeg
+    qty: 1
+    unit: stipka
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+  - ingredient: butter
+    qty: 60
+    unit: g
+  - ingredient: fresh_sage
+    qty: 10
+    unit: ks
+    note_cs: lístky
+    note_en: leaves
+cs:
+  title: Ricottové noky
+  summary: Toskánské gnudi, lehoučké knedlíčky z ricotty a parmazánu s máslem a šalvějí. Jsou jemnější než bramborové noky.
+  steps:
+    - text: Ricottu nech aspoň 15 minut okapat na sítku, aby těsto nebylo řídké.
+      timer_sec: 900
+    - text: V míse smíchej ricottu, vejce, 50 g parmazánu, 60 g mouky, muškátový oříšek, sůl a pepř na hustou hmotu.
+    - text: Zbylou mouku nasyp na talíř. Lžičkou nabírej kousky hmoty velké jako vlašský ořech, obal je v mouce a rukama vytvaruj kuličky.
+    - text: Kuličky dej na pomoučený talíř. Pokud máš čas, nech je 30 minut v lednici, lépe drží tvar.
+      timer_sec: 1800
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu a ztlum ji, aby se jen mírně vařila.
+    - text: Vař noky po dávkách. Jakmile vyplavou na hladinu, vař je ještě 2 minuty a vyndej je děrovanou lžící.
+      timer_sec: 180
+    - text: Mezitím na pánvi rozpusť máslo se šalvějí a nech ho asi 2 minuty pěnit, dokud šalvěj nezkřupne.
+      timer_sec: 120
+    - text: Noky opatrně obal v másle a podávej posypané zbylým parmazánem.
+  tips: Nejdřív uvař jeden zkušební nok. Když se rozpadne, přidej do těsta lžíci mouky. Do těsta můžeš přidat i hrst spařeného a dobře vymačkaného špenátu.
+en:
+  title: Ricotta gnudi
+  summary: Tuscan gnudi, feather-light dumplings of ricotta and parmesan with butter and sage. They are more delicate than potato gnocchi.
+  steps:
+    - text: Let the ricotta drain in a sieve for at least 15 minutes so the dough is not runny.
+      timer_sec: 900
+    - text: In a bowl, mix the ricotta, egg, 50 g of parmesan, 60 g of flour, nutmeg, salt and pepper into a thick mixture.
+    - text: Put the remaining flour on a plate. Scoop walnut-sized pieces with a teaspoon, roll them in the flour and shape them into balls with your hands.
+    - text: Place the balls on a floured plate. If you have time, chill them for 30 minutes; they hold their shape better.
+      timer_sec: 1800
+    - text: Bring a large pot of salted water to a boil and turn it down so it only simmers gently.
+    - text: Cook the gnudi in batches. Once they float, cook them for another 2 minutes and lift them out with a slotted spoon.
+      timer_sec: 180
+    - text: Meanwhile, melt the butter with the sage in a pan and let it foam for about 2 minutes until the sage is crisp.
+      timer_sec: 120
+    - text: Gently coat the gnudi in the butter and serve sprinkled with the remaining parmesan.
+  tips: Cook one test dumpling first. If it falls apart, add a spoonful of flour to the dough. You can also add a handful of blanched, well-squeezed spinach to the dough.

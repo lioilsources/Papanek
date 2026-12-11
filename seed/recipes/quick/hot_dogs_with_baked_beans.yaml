@@ -1,0 +1,63 @@
+slug: hot_dogs_with_baked_beans
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - main
+  - budget
+  - kids
+image_prompt: Hot dogs in soft buns next to a generous spoonful of baked beans in tomato sauce on a white plate.
+ingredients:
+  - ingredient: frankfurter
+    qty: 8
+    unit: ks
+  - ingredient: hotdog_bun
+    qty: 8
+    unit: ks
+  - ingredient: beans_baked
+    qty: 2
+    unit: plechovka
+  - ingredient: ketchup
+    qty: 2
+    unit: lzice
+  - ingredient: mustard
+    qty: 2
+    unit: lzicka
+  - ingredient: water
+    qty: 1
+    unit: l
+    note_cs: na ohřátí párků
+    note_en: for heating the frankfurters
+cs:
+  title: Párky s fazolemi
+  summary: Párky v rohlíku s fazolemi v rajčatové omáčce. Levná a sytá večeře za deset minut.
+  steps:
+    - text: Fazole i s omáčkou vylij do kastrolu a přidej kečup a lžičku hořčice.
+    - text: Zahřívej je na středním plameni za občasného míchání asi 5 minut, dokud nezačnou jemně bublat.
+      timer_sec: 300
+    - text: Mezitím v hrnci přiveď vodu k varu a stáhni ho z plotny.
+    - text: Párky vlož do horké vody a nech je 5 minut prohřát. Voda už nesmí vřít, jinak párky popraskají.
+      timer_sec: 300
+    - text: Bulky podélně nařízni, ale nerozkrajuj úplně, a krátce je prohřej na suché pánvi.
+    - text: Do každé bulky vlož párek a potři ho zbylou hořčicí.
+    - text: Podávej hned, s horkými fazolemi vedle nebo navrch.
+  tips: Fazole v plechovce jsou už uvařené, stačí je prohřát; omáčku nevylévej, patří k nim. Kdo má rád pálivé, přidá do fazolí špetku chilli.
+en:
+  title: Hot dogs with baked beans
+  summary: Frankfurters in buns with beans in tomato sauce. A cheap, filling dinner in ten minutes.
+  steps:
+    - text: Pour the beans with their sauce into a saucepan and add the ketchup and a teaspoon of mustard.
+    - text: Heat them over medium heat for about 5 minutes, stirring now and then, until they gently bubble.
+      timer_sec: 300
+    - text: Meanwhile, bring the water to a boil in a pot and take it off the heat.
+    - text: Put the frankfurters in the hot water and let them heat through for 5 minutes. The water must not boil, or they will split.
+      timer_sec: 300
+    - text: Slit the buns lengthwise without cutting all the way through and warm them briefly in a dry pan.
+    - text: Put a frankfurter in each bun and spread it with the remaining mustard.
+    - text: Serve right away, with the hot beans on the side or on top.
+  tips: Canned beans are already cooked, they only need heating; keep the sauce, it belongs to them. If you like it hot, add a pinch of chilli to the beans.

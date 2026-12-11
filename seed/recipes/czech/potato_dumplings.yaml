@@ -1,0 +1,60 @@
+slug: potato_dumplings
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 50
+servings: 4
+tags:
+  - side
+  - vegetarian
+image_prompt: Slices of pale Czech potato dumpling next to roast pork and sauerkraut on a plate.
+ingredients:
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: moučné, nejlépe uvařené den předem
+    note_en: floury, ideally boiled the day before
+  - ingredient: flour_coarse
+    qty: 200
+    unit: g
+  - ingredient: semolina
+    qty: 2
+    unit: lzice
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+cs:
+  title: Bramborové knedlíky
+  summary: Hutné knedlíky z vařených brambor a hrubé mouky, nakrájené na plátky. Nejlepší příloha k vepřové pečeni a zelí.
+  steps:
+    - text: Brambory uvař ve slupce asi 25 minut doměkka, sceď je a nech úplně vychladnout, nejlépe přes noc v lednici.
+      timer_sec: 1500
+    - text: Vychladlé brambory oloupej a nastrouhej najemno nebo prolisuj do mísy.
+    - text: Přidej vejce, sůl, krupici a většinu mouky a rychle zpracuj vláčné těsto. Hněť jen krátce, jinak se začne lepit.
+    - text: Když se těsto lepí na ruce, přidej po lžících zbytek mouky.
+    - text: Na pomoučené desce z těsta vyválej 2 válečky silné asi 5 cm.
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu, válečky do ní vlož a lehce zamíchej, aby se nepřilepily ke dnu.
+    - text: Vař na mírném varu 20 minut, v půlce je otoč. Hotové jsou, když špejle zapíchnutá doprostřed vyjde čistá.
+      timer_sec: 1200
+    - text: Knedlíky vyndej, krátce je nech odpařit a nakrájej na plátky nití nebo nožem namočeným ve vodě.
+  tips: Teplé brambory potřebují víc mouky a knedlík je pak tuhý, proto je vař den předem. Zbylé plátky můžeš druhý den osmažit s vejcem.
+en:
+  title: Potato dumplings
+  summary: Dense dumplings of boiled potato and coarse flour, cut into slices. The best side for roast pork and sauerkraut.
+  steps:
+    - text: Boil the potatoes in their skins for about 25 minutes until soft, drain and let them cool completely, ideally overnight in the fridge.
+      timer_sec: 1500
+    - text: Peel the cold potatoes and grate them finely or press them into a bowl.
+    - text: Add the egg, salt, semolina and most of the flour and quickly work it into a soft dough. Knead only briefly or it gets sticky.
+    - text: If the dough sticks to your hands, add the rest of the flour a spoonful at a time.
+    - text: On a floured board, roll the dough into 2 logs about 5 cm thick.
+    - text: Bring salted water to a boil in a large pot, put in the logs and stir gently so they do not stick to the bottom.
+    - text: Simmer for 20 minutes, turning them halfway. They are done when a skewer pushed into the middle comes out clean.
+      timer_sec: 1200
+    - text: Take the dumplings out, let the steam escape briefly and slice them with a thread or a knife dipped in water.
+  tips: Warm potatoes need more flour and make tough dumplings, so boil them a day ahead. Fry leftover slices with egg the next day.

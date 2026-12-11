@@ -1,0 +1,80 @@
+slug: vietnamese_banana_cake
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 55
+servings: 8
+tags:
+- dessert
+- baking
+- vegetarian
+- kids
+image_prompt: A square slice of golden baked Vietnamese banana cake with caramelized banana slices on top and a soft custardy inside, on a plate.
+ingredients:
+- ingredient: banana
+  qty: 6
+  unit: ks
+  note_cs: hodně zralé, s hnědými skvrnami
+  note_en: very ripe, with brown spots
+- ingredient: toast_bread
+  qty: 200
+  unit: g
+  note_cs: asi 8 plátků, bez kůrek
+  note_en: about 8 slices, crusts removed
+- ingredient: coconut_milk
+  qty: 400
+  unit: ml
+- ingredient: condensed_milk
+  qty: 100
+  unit: ml
+- ingredient: egg
+  qty: 3
+  unit: ks
+- ingredient: sugar
+  qty: 50
+  unit: g
+- ingredient: butter
+  qty: 40
+  unit: g
+  note_cs: rozpuštěné, trochu na vymazání formy
+  note_en: melted, plus a little for greasing
+- ingredient: vanilla_extract
+  qty: 1
+  unit: lzicka
+- ingredient: salt
+  qty: 1
+  unit: stipka
+cs:
+  title: Banánový koláč s kokosem
+  summary: Bánh chuối nướng. Vláčný pečený koláč z banánů, toustového chleba a kokosového mléka, uvnitř krémový jako nákyp, nahoře zkaramelizované plátky banánu.
+  steps:
+  - text: Rozehřej troubu na 180 °C a formu asi 20 × 20 cm vymaž máslem.
+  - text: Chléb natrhej na kousky, zalij kokosovým mlékem a nech 10 minut nasáknout.
+    timer_sec: 600
+  - text: Čtyři banány rozmačkej vidličkou na kaši. Zbylé dva podélně rozkroj na plátky a dej stranou.
+  - text: K rozmačkaným banánům přidej vejce, cukr, kondenzované mléko, rozpuštěné máslo, vanilku a sůl a prošlehej.
+  - text: Namočený chléb rozmačkej, vmíchej do banánové směsi a nalij do formy. Povrch uhlaď a polož na něj plátky banánu.
+  - text: Peč 50–55 minut, až je povrch zlatohnědý a nůž zapíchnutý doprostřed vyjde čistý.
+    timer_sec: 3300
+  - text: Nech koláč aspoň 30 minut vychladnout ve formě, teprve pak ztuhne a dá se krájet.
+    timer_sec: 1800
+  - text: Nakrájej na čtverce a podávej vlažný nebo vychlazený.
+  tips: Čím zralejší banány, tím sladší koláč. Druhý den z lednice je ještě lepší a krájí se úhledněji.
+en:
+  title: Vietnamese banana cake
+  summary: Bánh chuối nướng. A moist baked cake of bananas, sandwich bread and coconut milk, creamy like a pudding inside with caramelized banana slices on top.
+  steps:
+  - text: Preheat the oven to 180 °C and grease a tin about 20 × 20 cm with butter.
+  - text: Tear the bread into pieces, pour over the coconut milk and let it soak for 10 minutes.
+    timer_sec: 600
+  - text: Mash four bananas with a fork. Slice the other two lengthwise and set them aside.
+  - text: Add the eggs, sugar, condensed milk, melted butter, vanilla and salt to the mashed bananas and whisk.
+  - text: Mash the soaked bread, stir it into the banana mixture and pour into the tin. Smooth the top and lay the banana slices on it.
+  - text: Bake for 50–55 minutes, until the top is golden brown and a knife inserted in the middle comes out clean.
+    timer_sec: 3300
+  - text: Let the cake cool in the tin for at least 30 minutes; only then does it set enough to slice.
+    timer_sec: 1800
+  - text: Cut into squares and serve warm or chilled.
+  tips: The riper the bananas, the sweeter the cake. It is even better the next day from the fridge and slices more neatly.

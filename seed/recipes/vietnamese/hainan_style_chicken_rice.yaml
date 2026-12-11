@@ -1,0 +1,109 @@
+slug: hainan_style_chicken_rice
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 60
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: Sliced poached chicken with glossy pale skin on a plate of golden garlic-ginger rice, with cucumber slices, coriander and a small bowl of green ginger and scallion sauce.
+ingredients:
+- ingredient: chicken_thigh
+  qty: 1000
+  unit: g
+  note_cs: s kostí a kůží
+  note_en: bone-in, skin-on
+- ingredient: water
+  qty: 2
+  unit: l
+- ingredient: fresh_ginger
+  qty: 80
+  unit: g
+  note_cs: 30 g na plátky do vody, 20 g nasekaný do rýže, 30 g nastrouhaný do omáčky
+  note_en: 30 g sliced for the water, 20 g minced for the rice, 30 g grated for the sauce
+- ingredient: spring_onion
+  qty: 5
+  unit: ks
+  note_cs: 2 celé do vody, 3 nasekané do omáčky
+  note_en: 2 whole for the water, 3 chopped for the sauce
+- ingredient: salt
+- ingredient: rice_jasmine
+  qty: 300
+  unit: g
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: sunflower_oil
+  qty: 5
+  unit: lzice
+  note_cs: 2 lžíce do rýže, 3 do omáčky
+  note_en: 2 tbsp for the rice, 3 for the sauce
+- ingredient: ice
+  qty: 500
+  unit: g
+- ingredient: cucumber
+  qty: 1
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: soy_sauce
+  qty: 3
+  unit: lzice
+  note_cs: k namáčení
+  note_en: for dipping
+- ingredient: chili_pepper
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: na kolečka
+  note_en: sliced
+cs:
+  title: Kuře se zázvorem a rýží
+  summary: Cơm gà Hải Nam. Jemně pošírované kuře podávané s rýží vařenou v kuřecím vývaru s česnekem a zázvorem a se zelenou zázvorovou omáčkou.
+  steps:
+  - text: Do velkého hrnce dej vodu, plátky zázvoru, 2 celé jarní cibulky a lžíci soli a přiveď k varu.
+  - text: Vlož kuře, nech vodu znovu přejít varem a hned ztlum na nejmenší plamen, aby se hladina jen chvěla. Vař 20 minut.
+    timer_sec: 1200
+  - text: Hrnec vypni, přikryj pokličkou a nech kuře ve vývaru dojít ještě 15 minut. Je hotové, když po propíchnutí u kosti vytéká čirá šťáva.
+    timer_sec: 900
+  - text: Kuře přendej do mísy se studenou vodou a ledem a nech 5 minut. Kůže tak zpevní a maso zůstane šťavnaté. Vývar si nech.
+    timer_sec: 300
+  - text: Rýži propláchni, dokud voda nezůstane čirá. V hrnci rozehřej 2 lžíce oleje a na středním plameni osmahni česnek a nasekaný zázvor, až zavoní, asi 1 minutu.
+    timer_sec: 60
+  - text: Přidej rýži a míchej 2 minuty, ať se obalí olejem. Zalij 450 ml vývaru, přidej půl lžičky soli a přiveď k varu.
+    timer_sec: 120
+  - text: Přikryj pokličkou a vař na nejmenším plameni 15 minut, pak nech 10 minut stát bez zvedání pokličky.
+    timer_sec: 1500
+  - text: Na omáčku dej do žáruvzdorné misky nastrouhaný zázvor, nasekanou jarní cibulku a půl lžičky soli. Zahřej 3 lžíce oleje, až se zavlní, a opatrně je přelij. Zasyčí.
+  - text: Kuře osuš, oddělej maso od kostí a nakrájej ho i s kůží na plátky.
+  - text: Podávej na rýži s okurkou a koriandrem, se zázvorovou omáčkou a sójovou omáčkou s chilli. Zbylý vývar nalij do hrnečků jako polévku.
+  tips: Voda s kuřetem nesmí prudce vřít, maso by bylo tuhé. Rýži si můžeš uvařit i v rýžovaru, jen místo vody použij vývar.
+en:
+  title: Hainan-style chicken rice
+  summary: Cơm gà Hải Nam. Gently poached chicken served with rice cooked in chicken broth with garlic and ginger, and a green ginger sauce.
+  steps:
+  - text: Put the water, sliced ginger, 2 whole spring onions and a tablespoon of salt in a large pot and bring to a boil.
+  - text: Add the chicken, let the water come back to a boil and immediately turn the heat to the lowest setting so the surface barely trembles. Cook for 20 minutes.
+    timer_sec: 1200
+  - text: Turn off the heat, cover the pot and let the chicken finish in the broth for another 15 minutes. It is done when clear juices run out when you pierce it by the bone.
+    timer_sec: 900
+  - text: Transfer the chicken to a bowl of cold water and ice for 5 minutes. This firms up the skin and keeps the meat juicy. Keep the broth.
+    timer_sec: 300
+  - text: Rinse the rice until the water runs clear. Heat 2 tablespoons of oil in a pot and fry the garlic and minced ginger over medium heat until fragrant, about 1 minute.
+    timer_sec: 60
+  - text: Add the rice and stir for 2 minutes so it is coated in oil. Pour in 450 ml of the broth, add half a teaspoon of salt and bring to a boil.
+    timer_sec: 120
+  - text: Cover and cook on the lowest heat for 15 minutes, then let it stand for 10 minutes without lifting the lid.
+    timer_sec: 1500
+  - text: For the sauce, put the grated ginger, chopped spring onion and half a teaspoon of salt in a heatproof bowl. Heat 3 tablespoons of oil until it shimmers and carefully pour it over. It will sizzle.
+  - text: Pat the chicken dry, take the meat off the bones and slice it with the skin on.
+  - text: Serve on the rice with cucumber and coriander, the ginger sauce and soy sauce with chili. Pour the leftover broth into cups as a soup.
+  tips: The water with the chicken must not boil hard, or the meat will be tough. You can also cook the rice in a rice cooker; just use broth instead of water.

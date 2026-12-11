@@ -1,0 +1,82 @@
+slug: creamy_chicken_penne
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - main
+  - quick
+  - kids
+  - no_oven
+image_prompt: A plate of penne in a creamy white sauce with golden chicken pieces, grated parmesan and parsley.
+ingredients:
+  - ingredient: penne
+    qty: 400
+    unit: g
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+  - ingredient: cooking_cream
+    qty: 300
+    unit: ml
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    optional: true
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Penne s kuřetem a smetanou
+  summary: Krémové těstoviny s opečeným kuřetem a parmazánem. Hotové za půl hodiny a chutnají i dětem.
+  steps:
+    - text: Kuřecí prsa nakrájej na kostky asi 2 cm, osol a opepři. Cibuli a česnek nasekej nadrobno.
+    - text: Postav vařit velký hrnec osolené vody na těstoviny.
+    - text: Na pánvi rozehřej olej a opékej kuře asi 6 minut, dokud není dozlatova a uvnitř bílé, bez růžové barvy. Dej ho na talíř.
+      timer_sec: 360
+    - text: Na stejné pánvi osmahni cibuli 4 minuty do sklovata, přidej česnek a míchej ještě 30 sekund.
+      timer_sec: 270
+    - text: Do vroucí vody vsyp penne a vař je podle obalu, obvykle 10–11 minut. Odlij si hrnek vody z vaření a těstoviny sceď.
+      timer_sec: 630
+    - text: Do pánve s cibulí vlij smetanu, vrať kuře a nech 3 minuty mírně probublávat.
+      timer_sec: 180
+    - text: Vmíchej parmazán, přidej těstoviny a promíchej. Když je omáčka moc hustá, přilij trochu vody z vaření.
+    - text: Ochutnej, dosol, posyp petrželkou a hned podávej.
+  tips: Kuře nakrájej na stejně velké kousky, propečou se najednou. Se smetanou můžeš přidat hrst mraženého hrášku.
+en:
+  title: Creamy chicken penne
+  summary: Creamy pasta with golden chicken and parmesan. Ready in half an hour and kids love it too.
+  steps:
+    - text: Cut the chicken breast into 2 cm cubes and season with salt and pepper. Finely chop the onion and garlic.
+    - text: Put a large pot of salted water on to boil for the pasta.
+    - text: Heat the oil in a pan and fry the chicken for about 6 minutes, until golden and white inside with no pink. Set it on a plate.
+      timer_sec: 360
+    - text: In the same pan, fry the onion for 4 minutes until translucent, add the garlic and stir for another 30 seconds.
+      timer_sec: 270
+    - text: Add the penne to the boiling water and cook according to the packet, usually 10–11 minutes. Save a cup of the cooking water and drain the pasta.
+      timer_sec: 630
+    - text: Pour the cream into the pan with the onion, return the chicken and let it simmer gently for 3 minutes.
+      timer_sec: 180
+    - text: Stir in the parmesan, add the pasta and toss. If the sauce is too thick, add a little cooking water.
+    - text: Taste, add salt if needed, sprinkle with parsley and serve right away.
+  tips: Cut the chicken into even pieces so they cook at the same time. You can add a handful of frozen peas with the cream.

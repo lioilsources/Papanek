@@ -1,0 +1,79 @@
+slug: broccoli_cheese_pasta
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - main
+image_prompt: A white plate of short pasta and broccoli florets coated in a glossy cheddar cheese sauce, sprinkled with black pepper.
+ingredients:
+  - ingredient: pasta
+    qty: 400
+    unit: g
+    note_cs: krátké, třeba penne nebo kolínka
+    note_en: short, such as penne or macaroni
+  - ingredient: broccoli
+    qty: 1
+    unit: hlava
+    note_cs: rozdělená na růžičky
+    note_en: cut into florets
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: milk
+    qty: 300
+    unit: ml
+  - ingredient: cooking_cream
+    qty: 100
+    unit: ml
+  - ingredient: cheddar
+    qty: 200
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Sýrové těstoviny s brokolicí
+  summary: Krémová večeře z těstovin, brokolice a čedarové omáčky. Hotovo za 20 minut.
+  steps:
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu a vař v ní těstoviny podle návodu na obalu, obvykle 10–11 minut.
+      timer_sec: 480
+    - text: Tři minuty před koncem přidej k těstovinám růžičky brokolice a vař je spolu.
+      timer_sec: 180
+    - text: Mezitím v kastrolu rozpusť na středním plameni máslo, přidej mouku a za stálého míchání ji 1 minutu opékej. Nesmí zhnědnout.
+      timer_sec: 60
+    - text: Postupně přilévej mléko a smetanu a pořád šlehej metličkou, aby nevznikly hrudky.
+    - text: Omáčku za míchání vař asi 2 minuty, dokud nezhoustne.
+      timer_sec: 120
+    - text: Stáhni kastrol z plotny, vmíchej sýr a míchej, dokud se nerozpustí a omáčka není hladká a lesklá.
+    - text: Před scezením odeber hrnkem trochu vody z vaření, pak těstoviny s brokolicí sceď.
+    - text: Těstoviny s brokolicí vmíchej do omáčky, a když je moc hustá, přilij trochu odložené vody.
+    - text: Opepři, podle potřeby dosol a hned podávej.
+  tips: Po přidání sýra už omáčku nevař, jinak se srazí. Brokolice má zůstat jasně zelená a lehce křupavá.
+en:
+  title: Broccoli cheese pasta
+  summary: A creamy dinner of pasta, broccoli and cheddar sauce. Ready in 20 minutes.
+  steps:
+    - text: Bring a large pot of salted water to a boil and cook the pasta according to the packet, usually 10–11 minutes.
+      timer_sec: 480
+    - text: Three minutes before the end, add the broccoli florets to the pasta and cook them together.
+      timer_sec: 180
+    - text: Meanwhile, melt the butter in a saucepan over medium heat, add the flour and cook for 1 minute, stirring all the time. It must not brown.
+      timer_sec: 60
+    - text: Gradually pour in the milk and cream, whisking constantly so no lumps form.
+    - text: Simmer the sauce for about 2 minutes, stirring, until it thickens.
+      timer_sec: 120
+    - text: Take the saucepan off the heat, add the cheese and stir until it melts and the sauce is smooth and glossy.
+    - text: Before draining, scoop out a mug of the cooking water, then drain the pasta and broccoli.
+    - text: Stir the pasta and broccoli into the sauce; if it is too thick, add a little of the reserved water.
+    - text: Season with pepper, add salt if needed and serve right away.
+  tips: Do not boil the sauce once the cheese is in, or it will split. The broccoli should stay bright green and slightly crisp.

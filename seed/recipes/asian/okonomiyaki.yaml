@@ -1,0 +1,98 @@
+slug: okonomiyaki
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 30
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: A thick round Japanese cabbage pancake on a plate, topped with glossy brown sauce, zigzag lines of mayonnaise and sliced spring onion.
+ingredients:
+  - ingredient: flour_plain
+    qty: 150
+    unit: g
+  - ingredient: dashi
+    qty: 150
+    unit: ml
+    note_cs: nebo studená voda
+    note_en: or cold water
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: white_cabbage
+    qty: 400
+    unit: g
+    note_cs: nakrájené na tenké nudličky
+    note_en: finely shredded
+  - ingredient: spring_onion
+    qty: 4
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: bacon
+    qty: 8
+    unit: platek
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+  - ingredient: ketchup
+    qty: 3
+    unit: lzice
+    note_cs: na omáčku
+    note_en: for the sauce
+  - ingredient: worcestershire_sauce
+    qty: 2
+    unit: lzice
+    note_cs: na omáčku
+    note_en: for the sauce
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzicka
+    note_cs: na omáčku
+    note_en: for the sauce
+  - ingredient: honey
+    qty: 1
+    unit: lzicka
+    note_cs: na omáčku
+    note_en: for the sauce
+  - ingredient: mayonnaise
+    qty: 4
+    unit: lzice
+cs:
+  title: Okonomiyaki
+  summary: Japonská slaná placka ze zelí, vajec a slaniny, potřená sladkoslanou omáčkou a majonézou. Pečeš ji na pánvi.
+  steps:
+    - text: Smíchej kečup, worcester, sójovou omáčku a med. Omáčku dej stranou.
+    - text: V míse rozmíchej mouku, dashi a sůl na hladké těsto. Zašlehej vejce.
+    - text: Vmíchej zelí a většinu jarní cibulky. Těsto bude husté a plné zelí.
+    - text: Na pánvi o průměru asi 20 cm rozehřej půl lžíce oleje na středním plameni. Nalij čtvrtinu směsi a uhlaď ji do placky silné asi 2 cm.
+    - text: Na placku polož 2 plátky slaniny a peč 5 minut pod pokličkou, dokud spodek nezezlátne.
+      timer_sec: 300
+    - text: Placku obrať pomocí dvou obraceček nebo ji sesuň na talíř a z talíře překlop zpět do pánve slaninou dolů.
+    - text: Peč další 5 minut, aby slanina zkřupavěla a placka se propekla. Když do ní píchneš špejlí, nesmí na ní ulpět syrové těsto.
+      timer_sec: 300
+    - text: Placku přendej na talíř slaninou nahoru a stejně upeč zbylé tři.
+    - text: Každou placku potři omáčkou, pokap majonézou a posyp zbylou jarní cibulkou.
+  tips: Zelí krájej opravdu na tenké nudličky, jinak se placka neudrží pohromadě. Místo slaniny můžeš dát krevety nebo nic, okonomiyaki znamená „co máš rád“.
+en:
+  title: Okonomiyaki
+  summary: A Japanese savoury pancake of cabbage, eggs and bacon, topped with sweet and savoury sauce and mayonnaise. Cooked in a frying pan.
+  steps:
+    - text: Mix the ketchup, Worcestershire sauce, soy sauce and honey. Set the sauce aside.
+    - text: In a bowl, mix the flour, dashi and salt into a smooth batter. Whisk in the eggs.
+    - text: Stir in the cabbage and most of the spring onion. The mixture will be thick and full of cabbage.
+    - text: Heat half a tablespoon of oil in a pan about 20 cm across over medium heat. Pour in a quarter of the mixture and smooth it into a pancake about 2 cm thick.
+    - text: Lay 2 slices of bacon on top and cook covered for 5 minutes until the bottom is golden.
+      timer_sec: 300
+    - text: Flip the pancake with two spatulas, or slide it onto a plate and turn it back into the pan bacon side down.
+    - text: Cook for another 5 minutes so the bacon crisps and the pancake cooks through. A skewer pushed into it must come out with no raw batter.
+      timer_sec: 300
+    - text: Move the pancake to a plate bacon side up and cook the other three the same way.
+    - text: Brush each pancake with the sauce, drizzle with mayonnaise and sprinkle with the remaining spring onion.
+  tips: Shred the cabbage really finely or the pancake will not hold together. Swap the bacon for shrimp or leave it out; okonomiyaki means "whatever you like".

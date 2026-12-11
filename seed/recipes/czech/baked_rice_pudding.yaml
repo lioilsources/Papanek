@@ -1,0 +1,93 @@
+slug: baked_rice_pudding
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 60
+servings: 4
+tags:
+  - dessert
+  - baking
+  - kids
+  - budget
+  - vegetarian
+image_prompt: A square of golden baked rice pudding with a light airy crumb, dusted with cinnamon sugar on a plate.
+ingredients:
+  - ingredient: rice_white
+    qty: 200
+    unit: g
+    note_cs: nejlépe kulatozrnná
+    note_en: preferably short-grain
+  - ingredient: milk
+    qty: 800
+    unit: ml
+  - ingredient: sugar
+    qty: 80
+    unit: g
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: butter
+    qty: 50
+    unit: g
+    note_cs: 40 g do kaše, zbytek na vymazání
+    note_en: 40 g for the rice, the rest for greasing
+  - ingredient: raisins
+    qty: 50
+    unit: g
+    optional: true
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: jen nastrouhaná kůra
+    note_en: grated zest only
+  - ingredient: cinnamon
+    qty: 1
+    unit: lzicka
+    optional: true
+    note_cs: na posypání
+    note_en: for sprinkling
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Rýžový nákyp
+  summary: Rýže uvařená v mléce, zjemněná máslem a vejci a upečená do nadýchané zlatavé kůrky. Sladký oběd nebo dezert, jak ho znáš ze školní jídelny.
+  steps:
+    - text: Rýži propláchni v sítku. V hrnci ji dej s mlékem a špetkou soli na střední oheň a přiveď k varu.
+    - text: Stáhni plamen na minimum a vař pod pokličkou asi 25 minut, dokud není rýže měkká a hustá jako kaše. Často míchej, ať se nepřipálí.
+      timer_sec: 1500
+    - text: Do horké rýže vmíchej 40 g másla a vanilkový cukr a nech ji 15 minut vychladnout, aby se v ní nesrazila vejce.
+      timer_sec: 900
+    - text: Předehřej troubu na 180 °C a zapékací mísu vymaž máslem.
+    - text: Vejce rozděl na žloutky a bílky. Žloutky vmíchej do rýže spolu s rozinkami a citronovou kůrou.
+    - text: Z bílků a cukru ušlehej tuhý sníh. Hotový je, když se po otočení mísy nehne.
+    - text: Sníh opatrně vmíchej do rýže stěrkou, krouživě odspodu, aby nesplaskl.
+    - text: Směs rozetři do mísy a peč 30–35 minut, dokud není povrch zlatý a nákyp uprostřed pevný.
+      timer_sec: 2100
+    - text: Nech nákyp 5 minut odpočinout a podávej posypaný skořicí s cukrem.
+      timer_sec: 300
+  tips: K nákypu se hodí rozpuštěné máslo nebo ovocný kompot. Přidat můžeš i nakrájená jablka nebo meruňky z kompotu.
+en:
+  title: Baked rice pudding
+  summary: Rice cooked in milk, enriched with butter and eggs and baked into a fluffy golden crust. A sweet lunch or dessert straight from a Czech school canteen.
+  steps:
+    - text: Rinse the rice in a sieve. Put it in a pot with the milk and a pinch of salt over medium heat and bring to a boil.
+    - text: Turn the heat to the lowest setting and cook covered for about 25 minutes until the rice is soft and thick like porridge. Stir often so it does not burn.
+      timer_sec: 1500
+    - text: Stir 40 g of butter and the vanilla sugar into the hot rice and let it cool for 15 minutes so the eggs do not curdle.
+      timer_sec: 900
+    - text: Preheat the oven to 180 °C and grease a baking dish with butter.
+    - text: Separate the eggs. Stir the yolks into the rice together with the raisins and lemon zest.
+    - text: Whisk the egg whites with the sugar into stiff peaks. They are ready when they do not move when you tip the bowl.
+    - text: Gently fold the whites into the rice with a spatula, lifting from the bottom so they do not deflate.
+    - text: Spread the mixture in the dish and bake for 30–35 minutes until the top is golden and the pudding is firm in the middle.
+      timer_sec: 2100
+    - text: Let it rest for 5 minutes and serve sprinkled with cinnamon sugar.
+      timer_sec: 300
+  tips: Melted butter or stewed fruit go well with it. You can also add sliced apples or canned apricots to the pudding.

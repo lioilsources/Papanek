@@ -1,0 +1,96 @@
+slug: nasi_goreng
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of dark brown Indonesian fried rice with shrimp, topped with a fried egg, with cucumber and tomato slices on the side.
+ingredients:
+  - ingredient: rice_jasmine
+    qty: 300
+    unit: g
+    note_cs: syrová váha, uvařená den předem a vychlazená
+    note_en: uncooked weight, cooked the day before and chilled
+  - ingredient: shrimp
+    qty: 250
+    unit: g
+    note_cs: syrové, oloupané
+    note_en: raw, peeled
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: shallot
+    qty: 3
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: nasekaný
+    note_en: chopped
+  - ingredient: sambal_oelek
+    qty: 1
+    unit: lzicka
+  - ingredient: kecap_manis
+    qty: 3
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzice
+  - ingredient: sunflower_oil
+    qty: 4
+    unit: lzice
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na plátky
+    note_en: sliced
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na plátky
+    note_en: sliced
+  - ingredient: salt
+cs:
+  title: Nasi goreng
+  summary: Indonéská smažená rýže se sladkou sójovou omáčkou kecap manis, krevetami a sázeným vejcem navrch.
+  steps:
+    - text: Ve woku nebo velké pánvi rozpal 2 lžíce oleje na středním plameni a osmahni šalotku s česnekem asi 2 minuty do měkka.
+      timer_sec: 120
+    - text: Přidej sambal a míchej 30 sekund.
+      timer_sec: 30
+    - text: Přidej krevety a opékej je asi 3 minuty, dokud celé nezrůžoví a nezkroutí se.
+      timer_sec: 180
+    - text: Vsyp studenou rýži, rozbij hrudky a smaž na vysokém plameni 4 minuty za častého míchání.
+      timer_sec: 240
+    - text: Přilij kecap manis a sójovou omáčku a míchej ještě 2 minuty, až bude rýže rovnoměrně hnědá a horká. Ochutnej a dosol.
+      timer_sec: 120
+    - text: Na druhé pánvi rozpal zbylý olej a usmaž 4 vejce asi 3 minuty, aby bílek ztuhl a okraje zkřupavěly.
+      timer_sec: 180
+    - text: Rýži rozděl na talíře, na každou porci polož vejce a vedle dej plátky okurky a rajčete.
+  tips: Kecap manis je hustá sladká sójová omáčka, koupíš ji v asijských obchodech. Krevety můžeš nahradit kuřecím masem nakrájeným na kostičky, jen ho opékej déle, až bude uvnitř bílé.
+en:
+  title: Nasi goreng
+  summary: Indonesian fried rice with kecap manis sweet soy sauce, shrimp and a fried egg on top.
+  steps:
+    - text: Heat 2 tablespoons of oil in a wok or large frying pan over medium heat and fry the shallots and garlic for about 2 minutes until soft.
+      timer_sec: 120
+    - text: Add the sambal and stir for 30 seconds.
+      timer_sec: 30
+    - text: Add the shrimp and fry for about 3 minutes until fully pink and curled.
+      timer_sec: 180
+    - text: Add the cold rice, break up the lumps and fry over high heat for 4 minutes, stirring often.
+      timer_sec: 240
+    - text: Pour in the kecap manis and soy sauce and stir for 2 more minutes until the rice is evenly brown and hot. Taste and add salt.
+      timer_sec: 120
+    - text: Heat the remaining oil in another pan and fry 4 eggs for about 3 minutes, until the whites are set and the edges crisp.
+      timer_sec: 180
+    - text: Divide the rice between plates, top each with an egg and add cucumber and tomato slices on the side.
+  tips: Kecap manis is a thick, sweet soy sauce sold in Asian shops. You can swap the shrimp for diced chicken; just fry it longer until it is white inside.

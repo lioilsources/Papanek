@@ -1,0 +1,75 @@
+slug: chocolate_chip_cookies
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 12
+servings: 16
+tags:
+  - snack
+  - dessert
+  - kids
+  - baking
+  - vegetarian
+image_prompt: A stack of golden chocolate chip cookies with melted chocolate chunks on a white plate beside a glass of milk.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: butter
+    qty: 115
+    unit: g
+    note_cs: změklé
+    note_en: softened
+  - ingredient: brown_sugar
+    qty: 100
+    unit: g
+  - ingredient: sugar
+    qty: 50
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+  - ingredient: chocolate_chips
+    qty: 120
+    unit: g
+  - ingredient: baking_soda
+    qty: 0.5
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Čokoládové sušenky
+  summary: Sušenky s kousky čokolády, na okrajích křupavé a uprostřed měkké. Těsto zvládne zamíchat i malý pomocník.
+  steps:
+    - text: Předehřej troubu na 180 °C a plech vylož pečicím papírem.
+    - text: V míse vyšlehej změklé máslo s oběma cukry a vanilkovým cukrem do světlé krémové hmoty.
+    - text: Přidej vejce a šlehej, dokud se nespojí s máslem.
+    - text: V jiné misce smíchej mouku, jedlou sodu a sůl a vsyp je k máslu. Promíchej vařečkou jen do spojení.
+    - text: Vmíchej čokoládové kapky.
+    - text: Lžící nabírej těsto, tvoř kuličky velké jako vlašský ořech a klaď je na plech s mezerami asi 5 cm, v troubě se roztečou.
+    - text: Peč 10–12 minut, dokud nejsou okraje zlatavé. Střed bude ještě vypadat měkce, to je správně.
+      timer_sec: 720
+    - text: Nech sušenky 5 minut na plechu ztuhnout, pak je přendej na mřížku vychladnout.
+      timer_sec: 300
+  tips: Máslo má být měkké, ale ne rozpuštěné, jinak se sušenky moc rozlijí. Pokud se nevejdou na jeden plech, peč je ve dvou várkách.
+en:
+  title: Chocolate chip cookies
+  summary: Cookies studded with chocolate chips, crisp at the edges and soft in the middle. Even a small helper can mix the dough.
+  steps:
+    - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+    - text: In a bowl, beat the softened butter with both sugars and the vanilla sugar until pale and creamy.
+    - text: Add the egg and beat until it is mixed into the butter.
+    - text: In another bowl, mix the flour, baking soda and salt, then add them to the butter. Stir with a wooden spoon just until combined.
+    - text: Stir in the chocolate chips.
+    - text: Scoop walnut-sized balls of dough with a spoon and place them on the tray about 5 cm apart, as they spread in the oven.
+    - text: Bake for 10–12 minutes until the edges are golden. The centres will still look soft; that is right.
+      timer_sec: 720
+    - text: Let the cookies firm up on the tray for 5 minutes, then move them to a wire rack to cool.
+      timer_sec: 300
+  tips: The butter should be soft but not melted, otherwise the cookies spread too much. If they do not fit on one tray, bake them in two batches.

@@ -1,0 +1,82 @@
+slug: skillet_gnocchi
+pack: quick
+cuisine: quick
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 5
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - one_pot
+  - main
+  - vegetarian
+image_prompt: A plate of golden pan-fried potato gnocchi with green peas in a light creamy sauce, sprinkled with grated parmesan.
+ingredients:
+  - ingredient: gnocchi
+    qty: 800
+    unit: g
+    note_cs: hotové z obchodu
+    note_en: shop-bought
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená najemno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: green_peas
+    qty: 200
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: cooking_cream
+    qty: 200
+    unit: ml
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Gnocchi z pánve
+  summary: Hotové bramborové noky opečené na pánvi dozlatova a promíchané s hráškem a smetanou. Večeře za dvacet minut.
+  steps:
+    - text: Na velké pánvi rozehřej olej na středním plameni.
+    - text: Vsyp gnocchi rovnou z balení, nevař je předem. Rozlož je do jedné vrstvy a nech je 3 minuty opékat bez míchání.
+      timer_sec: 180
+    - text: Promíchej je a opékej dalších 4–5 minut, dokud nejsou ze všech stran zlatavé a křupavé.
+      timer_sec: 270
+    - text: Přidej cibuli a česnek a smaž 2 minuty, dokud cibule nezměkne.
+      timer_sec: 120
+    - text: Přisyp hrášek a přilij smetanu.
+    - text: Nech 3 minuty mírně bublat, aby hrášek změkl a omáčka trochu zhoustla.
+      timer_sec: 180
+    - text: Vypni plamen, vmíchej polovinu parmazánu, osol a opepři.
+    - text: Podávej hned, posypané zbytkem parmazánu.
+  tips: Gnocchi z obchodu se dají opékat syrová, uvnitř změknou a zvenku zkřupnou. Když se lepí k pánvi, nech je chvíli být, samy se pustí, až se opečou.
+en:
+  title: Skillet gnocchi
+  summary: Shop-bought potato gnocchi fried golden in a pan and tossed with peas and cream. Dinner in twenty minutes.
+  steps:
+    - text: Heat the oil in a large pan over medium heat.
+    - text: Add the gnocchi straight from the pack without boiling them first. Spread them in a single layer and let them fry for 3 minutes without stirring.
+      timer_sec: 180
+    - text: Stir them and fry for another 4–5 minutes, until golden and crisp on all sides.
+      timer_sec: 270
+    - text: Add the onion and garlic and fry for 2 minutes, until the onion softens.
+      timer_sec: 120
+    - text: Add the peas and pour in the cream.
+    - text: Let it bubble gently for 3 minutes so the peas soften and the sauce thickens a little.
+      timer_sec: 180
+    - text: Turn off the heat, stir in half the parmesan and season with salt and pepper.
+    - text: Serve right away, sprinkled with the rest of the parmesan.
+  tips: Shop-bought gnocchi can be fried uncooked; they soften inside and crisp outside. If they stick to the pan, leave them for a moment and they release once browned.

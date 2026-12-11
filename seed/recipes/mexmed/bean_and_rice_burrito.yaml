@@ -1,0 +1,96 @@
+slug: bean_and_rice_burrito
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - budget
+  - meal_prep
+image_prompt: A plate with two halves of a bean and rice burrito showing the filling, with lime wedges and fresh cilantro on the side.
+ingredients:
+  - ingredient: rice_white
+    qty: 200
+    unit: g
+  - ingredient: water
+    qty: 400
+    unit: ml
+  - ingredient: beans_black_canned
+    qty: 1
+    unit: plechovka
+  - ingredient: canned_corn
+    qty: 1
+    unit: plechovka
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: tortilla_wheat
+    qty: 4
+    unit: ks
+    note_cs: velké
+    note_en: large
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Burrito s fazolemi a rýží
+  summary: Sytné vegetariánské burrito s rýží, černými fazolemi, kukuřicí a kořeněnou zeleninou. Dobře se hodí i na přípravu jídla dopředu.
+  steps:
+    - text: Rýži propláchni, dej ji do hrnce s vodou a špetkou soli a přiveď k varu. Pak vař pod pokličkou na mírném plameni 15 minut, dokud se voda nevsákne.
+      timer_sec: 900
+    - text: Cibuli, papriku a česnek oloupej, očisti a nakrájej na malé kostičky. Fazole a kukuřici sceď a fazole propláchni.
+    - text: Na pánvi rozehřej olej a cibuli na něm smaž asi 3 minuty, dokud nezesklovatí.
+      timer_sec: 180
+    - text: Přidej papriku, česnek, římský kmín a chilli a míchej minutu, dokud koření nezačne vonět.
+      timer_sec: 60
+    - text: Přidej fazole a kukuřici a 2–3 minuty prohřívej.
+      timer_sec: 150
+    - text: Vmíchej uvařenou rýži, osol, opepři a přidej nasekaný koriandr.
+    - text: Tortilly ohřej na suché pánvi asi 15 sekund z každé strany, aby změkly a nepraskaly.
+      timer_sec: 30
+    - text: Na každou tortillu dej čtvrtinu náplně, přehni boky dovnitř a pevně ji sroluj.
+    - text: Burrito polož na pánev spojem dolů a opékej minutu z každé strany, dokud nezezlátne.
+      timer_sec: 120
+  tips: Burrito můžeš zabalit do alobalu a uložit v lednici až na 3 dny, pak ho jen ohřej na pánvi. Chceš-li ho sytější, přidej do náplně strouhaný sýr.
+en:
+  title: Bean and rice burrito
+  summary: A hearty vegetarian burrito with rice, black beans, corn and spiced vegetables. Good for making ahead, too.
+  steps:
+    - text: Rinse the rice, put it in a pot with the water and a pinch of salt and bring to a boil. Then cook covered over low heat for 15 minutes, until the water is absorbed.
+      timer_sec: 900
+    - text: Peel and trim the onion, pepper and garlic and dice them finely. Drain the beans and corn and rinse the beans.
+    - text: Heat the oil in a pan and fry the onion for about 3 minutes, until translucent.
+      timer_sec: 180
+    - text: Add the pepper, garlic, cumin and chilli and stir for a minute, until the spices smell fragrant.
+      timer_sec: 60
+    - text: Add the beans and corn and heat through for 2–3 minutes.
+      timer_sec: 150
+    - text: Stir in the cooked rice, season with salt and pepper and add the chopped cilantro.
+    - text: Warm the tortillas in a dry pan for about 15 seconds per side so they soften and do not crack.
+      timer_sec: 30
+    - text: Put a quarter of the filling on each tortilla, fold in the sides and roll it up tightly.
+    - text: Put the burritos seam side down in the pan and toast for a minute per side, until golden.
+      timer_sec: 120
+  tips: You can wrap the burritos in foil and keep them in the fridge for up to 3 days, then just reheat them in a pan. For a more filling burrito, add grated cheese to the filling.

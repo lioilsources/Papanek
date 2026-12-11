@@ -1,0 +1,65 @@
+slug: banana_nice_cream
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - no_oven
+  - dessert
+  - kids
+  - budget
+image_prompt: A bowl of creamy pale yellow banana ice cream scoops topped with chopped walnuts and a drizzle of honey.
+ingredients:
+  - ingredient: banana
+    qty: 4
+    unit: ks
+    note_cs: hodně zralé, s hnědými tečkami
+    note_en: very ripe, with brown speckles
+  - ingredient: milk
+    qty: 60
+    unit: ml
+    optional: true
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+    optional: true
+  - ingredient: walnuts
+    qty: 30
+    unit: g
+    optional: true
+    note_cs: nasekané
+    note_en: chopped
+  - ingredient: honey
+    qty: 1
+    unit: lzice
+    optional: true
+cs:
+  title: Banánová zmrzlina
+  summary: Krémová zmrzlina jen z mražených banánů, sladká sama od sebe. Stačí mixér a trocha trpělivosti.
+  steps:
+    - text: Banány oloupej, nakrájej na kolečka a rozlož je do sáčku nebo krabičky tak, aby se nelepila k sobě.
+    - text: Nech banány v mrazáku alespoň 4 hodiny, dokud nejsou úplně tvrdé.
+      timer_sec: 14400
+    - text: Zmražená kolečka dej do mixéru nebo kuchyňského robota a nech je 2 minuty povolit.
+      timer_sec: 120
+    - text: Přidej mléko a vanilku a mixuj. Nejdřív se banány rozpadnou na drobky, nevzdávej to.
+    - text: Mixuj dál a občas setři hmotu stěrkou ze stěn, dokud není hladká a krémová jako točená zmrzlina.
+    - text: Rozděl zmrzlinu do misek, posyp ořechy, pokapej medem a hned podávej.
+  tips: Pokud se mixér zasekává, přilij po lžících ještě trochu mléka. Chceš-li pevnější zmrzlinu, dej ji na 30 minut zpět do mrazáku.
+en:
+  title: Banana nice cream
+  summary: Creamy ice cream made only from frozen bananas, naturally sweet. All you need is a blender and a little patience.
+  steps:
+    - text: Peel the bananas, slice them into rounds and spread them in a bag or box so they do not stick together.
+    - text: Freeze the bananas for at least 4 hours until they are completely hard.
+      timer_sec: 14400
+    - text: Put the frozen slices into a blender or food processor and let them soften for 2 minutes.
+      timer_sec: 120
+    - text: Add the milk and vanilla and blend. At first the bananas break into crumbs; keep going.
+    - text: Keep blending, scraping down the sides with a spatula now and then, until smooth and creamy like soft-serve ice cream.
+    - text: Divide into bowls, sprinkle with nuts, drizzle with honey and serve straight away.
+  tips: If the blender gets stuck, add a little more milk a spoonful at a time. For firmer ice cream, put it back in the freezer for 30 minutes.

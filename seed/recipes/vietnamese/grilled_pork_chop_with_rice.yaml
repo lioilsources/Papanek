@@ -1,0 +1,111 @@
+slug: grilled_pork_chop_with_rice
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 45
+cook_min: 20
+servings: 4
+tags:
+- main
+image_prompt: A caramelized lemongrass pork chop on a plate with steamed rice, cucumber and tomato slices, scallion oil and a small bowl of fish sauce dip.
+ingredients:
+- ingredient: pork_chop
+  qty: 4
+  unit: ks
+  note_cs: tenké, asi 1 cm, celkem 600 g
+  note_en: thin, about 1 cm, 600 g in total
+- ingredient: lemongrass
+  qty: 2
+  unit: stonek
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný, 3 do marinády, 1 do omáčky
+  note_en: minced, 3 for the marinade, 1 for the sauce
+- ingredient: fish_sauce
+  qty: 5
+  unit: lzice
+  note_cs: 2 lžíce do marinády, 3 do omáčky
+  note_en: 2 tbsp for the marinade, 3 for the sauce
+- ingredient: honey
+  qty: 1
+  unit: lzice
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: 1 lžíce do marinády, 2 do omáčky
+  note_en: 1 tbsp for the marinade, 2 for the sauce
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 4
+  unit: lzice
+  note_cs: 1 lžíce do marinády, 1 na smažení, 2 na cibulkový olej
+  note_en: 1 tbsp for the marinade, 1 for frying, 2 for the scallion oil
+- ingredient: rice_jasmine
+  qty: 300
+  unit: g
+- ingredient: lime
+  qty: 1
+  unit: ks
+  note_cs: šťáva, do omáčky
+  note_en: juice, for the sauce
+- ingredient: water
+  qty: 100
+  unit: ml
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: spring_onion
+  qty: 3
+  unit: ks
+  note_cs: na kolečka
+  note_en: sliced
+- ingredient: cucumber
+  qty: 1
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+- ingredient: tomato
+  qty: 2
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+cs:
+  title: Grilované vepřové na rýži
+  summary: Cơm sườn, tenké vepřové kotlety marinované v citronové trávě a rybí omáčce, opečené do karamelova. Podávají se s rýží, zeleninou a sladkokyselou omáčkou.
+  steps:
+  - text: Kotlety naklepej paličkou nebo dnem hrnce, ať jsou stejně tenké. Okraje s tukem několikrát nařízni, aby se při opékání nekroutily.
+  - text: Smíchej citronovou trávu, šalotku, 3 stroužky česneku, 2 lžíce rybí omáčky, med, lžíci cukru, lžíci oleje a pepř. Kotlety v marinádě obal a nech 30 minut odležet.
+    timer_sec: 1800
+  - text: Mezitím uvař rýži podle návodu na obalu.
+  - text: Na omáčku smíchej 3 lžíce rybí omáčky, 2 lžíce cukru, limetkovou šťávu, zbytek česneku a vodu a míchej, až se cukr rozpustí.
+  - text: Na cibulkový olej zahřej v malém hrnci 2 lžíce oleje, až se zavlní, a zalij jím jarní cibulku v misce.
+  - text: Grilovací nebo obyčejnou pánev rozpal na středně vysoký plamen s lžící oleje. Kotlety opékej 4 minuty z každé strany. Med a cukr se rychle připalují, kdyby tmavly moc rychle, ztlum plamen.
+    timer_sec: 480
+  - text: Maso je hotové, když je dozlatova zkaramelizované a po nakrojení u kosti už není růžové a pouští čirou šťávu. Nech ho 3 minuty odpočinout.
+    timer_sec: 180
+  - text: Na talíř dej rýži přelitou cibulkovým olejem, kotletu, okurku a rajčata. Omáčku podávej v misce a lij ji na maso i rýži.
+  tips: Nejlepší chuť dá gril na dřevěné uhlí. Marinovat můžeš i přes noc v lednici, maso bude ještě voňavější.
+en:
+  title: Grilled pork chop with rice
+  summary: Cơm sườn, thin pork chops marinated in lemongrass and fish sauce and seared until caramelized. They are served with rice, vegetables and a sweet and sour sauce.
+  steps:
+  - text: Pound the chops with a meat mallet or the bottom of a pan so they are evenly thin. Cut a few slits into the fatty edges so they do not curl while frying.
+  - text: Mix the lemongrass, shallot, 3 cloves of garlic, 2 tablespoons of fish sauce, the honey, a tablespoon of sugar, a tablespoon of oil and pepper. Coat the chops in the marinade and let them sit for 30 minutes.
+    timer_sec: 1800
+  - text: Meanwhile, cook the rice according to the package.
+  - text: For the sauce, mix 3 tablespoons of fish sauce, 2 tablespoons of sugar, the lime juice, the rest of the garlic and the water and stir until the sugar dissolves.
+  - text: For the scallion oil, heat 2 tablespoons of oil in a small pan until it shimmers and pour it over the spring onion in a bowl.
+  - text: Heat a grill pan or regular pan over medium-high heat with a tablespoon of oil. Fry the chops for 4 minutes on each side. Honey and sugar scorch quickly, so turn the heat down if they darken too fast.
+    timer_sec: 480
+  - text: The meat is done when it is golden and caramelized and, when cut near the bone, no longer pink with clear juices. Let it rest for 3 minutes.
+    timer_sec: 180
+  - text: Plate the rice drizzled with scallion oil, a chop, cucumber and tomato. Serve the sauce in a bowl and spoon it over the meat and rice.
+  tips: A charcoal grill gives the best flavour. You can marinate the meat overnight in the fridge for even more aroma.

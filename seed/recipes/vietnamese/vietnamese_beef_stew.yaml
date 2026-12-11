@@ -1,0 +1,120 @@
+slug: vietnamese_beef_stew
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 45
+cook_min: 120
+servings: 4
+tags:
+- main
+- one_pot
+image_prompt: A bowl of reddish-brown Vietnamese beef stew with tender beef chunks, carrots, star anise and lemongrass, topped with Thai basil, with a crusty baguette on the side.
+ingredients:
+- ingredient: beef_chuck
+  qty: 1000
+  unit: g
+  note_cs: na kostky 4 cm
+  note_en: cut into 4 cm cubes
+- ingredient: lemongrass
+  qty: 3
+  unit: stonek
+  note_cs: 1 nasekaná nadrobno do marinády, 2 naklepané a nakrájené na kousky
+  note_en: 1 finely chopped for the marinade, 2 bruised and cut into pieces
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: nasekaná
+  note_en: chopped
+- ingredient: fresh_ginger
+  qty: 20
+  unit: g
+  note_cs: nastrouhaný
+  note_en: grated
+- ingredient: five_spice
+  qty: 1
+  unit: lzicka
+- ingredient: fish_sauce
+  qty: 3
+  unit: lzice
+- ingredient: sugar
+  qty: 1
+  unit: lzice
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 3
+  unit: lzice
+- ingredient: sweet_paprika
+  qty: 1
+  unit: lzicka
+  note_cs: na barvu místo annata
+  note_en: for colour, instead of annatto
+- ingredient: tomato_paste
+  qty: 2
+  unit: lzice
+- ingredient: star_anise
+  qty: 3
+  unit: ks
+- ingredient: cinnamon_stick
+  qty: 1
+  unit: ks
+- ingredient: water
+  qty: 1.2
+  unit: l
+  note_cs: ve Vietnamu často kokosová voda
+  note_en: often coconut water in Vietnam
+- ingredient: carrot
+  qty: 3
+  unit: ks
+  note_cs: na kusy 4 cm
+  note_en: cut into 4 cm chunks
+- ingredient: salt
+- ingredient: thai_basil
+  qty: 1
+  unit: hrst
+- ingredient: baguette
+  qty: 2
+  unit: ks
+  note_cs: k podávání
+  note_en: for serving
+cs:
+  title: Hovězí dušené po vietnamsku
+  summary: Bò kho, hovězí ragú s citronovou trávou, badyánem a skořicí. Maso se dusí do měkka v husté voňavé omáčce s mrkví a jí se s bagetou nebo rýžovými nudlemi.
+  steps:
+  - text: Maso promíchej s nasekanou citronovou trávou, česnekem, šalotkou, zázvorem, směsí pěti koření, rybí omáčkou, cukrem a pepřem a nech 30 minut marinovat.
+    timer_sec: 1800
+  - text: V těžkém hrnci rozehřej olej na vysokém plameni. Opékej maso ve dvou dávkách asi 5 minut, až je ze všech stran opečené.
+    timer_sec: 300
+  - text: Vrať všechno maso do hrnce, ztlum na střední plamen a vmíchej papriku a protlak. Míchej 1 minutu, ať se protlak opeče.
+    timer_sec: 60
+  - text: Přidej badyán, skořici a naklepanou citronovou trávu a zalij vodou. Přiveď k varu a sesbírej pěnu.
+  - text: Přikryj pokličkou a duš na mírném plameni 90 minut, občas zamíchej.
+    timer_sec: 5400
+  - text: Přidej mrkev a duš bez pokličky ještě 30 minut. Maso je hotové, když se dá rozdělit vidličkou, a omáčka trochu zhoustne.
+    timer_sec: 1800
+  - text: Vylov badyán, skořici a kousky trávy. Ochutnej a případně dosol nebo dochuť rybí omáčkou.
+  - text: Podávej v miskách posypané bazalkou, s bagetou na namáčení.
+  tips: Hovězí plec je na dušení ideální, libové maso by vyschlo. Druhý den je bò kho ještě lepší.
+en:
+  title: Vietnamese beef stew
+  summary: Bò kho, a beef stew with lemongrass, star anise and cinnamon. The beef braises until tender in a thick fragrant sauce with carrots and is eaten with a baguette or rice noodles.
+  steps:
+  - text: Mix the beef with the chopped lemongrass, garlic, shallot, ginger, five-spice, fish sauce, sugar and pepper and let it marinate for 30 minutes.
+    timer_sec: 1800
+  - text: Heat the oil in a heavy pot over high heat. Brown the beef in two batches for about 5 minutes, until seared on all sides.
+    timer_sec: 300
+  - text: Return all the beef to the pot, turn the heat to medium and stir in the paprika and tomato paste. Stir for 1 minute to cook the paste.
+    timer_sec: 60
+  - text: Add the star anise, cinnamon and bruised lemongrass and pour in the water. Bring to a boil and skim off the foam.
+  - text: Cover and braise over low heat for 90 minutes, stirring now and then.
+    timer_sec: 5400
+  - text: Add the carrots and braise uncovered for another 30 minutes. The beef is done when it pulls apart with a fork, and the sauce thickens a little.
+    timer_sec: 1800
+  - text: Fish out the star anise, cinnamon and lemongrass pieces. Taste and add salt or a little fish sauce if needed.
+  - text: Serve in bowls sprinkled with basil, with a baguette for dipping.
+  tips: Beef chuck is ideal for braising; a lean cut would dry out. Bò kho is even better the next day.

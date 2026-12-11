@@ -1,0 +1,105 @@
+slug: shaking_beef
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 40
+cook_min: 10
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: Seared cubes of beef with red onion and bell pepper on a bed of watercress and tomato slices on a plate, with a small dish of lime, salt and pepper dip.
+ingredients:
+- ingredient: beef_sirloin
+  qty: 600
+  unit: g
+  note_cs: na kostky 2,5 cm
+  note_en: cut into 2.5 cm cubes
+- ingredient: oyster_sauce
+  qty: 2
+  unit: lzice
+- ingredient: soy_sauce
+  qty: 1
+  unit: lzice
+- ingredient: fish_sauce
+  qty: 1
+  unit: lzice
+- ingredient: sugar
+  qty: 1
+  unit: lzicka
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 3
+  unit: lzice
+- ingredient: butter
+  qty: 20
+  unit: g
+- ingredient: red_onion
+  qty: 1
+  unit: ks
+  note_cs: na měsíčky
+  note_en: cut into wedges
+- ingredient: bell_pepper
+  qty: 1
+  unit: ks
+  note_cs: na kousky 2 cm
+  note_en: cut into 2 cm pieces
+- ingredient: watercress
+  qty: 100
+  unit: g
+- ingredient: tomato
+  qty: 2
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+- ingredient: lime
+  qty: 1
+  unit: ks
+- ingredient: salt
+- ingredient: rice_jasmine
+  qty: 300
+  unit: g
+  note_cs: k podávání
+  note_en: for serving
+cs:
+  title: Hovězí shaking beef
+  summary: Bò lúc lắc, česky „třesené hovězí“. Kostky hovězího se opečou na rozpálené pánvi, kterou se při tom třese, aby se opekly ze všech stran. Podávají se na řeřiše s limetkovým dipem.
+  steps:
+  - text: Maso promíchej s ústřicovou, sójovou a rybí omáčkou, cukrem, polovinou česneku a pepřem a nech 30 minut marinovat. Mezitím uvař rýži.
+    timer_sec: 1800
+  - text: Na talíře rozlož řeřichu a rajčata.
+  - text: Do misky na dip vymačkej limetku a přidej lžičku soli a lžičku pepře.
+  - text: Pánev rozpal na vysokém plameni, až z ní začne stoupat kouř, a nalij 2 lžíce oleje. Maso rozlož v jedné vrstvě a 1 minutu s ním nehýbej, ať se opeče.
+    timer_sec: 60
+  - text: Pak pánví třes nebo maso otáčej, až je opečené ze všech stran, asi 2 minuty. Uvnitř zůstane lehce růžové. Vyndej ho na talíř.
+    timer_sec: 120
+  - text: Do pánve přidej zbylý olej, cibuli a papriku a opékej 2 minuty, až lehce změknou, ale zůstanou křupavé.
+    timer_sec: 120
+  - text: Přidej máslo a zbytek česneku, vrať maso a 30 sekund vše promíchávej, až se maso obalí lesklou omáčkou.
+    timer_sec: 30
+  - text: Maso se zeleninou rozlož na řeřichu. Podávej s rýží a kousky masa namáčej do limetkového dipu.
+  tips: Maso opékej ve dvou dávkách, pokud se nevejde do jedné vrstvy, jinak pustí šťávu a bude se dusit. Kdo chce maso propečené, nechá ho v pánvi o minutu déle.
+en:
+  title: Shaking beef
+  summary: Bò lúc lắc, "shaking beef". Cubes of beef are seared in a very hot pan that you shake so they brown on all sides. They are served on watercress with a lime dip.
+  steps:
+  - text: Mix the beef with the oyster, soy and fish sauces, the sugar, half the garlic and pepper and let it marinate for 30 minutes. Meanwhile, cook the rice.
+    timer_sec: 1800
+  - text: Arrange the watercress and tomatoes on plates.
+  - text: For the dip, squeeze the lime into a small bowl and add a teaspoon each of salt and pepper.
+  - text: Heat a pan over high heat until it starts to smoke and add 2 tablespoons of oil. Spread the beef in a single layer and leave it alone for 1 minute to sear.
+    timer_sec: 60
+  - text: Then shake the pan or turn the beef until it is browned on all sides, about 2 minutes. It stays slightly pink inside. Lift it out onto a plate.
+    timer_sec: 120
+  - text: Add the rest of the oil, the onion and pepper to the pan and fry for 2 minutes, until slightly softened but still crisp.
+    timer_sec: 120
+  - text: Add the butter and the rest of the garlic, return the beef and toss everything for 30 seconds, until the beef is coated in a glossy sauce.
+    timer_sec: 30
+  - text: Spoon the beef and vegetables over the watercress. Serve with rice and dip the pieces of beef in the lime dip.
+  tips: If the beef does not fit in a single layer, sear it in two batches, or it will release its juices and steam. If you want it well done, leave it in the pan a minute longer.

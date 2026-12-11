@@ -1,0 +1,106 @@
+slug: chicken_paella
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 45
+servings: 4
+tags:
+  - main
+  - one_pot
+  - no_oven
+image_prompt: A plate of golden saffron paella rice with browned chicken pieces, green beans and red pepper strips, with a lemon wedge.
+ingredients:
+  - ingredient: rice_arborio
+    qty: 300
+    unit: g
+    note_cs: náhrada za španělskou rýži bomba, kterou v ontologii nemáme
+    note_en: stands in for Spanish bomba rice
+  - ingredient: chicken_thigh
+    qty: 600
+    unit: g
+    note_cs: vykostěná, bez kůže
+    note_en: boneless, skinless
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: červená
+    note_en: red
+  - ingredient: green_beans
+    qty: 150
+    unit: g
+  - ingredient: canned_tomatoes
+    qty: 200
+    unit: g
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: saffron
+    qty: 1
+    unit: stipka
+    note_cs: nebo 1/2 lžičky kurkumy
+    note_en: or 1/2 teaspoon turmeric
+  - ingredient: chicken_stock
+    qty: 900
+    unit: ml
+    note_cs: horký
+    note_en: hot
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Paella s kuřetem
+  summary: Španělská rýže se šafránem, kuřecím masem, fazolkami a paprikou, uvařená v jedné široké pánvi.
+  steps:
+    - text: Maso nakrájej na kousky velké jako sousto, osol a opepři. Cibuli a česnek nasekej, papriku nakrájej na proužky a fazolkám odkroj konce a rozkroj je napůl.
+    - text: Do horkého vývaru přidej šafrán, ať pustí barvu.
+    - text: Ve široké pánvi rozehřej olej a maso na něm opékej asi 8 minut ze všech stran dozlatova.
+      timer_sec: 480
+    - text: Přidej cibuli a papriku a smaž 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: Přidej česnek, fazolky a sladkou papriku a míchej 2 minuty.
+      timer_sec: 120
+    - text: Přidej rajčata a vař 3 minuty, dokud se šťáva trochu nevyvaří.
+      timer_sec: 180
+    - text: Vsyp rýži a minutu ji míchej, aby se obalila v oleji.
+    - text: Zalij horkým vývarem, osol, jednou promíchej a rýži rovnoměrně rozprostři po pánvi. Přiveď k varu.
+    - text: Vař na mírném plameni bez pokličky a bez míchání 18–20 minut, dokud rýže nevsákne tekutinu a není měkká.
+      timer_sec: 1140
+    - text: Sundej pánev z plotny, přikryj ji poklicí nebo utěrkou a nech 5 minut odpočinout.
+      timer_sec: 300
+    - text: Podávej s měsíčky citronu.
+  tips: Po zalití vývarem už rýži nemíchej, jinak bude lepivá. Pokud je rýže na konci ještě tvrdá a tekutina je pryč, podlij ji trochou horké vody a vař ještě pár minut.
+en:
+  title: Chicken paella
+  summary: Spanish saffron rice with chicken, green beans and pepper, cooked in one wide pan.
+  steps:
+    - text: Cut the chicken into bite-sized pieces and season with salt and pepper. Chop the onion and garlic, slice the pepper into strips, trim the green beans and halve them.
+    - text: Add the saffron to the hot stock so it releases its colour.
+    - text: Heat the oil in a wide pan and brown the chicken on all sides for about 8 minutes.
+      timer_sec: 480
+    - text: Add the onion and pepper and fry for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic, green beans and sweet paprika and stir for 2 minutes.
+      timer_sec: 120
+    - text: Add the tomatoes and cook for 3 minutes, until some of the liquid has cooked off.
+      timer_sec: 180
+    - text: Add the rice and stir for a minute so it is coated in oil.
+    - text: Pour in the hot stock, season with salt, stir once and spread the rice evenly across the pan. Bring to a boil.
+    - text: Cook over low heat, uncovered and without stirring, for 18–20 minutes, until the rice has absorbed the liquid and is tender.
+      timer_sec: 1140
+    - text: Take the pan off the heat, cover it with a lid or a tea towel and let it rest for 5 minutes.
+      timer_sec: 300
+    - text: Serve with lemon wedges.
+  tips: Once the stock is in, do not stir the rice, or it turns sticky. If the rice is still hard when the liquid is gone, add a splash of hot water and cook for a few more minutes.

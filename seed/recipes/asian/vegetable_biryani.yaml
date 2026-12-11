@@ -1,0 +1,138 @@
+slug: vegetable_biryani
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 25
+cook_min: 40
+servings: 4
+tags:
+  - vegetarian
+  - one_pot
+  - main
+  - no_oven
+image_prompt: A plate of fluffy yellow and white basmati rice layered with carrots, peas, potato and green beans, topped with crispy fried onion, cashews and coriander.
+ingredients:
+  - ingredient: rice_basmati
+    qty: 300
+    unit: g
+  - ingredient: onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na tenké plátky
+    note_en: thinly sliced
+  - ingredient: ghee
+    qty: 3
+    unit: lzice
+    note_cs: nebo olej
+    note_en: or oil
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: fresh_ginger
+    qty: 15
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: potato
+    qty: 200
+    unit: g
+    note_cs: nakrájené na kostičky 1,5 cm
+    note_en: cut into 1.5 cm cubes
+  - ingredient: green_beans
+    qty: 100
+    unit: g
+    note_cs: nakrájené na kousky 2 cm
+    note_en: cut into 2 cm pieces
+  - ingredient: green_peas
+    qty: 100
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: yoghurt
+    qty: 150
+    unit: g
+    note_cs: bílý
+    note_en: plain
+  - ingredient: garam_masala
+    qty: 2
+    unit: lzicka
+  - ingredient: turmeric
+    qty: 0.5
+    unit: lzicka
+  - ingredient: chilli_powder
+    qty: 0.5
+    unit: lzicka
+  - ingredient: bay_leaf
+    qty: 2
+    unit: ks
+  - ingredient: cinnamon_stick
+    qty: 1
+    unit: ks
+    optional: true
+  - ingredient: water
+    qty: 450
+    unit: ml
+  - ingredient: salt
+    qty: 1.5
+    unit: lzicka
+  - ingredient: cashews
+    qty: 40
+    unit: g
+    optional: true
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Zeleninové biryani
+  summary: Indická kořeněná rýže basmati se zeleninou, jogurtem a osmaženou cibulkou, uvařená v jednom hrnci.
+  steps:
+    - text: Rýži propláchni, dokud voda nebude čirá, zalij ji studenou vodou a nech 20 minut namočenou. Pak ji sceď.
+      timer_sec: 1200
+    - text: Mezitím v širokém hrnci s pokličkou rozehřej ghí a opékej cibuli asi 10 minut, dokud nebude tmavě zlatá a křupavá. Polovinu dej stranou na ozdobu.
+      timer_sec: 600
+    - text: Do hrnce přidej česnek, zázvor, bobkový list a skořici a míchej minutu.
+      timer_sec: 60
+    - text: Přidej mrkev, brambory a fazolky a opékej 3 minuty.
+      timer_sec: 180
+    - text: Vmíchej jogurt, garam masalu, kurkumu, chilli a půl lžičky soli a dus 5 minut.
+      timer_sec: 300
+    - text: Přidej hrášek, navrch rozprostři rýži a zalij vodou se zbylou solí. Nemíchej.
+    - text: Přiveď k varu, přikryj pokličkou, stáhni plamen na minimum a vař 15 minut. Pokličku nezvedej.
+      timer_sec: 900
+    - text: Odstav a nech 10 minut odpočinout pod pokličkou.
+      timer_sec: 600
+    - text: Mezitím na suché pánvi opraž kešu dozlatova.
+    - text: Rýži vidličkou opatrně prohrň se zeleninou, posyp osmaženou cibulkou, kešu a koriandrem. Bobkový list a skořici vylov.
+  tips: Basmati je nejlepší namočená, zrnka zůstanou dlouhá a nelepí se. Podávej s okurkovou raitou.
+en:
+  title: Vegetable biryani
+  summary: Indian spiced basmati rice with vegetables, yoghurt and crispy fried onion, cooked in one pot.
+  steps:
+    - text: Rinse the rice until the water runs clear, cover with cold water and leave to soak for 20 minutes. Then drain.
+      timer_sec: 1200
+    - text: Meanwhile, heat the ghee in a wide pot with a lid and fry the onion for about 10 minutes until deep golden and crisp. Set half aside for garnish.
+      timer_sec: 600
+    - text: Add the garlic, ginger, bay leaves and cinnamon to the pot and stir for a minute.
+      timer_sec: 60
+    - text: Add the carrots, potatoes and green beans and fry for 3 minutes.
+      timer_sec: 180
+    - text: Stir in the yoghurt, garam masala, turmeric, chilli and half a teaspoon of salt and simmer for 5 minutes.
+      timer_sec: 300
+    - text: Add the peas, spread the rice on top and pour in the water with the remaining salt. Do not stir.
+    - text: Bring to the boil, cover, turn the heat to the lowest setting and cook for 15 minutes. Do not lift the lid.
+      timer_sec: 900
+    - text: Take off the heat and let it rest covered for 10 minutes.
+      timer_sec: 600
+    - text: Meanwhile, toast the cashews in a dry frying pan until golden.
+    - text: Gently fluff the rice and vegetables with a fork and top with the fried onion, cashews and coriander. Remove the bay leaves and cinnamon.
+  tips: Basmati is best soaked; the grains stay long and do not stick. Serve with cucumber raita.

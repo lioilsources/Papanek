@@ -1,0 +1,103 @@
+slug: plum_jam_buns
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 3
+prep_min: 45
+cook_min: 30
+servings: 15
+tags:
+  - baking
+  - dessert
+  - vegetarian
+  - kids
+image_prompt: Golden Czech yeast buns baked close together, one pulled apart to show dark plum jam inside, dusted with powdered sugar on a plate.
+ingredients:
+  - ingredient: flour_semi
+    qty: 500
+    unit: g
+  - ingredient: milk
+    qty: 250
+    unit: ml
+    note_cs: vlažné
+    note_en: lukewarm
+  - ingredient: yeast_fresh
+    qty: 20
+    unit: g
+    note_cs: nebo 7 g sušeného droždí
+    note_en: or 7 g of dry yeast
+  - ingredient: sugar
+    qty: 70
+    unit: g
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+  - ingredient: egg_yolk
+    qty: 2
+    unit: ks
+  - ingredient: butter
+    qty: 150
+    unit: g
+    note_cs: 80 g rozpuštěného do těsta, zbytek na potírání
+    note_en: 80 g melted for the dough, the rest for brushing
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: jen nastrouhaná kůra
+    note_en: grated zest only
+  - ingredient: plum_jam
+    qty: 300
+    unit: g
+    note_cs: hustá povidla
+    note_en: thick plum butter
+  - ingredient: powdered_sugar
+    qty: 2
+    unit: lzice
+    note_cs: na posypání
+    note_en: for dusting
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Buchty s povidly
+  summary: Nadýchané kynuté buchty plněné švestkovými povidly a pečené těsně vedle sebe v pekáči. Babiččina klasika, která chce trpělivost a cvik.
+  steps:
+    - text: Droždí rozdrob do hrnku, přidej lžičku cukru a trochu vlažného mléka a nech 10 minut stát, až začne pěnit.
+      timer_sec: 600
+    - text: Do mísy dej mouku, zbytek cukru, vanilkový cukr, sůl a citronovou kůru. Přidej žloutky, droždí, zbylé mléko a 80 g rozpuštěného vlažného másla.
+    - text: Hněť asi 10 minut, až je těsto hladké, lesklé a odlepuje se od mísy. Má být měkké, ale nelepit se.
+      timer_sec: 600
+    - text: Mísu přikryj utěrkou a nech těsto na teplém místě kynout hodinu, až zdvojnásobí objem.
+      timer_sec: 3600
+    - text: Pekáč asi 25 × 35 cm vymaž máslem. Zbytek másla rozpusť na potírání.
+    - text: Vykynuté těsto vyklop na pomoučenou desku a rozválej ho na plát silný asi 1 cm. Nakrájej ho na 15 čtverců.
+    - text: Doprostřed každého čtverce dej lžičku povidel, rohy stáhni nahoru a pevně je spoj, aby povidla nevytekla.
+    - text: Buchty pokládej spojem dolů do pekáče těsně vedle sebe a každou potři ze stran máslem, aby se po upečení daly oddělit.
+    - text: Přikryj je a nech 20 minut dokynout. Mezitím předehřej troubu na 180 °C.
+      timer_sec: 1200
+    - text: Povrch potři máslem a peč asi 30 minut dozlatova. Hotové jsou, když na poklep zespodu zní dutě.
+      timer_sec: 1800
+    - text: Hned po upečení je potři zbylým máslem, nech je vychladnout a posyp moučkovým cukrem.
+  tips: Všechny suroviny měj pokojové teploty, ve studeném těstě droždí nekyne. Povidla musí být hustá, řídký džem by při pečení vytekl.
+en:
+  title: Plum jam buns
+  summary: Fluffy yeast buns filled with plum butter and baked snugly side by side in a pan. Grandma's classic that takes patience and practice.
+  steps:
+    - text: Crumble the yeast into a mug, add a teaspoon of sugar and a little lukewarm milk and let it stand for 10 minutes until foamy.
+      timer_sec: 600
+    - text: Put the flour, the rest of the sugar, the vanilla sugar, salt and lemon zest in a bowl. Add the yolks, the yeast, the rest of the milk and 80 g of melted, lukewarm butter.
+    - text: Knead for about 10 minutes until the dough is smooth, glossy and comes away from the bowl. It should be soft but not sticky.
+      timer_sec: 600
+    - text: Cover the bowl with a towel and let the dough rise in a warm place for an hour until doubled.
+      timer_sec: 3600
+    - text: Grease a baking pan of about 25 × 35 cm with butter. Melt the rest of the butter for brushing.
+    - text: Turn the risen dough out onto a floured board and roll it out to about 1 cm thick. Cut it into 15 squares.
+    - text: Put a teaspoon of plum butter in the middle of each square, pull the corners up and pinch them together firmly so the filling does not leak.
+    - text: Place the buns seam side down in the pan, snugly side by side, brushing the sides of each with butter so they pull apart after baking.
+    - text: Cover and let them rise for 20 minutes. Meanwhile, preheat the oven to 180 °C.
+      timer_sec: 1200
+    - text: Brush the tops with butter and bake for about 30 minutes until golden. They are done when they sound hollow when tapped underneath.
+      timer_sec: 1800
+    - text: Brush them with the remaining butter straight after baking, let them cool and dust with powdered sugar.
+  tips: Have all ingredients at room temperature; yeast will not rise in cold dough. The plum butter must be thick; runny jam would leak out during baking.

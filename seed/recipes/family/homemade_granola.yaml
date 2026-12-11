@@ -1,0 +1,71 @@
+slug: homemade_granola
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 6
+tags:
+  - breakfast
+  - snack
+  - vegetarian
+  - baking
+  - meal_prep
+image_prompt: A bowl of golden clustered homemade granola with almonds and dried apricot pieces over plain yogurt.
+ingredients:
+  - ingredient: oats_rolled
+    qty: 250
+    unit: g
+  - ingredient: almonds
+    qty: 60
+    unit: g
+    note_cs: hrubě nasekané
+    note_en: roughly chopped
+  - ingredient: apricots_dried
+    qty: 60
+    unit: g
+    note_cs: nakrájené na kostičky
+    note_en: diced
+  - ingredient: coconut_oil
+    qty: 3
+    unit: lzice
+    note_cs: rozpuštěný
+    note_en: melted
+  - ingredient: honey
+    qty: 4
+    unit: lzice
+  - ingredient: cinnamon
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Domácí granola
+  summary: Křupavá granola z ovesných vloček, mandlí a medu, která voní skořicí. Nasypeš ji do jogurtu nebo zaliješ mlékem.
+  steps:
+    - text: Předehřej troubu na 150 °C a plech vylož pečicím papírem.
+    - text: Ve velké míse smíchej vločky, mandle, skořici a sůl.
+    - text: Přilij rozpuštěný kokosový tuk s medem a promíchej, dokud nejsou všechny vločky vlhké a lesklé.
+    - text: Rozprostři směs na plech v tenké rovné vrstvě.
+    - text: Peč 25–30 minut a každých 10 minut granolu promíchej, aby se opekla rovnoměrně. Hotová je, když je zlatavá a voní.
+      timer_sec: 1800
+    - text: Vyndej plech a hned do granoly vmíchej sušené meruňky. Při pečení by ztvrdly a připálily se.
+    - text: Nech granolu na plechu úplně vychladnout, aspoň 30 minut. Křupavá bude až studená.
+      timer_sec: 1800
+  tips: Skladuj ji v uzavřené sklenici, vydrží 2–3 týdny. Pokud chceš větší hrudky, při pečení ji nemíchej a po vychladnutí ji nalámej.
+en:
+  title: Homemade granola
+  summary: Crunchy granola made from oats, almonds and honey, fragrant with cinnamon. Sprinkle it over yogurt or pour milk over it.
+  steps:
+    - text: Preheat the oven to 150 °C and line a baking tray with parchment paper.
+    - text: In a large bowl, mix the oats, almonds, cinnamon and salt.
+    - text: Pour in the melted coconut oil with the honey and stir until all the oats are moist and glossy.
+    - text: Spread the mixture on the tray in a thin, even layer.
+    - text: Bake for 25–30 minutes, stirring every 10 minutes so it toasts evenly. It is done when golden and fragrant.
+      timer_sec: 1800
+    - text: Take out the tray and stir in the dried apricots straight away. They would harden and burn if baked.
+    - text: Let the granola cool completely on the tray, at least 30 minutes. It only turns crunchy once cold.
+      timer_sec: 1800
+  tips: Store it in a closed jar; it keeps for 2–3 weeks. For bigger clusters, do not stir it while baking and break it up once cool.

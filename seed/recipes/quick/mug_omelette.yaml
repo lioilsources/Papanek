@@ -1,0 +1,72 @@
+slug: mug_omelette
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 3
+cook_min: 2
+servings: 1
+tags:
+  - quick
+  - breakfast
+  - no_oven
+  - one_pot
+image_prompt: A fluffy egg omelette with bits of ham, cheese and chives puffed up in a white mug standing on a small plate.
+ingredients:
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: milk
+    qty: 1
+    unit: lzice
+  - ingredient: ham
+    qty: 1
+    unit: platek
+    optional: true
+    note_cs: nakrájená na kousky
+    note_en: chopped
+  - ingredient: eidam
+    qty: 20
+    unit: g
+    optional: true
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: chives
+    qty: 1
+    unit: lzicka
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: black_pepper
+  - ingredient: cooking_spray
+    note_cs: nebo kapka oleje na vymazání hrnku
+    note_en: or a drop of oil for greasing the mug
+cs:
+  title: Hrnková omeleta
+  summary: Omeleta upečená přímo v hrnku v mikrovlnce. Snídaně za tři minuty a skoro bez nádobí.
+  steps:
+    - text: Větší hrnek vhodný do mikrovlnky vymaž olejem nebo sprejem, aby se k němu vejce nepřichytila.
+    - text: Rozklepni do něj vejce, přidej mléko, sůl a pepř a vidličkou prošlehej dohladka.
+    - text: Vmíchej šunku, sýr a pažitku.
+    - text: Hrnek dej do mikrovlnky a ohřívej na plný výkon 45 sekund.
+      timer_sec: 45
+    - text: Vyndej hrnek (je horký, drž ho utěrkou), vejce vidličkou promíchej a ohřívej dalších 30–45 sekund, dokud nejsou vejce ztuhlá a nadýchaná.
+      timer_sec: 45
+    - text: Nech minutu stát, omeleta trochu splaskne, a jez rovnou z hrnku.
+  tips: Hrnek plň nejvýš do poloviny, omeleta se v mikrovlnce nafoukne. Když je ještě tekutá, přidávej po 15 sekundách, jinak bude gumová.
+en:
+  title: Mug omelette
+  summary: An omelette cooked right in a mug in the microwave. Breakfast in three minutes with hardly any washing up.
+  steps:
+    - text: Grease a large microwave-safe mug with oil or spray so the eggs do not stick.
+    - text: Crack the eggs into it, add the milk, salt and pepper and beat with a fork until smooth.
+    - text: Stir in the ham, cheese and chives.
+    - text: Put the mug in the microwave and heat on full power for 45 seconds.
+      timer_sec: 45
+    - text: Take out the mug (it is hot, hold it with a towel), stir the eggs with a fork and heat for another 30–45 seconds, until set and fluffy.
+      timer_sec: 45
+    - text: Let it stand for a minute, it will sink a little, and eat it straight from the mug.
+  tips: Fill the mug no more than halfway; the omelette puffs up in the microwave. If it is still runny, add 15 seconds at a time, or it turns rubbery.

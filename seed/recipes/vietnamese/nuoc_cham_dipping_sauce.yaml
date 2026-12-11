@@ -1,0 +1,69 @@
+slug: nuoc_cham_dipping_sauce
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+- quick
+- no_oven
+- meal_prep
+image_prompt: A small bowl of clear amber Vietnamese dipping sauce with floating garlic, red chili slices and carrot shreds on a plate, with lime wedges beside it.
+ingredients:
+- ingredient: fish_sauce
+  qty: 4
+  unit: lzice
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+- ingredient: lime
+  qty: 2
+  unit: ks
+  note_cs: šťáva, asi 4 lžíce
+  note_en: juice, about 4 tbsp
+- ingredient: water
+  qty: 150
+  unit: ml
+  note_cs: vlažná
+  note_en: lukewarm
+- ingredient: garlic
+  qty: 2
+  unit: strouzek
+  note_cs: nasekaný nadrobno
+  note_en: finely minced
+- ingredient: birds_eye_chili
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: na tenká kolečka
+  note_en: thinly sliced
+- ingredient: carrot
+  qty: 0.5
+  unit: ks
+  optional: true
+  note_cs: nastrouhaná na tenké nudličky
+  note_en: finely shredded
+cs:
+  title: Rybí omáčka nước chấm
+  summary: Sladkokyselá vietnamská omáčka z rybí omáčky, limetky, cukru a česneku. Patří k závitkům, palačinkám, grilovanému masu i nudlovým miskám.
+  steps:
+  - text: Do misky dej cukr a zalij ho vlažnou vodou. Míchej, až se cukr úplně rozpustí.
+  - text: Přilij limetkovou šťávu a rybí omáčku a promíchej.
+  - text: Ochutnej. Omáčka má být zároveň sladká, kyselá i slaná a žádná chuť nesmí přebíjet ostatní. Podle potřeby přidej cukr, limetku nebo vodu.
+  - text: Vmíchej česnek, chilli a mrkev.
+  - text: Nech omáčku 5 minut odležet, aby česnek vyplaval na hladinu a chutě se spojily.
+    timer_sec: 300
+  tips: Česnek a chilli přidávej až do hotové sladké omáčky, pak plavou na hladině a nepadají ke dnu. V uzavřené sklenici vydrží omáčka v lednici asi týden.
+en:
+  title: Nuoc cham dipping sauce
+  summary: A sweet and sour Vietnamese sauce of fish sauce, lime, sugar and garlic. It goes with spring rolls, pancakes, grilled meat and noodle bowls.
+  steps:
+  - text: Put the sugar in a bowl and pour over the lukewarm water. Stir until the sugar dissolves completely.
+  - text: Add the lime juice and fish sauce and stir.
+  - text: Taste. The sauce should be sweet, sour and salty at once, with no flavour overpowering the others. Add sugar, lime or water as needed.
+  - text: Stir in the garlic, chili and carrot.
+  - text: Let the sauce sit for 5 minutes so the garlic floats to the top and the flavours come together.
+    timer_sec: 300
+  tips: Add the garlic and chili only once the sauce is sweetened; that way they float instead of sinking. In a closed jar, the sauce keeps in the fridge for about a week.

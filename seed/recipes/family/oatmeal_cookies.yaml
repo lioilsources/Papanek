@@ -1,0 +1,74 @@
+slug: oatmeal_cookies
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 12
+servings: 16
+tags:
+  - snack
+  - dessert
+  - kids
+  - budget
+  - baking
+  - vegetarian
+image_prompt: Golden chewy oatmeal cookies with visible oat flakes on a white plate.
+ingredients:
+  - ingredient: oats_rolled
+    qty: 150
+    unit: g
+  - ingredient: flour_plain
+    qty: 80
+    unit: g
+  - ingredient: butter
+    qty: 100
+    unit: g
+  - ingredient: brown_sugar
+    qty: 80
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: baking_powder
+    qty: 0.5
+    unit: lzicka
+  - ingredient: cinnamon
+    qty: 0.5
+    unit: lzicka
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Ovesné sušenky
+  summary: Měkké ovesné sušenky s nádechem skořice. Těsto se jen zamíchá v jedné míse a za čtvrt hodiny jsou upečené.
+  steps:
+    - text: Předehřej troubu na 180 °C a plech vylož pečicím papírem.
+    - text: V malém hrnci na mírném plameni rozpusť máslo a nech ho 5 minut zchladnout.
+      timer_sec: 300
+    - text: Ve velké míse rozmíchej rozpuštěné máslo s cukrem, vejcem a vanilkou do hladka.
+    - text: Přidej vločky, mouku, kypřicí prášek, skořici a sůl a promíchej na husté lepivé těsto.
+    - text: Navlhčenýma rukama tvoř kuličky velké jako vlašský ořech a klaď je na plech s mezerami 4 cm. Každou lehce zmáčkni dlaní.
+    - text: Peč 10–12 minut, dokud nejsou okraje zlatavé. Střed bude ještě měkký.
+      timer_sec: 720
+    - text: Nech sušenky 5 minut ztuhnout na plechu a pak je přendej na mřížku.
+      timer_sec: 300
+  tips: Do těsta můžeš přidat hrst rozinek nebo čokoládových kapek. V plechové krabici vydrží týden.
+en:
+  title: Oatmeal cookies
+  summary: Soft oatmeal cookies with a hint of cinnamon. The dough is stirred in one bowl and they bake in a quarter of an hour.
+  steps:
+    - text: Preheat the oven to 180 °C and line a baking tray with parchment paper.
+    - text: Melt the butter in a small pot over low heat and let it cool for 5 minutes.
+      timer_sec: 300
+    - text: In a large bowl, stir the melted butter with the sugar, egg and vanilla until smooth.
+    - text: Add the oats, flour, baking powder, cinnamon and salt and mix into a thick, sticky dough.
+    - text: With wet hands, roll walnut-sized balls and place them on the tray 4 cm apart. Flatten each one slightly with your palm.
+    - text: Bake for 10–12 minutes until the edges are golden. The centres will still be soft.
+      timer_sec: 720
+    - text: Let the cookies firm up on the tray for 5 minutes, then move them to a wire rack.
+      timer_sec: 300
+  tips: You can add a handful of raisins or chocolate chips to the dough. They keep for a week in a tin.

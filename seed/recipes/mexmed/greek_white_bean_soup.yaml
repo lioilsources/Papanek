@@ -1,0 +1,94 @@
+slug: greek_white_bean_soup
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - soup
+  - vegetarian
+  - vegan
+  - budget
+  - one_pot
+  - no_oven
+image_prompt: A plate holding a bowl of thick Greek white bean soup in a light tomato broth with carrot and celery, drizzled with olive oil and sprinkled with parsley, with crusty bread.
+ingredients:
+  - ingredient: beans_white_canned
+    qty: 2
+    unit: plechovka
+    note_cs: propláchnuté a scezené
+    note_en: rinsed and drained
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+  - ingredient: celery
+    qty: 2
+    unit: stonek
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: dried_thyme
+    qty: 1
+    unit: lzicka
+  - ingredient: bay_leaf
+    qty: 1
+    unit: ks
+  - ingredient: water
+    qty: 1
+    unit: l
+  - ingredient: stock_cube
+    qty: 1
+    unit: kostka
+    note_cs: zeleninový
+    note_en: vegetable
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Řecká fazolová polévka
+  summary: Fasolada, hustá řecká polévka z bílých fazolí s mrkví, celerem a rajčatovým protlakem, dochucená olivovým olejem a citronem.
+  steps:
+    - text: Cibuli, mrkev a celer nakrájej na malé kostičky, česnek na plátky.
+    - text: V hrnci rozehřej 3 lžíce oleje a cibuli, mrkev a celer na něm smaž 7 minut, dokud nezměknou.
+      timer_sec: 420
+    - text: Přidej česnek a protlak a minutu míchej.
+      timer_sec: 60
+    - text: Přidej fazole, tymián, bobkový list, vodu a rozdrobenou kostku a přiveď k varu.
+    - text: Stáhni plamen, přikryj pokličkou a vař mírně 20 minut, dokud mrkev není úplně měkká.
+      timer_sec: 1200
+    - text: Vyndej bobkový list. Naběračkou fazolí rozmačkej o stěnu hrnce, polévka zhoustne.
+    - text: Osol, opepři a vmíchej šťávu z půlky citronu a nasekanou petrželku.
+    - text: Nalij do talířů a každou porci pokapej zbylým olejem. Podávej s chlebem.
+  tips: Olivový olej na konci je pro fasoladu typický, nevynechávej ho. Bujón je slaný, proto sůl přidej až po ochutnání.
+en:
+  title: Greek white bean soup
+  summary: Fasolada, a thick Greek soup of white beans with carrot, celery and tomato paste, finished with olive oil and lemon.
+  steps:
+    - text: Dice the onion, carrots and celery finely and slice the garlic.
+    - text: Heat 3 tablespoons of oil in a pot and fry the onion, carrots and celery for 7 minutes, until soft.
+      timer_sec: 420
+    - text: Add the garlic and tomato paste and stir for a minute.
+      timer_sec: 60
+    - text: Add the beans, thyme, bay leaf, water and the crumbled stock cube and bring to a boil.
+    - text: Turn down the heat, cover and simmer gently for 20 minutes, until the carrots are completely soft.
+      timer_sec: 1200
+    - text: Remove the bay leaf. Mash a ladleful of beans against the side of the pot to thicken the soup.
+    - text: Season with salt and pepper and stir in the juice of half a lemon and the chopped parsley.
+    - text: Ladle into bowls and drizzle each serving with the remaining oil. Serve with bread.
+  tips: The olive oil at the end is typical of fasolada, so do not skip it. Stock cubes are salty, so add salt only after tasting.

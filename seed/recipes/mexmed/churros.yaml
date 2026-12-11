@@ -1,0 +1,80 @@
+slug: churros
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 2
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+  - dessert
+  - snack
+  - kids
+  - no_oven
+image_prompt: A plate of golden ridged churros rolled in cinnamon sugar.
+ingredients:
+  - ingredient: water
+    qty: 250
+    unit: ml
+  - ingredient: butter
+    qty: 50
+    unit: g
+  - ingredient: sugar
+    qty: 100
+    unit: g
+    note_cs: 1 lžíce do těsta, zbytek na obalení
+    note_en: 1 tablespoon for the dough, the rest for coating
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: flour_plain
+    qty: 150
+    unit: g
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 750
+    unit: ml
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: cinnamon
+    qty: 2
+    unit: lzicka
+cs:
+  title: Churros
+  summary: Smažené proužky z odpalovaného těsta obalené ve skořicovém cukru. Zvenku křupavé, uvnitř vláčné.
+  steps:
+    - text: Do hrnce dej vodu, máslo, 1 lžíci cukru a sůl a přiveď k varu.
+    - text: Stáhni plamen na mírný, vsyp najednou mouku a míchej vařečkou asi minutu, dokud se těsto nespojí do koule a neodlepí se od stěn.
+    - text: Přendej těsto do mísy a nech ho 5 minut zchladnout.
+      timer_sec: 300
+    - text: Po jednom vmíchej vejce a vanilku. Míchej, dokud těsto není hladké, lesklé a hodně husté.
+    - text: Těsto dej do pevného zdobicího sáčku s velkou hvězdicovou špičkou.
+    - text: Ve vysokém hrnci rozehřej olej na 180 °C. Bez teploměru to poznáš tak, že kousek těsta hned vyplave a kolem něj bublá.
+    - text: Vytlač do oleje 3–4 proužky dlouhé asi 10 cm a odřízni je nůžkami. Pozor, olej prská, k hrnci se nenakláněj.
+    - text: Smaž je 3–4 minuty a obracej, dokud nejsou ze všech stran zlatohnědé.
+      timer_sec: 210
+    - text: Vyndej je děrovanou lžící na papírovou utěrku. Stejně usmaž zbytek těsta.
+    - text: Zbylý cukr smíchej se skořicí a ještě teplé churros v něm obal. Podávej hned.
+  tips: Když olej není dost horký, churros nasáknou tukem; když je moc horký, zvenku zhnědnou a uvnitř zůstanou syrové. Hvězdicová špička je důležitá, s hladkými churros by mohly v oleji prasknout.
+en:
+  title: Churros
+  summary: Fried strips of choux dough rolled in cinnamon sugar. Crisp on the outside, soft inside.
+  steps:
+    - text: Put the water, butter, 1 tablespoon of sugar and the salt in a pot and bring to a boil.
+    - text: Turn the heat down to low, add the flour all at once and stir with a wooden spoon for about a minute, until the dough comes together in a ball and pulls away from the sides.
+    - text: Move the dough to a bowl and let it cool for 5 minutes.
+      timer_sec: 300
+    - text: Beat in the eggs one at a time with the vanilla. Mix until the dough is smooth, glossy and very thick.
+    - text: Put the dough into a sturdy piping bag with a large star nozzle.
+    - text: Heat the oil to 180 °C in a tall pot. Without a thermometer, a piece of dough should float up at once and bubble.
+    - text: Pipe 3–4 strips about 10 cm long into the oil, cutting them off with scissors. Careful, the oil spits; do not lean over the pot.
+    - text: Fry them for 3–4 minutes, turning, until golden brown on all sides.
+      timer_sec: 210
+    - text: Lift them out with a slotted spoon onto paper towel. Fry the rest of the dough the same way.
+    - text: Mix the remaining sugar with the cinnamon and roll the churros in it while still warm. Serve right away.
+  tips: If the oil is not hot enough, the churros soak up fat; if it is too hot, they brown outside and stay raw inside. The star nozzle matters, as smooth churros can burst in the oil.

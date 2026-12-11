@@ -1,0 +1,90 @@
+slug: oyster_mushroom_goulash_soup
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - soup
+  - budget
+  - vegan
+  - vegetarian
+image_prompt: A bowl of rusty red paprika soup with strips of oyster mushroom and potato cubes, sprinkled with marjoram, with bread on the side.
+ingredients:
+  - ingredient: oyster_mushroom
+    qty: 400
+    unit: g
+  - ingredient: onion
+    qty: 2
+    unit: ks
+  - ingredient: potato
+    qty: 2
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: sunflower_oil
+    qty: 4
+    unit: lzice
+  - ingredient: sweet_paprika
+    qty: 2
+    unit: lzice
+  - ingredient: hot_paprika
+    qty: 0.5
+    unit: lzicka
+    optional: true
+  - ingredient: tomato_paste
+    qty: 1
+    unit: lzice
+  - ingredient: flour_plain
+    qty: 3
+    unit: lzice
+  - ingredient: caraway
+    qty: 1
+    unit: lzicka
+  - ingredient: marjoram
+    qty: 1
+    unit: lzice
+  - ingredient: vegetable_stock
+    qty: 1.2
+    unit: l
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Dršťková polévka z hlívy
+  summary: Paprikou vonící polévka s majoránkou a česnekem, kde nudličky hlívy nahrazují dršťky. Chutná jako ta z hospody, ale je bez masa.
+  steps:
+    - text: Hlívu natrhej nebo nakrájej na nudličky široké asi 1 cm, aby připomínaly dršťky. Cibuli nakrájej nadrobno, brambory oloupej a nakrájej na kostičky.
+    - text: V hrnci rozehřej olej a cibuli na něm smaž asi 8 minut, až zezlátne.
+      timer_sec: 480
+    - text: Přidej hlívu a opékej ji 5 minut, až změkne a lehce zezlátne.
+      timer_sec: 300
+    - text: Přisyp mouku a za stálého míchání ji 2 minuty opékej.
+      timer_sec: 120
+    - text: Stáhni hrnec z ohně, vmíchej obě papriky a protlak a hned přilij trochu vývaru. Paprika se na horkém tuku snadno spálí a zhořkne.
+    - text: Postupně přilij zbytek vývaru a rozmíchej dohladka. Přidej brambory a kmín.
+    - text: Vař na mírném ohni 20 minut, až brambory změknou a polévka zhoustne.
+      timer_sec: 1200
+    - text: Přidej prolisovaný česnek a majoránku, osol, opepři a vař ještě 2 minuty.
+      timer_sec: 120
+  tips: Majoránku před přidáním promni mezi dlaněmi, víc provoní. Polévka je druhý den ještě lepší.
+en:
+  title: Oyster mushroom goulash soup
+  summary: A paprika soup with marjoram and garlic in which strips of oyster mushroom stand in for tripe. Tastes like the pub classic, but meat-free.
+  steps:
+    - text: Tear or cut the oyster mushrooms into strips about 1 cm wide so they resemble tripe. Finely chop the onion; peel and dice the potatoes.
+    - text: Heat the oil in a pot and fry the onion for about 8 minutes until golden.
+      timer_sec: 480
+    - text: Add the mushrooms and fry for 5 minutes until soft and lightly golden.
+      timer_sec: 300
+    - text: Add the flour and cook for 2 minutes, stirring constantly.
+      timer_sec: 120
+    - text: Take the pot off the heat, stir in both paprikas and the tomato paste and immediately add a little stock. Paprika burns easily in hot fat and turns bitter.
+    - text: Gradually pour in the rest of the stock and stir until smooth. Add the potatoes and caraway.
+    - text: Simmer over low heat for 20 minutes until the potatoes are soft and the soup has thickened.
+      timer_sec: 1200
+    - text: Add the crushed garlic and marjoram, season with salt and pepper and simmer for 2 more minutes.
+      timer_sec: 120
+  tips: Rub the marjoram between your palms before adding it for more aroma. The soup is even better the next day.

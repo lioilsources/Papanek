@@ -1,0 +1,93 @@
+slug: chicken_and_pea_risotto
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 35
+servings: 4
+tags:
+  - one_pot
+  - main
+  - kids
+  - no_oven
+image_prompt: A plate of creamy risotto with pieces of chicken and bright green peas, sprinkled with grated parmesan.
+ingredients:
+  - ingredient: rice_arborio
+    qty: 300
+    unit: g
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: green_peas
+    qty: 200
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: chicken_stock
+    qty: 1.2
+    unit: l
+    note_cs: horký
+    note_en: hot
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: parmesan
+    qty: 40
+    unit: g
+    optional: true
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Rizoto s kuřetem a hráškem
+  summary: Krémové rizoto s kousky kuřete a sladkým hráškem, uvařené v jednom hrnci. Jídlo, které děti snědí do posledního zrnka.
+  steps:
+    - text: Kuřecí kostičky osol a opepři. V širokém hrnci rozehřej lžíci oleje a maso opékej 3–4 minuty, dokud není ze všech stran bílé. Vyndej ho na talíř.
+      timer_sec: 240
+    - text: Do hrnce přilij zbylý olej a na mírném plameni osmahni cibuli do sklovita, asi 4 minuty. Přidej česnek a míchej půl minuty.
+      timer_sec: 240
+    - text: Vsyp rýži a 1–2 minuty ji za stálého míchání opékej, až zrna zprůsvitní na okrajích.
+      timer_sec: 120
+    - text: Přilij naběračku horkého vývaru a míchej, dokud ho rýže nevsákne.
+    - text: Takhle přilévej vývar po naběračkách a často míchej, celkem asi 18 minut. Rýže je hotová, když je měkká, ale uprostřed má ještě lehký skus.
+      timer_sec: 1080
+    - text: Asi 5 minut před koncem vrať do hrnce maso i se šťávou a přisyp hrášek.
+    - text: Stáhni hrnec z plotny, vmíchej máslo a parmazán a dochuť solí a pepřem.
+    - text: Přikryj pokličkou a nech 2 minuty odpočinout, pak hned podávej. Maso musí být uvnitř bílé.
+      timer_sec: 120
+  tips: Vývar musí být horký, studený by vaření zastavil. Rizoto má na talíři pomalu téct; když je moc husté, vmíchej ještě trochu vývaru.
+en:
+  title: Chicken and pea risotto
+  summary: Creamy risotto with pieces of chicken and sweet peas, cooked in one pot. A dish kids eat down to the last grain.
+  steps:
+    - text: Season the chicken with salt and pepper. Heat a tablespoon of oil in a wide pot and cook the chicken for 3–4 minutes until white on all sides. Move it to a plate.
+      timer_sec: 240
+    - text: Add the remaining oil to the pot and gently fry the onion over low heat until translucent, about 4 minutes. Add the garlic and stir for half a minute.
+      timer_sec: 240
+    - text: Add the rice and toast it for 1–2 minutes, stirring constantly, until the grains turn translucent at the edges.
+      timer_sec: 120
+    - text: Add a ladle of hot stock and stir until the rice absorbs it.
+    - text: Keep adding stock a ladle at a time, stirring often, for about 18 minutes in total. The rice is done when it is soft but still has a slight bite in the centre.
+      timer_sec: 1080
+    - text: About 5 minutes before the end, return the chicken with its juices to the pot and add the peas.
+    - text: Take the pot off the heat, stir in the butter and parmesan and season with salt and pepper.
+    - text: Cover and let it rest for 2 minutes, then serve straight away. The chicken must be white inside.
+      timer_sec: 120
+  tips: The stock must be hot; cold stock would stop the cooking. Risotto should slowly flow on the plate; if it is too thick, stir in a little more stock.

@@ -1,0 +1,83 @@
+slug: patatas_bravas
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - side
+  - budget
+  - spicy
+image_prompt: A plate of crisp golden roasted potato chunks drizzled with smoky red bravas sauce and sprinkled with chopped parsley.
+ingredients:
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: pevné, nejlépe varný typ A
+    note_en: waxy
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+  - ingredient: salt
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: smoked_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_powder
+    qty: 0.5
+    unit: lzicka
+  - ingredient: flour_plain
+    qty: 1
+    unit: lzice
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 200
+    unit: ml
+  - ingredient: red_wine_vinegar
+    qty: 1
+    unit: lzice
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Patatas bravas
+  summary: Španělské tapas z křupavých kousků brambor s pikantní omáčkou z uzené papriky. Tady je pečeme v troubě místo smažení.
+  steps:
+    - text: Předehřej troubu na 220 °C a plech vylož pečicím papírem.
+    - text: Brambory oloupej a nakrájej na kostky asi 3 cm velké. Osuš je utěrkou.
+    - text: Na plechu je promíchej se 3 lžícemi oleje a lžičkou soli a rozlož v jedné vrstvě, aby se nedotýkaly.
+    - text: Peč 35 minut, v polovině je obrať. Hotové jsou zlaté, křupavé a vidlička jimi projede snadno.
+      timer_sec: 2100
+    - text: Mezitím na omáčku v malém hrnci rozehřej zbylý olej na mírném plameni a přidej prolisovaný česnek. Míchej půl minuty, nesmí zhnědnout.
+    - text: Přidej obě papriky, chilli a mouku a míchej 30 sekund.
+    - text: Vmíchej protlak, za stálého míchání přilij vodu a ocet a vař 5 minut, dokud omáčka nezhoustne. Osol.
+      timer_sec: 300
+    - text: Brambory dej na talíř, přelij je teplou omáčkou a posyp nasekanou petrželkou.
+  tips: Uzená paprika se rychle pálí a hořkne, proto ji na oleji jen krátce zamíchej. Kdo nechce pálivé, vynech chilli.
+en:
+  title: Patatas bravas
+  summary: Spanish tapas of crisp potato chunks with a spicy smoked paprika sauce. Here they are oven-roasted instead of fried.
+  steps:
+    - text: Preheat the oven to 220 °C and line a baking tray with parchment paper.
+    - text: Peel the potatoes and cut them into chunks about 3 cm across. Pat them dry with a towel.
+    - text: On the tray, toss them with 3 tablespoons of oil and a teaspoon of salt and spread them in a single layer so they do not touch.
+    - text: Roast for 35 minutes, turning them halfway. They are done when golden, crisp and a fork slides in easily.
+      timer_sec: 2100
+    - text: Meanwhile, for the sauce, warm the remaining oil in a small pot over low heat and add the crushed garlic. Stir for half a minute; it must not brown.
+    - text: Add both paprikas, the chilli powder and the flour and stir for 30 seconds.
+    - text: Stir in the tomato paste, then gradually pour in the water and vinegar while stirring and simmer for 5 minutes, until the sauce thickens. Season with salt.
+      timer_sec: 300
+    - text: Put the potatoes on a plate, pour over the warm sauce and sprinkle with chopped parsley.
+  tips: Smoked paprika burns and turns bitter quickly, so only stir it in the oil briefly. Leave out the chilli if you do not like heat.

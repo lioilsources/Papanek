@@ -1,0 +1,75 @@
+slug: mug_cake
+pack: quick
+cuisine: quick
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 5
+cook_min: 2
+servings: 1
+tags:
+  - dessert
+  - quick
+  - kids
+  - vegetarian
+  - no_oven
+image_prompt: A fluffy chocolate cake risen to the rim of a large mug, dusted with powdered sugar, with a spoon beside it.
+ingredients:
+  - ingredient: flour_plain
+    qty: 4
+    unit: lzice
+  - ingredient: sugar
+    qty: 3
+    unit: lzice
+  - ingredient: cocoa_powder
+    qty: 2
+    unit: lzice
+  - ingredient: baking_powder
+    qty: 0.25
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: milk
+    qty: 4
+    unit: lzice
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: chocolate_chips
+    qty: 1
+    unit: lzice
+    optional: true
+  - ingredient: powdered_sugar
+    qty: 1
+    unit: lzicka
+    optional: true
+    note_cs: na posypání
+    note_en: for dusting
+cs:
+  title: Hrnkový koláč
+  summary: Vláčný čokoládový koláček pro jednoho, upečený v hrnku v mikrovlnce za minutu a půl. Na chuť na sladké, když se ti nechce zapínat troubu.
+  steps:
+    - text: Vezmi velký hrnek do mikrovlnky, aspoň na 300 ml, bez kovového zdobení.
+    - text: Do hrnku dej mouku, cukr, kakao, prášek do pečiva a špetku soli. Promíchej vidličkou, ať v kakau nezůstanou hrudky.
+    - text: Přilij mléko a olej a míchej vidličkou, dokud nevznikne hladké husté těsto. Prohrábni i dno a rohy hrnku, aby tam nezůstala suchá mouka.
+    - text: Když chceš, vmíchej čokoládové kousky.
+    - text: Peč v mikrovlnce na plný výkon (800 W) asi 80 sekund. Koláč je hotový, když vyběhne nad okraj a povrch už nevypadá mokře.
+      timer_sec: 80
+    - text: Hrnek je horký, vyndej ho chňapkou. Nech koláč minutu odpočinout, dopeče se.
+      timer_sec: 60
+    - text: Posyp ho moučkovým cukrem a jez lžičkou rovnou z hrnku.
+  tips: Silnější mikrovlnka (1000 W) stačí na 60 sekund. Raději peč kratší dobu a případně přidej 10 sekund, převařený koláč je gumový.
+en:
+  title: Mug cake
+  summary: A moist chocolate cake for one, baked in a mug in the microwave in a minute and a half. For a sweet craving when you do not feel like turning on the oven.
+  steps:
+    - text: Take a large microwave-safe mug, at least 300 ml, with no metal decoration.
+    - text: Put the flour, sugar, cocoa, baking powder and a pinch of salt into the mug. Mix with a fork so no lumps of cocoa remain.
+    - text: Pour in the milk and oil and stir with the fork until you have a smooth, thick batter. Scrape the bottom and edges of the mug so no dry flour is left.
+    - text: If you like, stir in the chocolate chips.
+    - text: Microwave on full power (800 W) for about 80 seconds. The cake is done when it has risen above the rim and the top no longer looks wet.
+      timer_sec: 80
+    - text: The mug is hot, so take it out with an oven glove. Let the cake rest for a minute; it finishes cooking.
+      timer_sec: 60
+    - text: Dust it with powdered sugar and eat it with a spoon straight from the mug.
+  tips: A stronger microwave (1000 W) needs only 60 seconds. Cook it for less time and add 10 seconds if needed; an overcooked cake turns rubbery.

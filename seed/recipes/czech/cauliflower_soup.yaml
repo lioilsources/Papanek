@@ -1,0 +1,87 @@
+slug: cauliflower_soup
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 30
+servings: 4
+tags:
+  - vegetarian
+  - soup
+  - budget
+image_prompt: A bowl of light creamy Czech cauliflower soup with small cauliflower florets, potato and carrot pieces, sprinkled with parsley.
+ingredients:
+  - ingredient: cauliflower
+    qty: 1
+    unit: hlava
+    note_cs: menší, asi 600 g
+    note_en: smaller, about 600 g
+  - ingredient: potato
+    qty: 2
+    unit: ks
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: flour_plain
+    qty: 3
+    unit: lzice
+  - ingredient: vegetable_stock
+    qty: 1.2
+    unit: l
+    note_cs: nebo voda s bujonem
+    note_en: or water with a stock cube
+  - ingredient: milk
+    qty: 200
+    unit: ml
+  - ingredient: nutmeg
+    qty: 1
+    unit: stipka
+  - ingredient: egg_yolk
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: na zjemnění
+    note_en: for richness
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Květáková polévka
+  summary: Jemná zahuštěná polévka s kousky květáku, brambor a mrkve, ochucená muškátovým oříškem. Rychlá a levná polévka, jak ji vařívala babička.
+  steps:
+    - text: Květák rozeber na malé růžičky. Brambory a mrkev oloupej a nakrájej na kostičky.
+    - text: V hrnci rozpusť máslo, přisyp mouku a za stálého míchání ji opékej 2 minuty, až světle zezlátne.
+      timer_sec: 120
+    - text: Postupně přilévej vývar a metlou šlehej, aby nevznikly hrudky.
+    - text: Přidej brambory a mrkev, přiveď k varu a vař 10 minut.
+      timer_sec: 600
+    - text: Přidej květák a vař dalších 10 minut, dokud není měkký, ale nerozpadá se.
+      timer_sec: 600
+    - text: Přilij mléko, přidej muškátový oříšek, osol a opepři a nech jen krátce přejít varem.
+    - text: Pokud chceš polévku zjemnit, rozšlehej žloutek s naběračkou polévky a vmíchej ho do hrnce mimo oheň. Pak už polévku nevař.
+    - text: Podávej posypanou petrželkou.
+  tips: Pár růžiček květáku můžeš rozmačkat vidličkou přímo v hrnci, polévka bude hustší. Mladý květák se vaří rychleji, zkoušej ho vidličkou.
+en:
+  title: Cauliflower soup
+  summary: A delicate thickened soup with pieces of cauliflower, potato and carrot, seasoned with nutmeg. A quick, cheap soup just like grandma made.
+  steps:
+    - text: Break the cauliflower into small florets. Peel the potatoes and carrot and dice them.
+    - text: Melt the butter in a pot, add the flour and cook for 2 minutes, stirring constantly, until pale golden.
+      timer_sec: 120
+    - text: Gradually pour in the stock, whisking so no lumps form.
+    - text: Add the potatoes and carrot, bring to a boil and cook for 10 minutes.
+      timer_sec: 600
+    - text: Add the cauliflower and cook for another 10 minutes until it is soft but not falling apart.
+      timer_sec: 600
+    - text: Pour in the milk, add the nutmeg, season with salt and pepper and just bring it back to a boil.
+    - text: To make the soup richer, whisk the egg yolk with a ladle of soup and stir it into the pot off the heat. Do not boil the soup after that.
+    - text: Serve sprinkled with parsley.
+  tips: Mash a few florets with a fork right in the pot for a thicker soup. Young cauliflower cooks faster, so test it with a fork.

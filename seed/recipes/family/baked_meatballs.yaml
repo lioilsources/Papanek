@@ -1,0 +1,77 @@
+slug: baked_meatballs
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 20
+servings: 4
+tags:
+  - main
+  - kids
+image_prompt: Golden brown baked meatballs on a white plate, sprinkled with chopped parsley.
+ingredients:
+  - ingredient: ground_beef
+    qty: 500
+    unit: g
+  - ingredient: bread
+    qty: 2
+    unit: platek
+    note_cs: bez kůrky
+    note_en: crusts removed
+  - ingredient: milk
+    qty: 100
+    unit: ml
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená najemno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: breadcrumbs
+    qty: 30
+    unit: g
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+cs:
+  title: Masové kuličky z trouby
+  summary: Šťavnaté masové kuličky upečené v troubě bez stání u plotny. Hodí se k bramborové kaši, rýži nebo do rajčatové omáčky s těstovinami.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Chleba natrhej na kousky, zalij ho mlékem a nech 5 minut nasáknout. Pak ho vymačkej.
+      timer_sec: 300
+    - text: Na pánvi rozehřej lžíci oleje a na mírném plameni osmahni cibuli do sklovita, asi 5 minut. Nech ji vychladnout.
+      timer_sec: 300
+    - text: Ve velké míse smíchej maso, chleba, cibuli, česnek, vejce, strouhanku, sůl a pepř.
+    - text: Hmotu promačkej rukama, dokud se dobře nespojí.
+    - text: Navlhčenýma rukama tvoř kuličky velké jako vlašský ořech, vyjde asi 20 kusů. Rozlož je na plech s malými mezerami.
+    - text: Kuličky potři zbylým olejem a peč 18–20 minut, dokud nejsou zlatohnědé. Uvnitř nesmí být růžové, rozkroj jednu na zkoušku.
+      timer_sec: 1200
+  tips: Pokud nemáš chleba, stačí namočený rohlík. Upečené kuličky můžeš na pár minut prohřát v rajčatové omáčce.
+en:
+  title: Baked meatballs
+  summary: Juicy meatballs baked in the oven, no standing at the stove. Serve them with mashed potatoes, rice or in tomato sauce with pasta.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Tear the bread into pieces, pour the milk over it and let it soak for 5 minutes. Then squeeze it out.
+      timer_sec: 300
+    - text: Heat a tablespoon of oil in a pan and gently fry the onion over low heat until translucent, about 5 minutes. Let it cool.
+      timer_sec: 300
+    - text: In a large bowl, combine the meat, bread, onion, garlic, egg, breadcrumbs, salt and pepper.
+    - text: Squeeze the mixture with your hands until it comes together well.
+    - text: With wet hands, shape walnut-sized balls, about 20 in total. Place them on the tray with small gaps between them.
+    - text: Brush the meatballs with the remaining oil and bake for 18–20 minutes until golden brown. They must not be pink inside; cut one open to check.
+      timer_sec: 1200
+  tips: If you have no bread, a soaked white roll works too. You can warm the baked meatballs for a few minutes in tomato sauce.

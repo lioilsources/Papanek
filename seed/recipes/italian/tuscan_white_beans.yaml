@@ -1,0 +1,82 @@
+slug: tuscan_white_beans
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - one_pot
+  - budget
+  - side
+  - meal_prep
+  - no_oven
+image_prompt: A bowl of creamy white beans in light tomato sauce with garlic and rosemary, drizzled with olive oil.
+ingredients:
+  - ingredient: beans_white_canned
+    qty: 2
+    unit: plechovka
+    note_cs: okapané, 2 × 400 g
+    note_en: drained, 2 × 400 g
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: krájená, 400 g
+    note_en: chopped, 400 g
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: fresh_rosemary
+    qty: 2
+    unit: snitka
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+    note_cs: plus na pokapání
+    note_en: plus extra for drizzling
+  - ingredient: water
+    qty: 100
+    unit: ml
+  - ingredient: chilli_flakes
+    qty: 1
+    unit: stipka
+    optional: true
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Fazole s rozmarýnem
+  summary: Toskánské bílé fazole dušené s česnekem, rozmarýnem a rajčaty. Příloha k masu i samostatné jídlo s chlebem.
+  steps:
+    - text: Česnek nakrájej na plátky, z rozmarýnu otrhej lístky a nasekej je.
+    - text: V hrnci rozehřej olej na mírném ohni a míchej v něm česnek, rozmarýn a chilli asi minutu, dokud nezavoní. Česnek nesmí zhnědnout.
+      timer_sec: 60
+    - text: Přidej rajčata a vař 5 minut.
+      timer_sec: 300
+    - text: Přidej fazole a vodu, osol, opepři a promíchej.
+    - text: Duš 15 minut na mírném ohni bez pokličky, občas zamíchej, dokud omáčka nezhoustne.
+      timer_sec: 900
+    - text: Pár lžic fazolí rozmačkej o stěnu hrnce, aby byly krémovější. Ochutnej a dosol.
+    - text: Podávej pokapané olivovým olejem, s chlebem na vytírání.
+  tips: Místo rozmarýnu můžeš použít šalvěj, tak je to v Toskánsku nejběžnější. V lednici fazole vydrží 4 dny a druhý den jsou ještě lepší.
+en:
+  title: Tuscan white beans
+  summary: Tuscan white beans braised with garlic, rosemary and tomatoes. A side for meat, or a meal on its own with bread.
+  steps:
+    - text: Slice the garlic, strip the rosemary leaves and chop them.
+    - text: Heat the oil in a pot over low heat and stir the garlic, rosemary and chilli for about a minute until fragrant. The garlic must not brown.
+      timer_sec: 60
+    - text: Add the tomatoes and simmer for 5 minutes.
+      timer_sec: 300
+    - text: Add the beans and water, season with salt and pepper and stir.
+    - text: Simmer uncovered over low heat for 15 minutes, stirring now and then, until the sauce thickens.
+      timer_sec: 900
+    - text: Mash a few spoonfuls of beans against the side of the pot to make it creamier. Taste and add salt if needed.
+    - text: Serve drizzled with olive oil, with bread for mopping up.
+  tips: You can use sage instead of rosemary; that is the most common version in Tuscany. The beans keep for 4 days in the fridge and are even better the next day.

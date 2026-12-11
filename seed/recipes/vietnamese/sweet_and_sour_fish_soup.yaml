@@ -1,0 +1,120 @@
+slug: sweet_and_sour_fish_soup
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 25
+servings: 4
+tags:
+- soup
+- main
+- no_oven
+image_prompt: A bowl of clear, tangy Vietnamese sour soup with chunks of white fish, pineapple, tomato wedges, okra and bean sprouts, topped with fresh herbs and fried garlic.
+ingredients:
+- ingredient: pangasius
+  qty: 500
+  unit: g
+  note_cs: filet, na kusy 4 cm
+  note_en: fillet, cut into 4 cm pieces
+- ingredient: fish_sauce
+  qty: 4
+  unit: lzice
+  note_cs: 1 lžíce na rybu, zbytek do polévky
+  note_en: 1 tbsp for the fish, the rest for the soup
+- ingredient: black_pepper
+- ingredient: tamarind
+  qty: 40
+  unit: g
+  note_cs: pasta z bloku
+  note_en: pulp from a block
+- ingredient: water
+  qty: 1.5
+  unit: l
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: sunflower_oil
+  qty: 2
+  unit: lzice
+- ingredient: shallot
+  qty: 1
+  unit: ks
+  note_cs: nasekaná
+  note_en: chopped
+- ingredient: pineapple
+  qty: 200
+  unit: g
+  note_cs: na kousky
+  note_en: cut into chunks
+- ingredient: tomato
+  qty: 2
+  unit: ks
+  note_cs: na měsíčky
+  note_en: cut into wedges
+- ingredient: okra
+  qty: 100
+  unit: g
+  note_cs: na šikmé kousky
+  note_en: sliced diagonally
+- ingredient: sugar
+  qty: 2
+  unit: lzice
+- ingredient: salt
+- ingredient: bean_sprouts
+  qty: 150
+  unit: g
+- ingredient: chili_pepper
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: na kolečka
+  note_en: sliced
+- ingredient: vietnamese_coriander
+  qty: 1
+  unit: hrst
+  note_cs: nebo obyčejný koriandr
+  note_en: or regular coriander
+- ingredient: thai_basil
+  qty: 1
+  unit: hrst
+cs:
+  title: Kyselá rybí polévka
+  summary: Canh chua cá, sladkokyselá polévka z jihu Vietnamu. Rybu doplňuje tamarind, ananas a rajčata, navrch se dávají klíčky, bylinky a smažený česnek. Jí se s rýží.
+  steps:
+  - text: Rybu promíchej s lžící rybí omáčky a pepřem a nech 10 minut odležet.
+    timer_sec: 600
+  - text: Tamarind zalij 150 ml horké vody, rozmačkej ho lžící a po 10 minutách propasíruj přes sítko. Semínka a vlákna vyhoď.
+    timer_sec: 600
+  - text: V hrnci rozehřej olej a na středním plameni smaž česnek, až zezlátne, asi 1 minutu. Polovinu česneku vyndej lžící do misky na ozdobu.
+    timer_sec: 60
+  - text: Do hrnce přidej šalotku a rajčata a 2 minuty opékej, až rajčata změknou.
+    timer_sec: 120
+  - text: Zalij zbylou vodou a tamarindovou šťávou, přidej ananas a přiveď k varu. Vař 5 minut.
+    timer_sec: 300
+  - text: Vlož rybu a okru a vař na mírném plameni 5 minut, nemíchej, ať se ryba nerozpadne. Je hotová, když je bílá a lehce se dělí na lupínky.
+    timer_sec: 300
+  - text: Dochuť zbylou rybí omáčkou a cukrem. Ochutnej, polévka má být kyselá, sladká i slaná zároveň. Případně dosol.
+  - text: Do misek dej klíčky, zalij je horkou polévkou a posyp bylinkami, chilli a smaženým česnekem.
+  tips: Tamarind koupíš v asijských obchodech jako hnědý lisovaný blok. Místo pangase se hodí jakákoli pevná bílá ryba, třeba tilápie nebo candát.
+en:
+  title: Sweet and sour fish soup
+  summary: Canh chua cá, a sweet and sour soup from southern Vietnam. The fish is paired with tamarind, pineapple and tomatoes and topped with bean sprouts, herbs and fried garlic. It is eaten with rice.
+  steps:
+  - text: Mix the fish with a tablespoon of fish sauce and pepper and let it sit for 10 minutes.
+    timer_sec: 600
+  - text: Pour 150 ml of hot water over the tamarind, mash it with a spoon and after 10 minutes press it through a sieve. Throw away the seeds and fibres.
+    timer_sec: 600
+  - text: Heat the oil in a pot and fry the garlic over medium heat until golden, about 1 minute. Spoon half the garlic into a small bowl for garnish.
+    timer_sec: 60
+  - text: Add the shallot and tomatoes to the pot and fry for 2 minutes, until the tomatoes soften.
+    timer_sec: 120
+  - text: Pour in the rest of the water and the tamarind liquid, add the pineapple and bring to a boil. Boil for 5 minutes.
+    timer_sec: 300
+  - text: Add the fish and okra and simmer for 5 minutes without stirring, so the fish does not break up. It is done when it is white and flakes easily.
+    timer_sec: 300
+  - text: Season with the rest of the fish sauce and the sugar. Taste; the soup should be sour, sweet and salty at once. Add salt if needed.
+  - text: Put bean sprouts in bowls, ladle the hot soup over them and sprinkle with herbs, chili and fried garlic.
+  tips: You can buy tamarind in Asian shops as a pressed brown block. Instead of pangasius, any firm white fish works, such as tilapia or zander.

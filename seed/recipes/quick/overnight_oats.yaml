@@ -1,0 +1,64 @@
+slug: overnight_oats
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - breakfast
+  - meal_prep
+  - no_oven
+image_prompt: A glass jar of creamy overnight oats topped with sliced banana and fresh strawberries, standing on a small plate.
+ingredients:
+  - ingredient: oats_rolled
+    qty: 200
+    unit: g
+  - ingredient: milk
+    qty: 400
+    unit: ml
+  - ingredient: yoghurt
+    qty: 200
+    unit: g
+    note_cs: bílý
+    note_en: plain
+  - ingredient: honey
+    qty: 2
+    unit: lzice
+    optional: true
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: banana
+    qty: 2
+    unit: ks
+  - ingredient: strawberry
+    qty: 200
+    unit: g
+    optional: true
+cs:
+  title: Overnight oats
+  summary: Ovesné vločky namočené přes noc v mléce a jogurtu. Večer pět minut práce, ráno hotová krémová snídaně bez vaření.
+  steps:
+    - text: Do mísy dej vločky, mléko, jogurt, med a špetku soli a důkladně promíchej.
+    - text: Směs rozděl do čtyř sklenic nebo krabiček s víčkem.
+    - text: Zavři je a dej do lednice aspoň na 8 hodin, nejlépe přes noc. Vločky nasáknou a změknou.
+      timer_sec: 28800
+    - text: Ráno banány oloupej a nakrájej na kolečka, jahody omyj a nakrájej na kousky.
+    - text: Vločky promíchej. Když jsou moc husté, přilij trochu mléka.
+    - text: Navrch dej ovoce a jez rovnou ze sklenice, vychlazené.
+  tips: Ovoce přidávej až ráno, banán by přes noc zhnědl. Zavřené sklenice vydrží v lednici tři dny, takže si snídaně můžeš připravit dopředu.
+en:
+  title: Overnight oats
+  summary: Rolled oats soaked overnight in milk and yogurt. Five minutes of work in the evening and a creamy no-cook breakfast in the morning.
+  steps:
+    - text: Put the oats, milk, yogurt, honey and a pinch of salt in a bowl and mix well.
+    - text: Divide the mixture between four jars or containers with lids.
+    - text: Close them and put them in the fridge for at least 8 hours, ideally overnight. The oats will soak up the liquid and soften.
+      timer_sec: 28800
+    - text: In the morning, peel and slice the bananas, and wash and chop the strawberries.
+    - text: Stir the oats. If they are too thick, add a little milk.
+    - text: Top with the fruit and eat chilled, straight from the jar.
+  tips: Add the fruit only in the morning; banana turns brown overnight. Closed jars keep in the fridge for three days, so you can make breakfasts ahead.

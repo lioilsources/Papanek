@@ -1,0 +1,84 @@
+slug: cottage_cheese_pancakes
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - breakfast
+  - quick
+  - kids
+  - vegetarian
+  - no_oven
+image_prompt: A stack of small golden quark pancakes dusted with powdered sugar with fresh strawberries on a white plate.
+ingredients:
+  - ingredient: tvaroh
+    qty: 250
+    unit: g
+    note_cs: polotučný
+    note_en: semi-skimmed quark
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: milk
+    qty: 100
+    unit: ml
+  - ingredient: flour_plain
+    qty: 120
+    unit: g
+  - ingredient: baking_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+    optional: true
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+    note_cs: na pánev
+    note_en: for the pan
+  - ingredient: powdered_sugar
+    qty: 1
+    unit: lzice
+    optional: true
+    note_cs: na posypání
+    note_en: for dusting
+cs:
+  title: Tvarohové lívanečky
+  summary: Nadýchané lívanečky z tvarohu, hotové za půl hodiny. Podávej je s ovocem, džemem nebo jen posypané cukrem.
+  steps:
+    - text: V míse rozmíchej tvaroh s vejci, mlékem, cukrem, vanilkovým cukrem a solí do hladka.
+    - text: Přisyp mouku smíchanou s kypřicím práškem a promíchej na husté těsto, které pomalu stéká ze lžíce.
+    - text: Na pánvi rozehřej na středním plameni trochu oleje, stačí tenká vrstva.
+    - text: Lžící dávej na pánev malé hromádky těsta a lehce je rozetři na placičky silné asi 1 cm.
+    - text: Peč 2 minuty, dokud se na povrchu neudělají bublinky a spodek není zlatavý.
+      timer_sec: 120
+    - text: Obrať lívanečky obracečkou a peč druhou stranu další 2 minuty.
+      timer_sec: 120
+    - text: Hotové dej na talíř a pokračuj s dalšími. Před každou várkou přilij kapku oleje.
+    - text: Podávej teplé, posypané moučkovým cukrem.
+  tips: Pokud se těsto moc roztéká, přidej lžíci mouky. Hotové lívanečky udržíš teplé v troubě na 80 °C, než dopečeš ostatní.
+en:
+  title: Cottage cheese pancakes
+  summary: Fluffy little pancakes made with quark, ready in half an hour. Serve them with fruit, jam or just a dusting of sugar.
+  steps:
+    - text: In a bowl, mix the quark with the eggs, milk, sugar, vanilla sugar and salt until smooth.
+    - text: Add the flour mixed with the baking powder and stir into a thick batter that slowly drops off a spoon.
+    - text: Heat a little oil in a frying pan over medium heat; a thin film is enough.
+    - text: Spoon small mounds of batter into the pan and spread them lightly into pancakes about 1 cm thick.
+    - text: Cook for 2 minutes until bubbles appear on top and the underside is golden.
+      timer_sec: 120
+    - text: Flip the pancakes with a spatula and cook the other side for another 2 minutes.
+      timer_sec: 120
+    - text: Move them to a plate and carry on with the next batch. Add a drop of oil before each batch.
+    - text: Serve warm, dusted with powdered sugar.
+  tips: If the batter spreads too much, add a spoonful of flour. Keep finished pancakes warm in the oven at 80 °C while you cook the rest.

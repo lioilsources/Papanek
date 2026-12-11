@@ -1,0 +1,71 @@
+slug: cornflake_chicken_tenders
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - main
+  - kids
+  - no_oven
+image_prompt: Golden crunchy cornflake-coated chicken strips on a white plate with a small bowl of ketchup.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+    note_cs: nakrájená na proužky
+    note_en: cut into strips
+  - ingredient: cornflakes
+    qty: 120
+    unit: g
+    note_cs: neslazené
+    note_en: unsweetened
+  - ingredient: flour_plain
+    qty: 50
+    unit: g
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: 1
+    unit: stipka
+  - ingredient: sunflower_oil
+    qty: 100
+    unit: ml
+    note_cs: na smažení
+    note_en: for frying
+cs:
+  title: Kuřecí řízečky v kukuřičných lupíncích
+  summary: Kuřecí proužky v obalu z drcených kukuřičných lupínků, které na pánvi zkřupavějí víc než se strouhankou. Oblíbená večeře celé rodiny.
+  steps:
+    - text: Kuřecí prsa nakrájej na proužky široké asi 2 cm, osol a opepři.
+    - text: Kukuřičné lupínky nasyp do sáčku a válečkem je rozdrť na drobky. Tohle rádi dělají děti.
+    - text: 'Připrav si tři talíře: na první mouku, na druhý vejce rozšlehaná vidličkou a na třetí drcené lupínky.'
+    - text: Každý proužek obal v mouce a oklepej, pak ho ponoř do vejce a nakonec ho obal v lupíncích. Lupínky k masu přitlač.
+    - text: Na pánvi rozehřej olej na středním plameni. Je dost horký, když kolem drobku lupínku začne bublat.
+    - text: Smaž řízečky po částech 3–4 minuty, dokud nejsou zespodu zlatavé. Lupínky hnědnou rychle, plamen nedávej moc vysoko.
+      timer_sec: 210
+    - text: Obrať je a smaž další 3–4 minuty. Rozkroj ten nejsilnější, uvnitř musí být celý bílý.
+      timer_sec: 210
+    - text: Hotové řízečky polož na papírovou utěrku, aby okapaly.
+  tips: Nedávej na pánev moc kusů najednou, olej by vychladl a obal by nasákl tukem. Obalené proužky můžeš místo smažení upéct na plechu v troubě na 200 °C asi 15–18 minut.
+en:
+  title: Cornflake chicken tenders
+  summary: Chicken strips in a coating of crushed cornflakes that gets crunchier in the pan than breadcrumbs. A whole-family favourite dinner.
+  steps:
+    - text: Cut the chicken breasts into strips about 2 cm wide and season with salt and pepper.
+    - text: Put the cornflakes in a bag and crush them into crumbs with a rolling pin. Kids love doing this.
+    - text: 'Set up three plates: flour on the first, eggs beaten with a fork on the second and crushed cornflakes on the third.'
+    - text: Coat each strip in flour and shake it off, dip it in the egg and finally coat it in the cornflakes. Press the flakes onto the chicken.
+    - text: Heat the oil in a frying pan over medium heat. It is hot enough when a crumb of cornflake starts to bubble.
+    - text: Fry the tenders in batches for 3–4 minutes until golden underneath. Cornflakes brown quickly, so do not turn the heat up too high.
+      timer_sec: 210
+    - text: Turn them over and fry for another 3–4 minutes. Cut the thickest one open; it must be white all the way through.
+      timer_sec: 210
+    - text: Drain the tenders on paper towel.
+  tips: Do not put too many pieces in the pan at once, or the oil cools and the coating soaks up fat. Instead of frying, you can bake the coated strips on a tray at 200 °C for about 15–18 minutes.

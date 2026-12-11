@@ -1,0 +1,69 @@
+slug: potato_dumplings_with_poppy_seeds
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 40
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - kids
+  - budget
+image_prompt: Soft potato dumplings scooped into rough pieces, covered in ground poppy seeds and sugar and drizzled with melted butter on a plate.
+ingredients:
+  - ingredient: potato
+    qty: 1
+    unit: kg
+    note_cs: moučné
+    note_en: floury
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: poppy_seeds
+    qty: 80
+    unit: g
+    note_cs: mletý
+    note_en: ground
+  - ingredient: powdered_sugar
+    qty: 60
+    unit: g
+  - ingredient: butter
+    qty: 80
+    unit: g
+    note_cs: rozpuštěné
+    note_en: melted
+cs:
+  title: Škubánky s mákem
+  summary: Nadýchané škubánky z vařených brambor a mouky, obalené v mletém máku s cukrem a polité máslem. Sladký oběd z pár levných surovin.
+  steps:
+    - text: Brambory oloupej, nakrájej na kusy, dej je do hrnce a zalij vodou tak, aby byly jen ponořené. Osol a vař 15 minut doměkka.
+      timer_sec: 900
+    - text: Asi polovinu vody slij do hrnku a schovej si ji. Brambory v hrnci nech.
+    - text: Brambory zasyp moukou, ale nemíchej. Násadou vařečky do nich udělej několik děr až ke dnu, aby jimi mohla stoupat pára.
+    - text: Hrnec přikryj pokličkou a na mírném ohni nech 20 minut dusit, aby se mouka propařila.
+      timer_sec: 1200
+    - text: Pak vše důkladně rozšťouchej a promíchej vařečkou na hladké husté těsto. Když je moc tuhé, přilij trochu schované vody.
+    - text: Mák smíchej s moučkovým cukrem na talíři.
+    - text: Lžící namočenou v rozpuštěném másle vykrajuj z těsta kousky a pokládej je do máku. Lžíci namáčej pokaždé, těsto se pak nelepí.
+    - text: Škubánky obal v máku, dej na talíř a polij rozpuštěným máslem.
+  tips: Místo máku můžeš použít strouhaný perník nebo skořicový cukr. Mouku po dobu dušení nemíchej, jinak vzniknou hrudky.
+en:
+  title: Potato dumplings with poppy seeds
+  summary: Fluffy dumplings of boiled potatoes and flour, rolled in ground poppy seeds with sugar and drizzled with butter. A sweet lunch from a few cheap ingredients.
+  steps:
+    - text: Peel the potatoes, cut them into chunks, put them in a pot and add water just to cover. Salt and cook for 15 minutes until soft.
+      timer_sec: 900
+    - text: Pour about half the water into a mug and keep it. Leave the potatoes in the pot.
+    - text: Pour the flour over the potatoes without stirring. Poke several holes down to the bottom with the handle of a wooden spoon so steam can rise through.
+    - text: Cover the pot and let it steam over low heat for 20 minutes so the flour cooks through.
+      timer_sec: 1200
+    - text: Then mash and stir everything well with a wooden spoon into a smooth thick dough. If it is too stiff, add a little of the saved water.
+    - text: Mix the poppy seeds with the powdered sugar on a plate.
+    - text: Using a spoon dipped in melted butter, scoop pieces of dough and drop them onto the poppy seeds. Dip the spoon each time so the dough does not stick.
+    - text: Roll the dumplings in the poppy seeds, put them on a plate and drizzle with melted butter.
+  tips: Instead of poppy seeds, you can use grated gingerbread or cinnamon sugar. Do not stir the flour while it steams or lumps will form.

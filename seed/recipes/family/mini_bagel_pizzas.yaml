@@ -1,0 +1,69 @@
+slug: mini_bagel_pizzas
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - snack
+  - kids
+  - budget
+  - baking
+image_prompt: Halved bread rolls topped with tomato sauce, melted mozzarella and bits of ham on a white plate.
+ingredients:
+  - ingredient: rohlik
+    qty: 8
+    unit: ks
+    note_cs: klidně den staré
+    note_en: day-old is fine
+  - ingredient: passata
+    qty: 150
+    unit: ml
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: mozzarella
+    qty: 200
+    unit: g
+    note_cs: nastrouhaná nebo natrhaná
+    note_en: grated or torn
+  - ingredient: ham
+    qty: 100
+    unit: g
+    optional: true
+    note_cs: nakrájená na kousky
+    note_en: chopped
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Mini pizzy z rohlíků
+  summary: Rohlíky s rajčatovou omáčkou a roztaveným sýrem, hotové za dvacet minut. Obložit si je děti zvládnou samy.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Rohlíky rozkroj podélně napůl a polož je řezem nahoru na plech.
+    - text: V misce smíchej passatu s oreganem a solí.
+    - text: Každou půlku potři lžící omáčky, nedávej jí moc, jinak rohlík rozmokne.
+    - text: Posyp šunkou a nakonec sýrem.
+    - text: Peč 8–10 minut, dokud se sýr nerozpustí a okraje rohlíků nejsou zlatavé a křupavé.
+      timer_sec: 600
+    - text: Nech pizzy 2 minuty vychladnout, roztavený sýr je velmi horký.
+      timer_sec: 120
+  tips: Místo šunky můžeš použít kukuřici, papriku nebo cherry rajčata. Pokud nemáš passatu, rozmíchej 2 lžíce rajčatového protlaku s 4 lžícemi vody.
+en:
+  title: Mini bagel pizzas
+  summary: Bread rolls with tomato sauce and melted cheese, ready in twenty minutes. Kids can top them on their own.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Slice the rolls in half lengthways and lay them cut-side up on the tray.
+    - text: In a small bowl, mix the passata with the oregano and salt.
+    - text: Spread a spoonful of sauce on each half; do not use too much or the roll will go soggy.
+    - text: Scatter over the ham and finally the cheese.
+    - text: Bake for 8–10 minutes until the cheese melts and the edges of the rolls are golden and crisp.
+      timer_sec: 600
+    - text: Let the pizzas cool for 2 minutes; melted cheese is very hot.
+      timer_sec: 120
+  tips: Instead of ham, you can use sweetcorn, pepper or cherry tomatoes. If you have no passata, stir 2 tablespoons of tomato paste with 4 tablespoons of water.

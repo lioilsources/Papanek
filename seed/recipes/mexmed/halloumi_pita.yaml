@@ -1,0 +1,71 @@
+slug: halloumi_pita
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - main
+  - no_oven
+image_prompt: A plate with a warm pita pocket stuffed with golden fried halloumi slices, rocket, tomato and cucumber, drizzled with yoghurt sauce.
+ingredients:
+  - ingredient: halloumi
+    qty: 400
+    unit: g
+  - ingredient: pita
+    qty: 4
+    unit: ks
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+  - ingredient: cucumber
+    qty: 0.5
+    unit: ks
+  - ingredient: arugula
+    qty: 2
+    unit: hrst
+  - ingredient: greek_yoghurt
+    qty: 150
+    unit: g
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+  - ingredient: dried_mint
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+cs:
+  title: Pita s halloumi
+  summary: Teplá pita plněná opečeným sýrem halloumi, čerstvou zeleninou a jogurtovou omáčkou s mátou. Rychlý oběd nebo večeře.
+  steps:
+    - text: Jogurt smíchej s mátou, pár kapkami citronu a pepřem.
+    - text: Rajčata a okurku nakrájej na tenké plátky.
+    - text: Halloumi osuš papírovou utěrkou a nakrájej na plátky asi 1 cm silné.
+    - text: Na pánvi rozehřej olej na středním plameni a halloumi opékej asi 2 minuty z každé strany, dokud není zlatohnědé.
+      timer_sec: 240
+    - text: Pity ohřej na suché pánvi asi 30 sekund z každé strany a každou na jednom konci nařízni, aby vznikla kapsa.
+      timer_sec: 60
+    - text: Do kapsy dej rukolu, rajčata, okurku a horké plátky halloumi.
+    - text: Přidej lžíci jogurtové omáčky, pokapej citronem a hned podávej.
+  tips: Halloumi je slané, proto ho nesol. Jez ho teplé; když vychladne, gumovatí.
+en:
+  title: Halloumi pita
+  summary: Warm pita stuffed with pan-fried halloumi, fresh vegetables and a minty yoghurt sauce. A quick lunch or dinner.
+  steps:
+    - text: Mix the yoghurt with the mint, a few drops of lemon and pepper.
+    - text: Slice the tomatoes and cucumber thinly.
+    - text: Pat the halloumi dry with paper towel and cut it into slices about 1 cm thick.
+    - text: Heat the oil in a pan over medium heat and fry the halloumi for about 2 minutes per side, until golden brown.
+      timer_sec: 240
+    - text: Warm the pitas in a dry pan for about 30 seconds per side and cut open one end of each to make a pocket.
+      timer_sec: 60
+    - text: Fill the pocket with rocket, tomatoes, cucumber and the hot halloumi slices.
+    - text: Add a spoonful of yoghurt sauce, squeeze over some lemon and serve right away.
+  tips: Halloumi is salty, so do not add salt. Eat it warm; it turns rubbery as it cools.

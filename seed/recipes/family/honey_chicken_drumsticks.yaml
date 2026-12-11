@@ -1,0 +1,74 @@
+slug: honey_chicken_drumsticks
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 40
+servings: 4
+tags:
+  - main
+  - kids
+image_prompt: Sticky golden-brown honey-glazed chicken drumsticks on a white plate sprinkled with sesame seeds.
+ingredients:
+  - ingredient: chicken_drumstick
+    qty: 8
+    unit: ks
+  - ingredient: honey
+    qty: 3
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: black_pepper
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzice
+    optional: true
+    note_cs: na posypání
+    note_en: for sprinkling
+cs:
+  title: Kuřecí stehna s medem
+  summary: Lepkavé kuřecí paličky v medovo-sójové glazuře upečené v troubě. Děti je jedí rukama a olizují si prsty.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Paličky osuš papírovou utěrkou, lehce osol, opepři a rozlož je na plech.
+    - text: V misce smíchej med, sójovou omáčku, česnek a olej.
+    - text: Polovinou směsi potři paličky ze všech stran.
+    - text: Peč 25 minut.
+      timer_sec: 1500
+    - text: Vyndej plech, paličky otoč a potři zbylou glazurou.
+    - text: Peč dalších 15 minut, dokud nejsou tmavě zlaté a lesklé. Kdyby glazura začala černat, přikryj plech alobalem.
+      timer_sec: 900
+    - text: Propíchni nejsilnější paličku až ke kosti. Vytékající šťáva musí být čirá, ne růžová. Jinak peč ještě 5 minut.
+    - text: Posyp sezamem a nech 5 minut odpočinout.
+      timer_sec: 300
+  tips: Do glazury můžeš přidat lžičku kečupu, chutná pak jako barbecue. K paličkám se hodí rýže nebo hranolky z trouby.
+en:
+  title: Honey chicken drumsticks
+  summary: Sticky chicken drumsticks in a honey and soy glaze, baked in the oven. Kids eat them with their hands and lick their fingers.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Pat the drumsticks dry with paper towel, season lightly with salt and pepper and spread them on the tray.
+    - text: In a small bowl, mix the honey, soy sauce, garlic and oil.
+    - text: Brush the drumsticks all over with half of the mixture.
+    - text: Bake for 25 minutes.
+      timer_sec: 1500
+    - text: Take out the tray, turn the drumsticks over and brush them with the rest of the glaze.
+    - text: Bake for another 15 minutes until deep golden and glossy. If the glaze starts to blacken, cover the tray with foil.
+      timer_sec: 900
+    - text: Pierce the thickest drumstick down to the bone. The juices must run clear, not pink; otherwise bake for 5 more minutes.
+    - text: Sprinkle with sesame seeds and let them rest for 5 minutes.
+      timer_sec: 300
+  tips: You can add a teaspoon of ketchup to the glaze for a barbecue taste. Rice or oven fries go well with the drumsticks.

@@ -1,0 +1,76 @@
+slug: panzanella
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 10
+servings: 4
+tags:
+  - vegan
+  - vegetarian
+  - side
+  - budget
+image_prompt: A bread salad with toasted bread cubes, juicy tomato chunks, cucumber, red onion and torn basil on a plate.
+ingredients:
+  - ingredient: bread
+    qty: 250
+    unit: g
+    note_cs: den dva starý, nejlépe ciabatta nebo světlý chléb
+    note_en: a day or two old, ideally ciabatta or white bread
+  - ingredient: tomato
+    qty: 600
+    unit: g
+    note_cs: zralá
+    note_en: ripe
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+  - ingredient: red_onion
+    qty: 0.5
+    unit: ks
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+  - ingredient: olive_oil
+    qty: 6
+    unit: lzice
+  - ingredient: red_wine_vinegar
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Panzanella
+  summary: Toskánský salát z okoralého chleba, zralých rajčat a okurky. Chléb nasaje šťávu z rajčat a zálivku a je to nejlepší část salátu.
+  steps:
+    - text: Předehřej troubu na 200 °C. Chléb nakrájej na kostky asi 2 cm.
+    - text: Kostky rozlož na plech, pokapej 2 lžícemi oleje a peč 8–10 minut, dokud nejsou zlatavé a křupavé. Nech je vychladnout.
+      timer_sec: 600
+    - text: Rajčata nakrájej na velké kousky, dej je do mísy, posyp solí a nech 10 minut pustit šťávu.
+      timer_sec: 600
+    - text: Okurku nakrájej na půlkolečka a cibuli na tenké plátky.
+    - text: Do šťávy z rajčat vmíchej ocet, zbylý olej a pepř.
+    - text: Přidej chléb, okurku, cibuli a natrhanou bazalku a dobře promíchej.
+    - text: Nech salát 15 minut odležet, aby chléb nasál šťávu, a podávej.
+      timer_sec: 900
+  tips: Čím zralejší rajčata, tím lepší salát. Nenechávej ho stát déle než hodinu, chléb by se úplně rozmočil.
+en:
+  title: Panzanella
+  summary: A Tuscan salad of stale bread, ripe tomatoes and cucumber. The bread soaks up the tomato juices and dressing and is the best part.
+  steps:
+    - text: Preheat the oven to 200 °C. Cut the bread into cubes of about 2 cm.
+    - text: Spread the cubes on a tray, drizzle with 2 tablespoons of oil and bake for 8–10 minutes until golden and crisp. Let them cool.
+      timer_sec: 600
+    - text: Cut the tomatoes into large chunks, put them in a bowl, sprinkle with salt and let them release their juice for 10 minutes.
+      timer_sec: 600
+    - text: Slice the cucumber into half-moons and the onion into thin slices.
+    - text: Stir the vinegar, the remaining oil and pepper into the tomato juice.
+    - text: Add the bread, cucumber, onion and torn basil and toss well.
+    - text: Let the salad rest for 15 minutes so the bread soaks up the juices, then serve.
+      timer_sec: 900
+  tips: The riper the tomatoes, the better the salad. Do not let it stand for more than an hour or the bread will get completely soggy.

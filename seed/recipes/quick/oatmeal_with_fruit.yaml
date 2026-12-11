@@ -1,0 +1,76 @@
+slug: oatmeal_with_fruit
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - breakfast
+  - budget
+  - kids
+image_prompt: A bowl of creamy oatmeal topped with diced apple, banana slices and a drizzle of honey.
+ingredients:
+  - ingredient: oats_rolled
+    qty: 300
+    unit: g
+  - ingredient: water
+    qty: 700
+    unit: ml
+  - ingredient: milk
+    qty: 500
+    unit: ml
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+    optional: true
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+    optional: true
+  - ingredient: apple
+    qty: 2
+    unit: ks
+  - ingredient: banana
+    qty: 2
+    unit: ks
+  - ingredient: honey
+    qty: 2
+    unit: lzice
+    optional: true
+cs:
+  title: Ovesná kaše s ovocem
+  summary: Krémová ovesná kaše z vody a mléka s vanilkou, navrch čerstvá jablka a banány.
+  steps:
+    - text: Jablka omyj, vykroj jádřince a nakrájej je na malé kostičky.
+    - text: Banány oloupej a nakrájej na kolečka.
+    - text: Do hrnce nalij vodu a mléko, přidej špetku soli a zahřívej na středním plameni, dokud nezačne bublat.
+      timer_sec: 300
+    - text: Vsyp vločky, stáhni plamen na mírný a za častého míchání vař asi 5 minut, dokud kaše nezhoustne.
+      timer_sec: 300
+    - text: Vypni plamen, vmíchej cukr a vanilku a nech kaši 2 minuty stát, ještě trochu zhoustne.
+      timer_sec: 120
+    - text: Rozděl kaši do misek.
+    - text: Navrch dej ovoce a podle chuti pokapej medem.
+  tips: Když je kaše moc hustá, přilij trochu horkého mléka. Jablka můžeš vsypat do hrnce spolu s vločkami, změknou a kaše bude voňavější.
+en:
+  title: Oatmeal with fruit
+  summary: Creamy oatmeal made with water and milk and a touch of vanilla, topped with fresh apples and bananas.
+  steps:
+    - text: Wash the apples, cut out the cores and dice them small.
+    - text: Peel the bananas and slice them into rounds.
+    - text: Pour the water and milk into a pot, add a pinch of salt and heat over medium heat until it starts to bubble.
+      timer_sec: 300
+    - text: Add the oats, turn the heat down to low and cook for about 5 minutes, stirring often, until the oatmeal thickens.
+      timer_sec: 300
+    - text: Turn off the heat, stir in the sugar and vanilla and let it stand for 2 minutes; it will thicken a little more.
+      timer_sec: 120
+    - text: Divide the oatmeal between bowls.
+    - text: Top with the fruit and drizzle with honey if you like.
+  tips: If the oatmeal is too thick, add a little hot milk. You can add the apples to the pot with the oats; they soften and make the oatmeal more fragrant.

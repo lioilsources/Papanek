@@ -1,0 +1,79 @@
+slug: focaccia
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 25
+servings: 6
+tags:
+  - vegan
+  - vegetarian
+  - baking
+  - side
+  - snack
+image_prompt: A square piece of golden dimpled focaccia glistening with olive oil, flaky salt and rosemary on a plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 500
+    unit: g
+  - ingredient: water
+    qty: 380
+    unit: ml
+    note_cs: vlažná
+    note_en: lukewarm
+  - ingredient: yeast_fresh
+    qty: 15
+    unit: g
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 10
+    unit: g
+    note_cs: plus špetka hrubé na posypání
+    note_en: plus a pinch of coarse salt for sprinkling
+  - ingredient: olive_oil
+    qty: 6
+    unit: lzice
+    note_cs: do těsta, do formy a navrch
+    note_en: for the dough, the tin and the top
+  - ingredient: fresh_rosemary
+    qty: 2
+    unit: snitka
+cs:
+  title: Focaccia
+  summary: Italský plochý chléb s olivovým olejem a rozmarýnem, zvenku křupavý a uvnitř vláčný a děravý. Těsto se nehněte, jen se několikrát přeloží.
+  steps:
+    - text: Droždí a cukr rozmíchej ve vlažné vodě a nech 10 minut stát, dokud nezačne pěnit.
+      timer_sec: 600
+    - text: V míse smíchej mouku se solí, přilij vodu s droždím a 2 lžíce oleje a vařečkou zamíchej na lepivé řídké těsto. Nehněť ho.
+    - text: Přikryj mísu utěrkou a nech těsto hodinu kynout. Mezitím ho dvakrát mokrou rukou přelož od okraje doprostřed.
+      timer_sec: 3600
+    - text: Plech nebo formu asi 25 × 35 cm vymaž 2 lžícemi oleje, těsto do ní vyklop a prsty ho roztáhni ke krajům.
+    - text: Nech ho na plechu kynout ještě 30 minut. Mezitím předehřej troubu na 220 °C.
+      timer_sec: 1800
+    - text: Pomaštěnými prsty udělej do těsta hluboké důlky až ke dnu, pokapej ho zbylým olejem a posyp hrubou solí a lístky rozmarýnu.
+    - text: Peč 22–25 minut, dokud není focaccia zlatohnědá a při poklepu na spodek zní dutě.
+      timer_sec: 1500
+    - text: Nech ji 10 minut vychladnout na mřížce, pak ji nakrájej.
+      timer_sec: 600
+  tips: Těsto má být hodně lepivé, mouku nepřidávej, ruce si raději namoč ve vodě. Navrch můžeš dát i rozpůlená cherry rajčata nebo olivy.
+en:
+  title: Focaccia
+  summary: Italian flatbread with olive oil and rosemary, crisp outside and soft and airy inside. The dough is not kneaded, only folded a few times.
+  steps:
+    - text: Stir the yeast and sugar into the lukewarm water and let it stand for 10 minutes until foamy.
+      timer_sec: 600
+    - text: In a bowl, mix the flour with the salt, add the yeasty water and 2 tablespoons of oil and stir with a wooden spoon into a sticky, loose dough. Do not knead it.
+    - text: Cover the bowl with a towel and let the dough rise for an hour. During that time, fold it twice from the edge to the middle with a wet hand.
+      timer_sec: 3600
+    - text: Grease a tray or tin of about 25 × 35 cm with 2 tablespoons of oil, tip the dough in and stretch it to the edges with your fingers.
+    - text: Let it rise in the tin for another 30 minutes. Meanwhile, preheat the oven to 220 °C.
+      timer_sec: 1800
+    - text: With oiled fingers, press deep dimples all the way to the bottom, drizzle with the rest of the oil and sprinkle with coarse salt and rosemary leaves.
+    - text: Bake for 22–25 minutes, until the focaccia is golden brown and sounds hollow when tapped underneath.
+      timer_sec: 1500
+    - text: Let it cool on a rack for 10 minutes, then slice it.
+      timer_sec: 600
+  tips: The dough should be very sticky; do not add flour, wet your hands instead. You can also top it with halved cherry tomatoes or olives.

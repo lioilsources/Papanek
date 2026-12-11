@@ -1,0 +1,100 @@
+slug: tom_yum_shrimp_soup
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - soup
+  - main
+  - quick
+  - spicy
+  - no_oven
+image_prompt: A bowl of clear red-orange spicy Thai soup with pink shrimp, mushrooms, tomato wedges, lemongrass pieces, red chilli and coriander leaves.
+ingredients:
+  - ingredient: chicken_stock
+    qty: 1.2
+    unit: l
+  - ingredient: lemongrass
+    qty: 2
+    unit: stonek
+    note_cs: nakrájená na kousky 5 cm a rozmáčknutá
+    note_en: cut into 5 cm pieces and bruised
+  - ingredient: galangal
+    qty: 20
+    unit: g
+    note_cs: nakrájený na plátky, nebo zázvor
+    note_en: sliced, or ginger
+  - ingredient: kaffir_lime_leaves
+    qty: 4
+    unit: ks
+    optional: true
+    note_cs: natrhané
+    note_en: torn
+  - ingredient: birds_eye_chili
+    qty: 3
+    unit: ks
+    note_cs: rozmáčknuté, podle chuti
+    note_en: bruised, adjust to taste
+  - ingredient: button_mushroom
+    qty: 200
+    unit: g
+    note_cs: rozčtvrcené
+    note_en: quartered
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na měsíčky
+    note_en: cut into wedges
+  - ingredient: shrimp
+    qty: 400
+    unit: g
+    note_cs: syrové, oloupané
+    note_en: raw, peeled
+  - ingredient: fish_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: lime
+    qty: 2
+    unit: ks
+    note_cs: na šťávu
+    note_en: for juice
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Polévka tom yum s krevetami
+  summary: Čirá thajská polévka, pálivá a kyselá, s krevetami, houbami a vůní citronové trávy.
+  steps:
+    - text: Vývar přiveď v hrnci k varu a přidej citronovou trávu, galangal, limetkové listy a chilli.
+    - text: Vař na mírném plameni 5 minut, aby se vývar provoněl.
+      timer_sec: 300
+    - text: Přidej houby a rajčata a vař 3 minuty.
+      timer_sec: 180
+    - text: Přidej krevety a vař asi 2 minuty, dokud celé nezrůžoví a nezkroutí se. Déle je nevař, byly by gumové.
+      timer_sec: 120
+    - text: Odstav a vmíchej rybí omáčku, cukr a šťávu ze dvou limetek.
+    - text: Ochutnej, polévka má být výrazně kyselá, slaná a pálivá. Podle potřeby přidej limetku nebo rybí omáčku.
+    - text: Rozlij do misek a posyp koriandrem.
+  tips: Limetkovou šťávu přidávej až mimo plotnu, varem by zhořkla. Citronová tráva a galangal se nejedí, jen dávají vůni.
+en:
+  title: Tom yum shrimp soup
+  summary: A clear Thai soup, hot and sour, with shrimp, mushrooms and the scent of lemongrass.
+  steps:
+    - text: Bring the stock to the boil in a pot and add the lemongrass, galangal, lime leaves and chillies.
+    - text: Simmer for 5 minutes to infuse the broth.
+      timer_sec: 300
+    - text: Add the mushrooms and tomatoes and simmer for 3 minutes.
+      timer_sec: 180
+    - text: Add the shrimp and cook for about 2 minutes until fully pink and curled. Do not cook them longer or they will be rubbery.
+      timer_sec: 120
+    - text: Take off the heat and stir in the fish sauce, sugar and the juice of two limes.
+    - text: Taste; the soup should be distinctly sour, salty and hot. Add more lime or fish sauce if needed.
+    - text: Ladle into bowls and sprinkle with coriander.
+  tips: Add the lime juice off the heat, as boiling makes it bitter. Lemongrass and galangal are not eaten; they only add aroma.

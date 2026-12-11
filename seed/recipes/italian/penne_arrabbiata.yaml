@@ -1,0 +1,76 @@
+slug: penne_arrabbiata
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 5
+cook_min: 20
+servings: 4
+tags:
+  - vegan
+  - vegetarian
+  - quick
+  - main
+  - budget
+  - spicy
+  - no_oven
+image_prompt: A plate of penne in a bright red spicy tomato sauce with flecks of chilli and chopped parsley.
+ingredients:
+  - ingredient: penne
+    qty: 400
+    unit: g
+  - ingredient: canned_tomatoes
+    qty: 2
+    unit: plechovka
+    note_cs: loupaná, 2 × 400 g
+    note_en: peeled, 2 × 400 g
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: chilli_flakes
+    qty: 1
+    unit: lzicka
+    note_cs: méně, pokud nechceš moc pálivé
+    note_en: less if you do not like it very hot
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+    qty: null
+    unit: ""
+cs:
+  title: Penne all'arrabbiata
+  summary: Penne v pálivé rajčatové omáčce s česnekem a chilli. Arrabbiata znamená rozzlobená, podle toho, jak pálí.
+  steps:
+    - text: Česnek nakrájej na tenké plátky. Postav vařit velký hrnec osolené vody.
+    - text: V hluboké pánvi rozehřej olej na mírném ohni, přidej česnek a chilli a míchej asi minutu, dokud česnek nezavoní. Nesmí zhnědnout.
+      timer_sec: 60
+    - text: Rajčata rozmačkej rukou nebo vidličkou, vlij je do pánve a osol.
+    - text: Vař omáčku na mírném ohni 15 minut, dokud nezhoustne a olej se na povrchu nezačne oddělovat.
+      timer_sec: 900
+    - text: Mezitím uvař penne podle obalu o minutu kratší dobu, aby byly lehce tuhé. Odlij si hrnek vody z vaření.
+      timer_sec: 600
+    - text: Sceď je, vsyp do pánve s omáčkou a 1 minutu je v ní na ohni promíchávej. Když je omáčka moc hustá, přilij trochu vody z vaření.
+      timer_sec: 60
+    - text: Podávej posypané nasekanou petrželkou.
+  tips: Pálivost si ohlídáš tak, že omáčku ochutnáš po 5 minutách vaření a případně přidáš další chilli. Pecorino nebo parmazán navrch není klasika, ale hodí se.
+en:
+  title: Penne arrabbiata
+  summary: Penne in a spicy tomato sauce with garlic and chilli. Arrabbiata means angry, after how hot it is.
+  steps:
+    - text: Thinly slice the garlic. Put a large pot of salted water on to boil.
+    - text: Heat the oil in a deep pan over low heat, add the garlic and chilli and stir for about a minute until the garlic smells fragrant. It must not brown.
+      timer_sec: 60
+    - text: Crush the tomatoes with your hand or a fork, pour them into the pan and season with salt.
+    - text: Simmer the sauce over low heat for 15 minutes, until it thickens and the oil starts to separate on the surface.
+      timer_sec: 900
+    - text: Meanwhile, cook the penne for one minute less than the packet says, so they are slightly firm. Save a cup of the cooking water.
+      timer_sec: 600
+    - text: Drain them, tip them into the pan with the sauce and toss over the heat for 1 minute. If the sauce is too thick, add a little cooking water.
+      timer_sec: 60
+    - text: Serve sprinkled with chopped parsley.
+  tips: To control the heat, taste the sauce after 5 minutes of simmering and add more chilli if you like. Pecorino or parmesan on top is not traditional, but it works.

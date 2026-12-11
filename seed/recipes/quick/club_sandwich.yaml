@@ -1,0 +1,82 @@
+slug: club_sandwich
+pack: quick
+cuisine: quick
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+image_prompt: A triple-decker club sandwich of toasted bread with chicken, crispy bacon, egg, lettuce and tomato, cut into triangles on a white plate.
+ingredients:
+  - ingredient: toast_bread
+    qty: 12
+    unit: platek
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+    note_cs: 2 menší prsa
+    note_en: 2 small breasts
+  - ingredient: bacon
+    qty: 8
+    unit: platek
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na plátky
+    note_en: sliced
+  - ingredient: butter_lettuce
+    qty: 1
+    unit: hlava
+  - ingredient: mayonnaise
+    qty: 4
+    unit: lzice
+  - ingredient: mustard
+    qty: 2
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Klubový sendvič
+  summary: Třípatrový sendvič z opečeného toastového chleba s kuřetem, slaninou, vejcem, salátem a rajčetem. Sytý a hotový za půl hodiny.
+  steps:
+    - text: Vejce vlož do hrnce se studenou vodou, přiveď k varu a vař 10 minut natvrdo. Pak je zchlaď studenou vodou.
+      timer_sec: 600
+    - text: Kuřecí prsa podélně rozkroj na tenčí plátky, osol a opepři.
+    - text: Na pánvi rozehřej olej a kuře opékej na středním plameni 4–5 minut z každé strany, dokud není uvnitř bílé, bez růžové barvy.
+      timer_sec: 540
+    - text: Na suché pánvi opeč slaninu asi 4 minuty dokřupava a nech ji okapat na papírové utěrce.
+      timer_sec: 240
+    - text: Chleba opeč v toustovači dozlatova.
+    - text: Vejce oloupej a nakrájej na plátky, kuře nakrájej na tenké plátky a salát rozeber na lístky.
+    - text: Smíchej majonézu s hořčicí a namaž jí jednu stranu každého toastu.
+    - text: Na první toast dej salát, kuře a rajče a přikryj druhým toastem namazanou stranou nahoru.
+    - text: Na něj dej slaninu, vejce a další salát a přikryj třetím toastem namazanou stranou dolů.
+    - text: Sendvič lehce stiskni, propíchni dvěma párátky a nakrájej úhlopříčně na čtyři trojúhelníky. Stejně slož i zbylé tři.
+  tips: Párátka drží patra pohromadě, před jídlem je vyndej. Místo kuřecích prsou můžeš použít plátky šunky a ušetřit čas.
+en:
+  title: Club sandwich
+  summary: A triple-decker sandwich of toasted bread with chicken, bacon, egg, lettuce and tomato. Filling and ready in half an hour.
+  steps:
+    - text: Put the eggs in a pot of cold water, bring to a boil and cook for 10 minutes until hard. Then cool them in cold water.
+      timer_sec: 600
+    - text: Slice the chicken breasts horizontally into thinner fillets and season with salt and pepper.
+    - text: Heat the oil in a pan and fry the chicken over medium heat for 4–5 minutes on each side, until white inside with no pink.
+      timer_sec: 540
+    - text: Fry the bacon in a dry pan for about 4 minutes until crisp and drain it on a paper towel.
+      timer_sec: 240
+    - text: Toast the bread in a toaster until golden.
+    - text: Peel and slice the eggs, thinly slice the chicken and separate the lettuce into leaves.
+    - text: Mix the mayonnaise with the mustard and spread it on one side of each toast.
+    - text: Top the first toast with lettuce, chicken and tomato and cover with a second toast, spread side up.
+    - text: Add bacon, egg and more lettuce and cover with a third toast, spread side down.
+    - text: Press the sandwich lightly, pin it with two cocktail sticks and cut it diagonally into four triangles. Build the other three the same way.
+  tips: The cocktail sticks hold the layers together; take them out before eating. To save time, use sliced ham instead of chicken breast.

@@ -1,0 +1,86 @@
+slug: sticky_rice_with_chicken
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 40
+servings: 4
+tags:
+- main
+- breakfast
+- no_oven
+image_prompt: A mound of glossy steamed sticky rice topped with shredded golden chicken, crispy fried shallots and green scallion oil on a plate.
+ingredients:
+- ingredient: rice_glutinous
+  qty: 400
+  unit: g
+- ingredient: salt
+- ingredient: chicken_thigh
+  qty: 500
+  unit: g
+  note_cs: vykostěná, s kůží
+  note_en: boneless, skin-on
+- ingredient: fish_sauce
+  qty: 1.5
+  unit: lzice
+- ingredient: sugar
+  qty: 1
+  unit: lzicka
+- ingredient: garlic
+  qty: 2
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: black_pepper
+- ingredient: shallot
+  qty: 4
+  unit: ks
+  note_cs: na tenké plátky
+  note_en: thinly sliced
+- ingredient: sunflower_oil
+  qty: 6
+  unit: lzice
+- ingredient: spring_onion
+  qty: 4
+  unit: ks
+  note_cs: na kolečka
+  note_en: sliced
+cs:
+  title: Lepkavá rýže s kuřetem
+  summary: Xôi gà, vietnamská snídaně do ruky. Lepkavá rýže uvařená v páře, navrch opečené kuře, křupavá smažená šalotka a cibulkový olej. Rýži je potřeba namočit den předem.
+  steps:
+  - text: Rýži propláchni a namoč do studené vody aspoň na 4 hodiny, ideálně přes noc.
+    timer_sec: 14400
+  - text: Rýži sceď a promíchej s půl lžičkou soli. Sítko vylož vlhkou utěrkou, nasyp do ní rýži a postav ho na hrnec s vroucí vodou tak, aby se ho voda nedotýkala.
+  - text: Přikryj pokličkou a vař v páře 30 minut, v polovině rýži promíchej. Je hotová, když jsou zrnka průsvitná, lesklá a měkce žvýkavá.
+    timer_sec: 1800
+  - text: Mezitím kuře promíchej s rybí omáčkou, cukrem, česnekem a pepřem a nech 15 minut odležet.
+    timer_sec: 900
+  - text: V pánvi rozehřej 4 lžíce oleje na středním plameni a smaž šalotku za stálého míchání 5–6 minut, až je zlatá. Vyndej ji na papírovou utěrku, ztmavne a zkřupne. Olej si nech.
+    timer_sec: 330
+  - text: Do jiné pánve dej zbylý olej a opékej kuře kůží dolů 6 minut, pak ho otoč a opékej dalších 5 minut. Je hotové, když je uvnitř bílé a šťáva čirá.
+    timer_sec: 660
+  - text: Kuře nech chvíli odpočinout a natrhej ho vidličkami na nudličky.
+  - text: Olej ze šalotky znovu zahřej, až se zavlní, a zalij jím jarní cibulku v misce.
+  - text: Rýži rozděl na talíře, navrch dej kuře, polij cibulkovým olejem a posyp smaženou šalotkou.
+  tips: Lepkavou rýži nevař ve vodě jako obyčejnou, rozvařila by se na kaši. Šalotku stáhni z oleje, ještě než úplně zhnědne, dojde sama.
+en:
+  title: Sticky rice with chicken
+  summary: Xôi gà, a Vietnamese breakfast to eat on the go. Steamed sticky rice topped with seared chicken, crispy fried shallots and scallion oil. The rice needs soaking a day ahead.
+  steps:
+  - text: Rinse the rice and soak it in cold water for at least 4 hours, ideally overnight.
+    timer_sec: 14400
+  - text: Drain the rice and mix it with half a teaspoon of salt. Line a sieve with a damp cloth, put the rice in it and set it over a pot of boiling water so the water does not touch it.
+  - text: Cover with a lid and steam for 30 minutes, stirring halfway. It is done when the grains are translucent, glossy and softly chewy.
+    timer_sec: 1800
+  - text: Meanwhile, mix the chicken with the fish sauce, sugar, garlic and pepper and let it sit for 15 minutes.
+    timer_sec: 900
+  - text: Heat 4 tablespoons of oil in a pan over medium heat and fry the shallots, stirring all the time, for 5–6 minutes, until golden. Lift them onto a paper towel; they will darken and crisp up. Keep the oil.
+    timer_sec: 330
+  - text: Put the rest of the oil in another pan and fry the chicken skin side down for 6 minutes, then turn it and fry for another 5 minutes. It is done when white inside with clear juices.
+    timer_sec: 660
+  - text: Let the chicken rest briefly and shred it with two forks.
+  - text: Reheat the shallot oil until it shimmers and pour it over the spring onion in a bowl.
+  - text: Divide the rice among plates, top with the chicken, drizzle with scallion oil and sprinkle with fried shallots.
+  tips: Do not boil sticky rice in water like regular rice, or it will turn to mush. Take the shallots out of the oil before they are fully brown; they keep cooking on their own.

@@ -1,0 +1,88 @@
+slug: vietnamese_flan
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 45
+servings: 6
+tags:
+- dessert
+- baking
+- vegetarian
+image_prompt: A smooth turned-out caramel custard on a small plate with glossy amber caramel running down its sides, a little crushed ice and a drizzle of black coffee around it.
+ingredients:
+- ingredient: sugar
+  qty: 100
+  unit: g
+  note_cs: na karamel
+  note_en: for the caramel
+- ingredient: water
+  qty: 3
+  unit: lzice
+  note_cs: na karamel
+  note_en: for the caramel
+- ingredient: egg
+  qty: 4
+  unit: ks
+- ingredient: egg_yolk
+  qty: 2
+  unit: ks
+- ingredient: condensed_milk
+  qty: 200
+  unit: g
+- ingredient: milk
+  qty: 400
+  unit: ml
+- ingredient: vanilla_extract
+  qty: 1
+  unit: lzicka
+- ingredient: salt
+  qty: 1
+  unit: stipka
+- ingredient: coffee
+  qty: 60
+  unit: ml
+  optional: true
+  note_cs: silná černá, k podávání
+  note_en: strong black, for serving
+- ingredient: ice
+  qty: 200
+  unit: g
+  optional: true
+  note_cs: drcený, k podávání
+  note_en: crushed, for serving
+cs:
+  title: Karamelový krém
+  summary: Bánh flan, vietnamská verze karamelového krému z kondenzovaného mléka. Jemný krém s tekutým karamelem se ve Vietnamu podává s drceným ledem a kapkou silné kávy.
+  steps:
+  - text: Rozehřej troubu na 150 °C a 6 formiček o objemu asi 120 ml postav do hlubokého pekáče.
+  - text: Do malého hrnce dej cukr a vodu. Zahřívej na středním plameni bez míchání, jen hrncem kruž, asi 6 minut, až má karamel barvu tmavého medu.
+    timer_sec: 360
+  - text: Karamel hned rozlij do formiček a zakruž jimi, aby pokryl dno. Pozor, karamel je mnohem teplejší než vroucí voda a těžce popálí.
+  - text: Mléko zahřej, až je teplé, ale ne horké. V míse vidličkou krátce rozmíchej vejce, žloutky, kondenzované mléko, vanilku a sůl. Nešlehej, pěna by udělala v krému dírky.
+  - text: Za stálého míchání přilij teplé mléko a směs přeceď přes sítko do konvice.
+  - text: Nalij ji do formiček na karamel. Do pekáče nalij horkou vodu do poloviny výšky formiček.
+  - text: Peč 35–40 minut. Krém je hotový, když je na okrajích pevný a uprostřed se při zatřesení jen mírně zachvěje.
+    timer_sec: 2400
+  - text: Formičky vyndej z vody, nech vychladnout a pak dej aspoň na 4 hodiny do lednice.
+    timer_sec: 14400
+  - text: Okraje obkroj nožem, formičku přiklop talířkem a obrať, krém sám sklouzne. Kdo chce, podává s drceným ledem a lžící kávy.
+  tips: Teplota trouby nesmí být vyšší, jinak krém vykyne a bude mít dírky. Ztvrdlý karamel na dně se v lednici zase rozpustí na omáčku.
+en:
+  title: Vietnamese flan
+  summary: Bánh flan, the Vietnamese take on crème caramel made with condensed milk. The smooth custard with runny caramel is served in Vietnam with crushed ice and a splash of strong coffee.
+  steps:
+  - text: Preheat the oven to 150 °C and put 6 ramekins of about 120 ml in a deep roasting tin.
+  - text: Put the sugar and water in a small pan. Heat over medium heat without stirring, just swirling the pan, for about 6 minutes, until the caramel is the colour of dark honey.
+    timer_sec: 360
+  - text: Pour the caramel straight into the ramekins and swirl to cover the bottoms. Careful, caramel is far hotter than boiling water and burns badly.
+  - text: Warm the milk until warm but not hot. In a bowl, briefly mix the eggs, yolks, condensed milk, vanilla and salt with a fork. Do not whisk; foam would leave holes in the custard.
+  - text: Pour in the warm milk while stirring and strain the mixture through a sieve into a jug.
+  - text: Pour it into the ramekins over the caramel. Pour hot water into the tin to halfway up the ramekins.
+  - text: Bake for 35–40 minutes. The custard is done when it is set at the edges and only wobbles slightly in the middle when shaken.
+    timer_sec: 2400
+  - text: Take the ramekins out of the water, let them cool, then chill in the fridge for at least 4 hours.
+    timer_sec: 14400
+  - text: Run a knife around the edges, cover each ramekin with a small plate and flip it; the custard slides out by itself. If you like, serve with crushed ice and a spoonful of coffee.
+  tips: Do not bake at a higher temperature, or the custard will puff up and get holes. The caramel that hardens at the bottom melts back into a sauce in the fridge.

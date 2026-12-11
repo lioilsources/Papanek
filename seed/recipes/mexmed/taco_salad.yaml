@@ -1,0 +1,96 @@
+slug: taco_salad
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+  - kids
+  - no_oven
+image_prompt: A plate of taco salad with crisp lettuce, seasoned ground beef, tomatoes, corn, black beans, grated cheddar, sour cream and crushed tortilla chips.
+ingredients:
+  - ingredient: ground_beef
+    qty: 500
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: taco_seasoning
+    qty: 1
+    unit: balicek
+  - ingredient: water
+    qty: 120
+    unit: ml
+  - ingredient: romaine_lettuce
+    qty: 1
+    unit: hlava
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+  - ingredient: canned_corn
+    qty: 1
+    unit: plechovka
+    note_cs: scezená
+    note_en: drained
+  - ingredient: beans_black_canned
+    qty: 1
+    unit: plechovka
+    note_cs: propláchnuté
+    note_en: rinsed
+  - ingredient: cheddar
+    qty: 100
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: nachos
+    qty: 100
+    unit: g
+  - ingredient: sour_cream
+    qty: 150
+    unit: g
+  - ingredient: lime
+    qty: 1
+    unit: ks
+  - ingredient: salt
+cs:
+  title: Taco salát
+  summary: Křupavý salát s kořeněným mletým hovězím, fazolemi, kukuřicí, sýrem a nadrcenými tortillovými chipsy. Rychlá rodinná večeře.
+  steps:
+    - text: Cibuli nakrájej na kostičky a česnek prolis.
+    - text: Na pánvi rozehřej olej a cibuli na něm smaž 4 minuty, dokud nezesklovatí.
+      timer_sec: 240
+    - text: Přidej maso, rozdrob ho vařečkou a smaž asi 7 minut, dokud není celé hnědé, bez růžových kousků.
+      timer_sec: 420
+    - text: Přidej česnek a koření na tacos, přilij vodu a vař 5 minut, dokud se tekutina skoro nevyvaří. Nech maso trochu vychladnout.
+      timer_sec: 300
+    - text: Mezitím salát nakrájej na proužky a rajčata na kostičky.
+    - text: Zakysanou smetanu rozmíchej se šťávou z poloviny limety a špetkou soli.
+    - text: Na talíře rozděl salát a navrch dej rajčata, kukuřici, fazole a teplé maso.
+    - text: Posyp sýrem a nadrcenými chipsy, přidej lžíci limetkové smetany a podávej s měsíčky zbylé limety.
+  tips: Chipsy přidej až těsně před jídlem, aby zůstaly křupavé. Místo hovězího můžeš použít mleté kuřecí nebo krůtí.
+en:
+  title: Taco salad
+  summary: A crunchy salad with seasoned ground beef, beans, corn, cheese and crushed tortilla chips. A quick family dinner.
+  steps:
+    - text: Dice the onion and crush the garlic.
+    - text: Heat the oil in a pan and fry the onion for 4 minutes, until translucent.
+      timer_sec: 240
+    - text: Add the beef, break it up with a wooden spoon and fry for about 7 minutes, until it is all brown with no pink bits.
+      timer_sec: 420
+    - text: Add the garlic and taco seasoning, pour in the water and cook for 5 minutes, until the liquid has nearly cooked off. Let the meat cool a little.
+      timer_sec: 300
+    - text: Meanwhile, slice the lettuce into strips and dice the tomatoes.
+    - text: Stir the sour cream with the juice of half the lime and a pinch of salt.
+    - text: Divide the lettuce among plates and top with the tomatoes, corn, beans and warm meat.
+    - text: Sprinkle with cheese and crushed chips, add a spoonful of the lime cream and serve with wedges of the remaining lime.
+  tips: Add the chips just before eating so they stay crunchy. You can use ground chicken or turkey instead of beef.

@@ -1,0 +1,97 @@
+slug: chicken_parmigiana
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 35
+servings: 4
+tags:
+  - main
+  - baking
+image_prompt: A breaded chicken cutlet topped with tomato sauce and bubbling melted mozzarella on a plate with a basil leaf.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 2
+    unit: ks
+    note_cs: velká, asi 600 g
+    note_en: large, about 600 g
+  - ingredient: flour_plain
+    qty: 60
+    unit: g
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: breadcrumbs
+    qty: 120
+    unit: g
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: sunflower_oil
+    qty: 100
+    unit: ml
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: krájená, 400 g
+    note_en: chopped, 400 g
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+  - ingredient: mozzarella
+    qty: 200
+    unit: g
+    note_cs: nakrájená na plátky
+    note_en: sliced
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Kuřecí parmigiana
+  summary: Obalované kuřecí řízky zapečené s rajčatovou omáčkou, mozzarellou a parmazánem. Italsko-americká klasika.
+  steps:
+    - text: Na olivovém oleji krátce osmahni nasekaný česnek, přidej rajčata, osol a vař 10 minut, dokud omáčka nezhoustne.
+      timer_sec: 600
+    - text: Předehřej troubu na 200 °C.
+    - text: Každé kuřecí prso rozřízni naplocho na dva tenké plátky, přikryj je fólií a naklepej na tloušťku asi 1 cm. Osol a opepři.
+    - text: Připrav tři talíře, s moukou, s rozšlehanými vejci a se strouhankou smíchanou s polovinou parmazánu. Řízky obal postupně v mouce, vejci a strouhance.
+    - text: Na pánvi rozehřej slunečnicový olej a smaž řízky asi 3 minuty z každé strany dozlatova. Vyndej je na papírovou utěrku.
+      timer_sec: 360
+    - text: Do zapékací mísy dej trochu omáčky, na ni řízky a na každý lžíci omáčky.
+    - text: Navrch dej plátky mozzarelly a posyp zbylým parmazánem.
+    - text: Peč 15 minut, dokud sýr nebublá a nezezlátne. Kuře je hotové, když je uvnitř bílé, bez růžové barvy.
+      timer_sec: 900
+    - text: Posyp bazalkou a podávej.
+  tips: Omáčku dávej jen na střed řízků, okraje pak zůstanou křupavé. Podávej se špagetami nebo zeleným salátem.
+en:
+  title: Chicken parmigiana
+  summary: Breaded chicken cutlets baked with tomato sauce, mozzarella and parmesan. An Italian-American classic.
+  steps:
+    - text: Fry the chopped garlic briefly in the olive oil, add the tomatoes, season with salt and simmer for 10 minutes until the sauce thickens.
+      timer_sec: 600
+    - text: Preheat the oven to 200 °C.
+    - text: Slice each chicken breast horizontally into two thin pieces, cover them with cling film and pound them to about 1 cm thick. Season with salt and pepper.
+    - text: Set up three plates with flour, beaten eggs, and breadcrumbs mixed with half of the parmesan. Coat the cutlets in flour, then egg, then breadcrumbs.
+    - text: Heat the sunflower oil in a pan and fry the cutlets for about 3 minutes per side until golden. Drain them on paper towels.
+      timer_sec: 360
+    - text: Spread a little sauce in a baking dish, lay the cutlets on it and put a spoonful of sauce on each.
+    - text: Top with the mozzarella slices and sprinkle with the remaining parmesan.
+    - text: Bake for 15 minutes, until the cheese bubbles and turns golden. The chicken is done when it is white inside with no pink.
+      timer_sec: 900
+    - text: Sprinkle with basil and serve.
+  tips: Put the sauce only in the middle of the cutlets so the edges stay crispy. Serve with spaghetti or a green salad.

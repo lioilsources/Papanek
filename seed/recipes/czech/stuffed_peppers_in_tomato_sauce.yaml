@@ -1,0 +1,91 @@
+slug: stuffed_peppers_in_tomato_sauce
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 60
+servings: 4
+tags:
+  - main
+image_prompt: Two green peppers stuffed with minced meat and rice in a smooth sweet-and-sour tomato sauce, with a slice of bread dumpling on a plate.
+ingredients:
+  - ingredient: bell_pepper
+    qty: 8
+    unit: ks
+    note_cs: menší, zelené nebo světlé
+    note_en: small, green or pale
+  - ingredient: ground_mixed_meat
+    qty: 500
+    unit: g
+  - ingredient: rice_white
+    qty: 80
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: water
+    qty: 1
+    unit: l
+  - ingredient: butter
+    qty: 50
+    unit: g
+  - ingredient: flour_plain
+    qty: 50
+    unit: g
+  - ingredient: tomato_paste
+    qty: 140
+    unit: g
+  - ingredient: bay_leaf
+    qty: 1
+    unit: ks
+  - ingredient: allspice
+    qty: 3
+    unit: ks
+  - ingredient: sugar
+    qty: 3
+    unit: lzice
+  - ingredient: white_vinegar
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Plněné papriky v rajské omáčce
+  summary: Papriky plněné mletým masem s rýží a dušené ve sladkokyselé rajské omáčce. Podávají se s knedlíkem nebo vařenými brambory.
+  steps:
+    - text: Rýži propláchni a vař ji 8 minut v osolené vodě, pak ji sceď. Má zůstat napůl syrová, dovaří se v paprikách.
+      timer_sec: 480
+    - text: Paprikám odřízni vršek se stopkou a lžičkou vyndej semínka a bílé žilky.
+    - text: Cibuli nakrájej nadrobno. V míse smíchej maso, rýži, cibuli, vejce, lžičku soli a pepř.
+    - text: Směsí papriky naplň, jen lehce ji přitlač. Ze zbylé náplně udělej kuličky.
+    - text: V širokém hrnci rozpusť máslo, přisyp mouku a za stálého míchání ji 2 minuty opékej.
+      timer_sec: 120
+    - text: Vmíchej protlak a postupně přilévej vodu, metlou šlehej dohladka. Přidej bobkový list, nové koření a osol.
+    - text: Do omáčky postav papriky otvorem nahoru a vlož kuličky. Přikryj pokličkou a duš na mírném ohni 45 minut. Občas opatrně zamíchej omáčku u dna, ať se nepřipálí.
+      timer_sec: 2700
+    - text: Papriky jsou hotové, když jsou měkké a náplň je uvnitř šedá a pevná, bez růžové.
+    - text: Papriky vyndej, omáčku dochuť cukrem, octem a solí, aby byla sladkokyselá, a vylov koření.
+    - text: Papriky vrať do omáčky a podávej s knedlíkem nebo vařenými brambory.
+  tips: Kdo má rád hladkou omáčku, rozmixuje ji před vrácením paprik. Druhý den chutnají papriky ještě lépe.
+en:
+  title: Stuffed peppers in tomato sauce
+  summary: Peppers stuffed with minced meat and rice, simmered in a sweet-and-sour tomato sauce. Served with dumplings or boiled potatoes.
+  steps:
+    - text: Rinse the rice and cook it in salted water for 8 minutes, then drain. It should stay half raw; it finishes cooking in the peppers.
+      timer_sec: 480
+    - text: Cut the tops with the stems off the peppers and scoop out the seeds and white ribs with a teaspoon.
+    - text: Finely chop the onion. In a bowl, mix the meat, rice, onion, egg, a teaspoon of salt and pepper.
+    - text: Fill the peppers with the mixture, pressing it in only lightly. Shape any leftover filling into balls.
+    - text: Melt the butter in a wide pot, add the flour and cook for 2 minutes, stirring constantly.
+      timer_sec: 120
+    - text: Stir in the tomato paste and gradually add the water, whisking until smooth. Add the bay leaf and allspice and salt.
+    - text: Stand the peppers in the sauce opening up and add the meatballs. Cover and simmer over low heat for 45 minutes. Gently stir the sauce at the bottom now and then so it does not burn.
+      timer_sec: 2700
+    - text: The peppers are done when they are soft and the filling is grey and firm inside, with no pink.
+    - text: Take out the peppers, season the sauce with sugar, vinegar and salt so it is sweet and sour, and remove the spices.
+    - text: Return the peppers to the sauce and serve with dumplings or boiled potatoes.
+  tips: For a smooth sauce, blend it before returning the peppers. Stuffed peppers taste even better the next day.

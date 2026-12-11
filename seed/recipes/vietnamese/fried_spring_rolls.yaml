@@ -1,0 +1,117 @@
+slug: fried_spring_rolls
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 45
+cook_min: 30
+servings: 4
+tags:
+- snack
+- main
+- no_oven
+image_prompt: Golden, blistered Vietnamese fried spring rolls on a plate with lettuce leaves, fresh mint and a small bowl of fish sauce dip.
+ingredients:
+- ingredient: rice_paper
+  qty: 20
+  unit: ks
+  note_cs: kulaté, průměr 22 cm
+  note_en: round, 22 cm across
+- ingredient: ground_pork
+  qty: 300
+  unit: g
+- ingredient: shrimp
+  qty: 150
+  unit: g
+  note_cs: syrové, oloupané, nasekané
+  note_en: raw, peeled, chopped
+- ingredient: glass_noodles
+  qty: 30
+  unit: g
+- ingredient: wood_ear
+  qty: 5
+  unit: g
+  note_cs: sušené
+  note_en: dried
+- ingredient: carrot
+  qty: 1
+  unit: ks
+  note_cs: nastrouhaná nahrubo
+  note_en: coarsely grated
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: egg
+  qty: 1
+  unit: ks
+- ingredient: fish_sauce
+  qty: 4
+  unit: lzice
+  note_cs: 1 lžíce do náplně, 3 do omáčky
+  note_en: 1 tbsp for the filling, 3 for the sauce
+- ingredient: sugar
+  qty: 2
+  unit: lzice
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: lime
+  qty: 1
+  unit: ks
+  note_cs: šťáva, do omáčky
+  note_en: juice, for the sauce
+- ingredient: garlic
+  qty: 1
+  unit: strouzek
+  note_cs: nasekaný, do omáčky
+  note_en: minced, for the sauce
+- ingredient: water
+  qty: 100
+  unit: ml
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 700
+  unit: ml
+  note_cs: na smažení
+  note_en: for frying
+- ingredient: butter_lettuce
+  qty: 1
+  unit: hlava
+- ingredient: fresh_mint
+  qty: 1
+  unit: hrst
+cs:
+  title: Smažené jarní závitky
+  summary: Chả giò, křupavé závitky z rýžového papíru plněné vepřovým, krevetami, skleněnými nudlemi a houbami. Jedí se zabalené v salátu a namáčené v rybí omáčce.
+  steps:
+  - text: Skleněné nudle a houby namoč na 15 minut do teplé vody.
+    timer_sec: 900
+  - text: Nudle i houby sceď, nastříhej nůžkami nadrobno a v míse smíchej s masem, krevetami, mrkví, šalotkou, vejcem, lžící rybí omáčky a pepřem.
+  - text: List rýžového papíru projeď na 2 sekundy vlažnou vodou a polož na prkénko. Na spodní třetinu dej vrchovatou lžíci náplně a vytvaruj z ní váleček.
+  - text: Přehni přes náplň spodní okraj, pak oba boky a pevně zarol. Hotové závitky klaď na talíř tak, aby se nedotýkaly, jinak se slepí.
+  - text: Smíchej zbytek rybí omáčky s cukrem, limetkovou šťávou, česnekem a vodou a míchej, až se cukr rozpustí.
+  - text: V hlubokém hrnci rozehřej olej na 170 °C. Bez teploměru to poznáš tak, že kolem vložené dřevěné špejle začnou stoupat bublinky.
+  - text: Smaž po 5–6 kusech 8–10 minut a občas je otoč. Hotové jsou, když jsou zlatohnědé a křupavé. Pozor na horký olej, vkládej je lžící opatrně.
+    timer_sec: 600
+  - text: Vyndej je na papírovou utěrku a nech okapat. Stejně usmaž zbytek.
+  - text: Podávej horké se salátem, mátou a omáčkou. Závitek zabal do listu salátu s mátou a namáčej.
+  tips: Rýžový papír namáčej jen krátce, na prkénku ještě změkne; příliš mokrý se trhá. Závitky se nesmí v oleji dotýkat, přilepily by se k sobě.
+en:
+  title: Fried spring rolls
+  summary: Chả giò, crispy rice paper rolls filled with pork, shrimp, glass noodles and mushrooms. They are eaten wrapped in lettuce and dipped in fish sauce.
+  steps:
+  - text: Soak the glass noodles and mushrooms in warm water for 15 minutes.
+    timer_sec: 900
+  - text: Drain the noodles and mushrooms, snip them finely with scissors and mix in a bowl with the pork, shrimp, carrot, shallot, egg, a tablespoon of fish sauce and pepper.
+  - text: Dip a sheet of rice paper in lukewarm water for 2 seconds and lay it on a board. Put a heaped spoonful of filling on the bottom third and shape it into a log.
+  - text: Fold the bottom edge over the filling, then both sides, and roll up tightly. Place the finished rolls on a plate so they do not touch, or they will stick together.
+  - text: Mix the rest of the fish sauce with the sugar, lime juice, garlic and water and stir until the sugar dissolves.
+  - text: Heat the oil in a deep pot to 170 °C. Without a thermometer, you can tell when bubbles rise around a wooden skewer dipped in it.
+  - text: Fry 5–6 rolls at a time for 8–10 minutes, turning them now and then. They are done when golden brown and crisp. Careful with the hot oil; lower them in gently with a spoon.
+    timer_sec: 600
+  - text: Lift them onto paper towels to drain. Fry the rest the same way.
+  - text: Serve hot with lettuce, mint and the sauce. Wrap a roll in a lettuce leaf with mint and dip it.
+  tips: Dip the rice paper only briefly; it keeps softening on the board, and if it is too wet it tears. The rolls must not touch in the oil, or they will stick together.

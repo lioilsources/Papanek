@@ -1,0 +1,78 @@
+slug: one_pot_pasta
+pack: quick
+cuisine: quick
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 5
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - one_pot
+  - main
+  - vegetarian
+  - budget
+image_prompt: A plate of spaghetti in a glossy tomato sauce with soft onion, torn basil leaves and grated parmesan.
+ingredients:
+  - ingredient: spaghetti
+    qty: 350
+    unit: g
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: krájená
+    note_en: chopped
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké proužky
+    note_en: thinly sliced
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: nakrájený na plátky
+    note_en: sliced
+  - ingredient: water
+    qty: 800
+    unit: ml
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+cs:
+  title: Těstoviny z jednoho hrnce
+  summary: Špagety, rajčata, cibule a česnek se vaří všechny spolu v jednom hrnci, z vody se při tom udělá omáčka. Jen jeden hrnec na mytí.
+  steps:
+    - text: Do širokého hrnce nebo hluboké pánve dej špagety, rajčata, cibuli, česnek, olej a sůl.
+    - text: Zalij vodou. Špagety mají být skoro celé ponořené; když se nevejdou, zlom je napůl.
+    - text: Přiveď k varu na vysokém plameni.
+    - text: Stáhni plamen na střední a vař 10–12 minut bez pokličky. Často míchej kleštěmi nebo vidličkou, aby se špagety neslepily a nepřichytily ke dnu.
+      timer_sec: 660
+    - text: Špagety jsou hotové, když jsou měkké, ale na skus, a voda se změnila v hustou omáčku. Když se vyvaří dřív, přilij trochu horké vody.
+    - text: Vypni plamen, opepři, vmíchej natrhanou bazalku a polovinu parmazánu.
+    - text: Podávej hned, posypané zbytkem parmazánu.
+  tips: Hlavně ze začátku míchej často, špagety mají sklon se slepit. Omáčka po vypnutí ještě zhoustne, proto ji nech spíš řidší.
+en:
+  title: One-pot pasta
+  summary: Spaghetti, tomatoes, onion and garlic all cook together in one pot, and the water turns into the sauce. Only one pot to wash.
+  steps:
+    - text: Put the spaghetti, tomatoes, onion, garlic, oil and salt into a wide pot or deep pan.
+    - text: Pour in the water. The spaghetti should be almost fully covered; if it does not fit, break it in half.
+    - text: Bring to a boil over high heat.
+    - text: Turn the heat down to medium and cook uncovered for 10–12 minutes. Stir often with tongs or a fork so the spaghetti does not stick together or to the bottom.
+      timer_sec: 660
+    - text: The spaghetti is done when it is tender but still has a bite and the water has turned into a thick sauce. If it dries out sooner, add a little hot water.
+    - text: Turn off the heat, season with pepper and stir in the torn basil and half the parmesan.
+    - text: Serve right away, sprinkled with the rest of the parmesan.
+  tips: Stir often, especially at the start, as the spaghetti tends to stick together. The sauce thickens more after you turn off the heat, so leave it a little loose.

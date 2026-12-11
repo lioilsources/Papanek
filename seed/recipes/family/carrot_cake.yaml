@@ -1,0 +1,94 @@
+slug: carrot_cake
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 25
+cook_min: 40
+servings: 9
+tags:
+  - baking
+  - dessert
+  - vegetarian
+image_prompt: A square slice of moist carrot cake with thick white cream cheese frosting and chopped walnuts on top on a white plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: brown_sugar
+    qty: 150
+    unit: g
+  - ingredient: cinnamon
+    qty: 2
+    unit: lzicka
+  - ingredient: baking_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: carrot
+    qty: 250
+    unit: g
+    note_cs: jemně nastrouhaná
+    note_en: finely grated
+  - ingredient: walnuts
+    qty: 60
+    unit: g
+    note_cs: nasekané, trochu nech na ozdobu
+    note_en: chopped, keep some for the top
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: sunflower_oil
+    qty: 150
+    unit: ml
+  - ingredient: cream_cheese
+    qty: 200
+    unit: g
+    note_cs: na polevu, studený
+    note_en: for the frosting, cold
+  - ingredient: butter
+    qty: 40
+    unit: g
+    note_cs: na polevu, změklé
+    note_en: for the frosting, softened
+  - ingredient: powdered_sugar
+    qty: 60
+    unit: g
+    note_cs: na polevu
+    note_en: for the frosting
+cs:
+  title: Mrkvový koláč
+  summary: Vláčný kořeněný koláč z nastrouhané mrkve s ořechy a polevou ze smetanového sýra. Těsto se jen smíchá, šlehač nepotřebuješ.
+  steps:
+    - text: Předehřej troubu na 180 °C a formu asi 20 × 20 cm vylož pečicím papírem.
+    - text: Ve velké míse smíchej mouku, hnědý cukr, skořici, kypřicí prášek a sůl.
+    - text: Ve druhé míse prošlehej metličkou vejce s olejem.
+    - text: Vlij tekutou směs do mouky a stěrkou promíchej jen tak, aby se spojila.
+    - text: Vmíchej mrkev a většinu ořechů.
+    - text: Nalij těsto do formy a uhlaď ho.
+    - text: Peč 35–40 minut. Koláč je hotový, když špejle zapíchnutá doprostřed vyjde suchá.
+      timer_sec: 2400
+    - text: Nech koláč úplně vychladnout na mřížce, aspoň hodinu. Na teplém koláči by se poleva roztekla.
+      timer_sec: 3600
+    - text: Na polevu vyšlehej změklé máslo s moučkovým cukrem do hladka, pak krátce vmíchej studený smetanový sýr.
+    - text: Rozetři polevu na koláč, posyp zbylými ořechy a nakrájej na 9 čtverců.
+  tips: Mrkev strouhej najemno, v koláči pak nebudou tvrdé kousky. Koláč s polevou skladuj v lednici, druhý den je ještě lepší.
+en:
+  title: Carrot cake
+  summary: A moist spiced cake made with grated carrot and walnuts, topped with cream cheese frosting. The batter is simply stirred, no mixer needed.
+  steps:
+    - text: Preheat the oven to 180 °C and line a roughly 20 × 20 cm tin with parchment paper.
+    - text: In a large bowl, mix the flour, brown sugar, cinnamon, baking powder and salt.
+    - text: In a second bowl, whisk the eggs with the oil.
+    - text: Pour the wet mixture into the flour and fold with a spatula just until combined.
+    - text: Stir in the carrot and most of the walnuts.
+    - text: Pour the batter into the tin and smooth the top.
+    - text: Bake for 35–40 minutes. The cake is done when a skewer inserted in the middle comes out dry.
+      timer_sec: 2400
+    - text: Let the cake cool completely on a wire rack, at least an hour. Frosting would melt on a warm cake.
+      timer_sec: 3600
+    - text: For the frosting, beat the softened butter with the powdered sugar until smooth, then briefly stir in the cold cream cheese.
+    - text: Spread the frosting over the cake, sprinkle with the remaining walnuts and cut into 9 squares.
+  tips: Grate the carrot finely so there are no hard bits in the cake. Keep the frosted cake in the fridge; it is even better the next day.

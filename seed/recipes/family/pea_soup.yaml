@@ -1,0 +1,83 @@
+slug: pea_soup
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - soup
+  - vegetarian
+  - quick
+  - budget
+  - kids
+  - one_pot
+  - no_oven
+image_prompt: A bowl of smooth bright green pea soup with a swirl of cream and a few small mint leaves on top.
+ingredients:
+  - ingredient: green_peas
+    qty: 500
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: potato
+    qty: 1
+    unit: ks
+    note_cs: oloupaný, nakrájený na kostky
+    note_en: peeled and diced
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená najemno
+    note_en: finely chopped
+  - ingredient: butter
+    qty: 20
+    unit: g
+  - ingredient: vegetable_stock
+    qty: 800
+    unit: ml
+  - ingredient: cooking_cream
+    qty: 100
+    unit: ml
+    optional: true
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: fresh_mint
+    qty: 6
+    unit: ks
+    optional: true
+    note_cs: lístky
+    note_en: leaves
+cs:
+  title: Hrášková polévka
+  summary: Sametová zelená polévka z mraženého hrášku, sladká a jemná. Hotová za půl hodiny a děti ji milují pro barvu.
+  steps:
+    - text: V hrnci rozpusť máslo a na mírném plameni na něm osmahni cibuli do sklovita, asi 4 minuty.
+      timer_sec: 240
+    - text: Přidej brambor a zalij vývarem. Přiveď k varu.
+    - text: Vař pod pokličkou 10 minut, dokud brambor nezměkne.
+      timer_sec: 600
+    - text: Vsyp hrášek rovnou z mrazáku a vař ještě 5 minut. Déle ne, jinak hrášek ztratí zelenou barvu.
+      timer_sec: 300
+    - text: Přidej většinu lístků máty a stáhni hrnec z plotny.
+    - text: Rozmixuj polévku tyčovým mixérem do hladka. Pozor, horká polévka stříká.
+    - text: Vmíchej smetanu, osol, opepři a jen krátce prohřej.
+    - text: Nalij do talířů a ozdob zbylou mátou.
+  tips: K polévce se hodí opečené kostičky chleba. Máta je volitelná, bez ní bude chuť jemnější a víc hrášková.
+en:
+  title: Pea soup
+  summary: A velvety green soup made from frozen peas, sweet and mild. Ready in half an hour, and kids love it for its colour.
+  steps:
+    - text: Melt the butter in a pot and gently fry the onion over low heat until translucent, about 4 minutes.
+      timer_sec: 240
+    - text: Add the potato, pour in the stock and bring to a boil.
+    - text: Cover and simmer for 10 minutes until the potato is soft.
+      timer_sec: 600
+    - text: Add the peas straight from the freezer and cook for 5 more minutes. No longer, or the peas lose their green colour.
+      timer_sec: 300
+    - text: Add most of the mint leaves and take the pot off the heat.
+    - text: Blend the soup with a stick blender until smooth. Careful, hot soup splashes.
+    - text: Stir in the cream, season with salt and pepper and heat through briefly.
+    - text: Ladle into bowls and garnish with the rest of the mint.
+  tips: Toasted bread croutons go well with this soup. The mint is optional; without it the taste is milder and more of pea.
