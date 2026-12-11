@@ -1,0 +1,110 @@
+slug: moussaka
+pack: mexmed
+cuisine: mediterranean
+model: claude-opus-5-5
+difficulty: 3
+prep_min: 30
+cook_min: 100
+servings: 6
+tags:
+  - main
+  - baking
+image_prompt: A plate with a neat square slice of moussaka showing layers of roasted eggplant and rich meat sauce under a thick golden béchamel top.
+ingredients:
+  - ingredient: eggplant
+    qty: 3
+    unit: ks
+  - ingredient: olive_oil
+    qty: 6
+    unit: lzice
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: ground_beef
+    qty: 500
+    unit: g
+    note_cs: nebo mleté jehněčí
+    note_en: or ground lamb
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: cinnamon
+    qty: 0.5
+    unit: lzicka
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: butter
+    qty: 60
+    unit: g
+  - ingredient: flour_plain
+    qty: 60
+    unit: g
+  - ingredient: milk
+    qty: 600
+    unit: ml
+  - ingredient: egg_yolk
+    qty: 2
+    unit: ks
+  - ingredient: nutmeg
+    qty: 1
+    unit: stipka
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+cs:
+  title: Musaka
+  summary: Řecký zapékaný pokrm z vrstev pečeného lilku a masové omáčky se skořicí, zakrytých silnou vrstvou bešamelu. Dá práci, ale stojí za to.
+  steps:
+    - text: Předehřej troubu na 200 °C. Lilky nakrájej na kolečka 1 cm silná, rozlož je na dva plechy s pečicím papírem, potři 4 lžícemi oleje a osol.
+    - text: Peč lilky 20–25 minut, dokud nezměknou a nezezlátnou. Pak troubu stáhni na 180 °C.
+      timer_sec: 1350
+    - text: Mezitím nakrájej cibuli a česnek najemno. V hrnci rozehřej zbylý olej a cibuli na něm smaž 5 minut, dokud nezměkne.
+      timer_sec: 300
+    - text: Přidej maso a česnek, rozdrob vařečkou a smaž asi 7 minut, dokud maso není celé hnědé, bez růžových kousků.
+      timer_sec: 420
+    - text: Přidej rajčata, protlak, skořici, oregano, sůl a pepř a vař bez pokličky 20 minut, dokud omáčka nezhoustne a skoro nezůstane tekutina.
+      timer_sec: 1200
+    - text: Na bešamel rozpusť v kastrolu máslo, přidej mouku a 1 minutu míchej. Pak po částech přilévej mléko a stále šlehej metlou, aby nevznikly hrudky.
+    - text: Vař bešamel za stálého míchání asi 5 minut, dokud nezhoustne jako hustý jogurt. Odstav, nech 2 minuty zchladnout a vmíchej žloutky, muškátový oříšek, polovinu sýra a špetku soli.
+      timer_sec: 300
+    - text: Do zapékací mísy asi 20 × 30 cm dej polovinu lilku, na něj všechnu masovou omáčku a navrch zbytek lilku.
+    - text: Navrch rozetři bešamel a posyp zbylým sýrem.
+    - text: Peč při 180 °C 40 minut, dokud povrch není zlatohnědý.
+      timer_sec: 2400
+    - text: Nech musaku aspoň 20 minut odpočinout, jinak se při krájení rozteče.
+      timer_sec: 1200
+  tips: Lilky pečené v troubě nasáknou méně oleje než smažené na pánvi. Musaku můžeš složit den předem, nechat v lednici a upéct až před jídlem; pak ji peč o 10 minut déle.
+en:
+  title: Moussaka
+  summary: A Greek bake of roasted eggplant and cinnamon-spiced meat sauce under a thick layer of béchamel. It takes some work, but it is worth it.
+  steps:
+    - text: Preheat the oven to 200 °C. Slice the eggplants into 1 cm rounds, spread them on two lined trays, brush with 4 tablespoons of oil and salt them.
+    - text: Roast the eggplant for 20–25 minutes, until soft and golden. Then turn the oven down to 180 °C.
+      timer_sec: 1350
+    - text: Meanwhile, finely chop the onion and garlic. Heat the remaining oil in a pot and fry the onion for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the meat and garlic, break it up with a wooden spoon and fry for about 7 minutes, until it is all brown with no pink bits.
+      timer_sec: 420
+    - text: Add the tomatoes, tomato paste, cinnamon, oregano, salt and pepper and simmer uncovered for 20 minutes, until the sauce is thick and little liquid is left.
+      timer_sec: 1200
+    - text: For the béchamel, melt the butter in a saucepan, add the flour and stir for 1 minute. Then add the milk in stages, whisking all the time so no lumps form.
+    - text: Cook the béchamel, stirring, for about 5 minutes, until it is as thick as thick yoghurt. Take it off the heat, let it cool for 2 minutes and stir in the egg yolks, nutmeg, half of the cheese and a pinch of salt.
+      timer_sec: 300
+    - text: In a baking dish about 20 × 30 cm, lay half of the eggplant, spread all the meat sauce on top and cover with the rest of the eggplant.
+    - text: Spread the béchamel over the top and sprinkle with the remaining cheese.
+    - text: Bake at 180 °C for 40 minutes, until the top is golden brown.
+      timer_sec: 2400
+    - text: Let the moussaka rest for at least 20 minutes, or it will fall apart when you cut it.
+      timer_sec: 1200
+  tips: Oven-roasted eggplant soaks up less oil than pan-fried. You can assemble the moussaka a day ahead, keep it in the fridge and bake it before serving; then bake it 10 minutes longer.

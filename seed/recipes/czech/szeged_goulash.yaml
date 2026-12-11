@@ -1,0 +1,87 @@
+slug: szeged_goulash
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 100
+servings: 4
+tags:
+  - main
+  - one_pot
+image_prompt: Tender pork chunks in creamy pale orange sauerkraut sauce with paprika, next to slices of bread dumpling on a plate.
+ingredients:
+  - ingredient: pork_shoulder
+    qty: 700
+    unit: g
+  - ingredient: onion
+    qty: 2
+    unit: ks
+  - ingredient: lard
+    qty: 30
+    unit: g
+    note_cs: nebo 2 lžíce oleje
+    note_en: or 2 tablespoons of oil
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzice
+  - ingredient: caraway
+    qty: 1
+    unit: lzicka
+  - ingredient: water
+    qty: 500
+    unit: ml
+  - ingredient: sauerkraut
+    qty: 500
+    unit: g
+  - ingredient: sour_cream
+    qty: 200
+    unit: g
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: knedlik_houskovy
+    qty: 1
+    unit: ks
+    note_cs: k podávání
+    note_en: to serve
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Segedínský guláš
+  summary: Vepřové maso dušené s kysaným zelím, paprikou a kmínem, zjemněné zakysanou smetanou. Klasika českých jídelen s houskovým knedlíkem.
+  steps:
+    - text: Maso nakrájej na kostky asi 3 cm a cibuli nadrobno. Zelí nech okapat, a je-li moc kyselé, propláchni ho.
+    - text: V hrnci rozpusť sádlo a cibuli na něm smaž 8 minut dozlatova.
+      timer_sec: 480
+    - text: Přidej maso a opékej ho 5 minut, až ze všech stran zbělá.
+      timer_sec: 300
+    - text: Stáhni hrnec z ohně, vmíchej papriku a kmín a hned podlij trochou vody, aby paprika nezhořkla.
+    - text: Osol, opepři, přilij zbytek vody, přikryj a duš na mírném ohni 45 minut.
+      timer_sec: 2700
+    - text: Přidej zelí, promíchej a duš dalších 40 minut, až je maso měkké a zelí povolí. Když se tekutina vyvaří, přilij vodu.
+      timer_sec: 2400
+    - text: Zakysanou smetanu rozšlehej s moukou dohladka a vmíchej ji do guláše.
+    - text: Vař za stálého míchání 3–4 minuty, až omáčka zhoustne a mouka se provaří.
+      timer_sec: 210
+    - text: Dochuť solí a podávej s houskovým knedlíkem.
+  tips: Smetanu s moukou dobře rozšlehej, jinak se v horkém guláši srazí do vloček. Segedín se dá klidně uvařit den předem.
+en:
+  title: Szeged goulash
+  summary: Pork braised with sauerkraut, paprika and caraway, finished with sour cream. A Czech canteen classic served with bread dumplings.
+  steps:
+    - text: Cut the meat into 3 cm cubes and finely chop the onions. Drain the sauerkraut and rinse it if it is very sour.
+    - text: Melt the lard in a pot and fry the onion for 8 minutes until golden.
+      timer_sec: 480
+    - text: Add the meat and fry it for 5 minutes until white on all sides.
+      timer_sec: 300
+    - text: Take the pot off the heat, stir in the paprika and caraway and immediately add a little water so the paprika does not turn bitter.
+    - text: Season with salt and pepper, pour in the rest of the water, cover and braise over low heat for 45 minutes.
+      timer_sec: 2700
+    - text: Add the sauerkraut, stir and braise for another 40 minutes until the meat is tender and the sauerkraut has softened. If the liquid cooks away, add water.
+      timer_sec: 2400
+    - text: Whisk the sour cream with the flour until smooth and stir it into the goulash.
+    - text: Simmer for 3–4 minutes, stirring constantly, until the sauce thickens and the flour is cooked.
+      timer_sec: 210
+    - text: Season with salt and serve with bread dumplings.
+  tips: Whisk the sour cream and flour well, or it will curdle into flakes in the hot goulash. Szeged goulash can easily be made a day ahead.

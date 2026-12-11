@@ -1,0 +1,87 @@
+slug: homemade_burger
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - kids
+image_prompt: A juicy beef burger with melted cheddar, lettuce, tomato and red onion in a toasted bun on a white plate.
+ingredients:
+  - ingredient: ground_beef
+    qty: 600
+    unit: g
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: burger_bun
+    qty: 4
+    unit: ks
+  - ingredient: cheddar
+    qty: 4
+    unit: platek
+    optional: true
+  - ingredient: tomato
+    qty: 1
+    unit: ks
+    note_cs: nakrájené na plátky
+    note_en: sliced
+  - ingredient: red_onion
+    qty: 0.5
+    unit: ks
+    note_cs: nakrájená na tenká kolečka
+    note_en: thinly sliced into rings
+  - ingredient: iceberg_lettuce
+    qty: 4
+    unit: hrst
+    note_cs: lístky
+    note_en: leaves
+  - ingredient: ketchup
+    qty: 4
+    unit: lzice
+  - ingredient: mustard
+    qty: 2
+    unit: lzicka
+    optional: true
+cs:
+  title: Hamburger doma
+  summary: Šťavnaté hovězí burgery z pánve s rozpuštěným sýrem a zeleninou. Rychlá večeře, na kterou se těší všichni.
+  steps:
+    - text: Mleté maso rozděl na čtyři stejné díly a z každého vytvaruj placku silnou asi 1,5 cm. Maso moc nemačkej, ať zůstane šťavnaté.
+    - text: Doprostřed každé placky udělej palcem mělký důlek, aby se při smažení nenafoukla. Placky z obou stran osol a opepři.
+    - text: Bulky rozkroj a řeznou stranou je opeč na suché pánvi asi 1 minutu dozlatova. Dej je stranou.
+      timer_sec: 60
+    - text: Na pánvi rozehřej olej na středně vysokém plameni.
+    - text: Polož placky na pánev a opékej 4–5 minut, dokud nejsou zespodu tmavě opečené. Neposouvej je.
+      timer_sec: 270
+    - text: Otoč je a opékej druhou stranu dalších 4–5 minut. Uvnitř nesmí být růžové; rozkroj jednu pro kontrolu.
+      timer_sec: 270
+    - text: V poslední minutě polož na každou placku plátek sýra a přikryj pánev pokličkou, aby se sýr rozpustil.
+      timer_sec: 60
+    - text: Spodní půlky bulek potři kečupem a hořčicí, dej na ně salát, placku se sýrem, rajče a cibuli a přiklop vrchní půlkou.
+  tips: Placky sol až těsně před smažením, jinak sůl z masa vytáhne šťávu. Mleté maso vždy propeč úplně, na rozdíl od steaku nesmí být uvnitř růžové.
+en:
+  title: Homemade burger
+  summary: Juicy pan-fried beef burgers with melted cheese and vegetables. A quick dinner everyone looks forward to.
+  steps:
+    - text: Divide the minced beef into four equal parts and shape each into a patty about 1.5 cm thick. Do not squeeze the meat too much so it stays juicy.
+    - text: Press a shallow dimple into the middle of each patty with your thumb so it does not puff up while frying. Season both sides with salt and pepper.
+    - text: Cut the buns open and toast them cut side down in a dry pan for about 1 minute until golden. Set them aside.
+      timer_sec: 60
+    - text: Heat the oil in the pan over medium-high heat.
+    - text: Put the patties in the pan and fry for 4–5 minutes, until well browned underneath. Do not move them.
+      timer_sec: 270
+    - text: Flip them and fry the other side for another 4–5 minutes. There must be no pink inside; cut one open to check.
+      timer_sec: 270
+    - text: In the last minute, put a slice of cheese on each patty and cover the pan with a lid so the cheese melts.
+      timer_sec: 60
+    - text: Spread the bottom buns with ketchup and mustard, add lettuce, the cheesy patty, tomato and onion and cover with the top bun.
+  tips: Salt the patties just before frying, or the salt draws out the juices. Always cook minced meat through; unlike steak, it must not be pink inside.

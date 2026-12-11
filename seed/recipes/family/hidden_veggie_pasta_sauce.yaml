@@ -1,0 +1,100 @@
+slug: hidden_veggie_pasta_sauce
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 4
+tags:
+  - main
+  - kids
+  - budget
+  - vegetarian
+  - vegan
+  - no_oven
+image_prompt: A plate of spaghetti coated in a smooth orange-red tomato sauce, topped with a few fresh basil leaves.
+ingredients:
+  - ingredient: pasta
+    qty: 320
+    unit: g
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+    note_cs: nastrouhaná najemno
+    note_en: finely grated
+  - ingredient: zucchini
+    qty: 1
+    unit: ks
+    note_cs: nastrouhaná najemno
+    note_en: finely grated
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: červená, nakrájená nadrobno
+    note_en: red, finely chopped
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: drcená, 400 g
+    note_en: chopped, 400 g
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Těstoviny se schovanou zeleninou
+  summary: Hladká rajčatová omáčka, ve které je schovaná mrkev, cuketa i paprika. Děti ji snědí a o zelenině nebudou vědět.
+  steps:
+    - text: V hrnci rozehřej olej na středním plameni a osmahni cibuli, dokud nezměkne a nezesklovatí, asi 3 minuty.
+      timer_sec: 180
+    - text: Přidej česnek a míchej 30 sekund, dokud nezavoní.
+      timer_sec: 30
+    - text: Přidej mrkev, cuketu a papriku a za občasného míchání je duš 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: Vmíchej rajčatový protlak a 1 minutu ho opékej se zeleninou.
+      timer_sec: 60
+    - text: Přidej rajčata z plechovky, osol a opepři. Přikryj a vař na mírném plameni 15 minut, dokud zelenina není úplně měkká.
+      timer_sec: 900
+    - text: Mezitím v jiném hrnci přiveď k varu osolenou vodu a uvař těstoviny podle návodu na obalu.
+    - text: Stáhni omáčku z plotny a rozmixuj ji tyčovým mixérem do hladka. Pozor, horká omáčka stříká.
+    - text: Těstoviny sceď, nech si trochu vody z vaření a smíchej je s omáčkou. Je-li moc hustá, přilij pár lžic té vody.
+    - text: Podávej posypané natrhanou bazalkou.
+  tips: Strouhej zeleninu na nejjemnější straně struhadla, po rozmixování nebude vůbec poznat. Omáčku můžeš uvařit dvojnásobnou a polovinu zamrazit.
+en:
+  title: Hidden veggie pasta sauce
+  summary: A smooth tomato sauce hiding carrot, courgette and pepper. Kids will eat it without knowing about the vegetables.
+  steps:
+    - text: Heat the oil in a pot over medium heat and fry the onion until soft and translucent, about 3 minutes.
+      timer_sec: 180
+    - text: Add the garlic and stir for 30 seconds until fragrant.
+      timer_sec: 30
+    - text: Add the carrot, courgette and pepper and cook for 5 minutes, stirring now and then, until soft.
+      timer_sec: 300
+    - text: Stir in the tomato paste and cook it with the vegetables for 1 minute.
+      timer_sec: 60
+    - text: Add the canned tomatoes, salt and pepper. Cover and simmer over low heat for 15 minutes until the vegetables are completely soft.
+      timer_sec: 900
+    - text: Meanwhile, bring salted water to a boil in another pot and cook the pasta according to the packet.
+    - text: Take the sauce off the heat and blend it with a stick blender until smooth. Careful, hot sauce splashes.
+    - text: Drain the pasta, keeping a little of the cooking water, and mix it with the sauce. If it is too thick, add a few spoonfuls of that water.
+    - text: Serve sprinkled with torn basil.
+  tips: Grate the vegetables on the finest side of the grater and they will be invisible once blended. You can make a double batch of sauce and freeze half.

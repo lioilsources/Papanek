@@ -1,0 +1,98 @@
+slug: fish_pie
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 50
+servings: 4
+tags:
+  - main
+  - kids
+image_prompt: A portion of fish pie with flaky white fish and peas in creamy sauce under a golden crusted mashed potato topping on a white plate.
+ingredients:
+  - ingredient: cod
+    qty: 600
+    unit: g
+    note_cs: filé bez kůže a kostí
+    note_en: skinless, boneless fillet
+  - ingredient: potato
+    qty: 1
+    unit: kg
+    note_cs: moučné
+    note_en: floury
+  - ingredient: milk
+    qty: 500
+    unit: ml
+    note_cs: 400 ml na rybu a omáčku, 100 ml do kaše
+    note_en: 400 ml for the fish and sauce, 100 ml for the mash
+  - ingredient: butter
+    qty: 60
+    unit: g
+    note_cs: 30 g do kaše, 30 g do omáčky
+    note_en: 30 g for the mash, 30 g for the sauce
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: flour_plain
+    qty: 30
+    unit: g
+  - ingredient: green_peas
+    qty: 150
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: eidam
+    qty: 50
+    unit: g
+    optional: true
+    note_cs: nastrouhaný, na posypání
+    note_en: grated, for the top
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Rybí koláč s bramborovou kaší
+  summary: Britská klasika pro celou rodinu. Kousky ryby a hrášek v krémové omáčce zapečené pod vrstvou bramborové kaše.
+  steps:
+    - text: Předehřej troubu na 200 °C. Brambory oloupej, nakrájej na stejné kusy a vař je v osolené vodě 15–20 minut doměkka.
+      timer_sec: 1200
+    - text: Mezitím dej rybu do pánve, zalij ji 400 ml mléka a na mírném plameni ji pomalu vař 4 minuty. Rybu vyndej na talíř a mléko si nech.
+      timer_sec: 240
+    - text: Brambory slij, rozmačkej je s 30 g másla a 100 ml teplého mléka na hladkou kaši a osol.
+    - text: V hrnci rozpusť zbylé máslo a na mírném plameni na něm 4 minuty osmahni cibuli do sklovita.
+      timer_sec: 240
+    - text: Přisyp mouku a 1 minutu míchej, nesmí zhnědnout.
+      timer_sec: 60
+    - text: Po troškách přilévej mléko od ryby a pořád míchej metličkou. Vař 3 minuty, dokud omáčka nezhoustne. Osol a opepři.
+      timer_sec: 180
+    - text: Vmíchej hrášek, pak přidej rybu natrhanou na velké kusy a jen opatrně promíchej. Nalij vše do zapékací mísy.
+    - text: Navrch rozetři bramborovou kaši, vidličkou udělej rýhy a posyp sýrem.
+    - text: Peč 20–25 minut, dokud kaše nezezlátne a omáčka na okrajích nebublá.
+      timer_sec: 1500
+    - text: Nech koláč 5 minut odpočinout, aby se omáčka trochu usadila, a pak ho nabírej lžící.
+      timer_sec: 300
+  tips: Ryba se v troubě ještě dopeče, proto ji v mléce jen krátce povař. Místo tresky se hodí jakákoli pevná bílá ryba, například štikozubec nebo pangasius.
+en:
+  title: Fish pie
+  summary: A British classic for the whole family. Chunks of fish and peas in a creamy sauce baked under a layer of mashed potato.
+  steps:
+    - text: Preheat the oven to 200 °C. Peel the potatoes, cut them into even pieces and boil them in salted water for 15–20 minutes until soft.
+      timer_sec: 1200
+    - text: Meanwhile, put the fish in a pan, pour over 400 ml of the milk and poach gently over low heat for 4 minutes. Lift the fish onto a plate and keep the milk.
+      timer_sec: 240
+    - text: Drain the potatoes and mash them with 30 g of butter and 100 ml of warm milk until smooth, then salt them.
+    - text: Melt the rest of the butter in a pot and gently fry the onion over low heat for 4 minutes until translucent.
+      timer_sec: 240
+    - text: Add the flour and stir for 1 minute; it must not brown.
+      timer_sec: 60
+    - text: Pour in the fish milk a little at a time, whisking constantly. Cook for 3 minutes until the sauce thickens. Season with salt and pepper.
+      timer_sec: 180
+    - text: Stir in the peas, then add the fish broken into large flakes and fold in gently. Pour everything into a baking dish.
+    - text: Spread the mashed potato on top, make ridges with a fork and sprinkle with cheese.
+    - text: Bake for 20–25 minutes until the mash is golden and the sauce bubbles at the edges.
+      timer_sec: 1500
+    - text: Let the pie rest for 5 minutes so the sauce settles a little, then spoon it out.
+      timer_sec: 300
+  tips: The fish finishes cooking in the oven, so only poach it briefly. Any firm white fish works instead of cod, such as hake or pangasius.

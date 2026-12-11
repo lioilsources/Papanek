@@ -1,0 +1,73 @@
+slug: lentil_salad_with_feta
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - budget
+  - meal_prep
+  - no_oven
+image_prompt: A plate of brown lentil salad with crumbled feta, diced tomato, thin red onion slices and chopped parsley, glossy with olive oil.
+ingredients:
+  - ingredient: lentils_brown
+    qty: 250
+    unit: g
+  - ingredient: water
+    qty: 1
+    unit: l
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+  - ingredient: red_onion
+    qty: 0.5
+    unit: ks
+  - ingredient: feta
+    qty: 150
+    unit: g
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: red_wine_vinegar
+    qty: 2
+    unit: lzice
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+  - ingredient: black_pepper
+cs:
+  title: Čočkový salát s fetou
+  summary: Sytý salát z hnědé čočky s rajčaty, červenou cibulí a slanou fetou, zalitý octovou zálivkou s oreganem.
+  steps:
+    - text: Čočku propláchni ve studené vodě, dej ji do hrnce a zalij vodou.
+    - text: Přiveď k varu a vař bez pokličky 20–25 minut, dokud čočka nezměkne, ale nerozpadá se. Ke konci vaření ji osol.
+      timer_sec: 1350
+    - text: Čočku sceď a ještě teplou promíchej s olejem, octem, oreganem a pepřem. Teplá čočka zálivku lépe nasákne.
+    - text: Rajčata nakrájej na kostičky a cibuli na tenká půlkolečka. Petrželku nasekej.
+    - text: Když čočka trochu vychladne, vmíchej rajčata, cibuli a petrželku.
+    - text: Navrch rozdrob fetu a nech salát 10 minut odležet.
+      timer_sec: 600
+  tips: Čočku nevař do měkka, v salátu by se rozpadla. Salát vydrží v lednici dva dny, fetu ale přidávej až před jídlem.
+en:
+  title: Lentil salad with feta
+  summary: A filling salad of brown lentils with tomatoes, red onion and salty feta in an oregano vinaigrette.
+  steps:
+    - text: Rinse the lentils in cold water, put them in a pot and cover with the water.
+    - text: Bring to a boil and cook uncovered for 20–25 minutes, until the lentils are tender but not falling apart. Salt them towards the end.
+      timer_sec: 1350
+    - text: Drain the lentils and, while still warm, toss them with the oil, vinegar, oregano and pepper. Warm lentils soak up the dressing better.
+    - text: Dice the tomatoes and slice the onion into thin half-moons. Chop the parsley.
+    - text: Once the lentils have cooled a little, stir in the tomatoes, onion and parsley.
+    - text: Crumble the feta on top and let the salad rest for 10 minutes.
+      timer_sec: 600
+  tips: Do not overcook the lentils or they will fall apart in the salad. The salad keeps in the fridge for two days, but add the feta just before eating.

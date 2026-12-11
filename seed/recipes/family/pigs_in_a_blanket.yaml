@@ -1,0 +1,68 @@
+slug: pigs_in_a_blanket
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+  - snack
+  - kids
+  - budget
+  - baking
+image_prompt: Golden puff pastry wrapped sausages sprinkled with sesame seeds on a white plate with a small bowl of ketchup.
+ingredients:
+  - ingredient: puff_pastry
+    qty: 1
+    unit: balicek
+    note_cs: asi 275 g, vyválené
+    note_en: about 275 g, ready-rolled
+  - ingredient: frankfurter
+    qty: 8
+    unit: ks
+  - ingredient: egg
+    qty: 1
+    unit: ks
+    note_cs: na potření
+    note_en: for brushing
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzice
+    optional: true
+  - ingredient: ketchup
+    qty: 4
+    unit: lzice
+    optional: true
+    note_cs: k podávání
+    note_en: to serve
+cs:
+  title: Párky v těstě
+  summary: Párky zabalené v křupavém listovém těstě, upečené dozlatova. Oslavy, výlety i rychlá večeře.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Párky osuš papírovou utěrkou, aby se k nim těsto lépe lepilo.
+    - text: Rozviň listové těsto a nakrájej ho na 8 proužků širokých asi 3 cm.
+    - text: Každý párek obtoč proužkem těsta šikmo jako obvaz, konce těsta lehce přimáčkni.
+    - text: Rozlož párky na plech spojem dolů s mezerami asi 3 cm.
+    - text: Rozšlehej vejce vidličkou a potři jím těsto. Posyp sezamem.
+    - text: Peč 15–20 minut, dokud těsto nenabude a není zlatohnědé.
+      timer_sec: 1200
+    - text: Nech párky 5 minut vychladnout, uvnitř jsou velmi horké. Podávej s kečupem.
+      timer_sec: 300
+  tips: Listové těsto se nejlépe zpracovává studené, vyndej ho z lednice až těsně před použitím. Pod těsto můžeš ke každému párku přidat plátek sýra.
+en:
+  title: Pigs in a blanket
+  summary: Sausages wrapped in crisp puff pastry and baked until golden. Perfect for parties, trips or a quick dinner.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Pat the sausages dry with paper towel so the pastry sticks to them better.
+    - text: Unroll the puff pastry and cut it into 8 strips about 3 cm wide.
+    - text: Wrap a strip of pastry diagonally around each sausage like a bandage and press the ends lightly.
+    - text: Place the sausages on the tray seam-side down, about 3 cm apart.
+    - text: Beat the egg with a fork and brush it over the pastry. Sprinkle with sesame seeds.
+    - text: Bake for 15–20 minutes until the pastry is puffed and golden brown.
+      timer_sec: 1200
+    - text: Let them cool for 5 minutes, as they are very hot inside. Serve with ketchup.
+      timer_sec: 300
+  tips: Puff pastry is easiest to work with cold, so take it out of the fridge just before using it. You can tuck a slice of cheese under the pastry with each sausage.

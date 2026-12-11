@@ -1,0 +1,98 @@
+slug: falafel
+pack: mexmed
+cuisine: mediterranean
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 20
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - main
+  - no_oven
+image_prompt: A plate of crisp golden falafel balls, green inside, with warm pita, chopped tomato and cucumber salad and a drizzle of tahini sauce.
+ingredients:
+  - ingredient: chickpeas_dry
+    qty: 250
+    unit: g
+    note_cs: namočit přes noc, nevařit
+    note_en: soaked overnight, not cooked
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: parsley
+    qty: 1
+    unit: svazek
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+  - ingredient: cumin
+    qty: 2
+    unit: lzicka
+  - ingredient: coriander_seed
+    qty: 1
+    unit: lzicka
+    note_cs: mletý
+    note_en: ground
+  - ingredient: baking_soda
+    qty: 0.5
+    unit: lzicka
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 750
+    unit: ml
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: pita
+    qty: 4
+    unit: ks
+  - ingredient: tahini
+    qty: 4
+    unit: lzice
+    note_cs: rozmíchané s trochou vody a citronu
+    note_en: thinned with a little water and lemon
+cs:
+  title: Falafel
+  summary: Křupavé kuličky z namočené cizrny, bylinek a koření, uvnitř zelené a vláčné. Podávej v pitě se zeleninou a tahini.
+  steps:
+    - text: Cizrnu zalij velkým množstvím studené vody a nech ji přes noc, aspoň 12 hodin, nabobtnat.
+      timer_sec: 43200
+    - text: Cizrnu sceď a osuš utěrkou. Nevař ji, falafel se dělá ze syrové namočené cizrny.
+    - text: Cibuli a česnek oloupej a nakrájej nahrubo. Z petrželky a koriandru otrhej listy.
+    - text: V sekáčku rozmixuj cizrnu s cibulí, česnekem a bylinkami na jemnou drobenku, jako vlhký písek. Nemixuj ji na hladkou kaši.
+    - text: Vmíchej římský kmín, mletý koriandr, sůl, jedlou sodu a mouku a nech směs 20 minut v lednici odpočinout.
+      timer_sec: 1200
+    - text: Mokrýma rukama tvaruj kuličky velké jako vlašský ořech a lehce je zplošti.
+    - text: V hlubokém hrnci rozehřej olej na 175 °C. Bez teploměru to poznáš tak, že kousek směsi hned vyplave a kolem něj bublá.
+    - text: Smaž falafel po 5–6 kusech 3–4 minuty, dokud nejsou tmavě zlaté. Pozor na horký olej, kuličky do něj spouštěj lžící.
+      timer_sec: 210
+    - text: Vyndej je děrovanou lžící na papírovou utěrku a stejně usmaž zbytek.
+    - text: Podávej v teplé pitě se zeleninou a tahini omáčkou.
+  tips: Vařená cizrna ani cizrna z plechovky se nehodí, falafel by se v oleji rozpadl. Když se kulička při smažení rozpadá, přimíchej do směsi ještě lžíci mouky.
+en:
+  title: Falafel
+  summary: Crisp balls of soaked chickpeas, herbs and spices, green and tender inside. Serve in pita with vegetables and tahini.
+  steps:
+    - text: Cover the chickpeas with plenty of cold water and leave them to soak overnight, at least 12 hours.
+      timer_sec: 43200
+    - text: Drain the chickpeas and dry them with a towel. Do not cook them; falafel is made from raw soaked chickpeas.
+    - text: Peel the onion and garlic and chop them roughly. Pick the leaves off the parsley and cilantro.
+    - text: In a food processor, blitz the chickpeas with the onion, garlic and herbs into fine crumbs, like damp sand. Do not blend into a smooth paste.
+    - text: Stir in the cumin, ground coriander, salt, baking soda and flour and let the mixture rest in the fridge for 20 minutes.
+      timer_sec: 1200
+    - text: With wet hands, shape walnut-sized balls and flatten them slightly.
+    - text: Heat the oil to 175 °C in a deep pot. Without a thermometer, a bit of the mixture should float up at once and bubble.
+    - text: Fry the falafel 5–6 at a time for 3–4 minutes, until deep golden. Careful with the hot oil; lower the balls in with a spoon.
+      timer_sec: 210
+    - text: Lift them out with a slotted spoon onto paper towel and fry the rest the same way.
+    - text: Serve in warm pita with vegetables and tahini sauce.
+  tips: Cooked or canned chickpeas do not work; the falafel would fall apart in the oil. If a ball falls apart while frying, mix another tablespoon of flour into the mixture.

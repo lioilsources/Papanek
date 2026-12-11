@@ -1,0 +1,59 @@
+slug: smoothie_bowl
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 0
+servings: 2
+tags:
+  - quick
+  - vegetarian
+  - breakfast
+  - no_oven
+image_prompt: A bowl of thick purple blueberry and banana smoothie topped with fresh blueberries, banana slices and muesli.
+ingredients:
+  - ingredient: banana
+    qty: 2
+    unit: ks
+    note_cs: oloupané, nakrájené a zmražené
+    note_en: peeled, sliced and frozen
+  - ingredient: blueberry
+    qty: 200
+    unit: g
+    note_cs: 150 g mražených do mixéru, 50 g čerstvých navrch
+    note_en: 150 g frozen for blending, 50 g fresh for topping
+  - ingredient: almond_milk
+    qty: 100
+    unit: ml
+  - ingredient: honey
+    qty: 1
+    unit: lzice
+    optional: true
+  - ingredient: muesli
+    qty: 50
+    unit: g
+    note_cs: nebo granola
+    note_en: or granola
+cs:
+  title: Smoothie bowl
+  summary: Hustý borůvkovo-banánový koktejl, který se jí lžící z misky. Navrch ovoce a müsli, hotovo za pět minut.
+  steps:
+    - text: Do mixéru dej zmražený banán, mražené borůvky, mandlové mléko a med.
+    - text: Mixuj asi 30 sekund. Když se mixér zasekne, vypni ho, promíchej lžící a mixuj dál.
+      timer_sec: 30
+    - text: Směs má být hustá jako zmrzlina. Když je moc hustá, přidej lžíci mléka a krátce promixuj.
+    - text: Rozděl ji do dvou misek a povrch uhlaď lžící.
+    - text: Navrch dej čerstvé borůvky a müsli a hned podávej, než smoothie povolí.
+  tips: Banány si zamraz den předem, nakrájené na kolečka v sáčku. S čerstvým ovocem bude smoothie řídké, proto je důležité mražené.
+en:
+  title: Smoothie bowl
+  summary: A thick blueberry and banana smoothie eaten with a spoon from a bowl. Topped with fruit and muesli, ready in five minutes.
+  steps:
+    - text: Put the frozen banana, frozen blueberries, almond milk and honey in a blender.
+    - text: Blend for about 30 seconds. If the blender gets stuck, turn it off, stir with a spoon and keep blending.
+      timer_sec: 30
+    - text: The mixture should be as thick as ice cream. If it is too thick, add a spoonful of milk and blend briefly.
+    - text: Divide it between two bowls and smooth the top with a spoon.
+    - text: Top with the fresh blueberries and muesli and serve right away before it melts.
+  tips: Freeze the bananas the day before, sliced into rounds in a bag. With fresh fruit the smoothie turns runny, so frozen fruit matters.

@@ -1,0 +1,93 @@
+slug: czech_meat_patties_with_mash
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 25
+cook_min: 30
+servings: 4
+tags:
+  - main
+  - kids
+  - budget
+image_prompt: Two golden breaded Czech meat patties with a mound of creamy mashed potatoes and a pickle on a plate.
+ingredients:
+  - ingredient: ground_mixed_meat
+    qty: 600
+    unit: g
+    note_cs: vepřové a hovězí
+    note_en: pork and beef
+  - ingredient: rohlik
+    qty: 1
+    unit: ks
+    note_cs: starší
+    note_en: stale
+  - ingredient: milk
+    qty: 300
+    unit: ml
+    note_cs: 100 ml na rohlík, 200 ml do kaše
+    note_en: 100 ml for the roll, 200 ml for the mash
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: marjoram
+    qty: 1
+    unit: lzicka
+  - ingredient: breadcrumbs
+    qty: 80
+    unit: g
+    note_cs: na obalení
+    note_en: for coating
+  - ingredient: sunflower_oil
+    qty: 6
+    unit: lzice
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: potato
+    qty: 1
+    unit: kg
+    note_cs: moučné
+    note_en: floury
+  - ingredient: butter
+    qty: 50
+    unit: g
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Karbanátky s bramborovou kaší
+  summary: Šťavnaté karbanátky z mletého masa obalené ve strouhance a smažené dozlatova, k tomu hladká máslová kaše. Oblíbené jídlo dětí i dospělých.
+  steps:
+    - text: Rohlík nakrájej na kostičky a zalij ho 100 ml mléka, ať změkne.
+    - text: Brambory oloupej, nakrájej na kusy, dej je do osolené vody a vař 20 minut doměkka.
+      timer_sec: 1200
+    - text: Mezitím nastrouhej cibuli najemno a česnek prolisuj.
+    - text: V míse smíchej maso, rozmačkaný rohlík, cibuli, česnek, vejce, majoránku, lžičku soli a pepř. Rukama propracuj, až se směs spojí.
+    - text: Mokrýma rukama tvaruj 8 placek silných asi 1,5 cm a obal je ve strouhance.
+    - text: Na pánvi rozpal olej na střední teplotu a karbanátky smaž z každé strany 5 minut dozlatova. Pozor, olej prská.
+      timer_sec: 600
+    - text: Jeden karbanátek nakroj uprostřed. Hotový je, když je maso šedé a šťáva čirá, ne růžová. Hotové dej na papírovou utěrku.
+    - text: Brambory sceď a rozmačkej šťouchadlem. Přidej máslo a po troškách horké mléko a šlehej vařečkou, až je kaše hladká a vláčná. Dochuť solí.
+    - text: Podávej karbanátky s kaší a kyselou okurkou.
+  tips: Když jsou karbanátky zvenku tmavé a uvnitř ještě syrové, dopeč je 10 minut v troubě na 180 °C. Kaši nemixuj tyčovým mixérem, zlepí se.
+en:
+  title: Czech meat patties with mash
+  summary: Juicy minced meat patties coated in breadcrumbs and fried until golden, with smooth buttery mash. Loved by kids and adults alike.
+  steps:
+    - text: Cut the bread roll into cubes and pour 100 ml of milk over it to soften.
+    - text: Peel the potatoes, cut them into chunks, put them in salted water and cook for 20 minutes until soft.
+      timer_sec: 1200
+    - text: Meanwhile, finely grate the onion and crush the garlic.
+    - text: In a bowl, mix the meat, mashed roll, onion, garlic, egg, marjoram, a teaspoon of salt and pepper. Work it with your hands until it holds together.
+    - text: With wet hands, shape 8 patties about 1.5 cm thick and coat them in breadcrumbs.
+    - text: Heat the oil in a pan over medium heat and fry the patties for 5 minutes on each side until golden. Careful, the oil spits.
+      timer_sec: 600
+    - text: Cut into a patty in the middle. It is done when the meat is grey and the juices run clear, not pink. Put the cooked patties on a paper towel.
+    - text: Drain the potatoes and mash them with a masher. Add the butter and the hot milk a little at a time and beat with a wooden spoon until smooth and fluffy. Season with salt.
+    - text: Serve the patties with the mash and a pickle.
+  tips: If the patties are dark outside but still raw inside, finish them in the oven at 180 °C for 10 minutes. Do not use a stick blender for the mash or it turns gluey.

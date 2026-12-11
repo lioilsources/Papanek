@@ -1,0 +1,90 @@
+slug: chicken_satay_with_peanut_sauce
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 30
+cook_min: 15
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: Golden turmeric-marinated chicken skewers on a plate with a bowl of creamy peanut sauce and cucumber slices.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+    note_cs: nakrájená na proužky 2 cm široké
+    note_en: cut into 2 cm wide strips
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: turmeric
+    qty: 1
+    unit: lzicka
+  - ingredient: soy_sauce
+    qty: 3
+    unit: lzice
+    note_cs: 2 do marinády, 1 do omáčky
+    note_en: 2 for the marinade, 1 for the sauce
+  - ingredient: sugar
+    qty: 2
+    unit: lzicka
+    note_cs: 1 do marinády, 1 do omáčky
+    note_en: 1 for the marinade, 1 for the sauce
+  - ingredient: peanut_oil
+    qty: 2
+    unit: lzice
+  - ingredient: peanut_butter
+    qty: 4
+    unit: lzice
+  - ingredient: coconut_milk
+    qty: 150
+    unit: ml
+  - ingredient: lime_juice_bottled
+    qty: 1
+    unit: lzice
+  - ingredient: chilli_flakes
+    qty: 1
+    unit: stipka
+    optional: true
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: na plátky, k podávání
+    note_en: sliced, to serve
+cs:
+  title: Kuřecí satay s arašídovou omáčkou
+  summary: Kuřecí špízy z jihovýchodní Asie, marinované s kurkumou a česnekem, s krémovou arašídovou omáčkou na namáčení.
+  steps:
+    - text: Dřevěné špejle namoč na 30 minut do vody, aby na pánvi nebo grilu nechytly.
+      timer_sec: 1800
+    - text: Mezitím v míse smíchej kuře s česnekem, kurkumou, 2 lžícemi sójové omáčky, lžičkou cukru a lžící oleje. Nech marinovat, dokud se špejle namáčejí.
+    - text: 'Připrav omáčku: v malém hrnci smíchej arašídové máslo, kokosové mléko, lžíci sójové omáčky, lžičku cukru, limetkovou šťávu a chilli.'
+    - text: Omáčku zahřívej na mírném plameni asi 3 minuty za stálého míchání, dokud nebude hladká a hustá. Kdyby byla moc hustá, přilij lžíci vody.
+      timer_sec: 180
+    - text: Proužky masa navlékej vlnovitě na špejle.
+    - text: Ve velké pánvi nebo na grilovací pánvi rozehřej zbylý olej na středně vysokém plameni.
+    - text: Opékej špízy 4 minuty z každé strany, dokud nebudou zlaté. Rozkrojený kousek musí být uvnitř bílý, ne růžový.
+      timer_sec: 480
+    - text: Podávej s teplou omáčkou a plátky okurky.
+  tips: Kousky masa nenavlékej úplně natěsno, propečou se rovnoměrněji. Omáčka je skvělá i k rýži nebo zelenině.
+en:
+  title: Chicken satay with peanut sauce
+  summary: Southeast Asian chicken skewers marinated with turmeric and garlic, with a creamy peanut sauce for dipping.
+  steps:
+    - text: Soak wooden skewers in water for 30 minutes so they do not burn in the pan or on the grill.
+      timer_sec: 1800
+    - text: Meanwhile, mix the chicken in a bowl with the garlic, turmeric, 2 tablespoons of soy sauce, a teaspoon of sugar and a tablespoon of oil. Leave it to marinate while the skewers soak.
+    - text: 'Make the sauce: in a small pan, mix the peanut butter, coconut milk, a tablespoon of soy sauce, a teaspoon of sugar, the lime juice and the chilli.'
+    - text: Warm the sauce over low heat for about 3 minutes, stirring all the time, until smooth and thick. If it is too thick, add a tablespoon of water.
+      timer_sec: 180
+    - text: Thread the chicken strips onto the skewers in a wavy line.
+    - text: Heat the remaining oil in a large frying pan or griddle pan over medium-high heat.
+    - text: Fry the skewers for 4 minutes on each side until golden. A piece cut open must be white inside, not pink.
+      timer_sec: 480
+    - text: Serve with the warm sauce and cucumber slices.
+  tips: Do not pack the meat too tightly on the skewers so it cooks evenly. The sauce is also great with rice or vegetables.

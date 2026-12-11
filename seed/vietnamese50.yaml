@@ -1,0 +1,53 @@
+# Balíček Vietnamská, první vlna 50 jídel (10. 12. 2026). Bez jídel z free50.
+# level: 1 = zvládne každý, 2 = potřebuje trochu pozornosti, 3 = náročnější
+vietnamese:
+  - {cs: Hovězí phở, en: Beef pho, level: 2}
+  - {cs: Bún chả, en: Bun cha, level: 2}
+  - {cs: Bún bò Huế, en: Hue spicy beef noodle soup, level: 3}
+  - {cs: Bánh mì s vepřovým, en: Pork banh mi, level: 1}
+  - {cs: Bánh mì s kuřetem, en: Chicken banh mi, level: 1}
+  - {cs: Bánh mì s tofu, en: Tofu banh mi, level: 1}
+  - {cs: Smažené jarní závitky, en: Fried spring rolls, level: 2}
+  - {cs: Závitky s krevetami, en: Shrimp summer rolls, level: 1}
+  - {cs: Kuřecí salát s mátou, en: Vietnamese chicken salad, level: 1}
+  - {cs: Salát ze zeleného manga, en: Green mango salad, level: 1}
+  - {cs: Salát z rýžových nudlí s tofu, en: Tofu noodle salad, level: 1}
+  - {cs: Kuřecí rýžová polévka, en: Chicken rice porridge, level: 1}
+  - {cs: Kyselá rybí polévka, en: Sweet and sour fish soup, level: 2}
+  - {cs: Polévka s vaječnými nudlemi a krevetami, en: Shrimp egg noodle soup, level: 1}
+  - {cs: Polévka s wontony, en: Wonton soup, level: 2}
+  - {cs: Karamelové vepřové s vejci, en: Caramelized pork with eggs, level: 2}
+  - {cs: Karamelový losos, en: Caramel salmon, level: 1}
+  - {cs: Kuře s citronovou trávou a chilli, en: Lemongrass chili chicken, level: 1}
+  - {cs: Hovězí shaking beef, en: Shaking beef, level: 2}
+  - {cs: Hovězí s rýžovými nudlemi a bylinkami, en: Lemongrass beef noodle bowl, level: 1}
+  - {cs: Grilované vepřové na rýži, en: Grilled pork chop with rice, level: 1}
+  - {cs: Kuřecí kari po vietnamsku, en: Vietnamese chicken curry, level: 1}
+  - {cs: Hovězí dušené po vietnamsku, en: Vietnamese beef stew, level: 2}
+  - {cs: Ryba v kurkumě s koprem, en: Turmeric fish with dill, level: 2}
+  - {cs: Krevety s česnekem a pepřem, en: Salt and pepper shrimp, level: 1}
+  - {cs: Tofu v rajčatové omáčce, en: Tofu in tomato sauce, level: 1}
+  - {cs: Tofu s citronovou trávou, en: Lemongrass tofu, level: 1}
+  - {cs: Restovaný vodní špenát s česnekem, en: Garlic stir-fried greens, level: 1}
+  - {cs: Restované fazolky s česnekem, en: Garlic green beans, level: 1}
+  - {cs: Lilek s jarní cibulkou, en: Eggplant with scallion oil, level: 1}
+  - {cs: Smažené nudle s hovězím, en: Stir-fried noodles with beef, level: 1}
+  - {cs: Smažená rýže s krevetami, en: Shrimp fried rice, level: 1}
+  - {cs: Lepkavá rýže s kuřetem, en: Sticky rice with chicken, level: 2}
+  - {cs: Rýže s vepřovým a vejcem, en: Broken rice with pork and egg, level: 2}
+  - {cs: Vietnamská omeleta s masem, en: Vietnamese pork omelette, level: 1}
+  - {cs: Vietnamská palačinka bánh xèo, en: Banh xeo crispy pancake, level: 2}
+  - {cs: Kuřecí křidélka s rybí omáčkou, en: Fish sauce chicken wings, level: 1}
+  - {cs: Vietnamské masové kuličky v rajčatech, en: Vietnamese meatballs in tomato sauce, level: 1}
+  - {cs: Vepřové nudličky s citronovou trávou, en: Lemongrass pork skewers, level: 1}
+  - {cs: Kuře se zázvorem a rýží, en: Hainan-style chicken rice, level: 2}
+  - {cs: Dušené kuře s houbami, en: Braised chicken with mushrooms, level: 1}
+  - {cs: Zelenina s tofu a nudlemi, en: Vegetable glass noodle stir-fry, level: 1}
+  - {cs: Rybí omáčka nước chấm, en: Nuoc cham dipping sauce, level: 1}
+  - {cs: Nakládaná mrkev a ředkev, en: Pickled carrot and daikon, level: 1}
+  - {cs: Vietnamská káva s vejcem, en: Vietnamese egg coffee, level: 1}
+  - {cs: Ledová káva s kondenzovaným mlékem, en: Vietnamese iced coffee, level: 1}
+  - {cs: Kokosový pudink s tapiokou, en: Coconut tapioca pudding, level: 1}
+  - {cs: Banánový koláč s kokosem, en: Vietnamese banana cake, level: 1}
+  - {cs: Fazolový dezert chè, en: Three-color bean dessert, level: 1}
+  - {cs: Karamelový krém, en: Vietnamese flan, level: 2}

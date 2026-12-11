@@ -1,0 +1,101 @@
+slug: chicken_tortilla_soup
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - soup
+  - main
+  - no_oven
+image_prompt: A plate holding a bowl of red chicken tortilla soup with shredded chicken, corn and beans, topped with crispy tortilla strips, avocado cubes and cilantro.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+  - ingredient: chicken_stock
+    qty: 1
+    unit: l
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: canned_corn
+    qty: 1
+    unit: plechovka
+  - ingredient: beans_black_canned
+    qty: 1
+    unit: plechovka
+    note_cs: propláchnuté
+    note_en: rinsed
+  - ingredient: tortilla_corn
+    qty: 4
+    unit: ks
+  - ingredient: sunflower_oil
+    qty: 4
+    unit: lzice
+  - ingredient: lime
+    qty: 1
+    unit: ks
+  - ingredient: avocado
+    qty: 1
+    unit: ks
+    optional: true
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Tortillová polévka
+  summary: Mexická rajčatová polévka s kuřecím masem, kukuřicí a fazolemi. Navrch patří křupavé proužky z tortill, avokádo a limeta.
+  steps:
+    - text: Kuřecí prsa dej do hrnce s vývarem, přiveď k varu a vař mírně 15 minut, dokud maso není uvnitř bílé, bez růžové barvy.
+      timer_sec: 900
+    - text: Maso vyndej na talíř a vývar si nech v hrnci. Cibuli, mrkev a česnek nakrájej na malé kostičky.
+    - text: V druhém hrnci rozehřej 1 lžíci oleje a cibuli s mrkví na něm smaž 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: Přidej česnek, římský kmín a chilli a míchej půl minuty, dokud koření nezavoní.
+    - text: Přidej rajčata, kukuřici, fazole a horký vývar. Přiveď k varu a vař 10 minut.
+      timer_sec: 600
+    - text: Mezitím maso roztrhej dvěma vidličkami na nudličky a vrať ho do polévky. Osol, opepři a přidej šťávu z poloviny limety.
+    - text: Tortilly nakrájej na proužky asi 1 cm široké.
+    - text: Na pánvi rozehřej zbylý olej a proužky smaž po dávkách 2–3 minuty, dokud nejsou zlaté a křupavé. Nech je okapat na papírové utěrce a osol je.
+      timer_sec: 150
+    - text: Polévku nalij do misek a navrch dej proužky tortill, kostičky avokáda, koriandr a měsíček limety.
+  tips: Proužky dej do polévky až těsně před jídlem, jinak rychle změknou. Pro pálivější polévku přidej s kořením nasekané jalapeño.
+en:
+  title: Chicken tortilla soup
+  summary: A Mexican tomato soup with chicken, corn and beans. Topped with crispy tortilla strips, avocado and lime.
+  steps:
+    - text: Put the chicken in a pot with the stock, bring to a boil and simmer gently for 15 minutes, until the chicken is white inside with no pink left.
+      timer_sec: 900
+    - text: Lift the chicken onto a plate and keep the stock in the pot. Finely dice the onion, carrot and garlic.
+    - text: In a second pot, heat 1 tablespoon of oil and fry the onion and carrot for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic, cumin and chilli powder and stir for half a minute, until the spices smell fragrant.
+    - text: Add the tomatoes, corn, beans and the hot stock. Bring to a boil and simmer for 10 minutes.
+      timer_sec: 600
+    - text: Meanwhile, shred the chicken with two forks and return it to the soup. Season with salt and pepper and add the juice of half the lime.
+    - text: Cut the tortillas into strips about 1 cm wide.
+    - text: Heat the remaining oil in a pan and fry the strips in batches for 2–3 minutes, until golden and crisp. Drain them on paper towel and salt them.
+      timer_sec: 150
+    - text: Ladle the soup into bowls and top with the tortilla strips, diced avocado, cilantro and a lime wedge.
+  tips: Add the strips just before eating, or they go soft quickly. For a hotter soup, add a chopped jalapeño with the spices.

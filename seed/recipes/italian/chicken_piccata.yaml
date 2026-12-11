@@ -1,0 +1,91 @@
+slug: chicken_piccata
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: Golden pan-fried chicken cutlets in a glossy lemon butter sauce with capers and chopped parsley on a plate.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 2
+    unit: ks
+    note_cs: velká, asi 600 g
+    note_en: large, about 600 g
+  - ingredient: flour_plain
+    qty: 50
+    unit: g
+    note_cs: na obalení
+    note_en: for coating
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: butter
+    qty: 50
+    unit: g
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+  - ingredient: chicken_stock
+    qty: 200
+    unit: ml
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    note_cs: šťáva
+    note_en: juice
+  - ingredient: capers
+    qty: 2
+    unit: lzice
+    note_cs: okapané
+    note_en: drained
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Kuřecí piccata
+  summary: Tenké kuřecí plátky v máslové omáčce s citronem a kapary. Hotové za půl hodiny.
+  steps:
+    - text: Každé kuřecí prso rozřízni naplocho na dva plátky, přikryj fólií a naklepej na tloušťku asi 1 cm.
+    - text: Plátky osol, opepři a obal v mouce. Přebytečnou mouku oklepej.
+    - text: Na pánvi rozehřej olej s polovinou másla a opékej maso 3–4 minuty z každé strany dozlatova. Je hotové, když je uvnitř bílé, bez růžové barvy. Dej ho na talíř.
+      timer_sec: 420
+    - text: Do pánve dej nasekaný česnek a míchej 30 sekund.
+      timer_sec: 30
+    - text: Přilij vývar a citronovou šťávu, vařečkou seškrab ze dna opečené zbytky a vař asi 5 minut, dokud se omáčka nezredukuje na polovinu.
+      timer_sec: 300
+    - text: Přidej kapary a zbylé máslo a míchej, dokud se máslo nerozpustí a omáčka nezhoustne a není lesklá.
+    - text: Vrať maso do pánve a minutu ho v omáčce prohřívej.
+      timer_sec: 60
+    - text: Posyp petrželkou a podávej s rýží nebo těstovinami.
+  tips: Mouka na mase omáčku trochu zahustí, proto ji neoklepávej úplně. Kdyby byla omáčka moc kyselá, přidej ještě kousek másla.
+en:
+  title: Chicken piccata
+  summary: Thin chicken cutlets in a butter sauce with lemon and capers. Ready in half an hour.
+  steps:
+    - text: Slice each chicken breast horizontally into two pieces, cover with cling film and pound them to about 1 cm thick.
+    - text: Season the cutlets with salt and pepper and coat them in flour. Shake off the excess.
+    - text: Heat the oil with half of the butter in a pan and fry the chicken for 3–4 minutes per side until golden. It is done when it is white inside with no pink. Set it on a plate.
+      timer_sec: 420
+    - text: Add the chopped garlic to the pan and stir for 30 seconds.
+      timer_sec: 30
+    - text: Pour in the stock and lemon juice, scrape up the browned bits from the bottom with a wooden spoon and simmer for about 5 minutes until reduced by half.
+      timer_sec: 300
+    - text: Add the capers and the rest of the butter and stir until the butter melts and the sauce thickens and turns glossy.
+    - text: Return the chicken to the pan and warm it in the sauce for a minute.
+      timer_sec: 60
+    - text: Sprinkle with parsley and serve with rice or pasta.
+  tips: The flour on the meat thickens the sauce a little, so do not shake it all off. If the sauce is too sour, add another knob of butter.

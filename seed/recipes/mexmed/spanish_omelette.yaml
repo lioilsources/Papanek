@@ -1,0 +1,72 @@
+slug: spanish_omelette
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 2
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate with a thick golden Spanish potato omelette cut into wedges, showing soft layers of potato and onion inside, with a small green salad.
+ingredients:
+  - ingredient: potato
+    qty: 600
+    unit: g
+    note_cs: pevné
+    note_en: waxy
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: egg
+    qty: 6
+    unit: ks
+  - ingredient: olive_oil
+    qty: 150
+    unit: ml
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+cs:
+  title: Tortilla española
+  summary: Španělská bramborová omeleta z vajec, brambor a cibule pomalu dušených v olivovém oleji. Podává se teplá i studená.
+  steps:
+    - text: Brambory oloupej, rozpul je a nakrájej na plátky asi 3 mm silné. Cibuli nakrájej na tenká půlkolečka.
+    - text: V pánvi o průměru asi 24 cm rozehřej olej na středním plameni. Přidej brambory, cibuli a polovinu soli.
+    - text: Duš je na mírném plameni asi 20 minut a občas opatrně promíchej. Brambory mají být úplně měkké, ale nemají zhnědnout.
+      timer_sec: 1200
+    - text: Brambory sceď přes síto do misky, olej si nech.
+    - text: Ve velké míse rozšlehej vejce se zbylou solí, vmíchej teplé brambory a nech 5 minut stát.
+      timer_sec: 300
+    - text: Do pánve vrať 2 lžíce oleje, rozehřej ho na středním plameni a vlij směs. Rozprostři ji rovně.
+    - text: Peč na mírném plameni 6 minut, dokud okraje a spodek neztuhnou a zespodu nezezlátne. Střed může být ještě měkký.
+      timer_sec: 360
+    - text: Na pánev polož velký plochý talíř, pevně ho přidrž a pánev rychle otoč dnem vzhůru, aby omeleta zůstala na talíři.
+    - text: Omeletu sesuň zpátky do pánve neupečenou stranou dolů a peč ještě 3–4 minuty, dokud i spodek nezezlátne.
+      timer_sec: 210
+    - text: Přendej ji na talíř a nech 5 minut odpočinout, pak nakrájej na dílky.
+      timer_sec: 300
+  tips: Otáčení dělej nad dřezem a v rukavicích, z pánve může vytéct horký olej. Zbylý olej z brambor se hodí na další vaření.
+en:
+  title: Spanish omelette
+  summary: A Spanish omelette of eggs, potatoes and onion slowly cooked in olive oil. Served warm or cold.
+  steps:
+    - text: Peel the potatoes, halve them and slice them about 3 mm thick. Slice the onion into thin half-moons.
+    - text: Heat the oil in a pan about 24 cm across over medium heat. Add the potatoes, onion and half of the salt.
+    - text: Cook them gently over low heat for about 20 minutes, stirring carefully now and then. The potatoes should be completely soft but not browned.
+      timer_sec: 1200
+    - text: Drain the potatoes through a sieve into a bowl and keep the oil.
+    - text: In a large bowl, beat the eggs with the remaining salt, stir in the warm potatoes and let stand for 5 minutes.
+      timer_sec: 300
+    - text: Return 2 tablespoons of oil to the pan, heat it over medium heat and pour in the mixture. Spread it evenly.
+    - text: Cook over low heat for 6 minutes, until the edges and bottom are set and golden underneath. The middle can still be soft.
+      timer_sec: 360
+    - text: Put a large flat plate over the pan, hold it firmly and quickly turn the pan upside down so the omelette lands on the plate.
+    - text: Slide the omelette back into the pan, uncooked side down, and cook for another 3–4 minutes, until the bottom is golden too.
+      timer_sec: 210
+    - text: Move it to a plate and let it rest for 5 minutes, then cut it into wedges.
+      timer_sec: 300
+  tips: Flip it over the sink and wearing oven gloves, as hot oil can run out of the pan. The leftover oil from the potatoes is good for other cooking.

@@ -1,0 +1,79 @@
+slug: baba_ganoush
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 45
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - side
+  - snack
+image_prompt: A plate of creamy smoky eggplant dip swirled with olive oil, sprinkled with chopped parsley and paprika, with warm pita wedges on the side.
+ingredients:
+  - ingredient: eggplant
+    qty: 2
+    unit: ks
+    note_cs: středně velké
+    note_en: medium-sized
+  - ingredient: tahini
+    qty: 3
+    unit: lzice
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    note_cs: šťáva
+    note_en: juiced
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+    note_cs: na ozdobu
+    note_en: for garnish
+cs:
+  title: Baba ganoush
+  summary: Blízkovýchodní dip z pečeného lilku s tahini, česnekem a citronem. Je krémový, lehce kouřový a skvělý s pitou nebo zeleninou.
+  steps:
+    - text: Předehřej troubu na 220 °C a plech vylož pečicím papírem.
+    - text: Lilky omyj a celé je propíchej vidličkou, aby v troubě nepraskly. Polož je na plech.
+    - text: Peč 40–45 minut, dokud lilky nesplasknou, nejsou úplně měkké a slupka není tmavě hnědá až černá.
+      timer_sec: 2700
+    - text: Vyndej lilky z trouby a nech je 10 minut zchladnout, aby ses nespálil.
+      timer_sec: 600
+    - text: Každý lilek podélně rozkroj a lžící vydlab dužinu. Slupku vyhoď.
+    - text: Dužinu dej do síta a nech ji 10 minut okapat, jinak bude dip řídký.
+      timer_sec: 600
+    - text: Česnek oloupej a nastrouhej nebo prolis.
+    - text: Dužinu dej do mísy a rozmačkej ji vidličkou. Vmíchej tahini, česnek, citronovou šťávu, 2 lžíce oleje a sůl.
+    - text: Ochutnej a podle potřeby přidej sůl nebo citron.
+    - text: Přendej dip na talíř, pokapej zbylým olejem a posyp nasekanou petrželkou.
+  tips: Pokud máš plynový sporák, můžeš lilky opékat přímo nad plamenem, dip bude víc kouřový. Před podáváním ho nech chvíli odležet, chutě se propojí.
+en:
+  title: Baba ganoush
+  summary: A Middle Eastern dip of roasted eggplant with tahini, garlic and lemon. Creamy, lightly smoky and great with pita or vegetables.
+  steps:
+    - text: Preheat the oven to 220 °C and line a baking tray with parchment paper.
+    - text: Wash the eggplants and prick them all over with a fork so they do not burst in the oven. Put them on the tray.
+    - text: Roast for 40–45 minutes, until the eggplants collapse, are completely soft and the skin is dark brown to black.
+      timer_sec: 2700
+    - text: Take the eggplants out and let them cool for 10 minutes so you do not burn yourself.
+      timer_sec: 600
+    - text: Cut each eggplant in half lengthwise and scoop out the flesh with a spoon. Discard the skin.
+    - text: Put the flesh in a sieve and let it drain for 10 minutes, or the dip will be runny.
+      timer_sec: 600
+    - text: Peel the garlic and grate or crush it.
+    - text: Put the flesh in a bowl and mash it with a fork. Stir in the tahini, garlic, lemon juice, 2 tablespoons of oil and the salt.
+    - text: Taste and add more salt or lemon if needed.
+    - text: Spread the dip on a plate, drizzle with the remaining oil and sprinkle with chopped parsley.
+  tips: If you have a gas stove, you can char the eggplants directly over the flame for a smokier dip. Let it rest for a while before serving so the flavours blend.

@@ -1,0 +1,67 @@
+slug: vietnamese_egg_coffee
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 5
+servings: 4
+tags:
+- dessert
+- quick
+- no_oven
+image_prompt: A small cup of dark coffee topped with a thick, pale yellow whipped egg cream, standing in a bowl of hot water on a plate.
+ingredients:
+- ingredient: coffee
+  qty: 40
+  unit: g
+  note_cs: mletá, tmavě pražená
+  note_en: ground, dark roast
+- ingredient: water
+  qty: 300
+  unit: ml
+  note_cs: vroucí
+  note_en: boiling
+- ingredient: egg_yolk
+  qty: 4
+  unit: ks
+  note_cs: z čerstvých vajec
+  note_en: from very fresh eggs
+- ingredient: condensed_milk
+  qty: 4
+  unit: lzice
+- ingredient: sugar
+  qty: 2
+  unit: lzicka
+- ingredient: vanilla_extract
+  qty: 0.5
+  unit: lzicka
+  optional: true
+cs:
+  title: Vietnamská káva s vejcem
+  summary: Cà phê trứng z Hanoje. Silná černá káva, na které leží hustý krém ze žloutků ušlehaných s kondenzovaným mlékem. Chutná jako tekuté tiramisu.
+  steps:
+  - text: Uvař hodně silnou kávu, nejlépe v moka konvičce nebo ve french pressu, kde ji nech 4 minuty louhovat.
+    timer_sec: 240
+  - text: Šálky postav do misek s horkou vodou, aby káva rychle nevychladla.
+  - text: Do mísy dej žloutky, kondenzované mléko, cukr a vanilku.
+  - text: Šlehej elektrickým šlehačem na nejvyšší stupeň 5 minut, až je krém hustý, světle žlutý a drží tvar.
+    timer_sec: 300
+  - text: Do šálků nalij kávu, každý asi do poloviny.
+  - text: Na kávu opatrně navrstvi lžící krém, aby plaval na povrchu.
+  - text: Podávej hned s lžičkou. Nejdřív se jí krém, pak se zbytek zamíchá do kávy.
+  tips: Žloutky se tu nevaří, proto použij jen opravdu čerstvá vejce, ideálně pasterizovaná. Káva musí být silná, slabá by krém nepřebila.
+en:
+  title: Vietnamese egg coffee
+  summary: Cà phê trứng from Hanoi. Strong black coffee topped with a thick cream of egg yolks whipped with condensed milk. It tastes like a liquid tiramisu.
+  steps:
+  - text: Brew very strong coffee, ideally in a moka pot or a French press, where you let it steep for 4 minutes.
+    timer_sec: 240
+  - text: Stand the cups in bowls of hot water so the coffee does not cool too quickly.
+  - text: Put the yolks, condensed milk, sugar and vanilla in a bowl.
+  - text: Whisk with an electric mixer on the highest speed for 5 minutes, until the cream is thick, pale yellow and holds its shape.
+    timer_sec: 300
+  - text: Pour the coffee into the cups, filling each about halfway.
+  - text: Carefully spoon the cream on top of the coffee so it floats.
+  - text: Serve right away with a spoon. Eat the cream first, then stir the rest into the coffee.
+  tips: The yolks are not cooked here, so use only really fresh eggs, ideally pasteurised. The coffee must be strong; weak coffee gets lost under the cream.

@@ -1,0 +1,117 @@
+slug: palak_paneer
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - no_oven
+image_prompt: A bowl of smooth bright green spinach curry with golden-browned paneer cubes and a swirl of cream.
+ingredients:
+  - ingredient: spinach
+    qty: 500
+    unit: g
+    note_cs: čerstvý
+    note_en: fresh
+  - ingredient: paneer
+    qty: 250
+    unit: g
+    note_cs: nakrájený na kostky 2 cm
+    note_en: cut into 2 cm cubes
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: fresh_ginger
+    qty: 1
+    unit: lzice
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: tomato
+    qty: 1
+    unit: ks
+    note_cs: nakrájené nadrobno
+    note_en: finely chopped
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+    note_cs: mletý
+    note_en: ground
+  - ingredient: turmeric
+    qty: 0.5
+    unit: lzicka
+  - ingredient: chilli_powder
+    qty: 0.5
+    unit: lzicka
+  - ingredient: garam_masala
+    qty: 1
+    unit: lzicka
+  - ingredient: ghee
+    qty: 3
+    unit: lzice
+    note_cs: nebo olej
+    note_en: or oil
+  - ingredient: cooking_cream
+    qty: 100
+    unit: ml
+  - ingredient: water
+    qty: 100
+    unit: ml
+  - ingredient: ice
+    qty: 1
+    unit: hrst
+    note_cs: do studené vody
+    note_en: for the cold water
+  - ingredient: salt
+cs:
+  title: Palak paneer
+  summary: Indický sýr paneer v hladké špenátové omáčce s kořením a smetanou. Sytě zelené a jemné jídlo bez masa.
+  steps:
+    - text: Ve velkém hrnci přiveď k varu vodu a připrav si mísu studené vody s ledem.
+    - text: Špenát vhoď do vroucí vody na 1 minutu, pak ho přendej do ledové vody, aby zůstal sytě zelený.
+      timer_sec: 60
+    - text: Špenát vymačkej a rozmixuj se 100 ml vody na hladké pyré.
+    - text: Na pánvi rozehřej lžíci ghí a opékej paneer asi 4 minuty, až bude ze všech stran zlatavý. Dej ho stranou.
+      timer_sec: 240
+    - text: Na zbylém ghí osmahni cibuli asi 5 minut do zlatova.
+      timer_sec: 300
+    - text: Přidej česnek, zázvor, kmín, kurkumu a chilli a míchej minutu, až se rozvoní.
+      timer_sec: 60
+    - text: Přidej rajče a vař 3 minuty, až se rozpadne.
+      timer_sec: 180
+    - text: Vmíchej špenátové pyré, lžičku soli a garam masalu a vař na mírném plameni 5 minut.
+      timer_sec: 300
+    - text: Přidej smetanu a paneer a prohřej 2 minuty. Ochutnej a dosol.
+      timer_sec: 120
+  tips: Špenát v omáčce dlouho nevař, jinak zhnědne. Podávej s rýží nebo chlebem naan.
+en:
+  title: Palak paneer
+  summary: Indian paneer cheese in a smooth spiced spinach sauce with cream. A vivid green, mellow meat-free dish.
+  steps:
+    - text: Bring water to the boil in a large pot and set out a bowl of cold water with ice.
+    - text: Drop the spinach into the boiling water for 1 minute, then move it to the ice water so it stays bright green.
+      timer_sec: 60
+    - text: Squeeze out the spinach and blend it with 100 ml of water into a smooth purée.
+    - text: Heat a tablespoon of ghee in a frying pan and fry the paneer for about 4 minutes until golden on all sides. Set aside.
+      timer_sec: 240
+    - text: Fry the onion in the remaining ghee for about 5 minutes until golden.
+      timer_sec: 300
+    - text: Add the garlic, ginger, cumin, turmeric and chilli and stir for a minute until fragrant.
+      timer_sec: 60
+    - text: Add the tomato and cook for 3 minutes until it breaks down.
+      timer_sec: 180
+    - text: Stir in the spinach purée, a teaspoon of salt and the garam masala and simmer over low heat for 5 minutes.
+      timer_sec: 300
+    - text: Add the cream and paneer and heat through for 2 minutes. Taste and add salt.
+      timer_sec: 120
+  tips: Do not cook the spinach in the sauce for long or it will turn brown. Serve with rice or naan bread.

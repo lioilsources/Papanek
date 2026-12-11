@@ -1,0 +1,100 @@
+slug: caponata
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 35
+servings: 4
+tags:
+  - vegan
+  - vegetarian
+  - side
+  - meal_prep
+  - no_oven
+image_prompt: A bowl of glossy sweet and sour eggplant stew with celery, olives, capers and pine nuts.
+ingredients:
+  - ingredient: eggplant
+    qty: 2
+    unit: ks
+    note_cs: asi 600 g
+    note_en: about 600 g
+  - ingredient: olive_oil
+    qty: 6
+    unit: lzice
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: celery
+    qty: 2
+    unit: stonek
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: krájená, 400 g
+    note_en: chopped, 400 g
+  - ingredient: green_olives
+    qty: 60
+    unit: g
+    note_cs: bez pecek, nakrájené
+    note_en: pitted, sliced
+  - ingredient: capers
+    qty: 1
+    unit: lzice
+    note_cs: propláchnuté
+    note_en: rinsed
+  - ingredient: red_wine_vinegar
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: pine_nuts
+    qty: 30
+    unit: g
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Caponata
+  summary: Sicilská sladkokyselá zelenina z lilku, celeru, oliv a kaparů. Chutná teplá i studená a druhý den je ještě lepší.
+  steps:
+    - text: Lilky nakrájej na kostky asi 2 cm, cibuli a celer na menší kostičky.
+    - text: Na suché pánvi opraž piniové oříšky asi 3 minuty dozlatova a přesyp je na talíř.
+      timer_sec: 180
+    - text: Na pánvi rozehřej 4 lžíce oleje a opékej lilek po dávkách asi 8 minut, dokud není dozlatova a měkký. Dej ho stranou.
+      timer_sec: 480
+    - text: Na zbylém oleji osmahni cibuli a celer asi 6 minut, dokud nezměknou.
+      timer_sec: 360
+    - text: Přidej rajčata, olivy a kapary a vař 10 minut.
+      timer_sec: 600
+    - text: Vmíchej ocet a cukr, vrať do pánve lilek a vař dalších 5 minut. Ochutnej, osol a opepři; má být příjemně sladkokyselá.
+      timer_sec: 300
+    - text: Nech caponatu aspoň 15 minut odpočinout, posyp oříšky a natrhanou bazalkou.
+      timer_sec: 900
+  tips: Lilek opékej po menších dávkách, jinak se dusí místo opékání. V lednici vydrží v krabičce 4 dny, podávej ji s chlebem nebo k masu.
+en:
+  title: Caponata
+  summary: Sicilian sweet and sour vegetables with eggplant, celery, olives and capers. Good warm or cold, and even better the next day.
+  steps:
+    - text: Cut the eggplants into 2 cm cubes and the onion and celery into smaller dice.
+    - text: Toast the pine nuts in a dry pan for about 3 minutes until golden and tip them onto a plate.
+      timer_sec: 180
+    - text: Heat 4 tablespoons of oil in the pan and fry the eggplant in batches for about 8 minutes, until golden and soft. Set it aside.
+      timer_sec: 480
+    - text: In the remaining oil, fry the onion and celery for about 6 minutes until soft.
+      timer_sec: 360
+    - text: Add the tomatoes, olives and capers and simmer for 10 minutes.
+      timer_sec: 600
+    - text: Stir in the vinegar and sugar, return the eggplant to the pan and simmer for another 5 minutes. Taste and season with salt and pepper; it should be pleasantly sweet and sour.
+      timer_sec: 300
+    - text: Let the caponata rest for at least 15 minutes, then sprinkle with the pine nuts and torn basil.
+      timer_sec: 900
+  tips: Fry the eggplant in small batches, or it will steam instead of browning. It keeps in a box in the fridge for 4 days; serve it with bread or alongside meat.

@@ -1,0 +1,77 @@
+slug: potato_gnocchi_with_sage_butter
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 40
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - no_oven
+image_prompt: A plate of soft potato gnocchi glistening with golden brown butter, crispy sage leaves and grated parmesan.
+ingredients:
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: moučné, podobně velké
+    note_en: floury, of similar size
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+    note_cs: plus na podsypání
+    note_en: plus extra for dusting
+  - ingredient: egg_yolk
+    qty: 1
+    unit: ks
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: butter
+    qty: 70
+    unit: g
+  - ingredient: fresh_sage
+    qty: 12
+    unit: ks
+    note_cs: lístky
+    note_en: leaves
+  - ingredient: parmesan
+    qty: 40
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+cs:
+  title: Bramborové noky s máslem a šalvějí
+  summary: Měkké domácí bramborové noky v hnědém másle s křupavou šalvějí a parmazánem. Těsto je jednoduché, jen ho nesmíš dlouho hníst.
+  steps:
+    - text: Brambory vař ve slupce v osolené vodě 25–30 minut, dokud do nich nůž nejede snadno.
+      timer_sec: 1800
+    - text: Sceď je, oloupej ještě teplé (drž je vidličkou nebo utěrkou) a prolisuj nebo rozmačkej na hladkou kaši. Nech 10 minut vychladnout.
+      timer_sec: 600
+    - text: Přidej žloutek, sůl a většinu mouky a rukama krátce spoj v měkké těsto, které se nelepí. Zbylou mouku přidej, jen když se lepí.
+    - text: Těsto rozděl na 4 díly a na pomoučené desce z každého vyval váleček silný asi 2 cm. Nakrájej ho na kousky dlouhé 2 cm.
+    - text: Každý kousek můžeš přitlačit a přejet po zadní straně vidličky, aby měl rýhy. Noky polož na pomoučený plech.
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu a vař noky po dávkách. Jsou hotové asi 1 minutu poté, co vyplavou na hladinu. Vyndej je děrovanou lžící.
+      timer_sec: 150
+    - text: Na velké pánvi rozpusť máslo se šalvějí a nech ho 2–3 minuty pěnit, dokud nezezlátne, nevoní po oříšcích a šalvěj nezkřupne.
+      timer_sec: 180
+    - text: Přidej noky, opatrně je promíchej v másle a podávej posypané parmazánem.
+  tips: Čím méně těsto hněteš a čím méně mouky použiješ, tím jsou noky lehčí. Když se ti první nok ve vodě rozpadne, přidej do těsta lžíci mouky.
+en:
+  title: Potato gnocchi with sage butter
+  summary: Soft homemade potato gnocchi in brown butter with crispy sage and parmesan. The dough is simple; just do not knead it for long.
+  steps:
+    - text: Boil the potatoes in their skins in salted water for 25–30 minutes, until a knife slides in easily.
+      timer_sec: 1800
+    - text: Drain them, peel them while still warm (hold them with a fork or a towel) and press or mash them into a smooth purée. Let it cool for 10 minutes.
+      timer_sec: 600
+    - text: Add the egg yolk, salt and most of the flour and quickly bring it together with your hands into a soft dough that does not stick. Add the rest of the flour only if it sticks.
+    - text: Divide the dough into 4 pieces and on a floured board roll each into a rope about 2 cm thick. Cut it into 2 cm pieces.
+    - text: You can press and roll each piece over the back of a fork to give it ridges. Place the gnocchi on a floured tray.
+    - text: Bring a large pot of salted water to a boil and cook the gnocchi in batches. They are done about 1 minute after they float to the surface. Lift them out with a slotted spoon.
+      timer_sec: 150
+    - text: In a large pan, melt the butter with the sage and let it foam for 2–3 minutes until golden, nutty-smelling and the sage is crisp.
+      timer_sec: 180
+    - text: Add the gnocchi, toss them gently in the butter and serve sprinkled with parmesan.
+  tips: The less you knead and the less flour you use, the lighter the gnocchi. If your first gnocchi falls apart in the water, add a spoonful of flour to the dough.

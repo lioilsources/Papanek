@@ -1,0 +1,81 @@
+slug: breakfast_burrito
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 15
+servings: 4
+tags:
+  - breakfast
+  - quick
+image_prompt: A plate with a breakfast burrito cut in half showing scrambled eggs, black beans, peppers and melted cheese, with salsa on the side.
+ingredients:
+  - ingredient: egg
+    qty: 8
+    unit: ks
+  - ingredient: butter
+    qty: 20
+    unit: g
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+  - ingredient: onion
+    qty: 0.5
+    unit: ks
+  - ingredient: beans_black_canned
+    qty: 1
+    unit: plechovka
+    note_cs: propláchnuté a scezené
+    note_en: rinsed and drained
+  - ingredient: tortilla_wheat
+    qty: 4
+    unit: ks
+    note_cs: velké
+    note_en: large
+  - ingredient: cheddar
+    qty: 100
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salsa
+    qty: 4
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Snídaňové burrito
+  summary: Sytné snídaňové burrito s míchanými vejci, paprikou, fazolemi a sýrem. Hotové za 25 minut.
+  steps:
+    - text: Cibuli a papriku nakrájej na malé kostičky.
+    - text: Vejce rozklepni do mísy, přidej špetku soli a pepře a rozšlehej vidličkou.
+    - text: Na pánvi rozpusť máslo na středním plameni a cibuli s paprikou smaž asi 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: Přidej fazole a 2 minuty je prohřívej.
+      timer_sec: 120
+    - text: Stáhni plamen na mírný, vlij vejce a stěrkou je pomalu shrnuj ke středu. Asi za 3 minuty jsou hotová, když už netečou, ale jsou ještě vláčná.
+      timer_sec: 180
+    - text: Tortilly ohřej na suché pánvi asi 15 sekund z každé strany, aby změkly a nepraskaly.
+      timer_sec: 30
+    - text: Doprostřed každé tortilly dej čtvrtinu vajec, posyp sýrem a přidej lžíci salsy.
+    - text: Přehni boky tortilly dovnitř a pevně ji sroluj, aby náplň nevypadávala.
+    - text: Podávej hned, dokud je náplň horká a sýr roztavený.
+  tips: Vejce sundej z plamene o chvilku dřív, v horké pánvi ještě dojdou. Burrito můžeš na závěr opéct na suché pánvi spojem dolů, bude křupavější.
+en:
+  title: Breakfast burrito
+  summary: A hearty breakfast burrito with scrambled eggs, peppers, beans and cheese. Ready in 25 minutes.
+  steps:
+    - text: Dice the onion and pepper finely.
+    - text: Crack the eggs into a bowl, add a pinch of salt and pepper and whisk with a fork.
+    - text: Melt the butter in a pan over medium heat and fry the onion and pepper for about 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the beans and heat them through for 2 minutes.
+      timer_sec: 120
+    - text: Turn the heat down to low, pour in the eggs and slowly push them towards the centre with a spatula. In about 3 minutes they are done, no longer runny but still soft.
+      timer_sec: 180
+    - text: Warm the tortillas in a dry pan for about 15 seconds per side so they soften and do not crack.
+      timer_sec: 30
+    - text: Put a quarter of the eggs in the middle of each tortilla, sprinkle with cheese and add a spoonful of salsa.
+    - text: Fold in the sides of the tortilla and roll it up tightly so the filling stays inside.
+    - text: Serve right away, while the filling is hot and the cheese is melted.
+  tips: Take the eggs off the heat a moment early; they keep cooking in the hot pan. For a crispier burrito, toast it seam side down in a dry pan at the end.

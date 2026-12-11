@@ -1,0 +1,104 @@
+slug: japchae_glass_noodles
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 20
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - no_oven
+image_prompt: A plate of glossy translucent glass noodles tossed with strips of carrot, spinach, mushrooms, onion and egg, sprinkled with sesame seeds.
+ingredients:
+  - ingredient: glass_noodles
+    qty: 250
+    unit: g
+    note_cs: ideálně korejské z batátového škrobu
+    note_en: ideally Korean sweet potato noodles
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké nudličky
+    note_en: cut into thin matchsticks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké plátky
+    note_en: thinly sliced
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: červená, nakrájená na nudličky
+    note_en: red, cut into strips
+  - ingredient: shiitake
+    qty: 150
+    unit: g
+    note_cs: nakrájené na plátky
+    note_en: sliced
+  - ingredient: spinach
+    qty: 150
+    unit: g
+  - ingredient: soy_sauce
+    qty: 5
+    unit: lzice
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+  - ingredient: sesame_oil
+    qty: 3
+    unit: lzice
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+cs:
+  title: Japchae
+  summary: Korejské skleněné nudle se zeleninou, houbami a vajíčkem v lesklé sladkoslané omáčce se sezamem.
+  steps:
+    - text: V misce smíchej sójovou omáčku, cukr, 2 lžíce sezamového oleje a česnek.
+    - text: Vejce rozšlehej se špetkou soli, usmaž z nich na lžíci oleje tenkou omeletu, asi minutu z každé strany. Nech ji vychladnout a nakrájej na nudličky.
+      timer_sec: 120
+    - text: Nudle vař podle návodu na obalu, obvykle 6 minut, slij je a propláchni studenou vodou. Nůžkami je párkrát přestřihni, aby nebyly moc dlouhé.
+      timer_sec: 360
+    - text: Ve vroucí vodě spař špenát 30 sekund, slij ho a vymačkej z něj vodu.
+      timer_sec: 30
+    - text: Na velké pánvi rozpal zbylý olej a opékej cibuli s mrkví 3 minuty.
+      timer_sec: 180
+    - text: Přidej papriku a houby a opékej další 3 minuty, dokud houby nezměknou. Lehce osol.
+      timer_sec: 180
+    - text: Přidej nudle a omáčku a míchej 2 minuty, až nudle omáčku nasají a zlesknou.
+      timer_sec: 120
+    - text: Vmíchej špenát a omeletu, pokap zbylým sezamovým olejem a posyp sezamem. Podávej teplé nebo pokojové teploty.
+  tips: Skleněné nudle rychle nasávají tekutinu, proto je dej do pánve až na konec. Pro masovou verzi opeč s cibulí 200 g hovězího nakrájeného na nudličky.
+en:
+  title: Japchae glass noodles
+  summary: Korean glass noodles with vegetables, mushrooms and egg in a glossy sweet and savoury sesame sauce.
+  steps:
+    - text: In a bowl, mix the soy sauce, sugar, 2 tablespoons of sesame oil and the garlic.
+    - text: Beat the eggs with a pinch of salt and fry them in a tablespoon of oil as a thin omelette, about a minute per side. Let it cool and slice into strips.
+      timer_sec: 120
+    - text: Cook the noodles according to the packet, usually 6 minutes, then drain and rinse with cold water. Snip them a few times with scissors so they are not too long.
+      timer_sec: 360
+    - text: Blanch the spinach in boiling water for 30 seconds, drain and squeeze out the water.
+      timer_sec: 30
+    - text: Heat the remaining oil in a large frying pan and fry the onion and carrot for 3 minutes.
+      timer_sec: 180
+    - text: Add the pepper and mushrooms and fry for another 3 minutes until the mushrooms are soft. Salt lightly.
+      timer_sec: 180
+    - text: Add the noodles and the sauce and toss for 2 minutes until the noodles soak up the sauce and turn glossy.
+      timer_sec: 120
+    - text: Stir in the spinach and omelette, drizzle with the remaining sesame oil and sprinkle with sesame seeds. Serve warm or at room temperature.
+  tips: Glass noodles soak up liquid quickly, so add them to the pan last. For a meat version, fry 200 g of beef strips with the onion.

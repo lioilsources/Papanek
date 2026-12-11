@@ -1,0 +1,87 @@
+slug: czech_open_sandwiches
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 10
+servings: 4
+tags:
+  - snack
+  - no_oven
+image_prompt: Czech open sandwiches on slices of white baguette topped with potato salad, rolled ham, egg halves, cheese, pickle and tomato on a plate.
+ingredients:
+  - ingredient: veka
+    qty: 12
+    unit: platek
+    note_cs: šikmo nakrájená, asi 1 cm
+    note_en: sliced diagonally, about 1 cm
+  - ingredient: butter
+    qty: 50
+    unit: g
+    note_cs: změklé
+    note_en: softened
+  - ingredient: mayonnaise
+    qty: 3
+    unit: lzice
+    optional: true
+  - ingredient: ham
+    qty: 150
+    unit: g
+    note_cs: v plátcích
+    note_en: sliced
+  - ingredient: eidam
+    qty: 100
+    unit: g
+    note_cs: v plátcích
+    note_en: sliced
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: pickles
+    qty: 3
+    unit: ks
+  - ingredient: tomato
+    qty: 1
+    unit: ks
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    optional: true
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+    note_cs: lístky na ozdobu
+    note_en: leaves for garnish
+  - ingredient: salt
+cs:
+  title: Chlebíčky
+  summary: Obložené chlebíčky z veky se šunkou, sýrem, vejcem a zeleninou. Bez nich se v Česku neobejde žádná oslava.
+  steps:
+    - text: Vejce dej do studené vody, přiveď k varu a vař 10 minut natvrdo.
+      timer_sec: 600
+    - text: Vejce zchlaď ve studené vodě, oloupej je a nakrájej na kolečka nebo podélně na půlky.
+    - text: Okurky nakrájej podélně na tenké plátky, rajče a papriku na tenké proužky nebo kolečka.
+    - text: Každý plátek veky potři tenkou vrstvou másla až do krajů, aby chleba nenasákl.
+    - text: Na polovinu chlebíčků dej plátek šunky složený do vlnky, na druhou polovinu plátek sýra.
+    - text: Doprostřed dej kopeček majonézy, pokud ji máš, a na něj vejce. Vejce lehce osol.
+    - text: Ozdob plátkem okurky, rajčetem, paprikou a lístkem petrželky.
+    - text: Chlebíčky dej přikryté na 30 minut do lednice a podávej vychlazené.
+      timer_sec: 1800
+  tips: Oblíbený je i chlebíček s bramborovým salátem, rozetři ho na máslo pod šunku. Chlebíčky připravuj nejvýš pár hodin předem, jinak veka změkne.
+en:
+  title: Czech open sandwiches
+  summary: Open sandwiches on white baguette slices with ham, cheese, egg and vegetables. No Czech party is complete without them.
+  steps:
+    - text: Put the eggs in cold water, bring to a boil and cook for 10 minutes until hard.
+      timer_sec: 600
+    - text: Cool the eggs in cold water, peel them and cut them into rounds or halve them lengthwise.
+    - text: Slice the pickles thinly lengthwise and cut the tomato and pepper into thin strips or rounds.
+    - text: Spread each slice of bread with a thin layer of butter right to the edges so the bread does not get soggy.
+    - text: Put a slice of ham folded into a wave on half of the slices and a slice of cheese on the other half.
+    - text: Put a small dollop of mayonnaise in the middle if using and an egg on top. Lightly salt the egg.
+    - text: Garnish with a slice of pickle, tomato, pepper and a parsley leaf.
+    - text: Chill the sandwiches covered in the fridge for 30 minutes and serve cold.
+      timer_sec: 1800
+  tips: Sandwiches with potato salad spread on the butter under the ham are also popular. Make them no more than a few hours ahead or the bread goes soft.

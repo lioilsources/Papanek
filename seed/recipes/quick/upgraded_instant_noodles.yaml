@@ -1,0 +1,80 @@
+slug: upgraded_instant_noodles
+pack: quick
+cuisine: quick
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 2
+tags:
+  - quick
+  - one_pot
+  - main
+  - budget
+  - soup
+image_prompt: A bowl of instant noodle soup with a poached egg, wilted spinach, sliced spring onion and a drizzle of sesame oil.
+ingredients:
+  - ingredient: instant_noodles
+    qty: 2
+    unit: balicek
+    note_cs: i se sáčky koření
+    note_en: with the seasoning sachets
+  - ingredient: water
+    qty: 1
+    unit: l
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: spinach
+    qty: 2
+    unit: hrst
+    note_cs: čerstvý
+    note_en: fresh
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzice
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_flakes
+    optional: true
+cs:
+  title: Instantní nudle vylepšené
+  summary: Obyčejné instantní nudle z jednoho hrnce, vylepšené vajíčkem, špenátem a česnekem. Sytá polévka za deset minut.
+  steps:
+    - text: V hrnci přiveď k varu vodu, přidej česnek a obsah sáčků s kořením.
+    - text: Stáhni plamen, aby voda jen mírně bublala, a opatrně do ní rozklepni vejce každé zvlášť.
+    - text: Nech vejce 1 minutu vařit, aby bílek začal tuhnout.
+      timer_sec: 60
+    - text: Vedle vajec vlož nudle a vař je 3 minuty. Po minutě je vidličkou opatrně rozvolni, ať vejce nerozbiješ.
+      timer_sec: 180
+    - text: Přidej špenát a nech ho 30 sekund zavadnout.
+      timer_sec: 30
+    - text: Vypni plamen a vmíchej sójovou omáčku.
+    - text: Polévku rozděl do dvou misek, na každou dej jedno vejce, posyp jarní cibulkou, pokapej sezamovým olejem a podle chuti posyp chilli.
+  tips: Sáčky s kořením bývají hodně slané; když ti polévka přijde slaná, dej jen polovinu. Kdo chce vejce natvrdo, nechá ho vařit o 3 minuty déle.
+en:
+  title: Upgraded instant noodles
+  summary: Plain instant noodles in one pot, upgraded with egg, spinach and garlic. A filling soup in ten minutes.
+  steps:
+    - text: Bring the water to a boil in a pot and add the garlic and the contents of the seasoning sachets.
+    - text: Turn the heat down so the water only bubbles gently and carefully crack in the eggs one at a time.
+    - text: Let the eggs cook for 1 minute so the whites start to set.
+      timer_sec: 60
+    - text: Add the noodles next to the eggs and cook for 3 minutes. After a minute, gently loosen them with a fork without breaking the eggs.
+      timer_sec: 180
+    - text: Add the spinach and let it wilt for 30 seconds.
+      timer_sec: 30
+    - text: Turn off the heat and stir in the soy sauce.
+    - text: Divide the soup between two bowls, put one egg on each, sprinkle with spring onion, drizzle with sesame oil and add chilli flakes to taste.
+  tips: Seasoning sachets are often very salty; if the soup tastes too salty, use only half. If you want a hard-cooked egg, cook it 3 minutes longer.

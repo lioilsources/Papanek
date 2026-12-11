@@ -1,0 +1,77 @@
+slug: cold_sesame_noodles
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - side
+  - no_oven
+image_prompt: A plate of cold noodles coated in glossy sesame sauce, topped with cucumber strips, sliced spring onion and sesame seeds.
+ingredients:
+  - ingredient: egg_noodles
+    qty: 250
+    unit: g
+  - ingredient: tahini
+    qty: 3
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: rice_vinegar
+    qty: 1
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzice
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+    note_cs: nastrouhaný najemno
+    note_en: finely grated
+  - ingredient: cucumber
+    qty: 0.5
+    unit: ks
+    note_cs: nakrájená na nudličky
+    note_en: cut into thin strips
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzice
+  - ingredient: chilli_oil
+    optional: true
+cs:
+  title: Sezamové nudle
+  summary: Studené nudle v krémové omáčce ze sezamové pasty a sójové omáčky. Svěží příloha nebo lehký oběd za dvacet minut.
+  steps:
+    - text: Nudle uvař ve velkém hrnci vroucí vody podle návodu na obalu, obvykle 4–5 minut.
+      timer_sec: 300
+    - text: Nudle sceď a hned je propláchni studenou vodou, dokud nevychladnou. Nech je okapat.
+    - text: Ve velké míse rozmíchej tahini se sójovou omáčkou, octem, cukrem, sezamovým olejem a česnekem.
+    - text: Přilévej po lžících studenou vodu a míchej, dokud omáčka není hladká a hustá jako smetana. Obvykle stačí 2–3 lžíce.
+    - text: Přidej nudle a promíchej je, aby byly omáčkou obalené.
+    - text: Rozděl na talíře a posyp okurkou, jarní cibulkou a sezamem. Kdo chce, pokape je chilli olejem.
+  tips: Tahini se může v míse nejdřív srazit do hrudek, to je normální; s vodou se zase rozmíchá. Místo tahini můžeš použít arašídové máslo.
+en:
+  title: Cold sesame noodles
+  summary: Cold noodles in a creamy sesame paste and soy sauce dressing. A fresh side or a light lunch in twenty minutes.
+  steps:
+    - text: Cook the noodles in a large pot of boiling water according to the packet, usually 4–5 minutes.
+      timer_sec: 300
+    - text: Drain the noodles and rinse them straight away under cold water until cool. Let them drain.
+    - text: In a large bowl stir the tahini with the soy sauce, vinegar, sugar, sesame oil and garlic.
+    - text: Add cold water a spoonful at a time and stir until the sauce is smooth and as thick as cream. 2–3 spoonfuls are usually enough.
+    - text: Add the noodles and toss so they are coated in the sauce.
+    - text: Divide between plates and top with cucumber, spring onion and sesame seeds. Drizzle with chilli oil if you like.
+  tips: Tahini may seize into lumps at first; that is normal and it smooths out with the water. You can use peanut butter instead of tahini.

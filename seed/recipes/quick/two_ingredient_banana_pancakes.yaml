@@ -1,0 +1,56 @@
+slug: two_ingredient_banana_pancakes
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 2
+tags:
+  - quick
+  - vegetarian
+  - breakfast
+  - kids
+image_prompt: A stack of small golden banana pancakes on a white plate, topped with banana slices.
+ingredients:
+  - ingredient: banana
+    qty: 2
+    unit: ks
+    note_cs: hodně zralé
+    note_en: very ripe
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+    note_cs: na smažení
+    note_en: for frying
+cs:
+  title: Banánové lívanečky ze dvou surovin
+  summary: Lívanečky jen z banánu a vajec, bez mouky a cukru. Přirozeně sladká snídaně za čtvrt hodiny.
+  steps:
+    - text: Banány oloupej a v misce je vidličkou rozmačkej na co nejhladší kaši.
+    - text: Přidej vejce a vidličkou prošlehej, až vznikne řídké těstíčko.
+    - text: Na nepřilnavé pánvi rozehřej trochu oleje na mírném až středním plameni.
+    - text: Lžící dávej na pánev malé hromádky těsta, asi 8 cm velké, s mezerami mezi sebou.
+    - text: Opékej asi 2 minuty, dokud nejsou okraje ztuhlé a spodek zlatavý.
+      timer_sec: 120
+    - text: Opatrně je obrať širokou obracečkou a opékej druhou stranu ještě 1–2 minuty.
+      timer_sec: 90
+    - text: Podávej hned, třeba s ovocem nebo jogurtem.
+  tips: Dělej lívanečky malé, velké se při obracení trhají. Plamen nedávej moc vysoko, uvnitř by zůstaly syrové.
+en:
+  title: Two-ingredient banana pancakes
+  summary: Pancakes made only from banana and egg, with no flour or sugar. A naturally sweet breakfast in fifteen minutes.
+  steps:
+    - text: Peel the bananas and mash them in a bowl with a fork until as smooth as possible.
+    - text: Add the eggs and beat with the fork into a thin batter.
+    - text: Heat a little oil in a non-stick pan over low to medium heat.
+    - text: Spoon small mounds of batter, about 8 cm across, into the pan with space between them.
+    - text: Fry for about 2 minutes, until the edges are set and the underside is golden.
+      timer_sec: 120
+    - text: Carefully flip them with a wide spatula and fry the other side for another 1–2 minutes.
+      timer_sec: 90
+    - text: Serve right away, for example with fruit or yogurt.
+  tips: Keep the pancakes small; big ones tear when you flip them. Do not turn the heat too high or they stay raw inside.

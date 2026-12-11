@@ -1,0 +1,119 @@
+slug: banh_xeo_crispy_pancake
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 45
+cook_min: 30
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: A crispy golden turmeric pancake folded in half over pork, shrimp and bean sprouts on a plate with lettuce leaves, fresh herbs and a small bowl of dipping sauce.
+ingredients:
+- ingredient: flour_rice
+  qty: 200
+  unit: g
+- ingredient: turmeric
+  qty: 1
+  unit: lzicka
+- ingredient: coconut_milk
+  qty: 200
+  unit: ml
+- ingredient: water
+  qty: 300
+  unit: ml
+  note_cs: 250 ml do těsta, zbytek do omáčky
+  note_en: 250 ml for the batter, the rest for the sauce
+- ingredient: spring_onion
+  qty: 3
+  unit: ks
+  note_cs: nakrájená na kolečka
+  note_en: sliced
+- ingredient: pork_belly
+  qty: 200
+  unit: g
+  note_cs: bez kůže, na tenké plátky
+  note_en: skinless, thinly sliced
+- ingredient: shrimp
+  qty: 200
+  unit: g
+  note_cs: oloupané
+  note_en: peeled
+- ingredient: onion
+  qty: 1
+  unit: ks
+  note_cs: na tenké plátky
+  note_en: thinly sliced
+- ingredient: bean_sprouts
+  qty: 200
+  unit: g
+- ingredient: sunflower_oil
+  qty: 4
+  unit: lzice
+- ingredient: salt
+- ingredient: butter_lettuce
+  qty: 1
+  unit: hlava
+- ingredient: fresh_mint
+  qty: 1
+  unit: hrst
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: fish_sauce
+  qty: 3
+  unit: lzice
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: lime
+  qty: 1
+  unit: ks
+  note_cs: šťáva, do omáčky
+  note_en: juice, for the sauce
+- ingredient: sugar
+  qty: 2
+  unit: lzice
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: garlic
+  qty: 1
+  unit: strouzek
+  note_cs: nasekaný, do omáčky
+  note_en: minced, for the sauce
+cs:
+  title: Vietnamská palačinka bánh xèo
+  summary: Tenká křupavá palačinka z rýžové mouky, kterou kurkuma barví dožluta. Plní se vepřovým, krevetami a klíčky a jí se zabalená v listu salátu s bylinkami.
+  steps:
+  - text: V míse rozmíchej rýžovou mouku, kurkumu, půl lžičky soli, kokosové mléko a 250 ml vody na řídké hladké těsto. Přimíchej jarní cibulku a nech ho 30 minut odpočinout.
+    timer_sec: 1800
+  - text: Mezitím připrav omáčku. Smíchej rybí omáčku, limetkovou šťávu, cukr, česnek a 50 ml vody a míchej, dokud se cukr nerozpustí.
+  - text: Vepřové lehce osol. Pánev o průměru asi 26 cm rozpal na vysoký plamen a nalij do ní lžíci oleje.
+  - text: Vlož čtvrtinu masa, krevet a cibule a opékej 2 minuty, až maso zbělá a krevety zrůžoví.
+    timer_sec: 120
+  - text: Těsto promíchej, nalij do pánve asi 150 ml a hned pánví zakruž, ať se rozteče na tenkou vrstvu. Pozor, olej může prskat.
+  - text: Na polovinu palačinky dej hrst klíčků, přikryj pánev pokličkou a nech 2 minuty.
+    timer_sec: 120
+  - text: Odkryj a peč ještě 3–4 minuty, až jsou okraje hnědé, spodek křupavý a palačinka se sama odlepuje od pánve.
+    timer_sec: 210
+  - text: Palačinku přelož napůl a sesuň na talíř. Stejně usmaž další tři.
+  - text: Podávej hned. Kousek palačinky zabal do listu salátu s mátou a koriandrem a namáčej do omáčky.
+  tips: Pánev musí být pořádně rozpálená, jinak palačinka nezkřupne a bude gumová. Těsto se usazuje, před každou palačinkou ho promíchej.
+en:
+  title: Banh xeo crispy pancake
+  summary: A thin, crispy rice flour pancake turned yellow by turmeric. It is filled with pork, shrimp and bean sprouts and eaten wrapped in lettuce with herbs.
+  steps:
+  - text: In a bowl, whisk the rice flour, turmeric, half a teaspoon of salt, the coconut milk and 250 ml of water into a thin, smooth batter. Stir in the spring onion and let it rest for 30 minutes.
+    timer_sec: 1800
+  - text: Meanwhile, make the sauce. Mix the fish sauce, lime juice, sugar, garlic and 50 ml of water and stir until the sugar dissolves.
+  - text: Season the pork lightly with salt. Heat a pan about 26 cm wide over high heat and add a tablespoon of oil.
+  - text: Add a quarter of the pork, shrimp and onion and fry for 2 minutes, until the pork turns white and the shrimp turn pink.
+    timer_sec: 120
+  - text: Stir the batter, pour about 150 ml into the pan and swirl straight away so it spreads into a thin layer. Careful, the oil may spit.
+  - text: Put a handful of bean sprouts on one half of the pancake, cover the pan with a lid and leave for 2 minutes.
+    timer_sec: 120
+  - text: Uncover and cook for another 3–4 minutes, until the edges are brown and the underside is crisp and lifts away from the pan by itself.
+    timer_sec: 210
+  - text: Fold the pancake in half and slide it onto a plate. Make three more the same way.
+  - text: Serve right away. Wrap a piece of pancake in a lettuce leaf with mint and coriander and dip it in the sauce.
+  tips: The pan must be really hot, otherwise the pancake will not crisp up and will turn rubbery. The batter settles, so stir it before each pancake.

@@ -1,0 +1,97 @@
+slug: chicken_larb
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - main
+  - quick
+  - spicy
+  - no_oven
+image_prompt: Warm minced chicken salad with lime, chili, mint, coriander, red shallots and toasted rice powder, served with crisp lettuce leaves on a plate.
+ingredients:
+  - ingredient: ground_chicken
+    qty: 500
+    unit: g
+  - ingredient: rice_glutinous
+    qty: 2
+    unit: lzice
+    note_cs: syrová, na praženou rýžovou moučku
+    note_en: uncooked, for toasted rice powder
+  - ingredient: water
+    qty: 4
+    unit: lzice
+  - ingredient: fish_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: lime
+    qty: 2
+    unit: ks
+    note_cs: na šťávu
+    note_en: for juice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_flakes
+    qty: 1
+    unit: lzicka
+    note_cs: méně, když nechceš moc pálivé
+    note_en: less if you prefer it milder
+  - ingredient: shallot
+    qty: 3
+    unit: ks
+  - ingredient: spring_onion
+    qty: 3
+    unit: ks
+  - ingredient: fresh_mint
+    qty: 1
+    unit: hrst
+    note_cs: lístky
+    note_en: leaves
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+  - ingredient: romaine_lettuce
+    qty: 1
+    unit: hlava
+    note_cs: listy na podávání
+    note_en: leaves for serving
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+    optional: true
+cs:
+  title: Larb s kuřetem
+  summary: Teplý salát z mletého kuřete s limetkou, rybí omáčkou, chilli a spoustou bylinek, posypaný praženou rýží. Lehké, svěží a pálivé jídlo z Laosu a severního Thajska.
+  steps:
+    - text: Rýži nasyp na suchou pánev a praž ji na středním ohni za stálého míchání, dokud není zlatohnědá a nevoní jako popcorn.
+      timer_sec: 360
+    - text: Nech ji vychladnout a rozdrť ji v hmoždíři nebo mlýnku na hrubý prášek.
+    - text: Šalotky nakrájej na tenké plátky, jarní cibulku na kolečka. Z máty a koriandru otrhej lístky. Limetky vymačkej.
+    - text: Do pánve dej mleté kuře s vodou, bez oleje. Vař na středním ohni a vařečkou maso rozmělňuj, dokud není celé bílé, bez růžových míst.
+      timer_sec: 420
+    - text: Stáhni pánev z ohně a nech maso 2 minuty trochu zchladnout, aby bylinky nezvadly.
+      timer_sec: 120
+    - text: Vmíchej rybí omáčku, limetkovou šťávu, cukr a chilli. Ochutnej, má být kyselé, slané a pálivé zároveň.
+    - text: Přidej šalotky, jarní cibulku, bylinky a praženou rýži a krátce promíchej.
+    - text: Podávej teplé s listy salátu a plátky okurky. Lžíci larbu si nabírej do listu a jez rukama.
+  tips: Praženou rýži můžeš udělat do zásoby, v uzavřené sklenici vydrží několik týdnů. Místo lepkavé rýže stačí obyčejná jasmínová.
+en:
+  title: Chicken larb
+  summary: A warm minced chicken salad with lime, fish sauce, chili and lots of herbs, sprinkled with toasted rice. A light, fresh and spicy dish from Laos and northern Thailand.
+  steps:
+    - text: Put the rice in a dry pan and toast it over medium heat, stirring constantly, until golden brown and smelling like popcorn.
+      timer_sec: 360
+    - text: Let it cool and crush it in a mortar or grinder into a coarse powder.
+    - text: Thinly slice the shallots and cut the spring onions into rings. Pick the leaves off the mint and coriander. Squeeze the limes.
+    - text: Put the minced chicken in a pan with the water, no oil. Cook over medium heat, breaking the meat up with a wooden spoon, until it is white all over, with no pink spots.
+      timer_sec: 420
+    - text: Take the pan off the heat and let the meat cool for 2 minutes so the herbs do not wilt.
+      timer_sec: 120
+    - text: Stir in the fish sauce, lime juice, sugar and chili. Taste it; it should be sour, salty and spicy all at once.
+    - text: Add the shallots, spring onions, herbs and toasted rice and stir briefly.
+    - text: Serve warm with lettuce leaves and cucumber slices. Spoon some larb into a leaf and eat it with your hands.
+  tips: You can make toasted rice ahead; it keeps for several weeks in a closed jar. Plain jasmine rice works instead of sticky rice.

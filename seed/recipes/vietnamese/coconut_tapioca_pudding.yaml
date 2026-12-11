@@ -1,0 +1,80 @@
+slug: coconut_tapioca_pudding
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 25
+cook_min: 20
+servings: 4
+tags:
+- dessert
+- no_oven
+- vegan
+- vegetarian
+image_prompt: A bowl of creamy coconut pudding with small translucent tapioca pearls, sprinkled with toasted sesame seeds and chopped peanuts, on a plate.
+ingredients:
+- ingredient: tapioca_starch
+  qty: 120
+  unit: g
+  note_cs: na domácí perličky místo hotových tapiokových perel
+  note_en: for homemade pearls instead of ready-made tapioca pearls
+- ingredient: water
+  qty: 1300
+  unit: ml
+  note_cs: 80 ml vroucí na těsto, 1 l na vaření perliček, 220 ml do krému
+  note_en: 80 ml boiling for the dough, 1 l for boiling the pearls, 220 ml for the pudding
+- ingredient: coconut_milk
+  qty: 400
+  unit: ml
+- ingredient: sugar
+  qty: 70
+  unit: g
+- ingredient: salt
+  qty: 1
+  unit: stipka
+- ingredient: pandan_leaves
+  qty: 2
+  unit: ks
+  optional: true
+  note_cs: svázané na uzel
+  note_en: tied in a knot
+- ingredient: sesame_seeds
+  qty: 1
+  unit: lzice
+  note_cs: opražený
+  note_en: toasted
+- ingredient: peanuts
+  qty: 30
+  unit: g
+  note_cs: pražené, nahrubo nasekané
+  note_en: roasted, roughly chopped
+cs:
+  title: Kokosový pudink s tapiokou
+  summary: Chè bột báng, sladký kokosový krém s malými průsvitnými perličkami z tapiokového škrobu. Jí se teplý i vychlazený, posypaný sezamem a arašídy.
+  steps:
+  - text: Do mísy dej 100 g tapiokového škrobu a zalij ho 80 ml vroucí vody. Promíchej lžící, a jakmile půjde vzít do ruky, prohněť hladké těsto. Kdyby se lepilo, přisyp trochu škrobu.
+  - text: Z těsta ubírej kousky a vyval z nich kuličky velké jako hrách. Obal je ve zbylém škrobu, ať se neslepí.
+  - text: V hrnci přiveď k varu litr vody a vsyp perličky. Vař je za občasného zamíchání 12 minut, až jsou celé průsvitné.
+    timer_sec: 720
+  - text: Perličky sceď a propláchni studenou vodou.
+  - text: V čistém hrnci zahřej kokosové mléko, 220 ml vody, cukr, sůl a pandan na mírném plameni, až se cukr rozpustí. Nevař prudce, kokosové mléko by se srazilo.
+    timer_sec: 300
+  - text: Vmíchej perličky a hřej za míchání ještě 3 minuty, až krém lehce zhoustne. Pandan vyndej.
+    timer_sec: 180
+  - text: Rozlij do misek a posyp sezamem a arašídy. Podávej teplé, nebo nech 2 hodiny vychladit v lednici.
+  tips: Perličky dělej malé, velké uvnitř zůstanou tvrdé a bílé. Pudink v lednici houstne, před podáváním ho zřeď lžící kokosového mléka.
+en:
+  title: Coconut tapioca pudding
+  summary: Chè bột báng, a sweet coconut cream with small translucent pearls made from tapioca starch. It is eaten warm or chilled, topped with sesame and peanuts.
+  steps:
+  - text: Put 100 g of tapioca starch in a bowl and pour over 80 ml of boiling water. Stir with a spoon, and once it is cool enough to handle, knead into a smooth dough. If it is sticky, add a little more starch.
+  - text: Pinch off small pieces of dough and roll them into pea-sized balls. Toss them in the remaining starch so they do not stick together.
+  - text: Bring 1 litre of water to a boil in a pot and add the pearls. Boil, stirring now and then, for 12 minutes, until they are completely translucent.
+    timer_sec: 720
+  - text: Drain the pearls and rinse them with cold water.
+  - text: In a clean pot, warm the coconut milk, 220 ml of water, the sugar, salt and pandan over low heat until the sugar dissolves. Do not let it boil hard, or the coconut milk will split.
+    timer_sec: 300
+  - text: Stir in the pearls and heat, stirring, for another 3 minutes, until the pudding thickens slightly. Remove the pandan.
+    timer_sec: 180
+  - text: Ladle into bowls and sprinkle with sesame and peanuts. Serve warm, or chill in the fridge for 2 hours.
+  tips: Keep the pearls small; big ones stay hard and white in the middle. The pudding thickens in the fridge, so loosen it with a spoonful of coconut milk before serving.

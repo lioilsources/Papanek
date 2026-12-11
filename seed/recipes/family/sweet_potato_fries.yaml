@@ -1,0 +1,57 @@
+slug: sweet_potato_fries
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 4
+tags:
+  - side
+  - vegan
+  - vegetarian
+  - kids
+image_prompt: Orange crispy baked sweet potato fries in a white bowl with a small dish of ketchup.
+ingredients:
+  - ingredient: sweet_potato
+    qty: 800
+    unit: g
+  - ingredient: cornstarch
+    qty: 1
+    unit: lzice
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+    optional: true
+  - ingredient: salt
+cs:
+  title: Batátové hranolky
+  summary: Nasládlé oranžové hranolky z batátů upečené v troubě. Skvělá příloha k masu i k burgerům.
+  steps:
+    - text: Předehřej troubu na 220 °C a dva plechy vylož pečicím papírem.
+    - text: Batáty oloupej a nakrájej na hranolky silné asi 1 cm. Ať jsou stejně velké, upečou se najednou.
+    - text: Hranolky opláchni studenou vodou a důkladně je osuš utěrkou.
+    - text: V míse je posyp škrobem a paprikou a promíchej, pak přilij olej a znovu promíchej, aby byly všechny obalené.
+    - text: Rozlož hranolky na plechy v jedné vrstvě tak, aby se nedotýkaly.
+    - text: Peč 20–25 minut, v polovině je obracečkou obrať. Hotové jsou, když mají tmavě zlaté okraje.
+      timer_sec: 1500
+    - text: Nech je 3 minuty na plechu, ještě zkřupavějí. Osol je a podávej horké.
+      timer_sec: 180
+  tips: Batátové hranolky nikdy nebudou tak křupavé jako bramborové, škrob jim ale hodně pomůže. Hlídej je ke konci pečení, kvůli cukru rychle tmavnou.
+en:
+  title: Sweet potato fries
+  summary: Sweet orange fries made from sweet potatoes and baked in the oven. A great side for meat or burgers.
+  steps:
+    - text: Preheat the oven to 220 °C and line two baking trays with parchment paper.
+    - text: Peel the sweet potatoes and cut them into fries about 1 cm thick. Keep them the same size so they bake evenly.
+    - text: Rinse the fries in cold water and dry them thoroughly with a towel.
+    - text: In a bowl, sprinkle them with the cornstarch and paprika and toss, then add the oil and toss again until they are all coated.
+    - text: Spread the fries on the trays in a single layer so they do not touch.
+    - text: Bake for 20–25 minutes, turning them with a spatula halfway. They are done when the edges are deep golden.
+      timer_sec: 1500
+    - text: Leave them on the tray for 3 minutes to crisp up more. Salt them and serve hot.
+      timer_sec: 180
+  tips: Sweet potato fries are never quite as crisp as potato ones, but the starch helps a lot. Watch them towards the end, as their sugar makes them darken quickly.

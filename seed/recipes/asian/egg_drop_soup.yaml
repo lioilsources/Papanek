@@ -1,0 +1,79 @@
+slug: egg_drop_soup
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - one_pot
+  - soup
+  - budget
+  - no_oven
+image_prompt: A bowl of golden chicken broth with delicate yellow ribbons of egg and sliced spring onion.
+ingredients:
+  - ingredient: chicken_stock
+    qty: 1.2
+    unit: l
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzicka
+  - ingredient: fresh_ginger
+    qty: 3
+    unit: platek
+    optional: true
+  - ingredient: cornstarch
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 4
+    unit: lzice
+    note_cs: studená
+    note_en: cold
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: white_pepper
+    qty: 1
+    unit: stipka
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: salt
+cs:
+  title: Vaječná polévka
+  summary: Lehká čínská polévka, ve které se vejce srazí do jemných nitek. Hotová za čtvrt hodiny.
+  steps:
+    - text: Do hrnce nalij vývar, přidej sójovou omáčku a zázvor a přiveď k varu.
+    - text: V hrnečku rozmíchej škrob ve studené vodě do hladka.
+    - text: Zázvor vylov. Za stálého míchání vlij škrob do vývaru a vař minutu, až polévka trochu zhoustne.
+      timer_sec: 60
+    - text: Vejce rozšlehej v misce vidličkou, aby se spojil žloutek s bílkem.
+    - text: Stáhni plamen, aby polévka jen jemně bublala. Lžící roztoč vývar do kruhu.
+    - text: Tenkým pramínkem vlévej vejce do točícího se vývaru. Nemíchej, nech ho 30 sekund srazit do nitek.
+      timer_sec: 30
+    - text: Odstav hrnec, vmíchej sezamový olej a bílý pepř a ochutnej, případně dosol.
+    - text: Rozlij do misek a posyp jarní cibulkou.
+  tips: Po přidání vajec už polévku nevař, vejce by ztuhla do hrudek. Do vývaru můžeš přidat i hrst hrášku nebo kukuřice.
+en:
+  title: Egg drop soup
+  summary: A light Chinese soup in which the egg sets into delicate ribbons. Ready in a quarter of an hour.
+  steps:
+    - text: Pour the stock into a pot, add the soy sauce and ginger and bring to the boil.
+    - text: In a cup, stir the cornstarch into the cold water until smooth.
+    - text: Take out the ginger. Pour the starch into the broth while stirring and cook for a minute until the soup thickens slightly.
+      timer_sec: 60
+    - text: Beat the eggs in a bowl with a fork so the yolks and whites combine.
+    - text: Lower the heat so the soup bubbles only gently. Stir the broth with a spoon to make it swirl.
+    - text: Pour the egg in a thin stream into the swirling broth. Do not stir; let it set into ribbons for 30 seconds.
+      timer_sec: 30
+    - text: Take the pot off the heat, stir in the sesame oil and white pepper and taste, adding salt if needed.
+    - text: Ladle into bowls and sprinkle with spring onion.
+  tips: Do not boil the soup once the eggs are in or they will turn into lumps. You can also add a handful of peas or sweetcorn to the broth.

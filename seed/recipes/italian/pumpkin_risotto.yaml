@@ -1,0 +1,90 @@
+slug: pumpkin_risotto
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - main
+  - vegetarian
+  - no_oven
+image_prompt: A plate of creamy orange pumpkin risotto topped with grated parmesan and black pepper.
+ingredients:
+  - ingredient: rice_arborio
+    qty: 300
+    unit: g
+  - ingredient: hokkaido_pumpkin
+    qty: 500
+    unit: g
+    note_cs: nakrájená na kostičky, slupku hokkaida není třeba loupat
+    note_en: diced; hokkaido skin does not need peeling
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: vegetable_stock
+    qty: 1.2
+    unit: l
+    note_cs: horký
+    note_en: hot
+  - ingredient: white_wine
+    qty: 100
+    unit: ml
+    optional: true
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: parmesan
+    qty: 60
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Dýňové rizoto
+  summary: Krémové rizoto s dýní, která se při vaření rozpadne a obarví ho dooranžova. Podzimní klasika ze severní Itálie.
+  steps:
+    - text: Cibuli a česnek nasekej nadrobno, dýni nakrájej na kostičky asi 1 cm. Vývar ohřej v hrnci a nech ho na mírném ohni.
+    - text: V širokém hrnci rozehřej olej a duš cibuli 5 minut do sklovata. Přidej česnek a dýni a míchej ještě 5 minut.
+      timer_sec: 600
+    - text: Přisyp rýži a 2 minuty ji opékej za stálého míchání, dokud zrnka nezačnou být na okrajích průsvitná.
+      timer_sec: 120
+    - text: Vlij víno a míchej, dokud se nevsákne.
+      timer_sec: 60
+    - text: Přilij naběračku horkého vývaru a míchej. Až ho rýže skoro vsákne, přilij další. Takhle pokračuj asi 18 minut.
+      timer_sec: 1080
+    - text: Rizoto je hotové, když je rýže měkká, ale uprostřed ještě lehce pevná, a dýně se rozpadla do krémové omáčky. Má volně téct, ne držet tvar.
+    - text: Stáhni hrnec z ohně, vmíchej máslo a parmazán, osol a opepři. Přikryj ho a nech 2 minuty odpočinout.
+      timer_sec: 120
+    - text: Podávej hned, dokud je krémové.
+  tips: Rýži před vařením neoplachuj, škrob na zrnkách dělá rizoto krémovým. Navrch se hodí pár opražených dýňových semínek.
+en:
+  title: Pumpkin risotto
+  summary: Creamy risotto with pumpkin that breaks down as it cooks and turns it orange. An autumn classic from northern Italy.
+  steps:
+    - text: Finely chop the onion and garlic and cut the pumpkin into 1 cm cubes. Heat the stock in a pot and keep it over low heat.
+    - text: Heat the oil in a wide pot and cook the onion for 5 minutes until translucent. Add the garlic and pumpkin and stir for another 5 minutes.
+      timer_sec: 600
+    - text: Add the rice and toast it for 2 minutes, stirring all the time, until the grains turn translucent at the edges.
+      timer_sec: 120
+    - text: Pour in the wine and stir until absorbed.
+      timer_sec: 60
+    - text: Add a ladle of hot stock and stir. When the rice has almost absorbed it, add another. Keep going for about 18 minutes.
+      timer_sec: 1080
+    - text: The risotto is done when the rice is soft but still slightly firm in the middle and the pumpkin has broken down into a creamy sauce. It should flow, not hold its shape.
+    - text: Take the pot off the heat, stir in the butter and parmesan and season with salt and pepper. Cover and let it rest for 2 minutes.
+      timer_sec: 120
+    - text: Serve right away while it is creamy.
+  tips: Do not rinse the rice; the starch on the grains makes the risotto creamy. A few toasted pumpkin seeds on top go well.

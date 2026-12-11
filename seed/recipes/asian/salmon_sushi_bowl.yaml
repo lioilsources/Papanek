@@ -1,0 +1,87 @@
+slug: salmon_sushi_bowl
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: A bowl of seasoned sushi rice topped with cubes of raw salmon, avocado slices, cucumber and carrot strips, sprinkled with sesame seeds.
+ingredients:
+  - ingredient: rice_sushi
+    qty: 300
+    unit: g
+  - ingredient: water
+    qty: 360
+    unit: ml
+  - ingredient: rice_vinegar
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+  - ingredient: salmon
+    qty: 400
+    unit: g
+    note_cs: bez kůže, určený k syrové konzumaci, nakrájený na kostky 2 cm
+    note_en: skinless, sold for eating raw, cut into 2 cm cubes
+  - ingredient: soy_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: avocado
+    qty: 1
+    unit: ks
+    note_cs: nakrájené na plátky
+    note_en: sliced
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké nudličky
+    note_en: cut into thin strips
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nastrouhaná
+    note_en: grated
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzice
+cs:
+  title: Sushi bowl s lososem
+  summary: Všechno, co máš rád na sushi, v jedné misce, bez rolování. Ochucená rýže, syrový losos, avokádo a okurka.
+  steps:
+    - text: Rýži propláchni ve studené vodě, dokud voda nebude čirá. Zalij ji 360 ml vody, přiveď k varu, přikryj a vař na nejmírnějším plameni 12 minut.
+      timer_sec: 720
+    - text: Odstav a nech rýži 10 minut odpočinout pod pokličkou.
+      timer_sec: 600
+    - text: Mezitím v hrnečku rozmíchej ocet, cukr a sůl, dokud se nerozpustí.
+    - text: Rýži přendej do mísy, pokap octovou směsí a jemně ji promíchej vařečkou. Nech ji 10 minut vychladnout.
+      timer_sec: 600
+    - text: Lososa smíchej se sójovou omáčkou a sezamovým olejem a dej na 10 minut do lednice.
+      timer_sec: 600
+    - text: Rýži rozděl do misek, navrch rozlož lososa, avokádo, okurku a mrkev, posyp sezamem a hned podávej.
+  tips: Kupuj jen lososa výslovně určeného k syrové konzumaci (sushi kvalita) a skladuj ho v lednici až do poslední chvíle. Kdo syrovou rybu nejí, může lososa krátce opéct.
+en:
+  title: Salmon sushi bowl
+  summary: Everything you love about sushi in one bowl, with no rolling. Seasoned rice, raw salmon, avocado and cucumber.
+  steps:
+    - text: Rinse the rice in cold water until the water runs clear. Add 360 ml of water, bring to the boil, cover and cook over the lowest heat for 12 minutes.
+      timer_sec: 720
+    - text: Take off the heat and let the rice rest covered for 10 minutes.
+      timer_sec: 600
+    - text: Meanwhile, stir the vinegar, sugar and salt in a cup until dissolved.
+    - text: Transfer the rice to a bowl, sprinkle with the vinegar mixture and fold it in gently with a spoon. Let it cool for 10 minutes.
+      timer_sec: 600
+    - text: Mix the salmon with the soy sauce and sesame oil and chill for 10 minutes.
+      timer_sec: 600
+    - text: Divide the rice between bowls, top with the salmon, avocado, cucumber and carrot, sprinkle with sesame seeds and serve straight away.
+  tips: Buy only salmon sold specifically for eating raw (sushi grade) and keep it in the fridge until the last moment. If you do not eat raw fish, sear the salmon briefly.

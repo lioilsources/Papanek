@@ -1,0 +1,70 @@
+slug: tzatziki
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - side
+  - no_oven
+  - budget
+image_prompt: A plate with a bowl of thick creamy tzatziki with flecks of cucumber and dill, drizzled with olive oil, next to warm pita wedges.
+ingredients:
+  - ingredient: greek_yoghurt
+    qty: 400
+    unit: g
+    note_cs: plnotučný
+    note_en: full-fat
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: dill
+    qty: 1
+    unit: hrst
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+  - ingredient: black_pepper
+cs:
+  title: Tzatziki
+  summary: Řecká omáčka z hustého jogurtu, okurky, česneku a kopru. Hodí se k masu, rybě i jako dip k pitě.
+  steps:
+    - text: Okurku nastrouhej nahrubo do misky. Slupku nemusíš loupat.
+    - text: Okurku osol a nech 10 minut stát, aby pustila vodu.
+      timer_sec: 600
+    - text: Mezitím česnek oloupej a prolis a kopr nasekej najemno.
+    - text: Okurku dej do čisté utěrky a pevně ji vymačkej, aby z ní vytekla všechna voda.
+    - text: V míse smíchej jogurt, okurku, česnek, kopr, šťávu z půlky citronu, 1 lžíci oleje a pepř.
+    - text: Ochutnej a případně dosol. Okurka už sůl obsahuje.
+    - text: Dej tzatziki aspoň na 30 minut do lednice, aby se chutě propojily.
+      timer_sec: 1800
+    - text: Před podáváním pokapej zbylým olejem.
+  tips: Okurku vždycky pořádně vymačkej, jinak bude tzatziki řídké. Česnek časem zesílí, proto ho na první pokus dej spíš méně.
+en:
+  title: Tzatziki
+  summary: A Greek sauce of thick yoghurt, cucumber, garlic and dill. Good with meat, fish or as a dip for pita.
+  steps:
+    - text: Coarsely grate the cucumber into a bowl. No need to peel it.
+    - text: Salt the cucumber and let it stand for 10 minutes to release its water.
+      timer_sec: 600
+    - text: Meanwhile, peel and crush the garlic and finely chop the dill.
+    - text: Put the cucumber in a clean tea towel and squeeze it firmly to get all the water out.
+    - text: In a bowl, mix the yoghurt, cucumber, garlic, dill, the juice of half a lemon, 1 tablespoon of oil and pepper.
+    - text: Taste and add salt if needed. The cucumber is already salted.
+    - text: Chill the tzatziki for at least 30 minutes so the flavours come together.
+      timer_sec: 1800
+    - text: Drizzle with the remaining oil before serving.
+  tips: Always squeeze the cucumber well, or the tzatziki will be runny. The garlic gets stronger over time, so go easy on it the first time.

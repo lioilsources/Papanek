@@ -1,0 +1,69 @@
+slug: fried_egg_on_toast
+pack: quick
+cuisine: quick
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 2
+tags:
+  - quick
+  - breakfast
+  - vegetarian
+  - budget
+  - kids
+  - one_pot
+image_prompt: A plate of golden butter-toasted bread cubes folded together with soft scrambled egg and sprinkled with chopped chives.
+ingredients:
+  - ingredient: rohlik
+    qty: 3
+    unit: ks
+    note_cs: klidně včerejší
+    note_en: day-old is fine
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: milk
+    qty: 50
+    unit: ml
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: chives
+    qty: 0.5
+    unit: svazek
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Vejce ve slámě
+  summary: Rychlá česká snídaně z rohlíků opečených na másle a zalitých vajíčky. Hotovo za deset minut.
+  steps:
+    - text: Rohlíky nakrájej na kostičky asi 1,5 cm.
+    - text: V misce rozšlehej vejce s mlékem, solí a pepřem.
+    - text: Na pánvi rozpusť máslo na středním plameni.
+    - text: Přidej kostičky rohlíků a za častého míchání je opékej asi 4 minuty, dokud nejsou ze všech stran zlatavé.
+      timer_sec: 240
+    - text: Zalij je vajíčky a nech je 30 sekund stát, aby začala tuhnout.
+      timer_sec: 30
+    - text: Pak stěrkou pomalu míchej asi 2 minuty, dokud vejce nejsou srazená, ale ještě vláčná.
+      timer_sec: 120
+    - text: Stáhni pánev z plotny, posyp pažitkou a hned podávej.
+  tips: Vejce na pánvi dojde i po vypnutí, proto stáhni pánev, dokud vypadají trochu vlhce. Sladká varianta se dělá bez soli a pepře a podává se posypaná cukrem se skořicí.
+en:
+  title: Eggs in straw
+  summary: A quick Czech breakfast of bread roll cubes toasted in butter and scrambled with eggs. Ready in ten minutes.
+  steps:
+    - text: Cut the bread rolls into cubes of about 1.5 cm.
+    - text: In a bowl, beat the eggs with the milk, salt and pepper.
+    - text: Melt the butter in a pan over medium heat.
+    - text: Add the bread cubes and fry for about 4 minutes, stirring often, until golden on all sides.
+      timer_sec: 240
+    - text: Pour the eggs over them and leave for 30 seconds so they start to set.
+      timer_sec: 30
+    - text: Then stir slowly with a spatula for about 2 minutes, until the eggs are set but still soft.
+      timer_sec: 120
+    - text: Take the pan off the heat, sprinkle with chives and serve right away.
+  tips: The eggs keep cooking after you turn off the heat, so take the pan off while they still look a little wet. For a sweet version, skip the salt and pepper and sprinkle with cinnamon sugar.

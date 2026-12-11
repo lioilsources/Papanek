@@ -1,0 +1,79 @@
+slug: salmon_teriyaki
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: Pan-fried salmon fillets with a glossy dark teriyaki glaze sprinkled with sesame seeds, served with white rice and steamed broccoli.
+ingredients:
+  - ingredient: salmon
+    qty: 4
+    unit: ks
+    note_cs: filety bez kůže, po 150 g
+    note_en: skinless fillets, 150 g each
+  - ingredient: soy_sauce
+    qty: 4
+    unit: lzice
+  - ingredient: mirin
+    qty: 4
+    unit: lzice
+  - ingredient: honey
+    qty: 1
+    unit: lzice
+  - ingredient: ginger_paste
+    qty: 1
+    unit: lzicka
+  - ingredient: garlic_paste
+    qty: 0.5
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzicka
+  - ingredient: spring_onion
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+cs:
+  title: Losos teriyaki
+  summary: Japonská večeře za čtvrt hodiny. Losos opečený na pánvi a obalený v lesklé sladkoslané glazuře teriyaki.
+  steps:
+    - text: V hrnečku smíchej sójovou omáčku, mirin, med, zázvor a česnek.
+    - text: Lososa osuš papírovou utěrkou a lehce osol.
+    - text: V pánvi rozpal olej na středně vysokém plameni a opékej lososa 4 minuty, dokud spodek nezezlátne.
+      timer_sec: 240
+    - text: Lososa obrať a opékej další 2 minuty.
+      timer_sec: 120
+    - text: Stáhni plamen na střední, vlij omáčku a vař 2–3 minuty, lžící přitom lososa polévej. Omáčka zhoustne v lesklou glazuru.
+      timer_sec: 150
+    - text: Losos je hotový, když se uprostřed snadno rozdělí na plátky a je světle růžový v celé tloušťce.
+    - text: Přendej ho na talíř, přelij glazurou z pánve a posyp sezamem a jarní cibulkou.
+  tips: Glazura s medem se snadno připálí, proto po vlití omáčky stáhni plamen. Podávej s rýží a dušenou brokolicí.
+en:
+  title: Salmon teriyaki
+  summary: A Japanese dinner in a quarter of an hour. Pan-fried salmon coated in a glossy sweet and savoury teriyaki glaze.
+  steps:
+    - text: In a cup, mix the soy sauce, mirin, honey, ginger and garlic.
+    - text: Pat the salmon dry with kitchen paper and salt it lightly.
+    - text: Heat the oil in a frying pan over medium-high heat and fry the salmon for 4 minutes until the underside is golden.
+      timer_sec: 240
+    - text: Turn the salmon over and fry for another 2 minutes.
+      timer_sec: 120
+    - text: Lower the heat to medium, pour in the sauce and cook for 2–3 minutes, spooning it over the salmon. The sauce will thicken into a glossy glaze.
+      timer_sec: 150
+    - text: The salmon is done when it flakes easily in the middle and is pale pink all the way through.
+    - text: Move it to a plate, pour over the glaze from the pan and sprinkle with sesame seeds and spring onion.
+  tips: A honey glaze burns easily, so lower the heat once the sauce is in. Serve with rice and steamed broccoli.

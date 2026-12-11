@@ -1,0 +1,127 @@
+slug: beef_sirloin_in_cream_sauce
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 3
+prep_min: 30
+cook_min: 150
+servings: 6
+tags:
+  - main
+  - baking
+image_prompt: Slices of braised beef in a smooth creamy root-vegetable sauce with bread dumplings, a lemon slice, cranberry sauce and a dollop of whipped cream on a plate.
+ingredients:
+  - ingredient: beef_sirloin
+    qty: 1
+    unit: kg
+    note_cs: v jednom kuse
+    note_en: in one piece
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+  - ingredient: parsley_root
+    qty: 2
+    unit: ks
+  - ingredient: celeriac
+    qty: 150
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: allspice
+    qty: 6
+    unit: ks
+    note_cs: celé kuličky
+    note_en: whole berries
+  - ingredient: black_pepper
+    qty: 10
+    unit: ks
+    note_cs: celé kuličky, k tomu trocha mletého na maso
+    note_en: whole peppercorns, plus a little ground for the meat
+  - ingredient: bay_leaf
+    qty: 3
+    unit: ks
+  - ingredient: water
+    qty: 500
+    unit: ml
+    note_cs: nebo hovězí vývar
+    note_en: or beef stock
+  - ingredient: whipping_cream
+    qty: 300
+    unit: ml
+    note_cs: 31 % tuku
+    note_en: 31 % fat
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    note_cs: půlka na šťávu, zbytek na plátky k servírování
+    note_en: half for juice, the rest sliced for serving
+  - ingredient: mustard
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+  - ingredient: knedlik_houskovy
+    qty: 1
+    unit: balicek
+    note_cs: ohřej podle návodu na obalu
+    note_en: heat according to the package
+  - ingredient: cranberry_sauce
+    qty: 6
+    unit: lzice
+    optional: true
+    note_cs: k servírování
+    note_en: for serving
+cs:
+  title: Svíčková na smetaně
+  summary: Hovězí maso pečené pomalu na kořenové zelenině, podávané se sametovou sladkokyselou smetanovou omáčkou a knedlíkem. Sváteční klasika české kuchyně, která chce čas, ale ne velké umění.
+  steps:
+    - text: Předehřej troubu na 170 °C. Maso osuš papírovou utěrkou, osol ho a opepři mletým pepřem ze všech stran.
+    - text: Mrkev, petržel a celer oloupej a nakrájej na kousky velké asi 2 cm. Cibuli nakrájej nahrubo.
+    - text: V pekáči nebo širokém hrnci vhodném do trouby rozpal na sporáku olej. Maso v něm opeč ze všech stran dohněda, celkem asi 8 minut, a vyndej ho na talíř.
+      timer_sec: 480
+    - text: Do výpeku přidej máslo a nakrájenou zeleninu. Opékej ji za občasného míchání, dokud nezačne zlátnout na okrajích.
+      timer_sec: 600
+    - text: Přidej nové koření, kuličky pepře a bobkový list. Maso polož navrch zeleniny, podlij vodou a přikryj pokličkou nebo alobalem.
+    - text: Peč v troubě hodinu, pak maso otoč, a pokud se voda vypařila, trochu podlij.
+      timer_sec: 3600
+    - text: Peč další hodinu. Maso je hotové, když do něj vidlička vjede snadno a nevytéká z něj růžová šťáva. Vyndej ho, zabal do alobalu a nech odpočívat.
+      timer_sec: 3600
+    - text: Ze zeleniny vylov bobkové listy. Zeleninu i s výpekem rozmixuj tyčovým mixérem dohladka. Pozor, je horká, mixuj s ponořeným mixérem, aby nestříkala.
+    - text: Smetanu rozšlehej s moukou dohladka a vlij ji do omáčky. Vař na mírném ohni za stálého míchání, dokud omáčka nezhoustne a nepřestane chutnat po mouce.
+      timer_sec: 300
+    - text: Omáčku dochuť cukrem, šťávou z půlky citronu, hořčicí a solí. Má být jemně sladkokyselá. Když je moc hustá, přilij trochu vody.
+    - text: Maso nakrájej napříč vlákny na plátky silné asi 1 cm. Podávej s knedlíkem přelité omáčkou, s plátkem citronu a lžící brusinek.
+  tips: Omáčka chutná ještě lépe druhý den, maso v ní stačí jen prohřát. Pokud omáčka po rozmixování není dost hladká, prolij ji přes sítko.
+en:
+  title: Beef sirloin in cream sauce
+  summary: Beef slow-roasted on root vegetables, served with a velvety sweet-and-sour cream sauce and bread dumplings. A festive Czech classic that takes time, not great skill.
+  steps:
+    - text: Preheat the oven to 170 °C. Pat the meat dry with a paper towel, then season it with salt and ground pepper on all sides.
+    - text: Peel the carrots, parsley root and celeriac and cut them into pieces about 2 cm long. Roughly chop the onion.
+    - text: Heat the oil on the stove in a roasting pan or wide ovenproof pot. Brown the meat on all sides, about 8 minutes in total, and set it aside on a plate.
+      timer_sec: 480
+    - text: Add the butter and the chopped vegetables to the pan juices. Fry, stirring now and then, until they start to turn golden at the edges.
+      timer_sec: 600
+    - text: Add the allspice, peppercorns and bay leaves. Lay the meat on top of the vegetables, pour in the water and cover with a lid or foil.
+    - text: Roast in the oven for an hour, then turn the meat over and add a little water if it has evaporated.
+      timer_sec: 3600
+    - text: Roast for another hour. The meat is done when a fork slides in easily and no pink juice runs out. Take it out, wrap it in foil and let it rest.
+      timer_sec: 3600
+    - text: Fish the bay leaves out of the vegetables. Blend the vegetables with the pan juices using an immersion blender until smooth. Careful, it is hot; keep the blender submerged so it does not splash.
+    - text: Whisk the cream with the flour until smooth and pour it into the sauce. Simmer over low heat, stirring constantly, until the sauce thickens and no longer tastes of flour.
+      timer_sec: 300
+    - text: Season the sauce with the sugar, the juice of half a lemon, the mustard and salt. It should be gently sweet and sour. If it is too thick, add a splash of water.
+    - text: Slice the meat across the grain into slices about 1 cm thick. Serve with the dumplings and plenty of sauce, a lemon slice and a spoonful of cranberries.
+  tips: The sauce tastes even better the next day; just warm the meat through in it. If the blended sauce is not smooth enough, pass it through a sieve.

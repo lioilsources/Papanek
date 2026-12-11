@@ -1,0 +1,72 @@
+slug: garlic_green_beans
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 10
+servings: 4
+tags:
+- side
+- quick
+- vegan
+- vegetarian
+- no_oven
+image_prompt: Bright green stir-fried green beans glossy with golden garlic on a plate.
+ingredients:
+- ingredient: green_beans
+  qty: 500
+  unit: g
+  note_cs: bez konců
+  note_en: trimmed
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: sunflower_oil
+  qty: 2
+  unit: lzice
+- ingredient: soy_sauce
+  qty: 1
+  unit: lzice
+- ingredient: sugar
+  qty: 0.5
+  unit: lzicka
+- ingredient: water
+  qty: 2
+  unit: lzice
+- ingredient: salt
+- ingredient: black_pepper
+cs:
+  title: Restované fazolky s česnekem
+  summary: Zelené fazolky krátce spařené a orestované s česnekem a sójovou omáčkou. Zůstanou křupavé a jasně zelené. Rychlá příloha k rýži a masu.
+  steps:
+  - text: Fazolky nakrájej na kousky dlouhé asi 5 cm.
+  - text: V hrnci přiveď k varu osolenou vodu, vsyp fazolky a vař 2 minuty.
+    timer_sec: 120
+  - text: Sceď je a hned je zalij studenou vodou, ať zůstanou zelené. Nech je okapat.
+  - text: V pánvi nebo woku rozehřej olej na středním plameni. Přidej česnek a míchej 30 sekund, až zavoní a začne zlátnout. Nesmí zhnědnout, zhořkl by.
+    timer_sec: 30
+  - text: Zvyš plamen na vysoký, přidej fazolky a za stálého míchání je opékej 2 minuty.
+    timer_sec: 120
+  - text: Přidej sójovou omáčku, cukr a vodu a míchej ještě 1 minutu, až se tekutina skoro odpaří.
+    timer_sec: 60
+  - text: Ochutnej, případně dosol a opepři. Podávej hned.
+  tips: Fazolky mají zůstat křupavé, po kousnutí lehce chrupnout. Kdo nejí vegansky, může sójovou omáčku nahradit ústřicovou.
+en:
+  title: Garlic green beans
+  summary: Green beans briefly blanched and stir-fried with garlic and soy sauce. They stay crisp and bright green. A quick side for rice and meat.
+  steps:
+  - text: Cut the beans into pieces about 5 cm long.
+  - text: Bring salted water to a boil in a pot, add the beans and cook for 2 minutes.
+    timer_sec: 120
+  - text: Drain them and run cold water over them straight away so they stay green. Let them drip dry.
+  - text: Heat the oil in a pan or wok over medium heat. Add the garlic and stir for 30 seconds, until fragrant and starting to turn golden. It must not brown, or it will turn bitter.
+    timer_sec: 30
+  - text: Turn the heat up high, add the beans and stir-fry for 2 minutes.
+    timer_sec: 120
+  - text: Add the soy sauce, sugar and water and stir for another minute, until the liquid has almost evaporated.
+    timer_sec: 60
+  - text: Taste and add salt and pepper if needed. Serve right away.
+  tips: The beans should stay crisp, with a slight snap when you bite them. If you are not cooking vegan, you can use oyster sauce instead of soy sauce.

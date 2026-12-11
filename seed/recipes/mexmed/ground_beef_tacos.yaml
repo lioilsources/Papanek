@@ -1,0 +1,86 @@
+slug: ground_beef_tacos
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+  - kids
+  - no_oven
+image_prompt: A plate of soft corn tortilla tacos filled with seasoned ground beef, shredded lettuce, diced tomato and grated cheddar.
+ingredients:
+  - ingredient: ground_beef
+    qty: 500
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: taco_seasoning
+    qty: 1
+    unit: balicek
+  - ingredient: water
+    qty: 120
+    unit: ml
+  - ingredient: tortilla_corn
+    qty: 8
+    unit: ks
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+  - ingredient: iceberg_lettuce
+    qty: 0.5
+    unit: hlava
+  - ingredient: cheddar
+    qty: 100
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: sour_cream
+    qty: 4
+    unit: lzice
+    optional: true
+  - ingredient: salt
+cs:
+  title: Tacos s mletým hovězím
+  summary: Kukuřičné tortilly plněné kořeněným mletým hovězím, salátem, rajčaty a sýrem. Rychlá večeře, kterou si každý poskládá sám.
+  steps:
+    - text: Cibuli nakrájej na malé kostičky a česnek prolis. Rajčata nakrájej na kostičky a salát na tenké nudličky.
+    - text: Na pánvi rozehřej olej a cibuli na něm smaž asi 4 minuty, dokud nezesklovatí.
+      timer_sec: 240
+    - text: Přidej maso a rozdrob ho vařečkou na drobné kousky.
+    - text: Smaž ho na vyšším plameni asi 7 minut, dokud není celé hnědé, bez růžových kousků.
+      timer_sec: 420
+    - text: Přidej česnek a koření na tacos a půl minuty míchej.
+    - text: Přilij vodu a vař na mírném plameni asi 5 minut, dokud se tekutina skoro nevyvaří. Ochutnej a případně osol.
+      timer_sec: 300
+    - text: Tortilly ohřej na suché pánvi asi 20 sekund z každé strany, aby změkly.
+      timer_sec: 40
+    - text: Na každou tortillu dej maso, salát, rajčata a sýr a podle chuti lžičku zakysané smetany.
+  tips: Kukuřičné tortilly můžeš nahradit pšeničnými, ty se lépe skládají. Koření na tacos bývá slané, proto sůl přidávej až po ochutnání.
+en:
+  title: Ground beef tacos
+  summary: Corn tortillas filled with seasoned ground beef, lettuce, tomatoes and cheese. A quick dinner everyone builds themselves.
+  steps:
+    - text: Finely dice the onion and crush the garlic. Dice the tomatoes and shred the lettuce into thin strips.
+    - text: Heat the oil in a pan and fry the onion for about 4 minutes, until translucent.
+      timer_sec: 240
+    - text: Add the beef and break it up into small pieces with a wooden spoon.
+    - text: Fry it over medium-high heat for about 7 minutes, until it is all brown with no pink bits.
+      timer_sec: 420
+    - text: Add the garlic and taco seasoning and stir for half a minute.
+    - text: Pour in the water and simmer over low heat for about 5 minutes, until the liquid has nearly cooked off. Taste and add salt if needed.
+      timer_sec: 300
+    - text: Warm the tortillas in a dry pan for about 20 seconds per side so they soften.
+      timer_sec: 40
+    - text: Top each tortilla with meat, lettuce, tomatoes and cheese, and a spoonful of sour cream if you like.
+  tips: You can swap the corn tortillas for wheat ones, which fold more easily. Taco seasoning is often salty, so only add salt after tasting.

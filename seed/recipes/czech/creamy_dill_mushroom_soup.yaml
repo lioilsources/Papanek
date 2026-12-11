@@ -1,0 +1,97 @@
+slug: creamy_dill_mushroom_soup
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - soup
+  - vegetarian
+image_prompt: A bowl of creamy white Czech kulajda soup with potato cubes, mushrooms and fresh dill, topped with a soft poached egg.
+ingredients:
+  - ingredient: potato
+    qty: 400
+    unit: g
+  - ingredient: button_mushroom
+    qty: 250
+    unit: g
+    note_cs: nebo čerstvé lesní houby
+    note_en: or fresh wild mushrooms
+  - ingredient: dried_mushrooms
+    qty: 10
+    unit: g
+    optional: true
+    note_cs: namočené ve vodě
+    note_en: soaked in water
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: water
+    qty: 1
+    unit: l
+  - ingredient: caraway
+    qty: 1
+    unit: lzicka
+  - ingredient: bay_leaf
+    qty: 1
+    unit: ks
+  - ingredient: allspice
+    qty: 3
+    unit: ks
+  - ingredient: whipping_cream
+    qty: 250
+    unit: ml
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: white_vinegar
+    qty: 3
+    unit: lzice
+    note_cs: 2 lžíce do polévky, 1 na vejce
+    note_en: 2 tablespoons for the soup, 1 for the eggs
+  - ingredient: dill
+    qty: 1
+    unit: svazek
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Kulajda
+  summary: Smetanová jihočeská polévka s bramborami, houbami a koprem, jemně nakyslá octem a podávaná se ztraceným vejcem.
+  steps:
+    - text: Brambory oloupej a nakrájej na kostičky. Houby očisti a nakrájej na plátky.
+    - text: V hrnci rozpusť máslo a houby na něm opékej 5 minut, až pustí vodu a ta se odpaří.
+      timer_sec: 300
+    - text: Zalij vodou, přidej brambory, namočené sušené houby i s vodou, kmín, bobkový list a nové koření a osol.
+    - text: Vař 15 minut, dokud brambory nezměknou.
+      timer_sec: 900
+    - text: Smetanu rozšlehej s moukou do hladka a za stálého míchání ji vlij do polévky.
+    - text: Vař 5 minut za občasného míchání, až polévka zhoustne. Vylov bobkový list.
+      timer_sec: 300
+    - text: Dochuť octem, solí a pepřem, aby byla příjemně nakyslá, a vmíchej nasekaný kopr.
+    - text: V menším kastrolu přiveď k varu vodu s lžící octa a stáhni ji tak, aby se voda jen chvěla. Vytvoř lžící vír, do něj opatrně vyklepni vejce a vař 3 minuty, až bílek ztuhne a žloutek zůstane měkký.
+      timer_sec: 180
+    - text: Vejce vyndej děrovanou lžící, ztracená vejce takhle připrav postupně všechna. Do každého talíře dej jedno a zalij horkou polévkou.
+  tips: Polévku po přidání kopru už nevař, kopr by ztratil vůni. Když se ti nechce ztrácet vejce, uvař je natvrdo a nakrájej do talíře.
+en:
+  title: Creamy dill mushroom soup
+  summary: A creamy South Bohemian soup with potatoes, mushrooms and dill, gently soured with vinegar and served with a poached egg.
+  steps:
+    - text: Peel and dice the potatoes. Clean and slice the mushrooms.
+    - text: Melt the butter in a pot and fry the mushrooms for 5 minutes until they release their water and it evaporates.
+      timer_sec: 300
+    - text: Pour in the water, add the potatoes, the soaked dried mushrooms with their water, the caraway, bay leaf and allspice and salt.
+    - text: Cook for 15 minutes until the potatoes are soft.
+      timer_sec: 900
+    - text: Whisk the cream with the flour until smooth and pour it into the soup while stirring.
+    - text: Simmer for 5 minutes, stirring occasionally, until the soup thickens. Remove the bay leaf.
+      timer_sec: 300
+    - text: Season with vinegar, salt and pepper so it is pleasantly sour, and stir in the chopped dill.
+    - text: In a small pan bring water with a spoonful of vinegar to a boil and lower the heat so it just trembles. Stir a whirlpool with a spoon, carefully crack an egg into it and cook for 3 minutes until the white is set and the yolk is still soft.
+      timer_sec: 180
+    - text: Lift the egg out with a slotted spoon and poach the rest the same way one by one. Put one in each bowl and ladle the hot soup over it.
+  tips: Do not boil the soup after adding the dill or it loses its aroma. If you do not want to poach eggs, hard-boil them and slice them into the bowls.

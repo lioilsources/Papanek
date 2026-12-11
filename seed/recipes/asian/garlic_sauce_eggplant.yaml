@@ -1,0 +1,97 @@
+slug: garlic_sauce_eggplant
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of soft fried eggplant batons coated in a glossy dark garlic sauce with red chilli and spring onion, next to white rice.
+ingredients:
+  - ingredient: eggplant
+    qty: 2
+    unit: ks
+    note_cs: nakrájený na hranolky 1,5 × 6 cm
+    note_en: cut into 1.5 × 6 cm batons
+  - ingredient: cornstarch
+    qty: 3
+    unit: lzice
+    note_cs: 2 na lilek, 1 do omáčky
+    note_en: 2 for the eggplant, 1 for the sauce
+  - ingredient: sunflower_oil
+    qty: 5
+    unit: lzice
+  - ingredient: garlic
+    qty: 5
+    unit: strouzek
+    note_cs: nasekaný nadrobno
+    note_en: finely chopped
+  - ingredient: fresh_ginger
+    qty: 10
+    unit: g
+    note_cs: nasekaný nadrobno
+    note_en: finely chopped
+  - ingredient: chili_pepper
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: soy_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: rice_vinegar
+    qty: 1
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: water
+    qty: 100
+    unit: ml
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: salt
+cs:
+  title: Lilek s česnekovou omáčkou
+  summary: Čínský lilek, zvenku opečený a uvnitř krémový, v lesklé sladkokyselé omáčce s česnekem a zázvorem.
+  steps:
+    - text: Lilek posyp lžičkou soli, promíchej a nech 10 minut stát, aby pustil vodu. Pak ho osuš papírovou utěrkou.
+      timer_sec: 600
+    - text: Mezitím v hrnečku smíchej sójovou omáčku, ocet, cukr, vodu a lžíci škrobu.
+    - text: Osušený lilek obal ve 2 lžících škrobu.
+    - text: Ve velké pánvi rozpal 4 lžíce oleje na středně vysokém plameni. Opékej lilek asi 8 minut, občas ho obrať, dokud nebude ze všech stran zlatý a uvnitř měkký. Přendej ho na talíř.
+      timer_sec: 480
+    - text: Do pánve dej zbylou lžíci oleje, česnek, zázvor a chilli a míchej 30 sekund, až se rozvoní. Česnek nesmí zhnědnout.
+      timer_sec: 30
+    - text: Omáčku v hrnečku promíchej a vlij do pánve. Míchej asi minutu, než zhoustne a zleskne se.
+      timer_sec: 60
+    - text: Vrať lilek do pánve a opatrně ho v omáčce obrať.
+    - text: Posyp jarní cibulkou a podávej s rýží.
+  tips: Lilek vsákne hodně oleje, škrob ho chrání a pomůže mu zůstat křupavější. Když chceš, můžeš s česnekem orestovat i 150 g mletého vepřového.
+en:
+  title: Garlic sauce eggplant
+  summary: Chinese eggplant, browned outside and creamy inside, in a glossy sweet and sour sauce with garlic and ginger.
+  steps:
+    - text: Sprinkle the eggplant with a teaspoon of salt, mix and leave for 10 minutes to release water. Then pat it dry with kitchen paper.
+      timer_sec: 600
+    - text: Meanwhile, mix the soy sauce, vinegar, sugar, water and a tablespoon of cornstarch in a cup.
+    - text: Toss the dried eggplant in 2 tablespoons of cornstarch.
+    - text: Heat 4 tablespoons of oil in a large frying pan over medium-high heat. Fry the eggplant for about 8 minutes, turning now and then, until golden on all sides and soft inside. Move it to a plate.
+      timer_sec: 480
+    - text: Add the remaining tablespoon of oil, the garlic, ginger and chilli to the pan and stir for 30 seconds until fragrant. Do not let the garlic brown.
+      timer_sec: 30
+    - text: Stir the sauce in the cup and pour it into the pan. Stir for about a minute until it thickens and turns glossy.
+      timer_sec: 60
+    - text: Return the eggplant to the pan and gently turn it in the sauce.
+    - text: Sprinkle with spring onion and serve with rice.
+  tips: Eggplant soaks up a lot of oil; the starch protects it and helps it stay crisper. If you like, fry 150 g of minced pork with the garlic.

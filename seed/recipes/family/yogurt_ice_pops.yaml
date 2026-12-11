@@ -1,0 +1,55 @@
+slug: yogurt_ice_pops
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 6
+tags:
+  - vegetarian
+  - no_oven
+  - snack
+  - dessert
+  - kids
+image_prompt: Creamy white yogurt ice pops swirled with pink strawberry purée on wooden sticks on a white plate with fresh strawberries.
+ingredients:
+  - ingredient: yoghurt
+    qty: 500
+    unit: g
+    note_cs: bílý, plnotučný
+    note_en: plain, full-fat
+  - ingredient: honey
+    qty: 3
+    unit: lzice
+  - ingredient: strawberry
+    qty: 150
+    unit: g
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+    optional: true
+cs:
+  title: Domácí nanuky z jogurtu
+  summary: Jogurtové nanuky s jahodovým žíháním, bez vaření a bez umělých barviv. Stačí pár minut práce a mrazák udělá zbytek.
+  steps:
+    - text: Jahody omyj, odstraň lístky a rozmixuj je na pyré nebo je rozmačkej vidličkou.
+    - text: V míse rozmíchej jogurt s medem a vanilkovým cukrem.
+    - text: Do jogurtu nalij jahodové pyré a jen dvakrát třikrát lžící promíchej, aby zůstaly růžové pruhy.
+    - text: Rozděl směs lžící do 6 formiček na nanuky a poklepej jimi o stůl, aby vyšly bubliny.
+    - text: Zasuň do formiček tyčinky a dej je do mrazáku aspoň na 5 hodin, nejlépe přes noc.
+      timer_sec: 18000
+    - text: Před vyndáním ponoř formičky na 10–20 sekund do teplé vody a nanuk opatrně vytáhni za tyčinku.
+  tips: Plnotučný jogurt dává krémovější nanuky, z odtučněného budou ledové a tvrdé. Pokud nemáš formičky, použij malé kelímky od jogurtu a dřevěné lžičky.
+en:
+  title: Yogurt ice pops
+  summary: Yogurt ice pops with strawberry swirls, no cooking and no artificial colours. A few minutes of work and the freezer does the rest.
+  steps:
+    - text: Wash the strawberries, remove the tops and blend them into a purée or mash them with a fork.
+    - text: In a bowl, stir the yogurt with the honey and vanilla sugar.
+    - text: Pour the strawberry purée into the yogurt and stir just two or three times with a spoon so pink streaks remain.
+    - text: Spoon the mixture into 6 ice pop moulds and tap them on the table to release air bubbles.
+    - text: Push in the sticks and freeze for at least 5 hours, ideally overnight.
+      timer_sec: 18000
+    - text: Before unmoulding, dip the moulds in warm water for 10–20 seconds and gently pull the pop out by its stick.
+  tips: Full-fat yogurt makes creamier pops; low-fat yogurt freezes icy and hard. If you have no moulds, use small yogurt pots and wooden spoons.

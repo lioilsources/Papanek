@@ -1,0 +1,69 @@
+slug: roast_chicken_with_potatoes
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 80
+servings: 4
+tags:
+  - main
+  - kids
+image_prompt: Pieces of golden roast chicken with crispy skin next to roasted potato wedges and thyme sprigs on a white plate.
+ingredients:
+  - ingredient: whole_chicken
+    qty: 1
+    unit: ks
+    note_cs: asi 1,5 kg
+    note_en: about 1.5 kg
+  - ingredient: potato
+    qty: 1
+    unit: kg
+    note_cs: pevné, nakrájené na měsíčky
+    note_en: waxy, cut into wedges
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: salt
+    qty: 2
+    unit: lzicka
+  - ingredient: black_pepper
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: fresh_thyme
+    qty: 4
+    unit: snitka
+    optional: true
+cs:
+  title: Pečené kuře s bramborami
+  summary: Celé kuře s křupavou kůrčičkou a brambory upečené na jednom plechu. Nedělní oběd, u kterého skoro nic neděláš.
+  steps:
+    - text: Předehřej troubu na 200 °C. Kuře vyndej z lednice, vnitřek i kůži osuš papírovou utěrkou. Kuře neoplachuj, voda by rozstříkala bakterie po kuchyni.
+    - text: V misce smíchej lžíci oleje, 1 lžičku soli, papriku a pepř a touto směsí kuře potři zvenku i zevnitř.
+    - text: Polož kuře prsy nahoru doprostřed velkého pekáče a peč 20 minut.
+      timer_sec: 1200
+    - text: Mezitím brambory oloupej nebo jen důkladně umyj a nakrájej na měsíčky. Promíchej je se zbylým olejem, solí a tymiánem.
+    - text: Vyndej pekáč a brambory rozlož kolem kuřete.
+    - text: Peč dalších 55–60 minut. V polovině brambory otoč, aby se opekly ze všech stran.
+      timer_sec: 3600
+    - text: Propíchni kuře nožem v nejsilnějším místě stehna. Šťáva musí být čirá, ne růžová, a stehno se musí lehce hýbat. Jinak peč ještě 10 minut.
+    - text: Nech kuře 10 minut odpočinout a pak ho rozporcuj. Brambory zatím udržuj v teplé troubě.
+      timer_sec: 600
+  tips: Pokud máš teploměr, maso ve stehně musí mít aspoň 75 °C. Šťávu z pekáče přelij přes brambory, budou ještě chutnější.
+en:
+  title: Roast chicken with potatoes
+  summary: A whole chicken with crispy skin and potatoes roasted on one tray. A Sunday lunch that almost cooks itself.
+  steps:
+    - text: Preheat the oven to 200 °C. Take the chicken out of the fridge and pat the inside and skin dry with paper towel. Do not rinse the chicken; water splashes bacteria around the kitchen.
+    - text: In a small bowl, mix a tablespoon of oil, 1 teaspoon of salt, the paprika and pepper, and rub the chicken with it inside and out.
+    - text: Place the chicken breast-side up in the middle of a large roasting tin and roast for 20 minutes.
+      timer_sec: 1200
+    - text: Meanwhile, peel the potatoes or just scrub them well and cut them into wedges. Toss them with the remaining oil, salt and thyme.
+    - text: Take out the tin and spread the potatoes around the chicken.
+    - text: Roast for another 55–60 minutes. Turn the potatoes halfway so they brown on all sides.
+      timer_sec: 3600
+    - text: Pierce the chicken at the thickest part of the thigh. The juices must run clear, not pink, and the leg should wiggle easily. If not, roast for 10 more minutes.
+    - text: Let the chicken rest for 10 minutes, then carve it. Keep the potatoes warm in the oven meanwhile.
+      timer_sec: 600
+  tips: If you have a thermometer, the thigh meat must reach at least 75 °C. Pour the juices from the tin over the potatoes for even more flavour.

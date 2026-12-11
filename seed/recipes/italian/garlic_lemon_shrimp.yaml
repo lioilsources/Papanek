@@ -1,0 +1,76 @@
+slug: garlic_lemon_shrimp
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 5
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: Pink pan-fried shrimp glistening with garlic butter, chopped parsley and lemon wedges on a plate.
+ingredients:
+  - ingredient: shrimp
+    qty: 500
+    unit: g
+    note_cs: syrové, oloupané, rozmražené
+    note_en: raw, peeled, thawed
+  - ingredient: garlic
+    qty: 4
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: butter
+    qty: 20
+    unit: g
+  - ingredient: chilli_flakes
+    qty: 1
+    unit: stipka
+    optional: true
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Krevety s česnekem a citronem
+  summary: Krevety rychle opečené na olivovém oleji s česnekem, máslem a citronem. Hotové za 15 minut, podávej s bagetou nebo těstovinami.
+  steps:
+    - text: Krevety osuš papírovou utěrkou, osol a opepři.
+    - text: Česnek nakrájej na tenké plátky, petrželku nasekej. Z poloviny citronu vymačkej šťávu, druhou nakrájej na měsíčky.
+    - text: Na velké pánvi rozehřej olej na středním ohni.
+    - text: Přidej česnek a chilli a míchej asi 30 sekund, dokud česnek nezavoní. Nesmí zhnědnout, zhořkl by.
+      timer_sec: 30
+    - text: Přidej krevety v jedné vrstvě a opékej 1–2 minuty, dokud zespodu nezrůžoví.
+      timer_sec: 90
+    - text: Otoč je a opékej ještě minutu. Hotové jsou, když jsou celé růžové a stočené do písmene C.
+      timer_sec: 60
+    - text: Stáhni pánev z ohně, přidej máslo, citronovou šťávu a petrželku a promíchej.
+    - text: Hned podávej s měsíčky citronu.
+  tips: Krevety nepřepeč, jinak jsou gumové; stočené do pevného kolečka už jsou převařené. Šťávu z pánve vytři chlebem.
+en:
+  title: Garlic lemon shrimp
+  summary: Shrimp quickly fried in olive oil with garlic, butter and lemon. Ready in 15 minutes; serve with baguette or pasta.
+  steps:
+    - text: Pat the shrimp dry with paper towels and season with salt and pepper.
+    - text: Thinly slice the garlic and chop the parsley. Squeeze the juice from half the lemon and cut the other half into wedges.
+    - text: Heat the oil in a large pan over medium heat.
+    - text: Add the garlic and chilli and stir for about 30 seconds until the garlic smells fragrant. It must not brown or it turns bitter.
+      timer_sec: 30
+    - text: Add the shrimp in a single layer and fry for 1–2 minutes until pink underneath.
+      timer_sec: 90
+    - text: Turn them and fry for another minute. They are done when they are pink all over and curled into a C shape.
+      timer_sec: 60
+    - text: Take the pan off the heat, add the butter, lemon juice and parsley and toss.
+    - text: Serve right away with the lemon wedges.
+  tips: Do not overcook the shrimp or they turn rubbery; curled into a tight O they are overdone. Mop up the pan juices with bread.

@@ -1,0 +1,80 @@
+slug: pan_fried_pork_steak_with_gravy
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 35
+servings: 4
+tags:
+  - main
+  - budget
+image_prompt: A pan-fried pork cutlet in a glossy light brown pan gravy with boiled rice on a plate.
+ingredients:
+  - ingredient: pork_leg
+    qty: 4
+    unit: platek
+    note_cs: asi 150 g, 1 cm silné, nebo kotleta bez kosti
+    note_en: about 150 g each, 1 cm thick, or boneless pork chop
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: water
+    qty: 400
+    unit: ml
+  - ingredient: butter
+    qty: 20
+    unit: g
+  - ingredient: caraway
+    qty: 0.5
+    unit: lzicka
+    optional: true
+  - ingredient: rice_white
+    qty: 250
+    unit: g
+    note_cs: k podávání
+    note_en: to serve
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Přírodní vepřový plátek
+  summary: Naklepaný vepřový plátek opečený na pánvi a podušený ve vlastní šťávě s cibulkou. Jednoduché poctivé jídlo s rýží nebo bramborem.
+  steps:
+    - text: Plátky přikryj fólií a paličkou je naklepej na tloušťku asi 5 mm. Okraje nařízni, aby se maso při pečení nekroutilo.
+    - text: Maso z obou stran osol a opepři. Jednu stranu namoč v mouce a přebytečnou oklepej.
+    - text: Propláchni rýži a uvař ji podle návodu na obalu.
+      timer_sec: 1200
+    - text: Na pánvi rozpal olej a plátky polož moukou dolů. Opékej je 2 minuty z každé strany dozlatova a vyndej na talíř.
+      timer_sec: 240
+    - text: Do výpeku dej nadrobno nakrájenou cibuli a smaž ji 4 minuty, až zezlátne.
+      timer_sec: 240
+    - text: Podlij vodou, seškrab vařečkou výpek ze dna a přidej kmín.
+    - text: Maso vrať do pánve, přikryj pokličkou a duš na mírném ohni 20 minut. Když se šťáva vyvaří, přilij trochu vody.
+      timer_sec: 1200
+    - text: Maso je hotové, když je měkké a uvnitř už není růžové. Do šťávy vmíchej máslo a dochuť solí.
+    - text: Podávej plátky polité šťávou s rýží.
+  tips: Mouka na mase šťávu sama lehce zahustí, nic dalšího nepotřebuje. Místo rýže se hodí vařené brambory.
+en:
+  title: Pan-fried pork steak with gravy
+  summary: A pounded pork steak browned in a pan and braised in its own juices with onion. Simple, honest food with rice or potatoes.
+  steps:
+    - text: Cover the slices with cling film and pound them to about 5 mm thick. Snip the edges so the meat does not curl while cooking.
+    - text: Season both sides with salt and pepper. Dip one side in flour and shake off the excess.
+    - text: Rinse the rice and cook it according to the packet.
+      timer_sec: 1200
+    - text: Heat the oil in a pan and lay the slices in floured side down. Fry them for 2 minutes on each side until golden and set them aside on a plate.
+      timer_sec: 240
+    - text: Add the finely chopped onion to the drippings and fry for 4 minutes until golden.
+      timer_sec: 240
+    - text: Pour in the water, scrape up the browned bits from the bottom with a wooden spoon and add the caraway.
+    - text: Return the meat to the pan, cover and braise over low heat for 20 minutes. If the juices cook away, add a little water.
+      timer_sec: 1200
+    - text: The meat is done when it is tender and no longer pink inside. Stir the butter into the juices and season with salt.
+    - text: Serve the steaks with the gravy poured over and rice.
+  tips: The flour on the meat thickens the gravy slightly on its own; it needs nothing more. Boiled potatoes work instead of rice.

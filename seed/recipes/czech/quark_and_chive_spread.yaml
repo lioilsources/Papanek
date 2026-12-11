@@ -1,0 +1,71 @@
+slug: quark_and_chive_spread
+pack: czech
+cuisine: czech
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - breakfast
+  - snack
+  - no_oven
+  - kids
+  - budget
+image_prompt: Slices of rye bread spread with white quark and chive spread, topped with chopped chives, on a plate.
+ingredients:
+  - ingredient: tvaroh
+    qty: 250
+    unit: g
+    note_cs: měkký, tučný
+    note_en: soft, full-fat
+  - ingredient: butter
+    qty: 50
+    unit: g
+    note_cs: změklé
+    note_en: softened
+  - ingredient: sour_cream
+    qty: 2
+    unit: lzice
+  - ingredient: chives
+    qty: 1
+    unit: svazek
+  - ingredient: onion
+    qty: 0.5
+    unit: ks
+    optional: true
+    note_cs: malá
+    note_en: small
+  - ingredient: bread
+    qty: 8
+    unit: platek
+    note_cs: k podávání
+    note_en: to serve
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Pomazánka z tvarohu a pažitky
+  summary: Svěží pomazánka z tvarohu, másla a pažitky na chleba. Hotová za deset minut a bez vaření.
+  steps:
+    - text: Pažitku opláchni, osuš a nasekej nadrobno.
+    - text: Cibuli, pokud ji použiješ, nakrájej co nejjemněji.
+    - text: V míse vidličkou utři změklé máslo do hladka.
+    - text: Přidej tvaroh a zakysanou smetanu a míchej, dokud není směs hladká a krémová.
+    - text: Vmíchej pažitku a cibuli, osol a opepři.
+    - text: Pomazánku nech 10 minut v lednici, aby se chutě propojily, a pak ji rozetři na chleba.
+      timer_sec: 600
+  tips: Když je tvaroh moc hustý, přidej lžíci mléka. V lednici vydrží přikrytá dva dny.
+en:
+  title: Quark and chive spread
+  summary: A fresh spread of quark, butter and chives for bread. Ready in ten minutes with no cooking.
+  steps:
+    - text: Rinse, dry and finely chop the chives.
+    - text: If using onion, chop it as finely as you can.
+    - text: In a bowl, mash the softened butter with a fork until smooth.
+    - text: Add the quark and sour cream and stir until the mixture is smooth and creamy.
+    - text: Stir in the chives and onion and season with salt and pepper.
+    - text: Leave the spread in the fridge for 10 minutes so the flavours blend, then spread it on bread.
+      timer_sec: 600
+  tips: If the quark is very thick, add a spoonful of milk. Covered in the fridge, it keeps for two days.

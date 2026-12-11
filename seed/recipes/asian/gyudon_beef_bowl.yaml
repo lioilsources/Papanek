@@ -1,0 +1,83 @@
+slug: gyudon_beef_bowl
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: A bowl of white rice topped with thinly sliced simmered beef and soft onion in a glossy soy broth, garnished with spring onion.
+ingredients:
+  - ingredient: rice_sushi
+    qty: 300
+    unit: g
+    note_cs: nebo jiná kulatozrnná rýže
+    note_en: or other short-grain rice
+  - ingredient: beef_sirloin
+    qty: 500
+    unit: g
+    note_cs: nakrájený na co nejtenčí plátky
+    note_en: sliced as thinly as possible
+  - ingredient: onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na půlměsíčky
+    note_en: cut into thin half-moons
+  - ingredient: dashi
+    qty: 300
+    unit: ml
+    note_cs: nebo voda
+    note_en: or water
+  - ingredient: soy_sauce
+    qty: 4
+    unit: lzice
+  - ingredient: mirin
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: fresh_ginger
+    qty: 1
+    unit: lzicka
+    optional: true
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+cs:
+  title: Gyudon
+  summary: Japonská miska rýže s tenkými plátky hovězího a cibulí dušenými ve sladkoslaném vývaru. Hotová za půl hodiny.
+  steps:
+    - text: Rýži propláchni, dokud voda nebude čirá, a uvař ji podle návodu na obalu.
+    - text: Maso dej na 20 minut do mrazáku, pak ho nakrájej ostrým nožem na plátky tenké jako papír.
+      timer_sec: 1200
+    - text: Do široké pánve nalij dashi, sójovou omáčku, mirin a cukr a přidej zázvor. Přiveď k varu.
+    - text: Přidej cibuli a vař na středním plameni asi 6 minut, dokud nezměkne a nezprůsvitní.
+      timer_sec: 360
+    - text: Přidej maso, rozprostři ho po pánvi a vař 3 minuty za občasného míchání. Hotové je, až nikde nezůstane růžové.
+      timer_sec: 180
+    - text: Seber z povrchu pěnu lžící.
+    - text: Rýži rozděl do misek, navrch dej maso s cibulí a přelij trochou vývaru. Posyp jarní cibulkou.
+  tips: Tenké maso se vaří jen chvilku, delším vařením tvrdne. V Japonsku se na gyudon často dává syrový žloutek nebo nakládaný zázvor.
+en:
+  title: Gyudon beef bowl
+  summary: A Japanese bowl of rice topped with thin slices of beef and onion simmered in a sweet and savoury broth. Ready in half an hour.
+  steps:
+    - text: Rinse the rice until the water runs clear and cook it according to the packet.
+    - text: Put the beef in the freezer for 20 minutes, then slice it paper-thin with a sharp knife.
+      timer_sec: 1200
+    - text: Pour the dashi, soy sauce, mirin and sugar into a wide frying pan and add the ginger. Bring to the boil.
+    - text: Add the onion and simmer over medium heat for about 6 minutes until soft and translucent.
+      timer_sec: 360
+    - text: Add the beef, spread it around the pan and simmer for 3 minutes, stirring now and then. It is done when no pink remains.
+      timer_sec: 180
+    - text: Skim the foam off the surface with a spoon.
+    - text: Divide the rice between bowls, top with the beef and onion and spoon over a little broth. Sprinkle with spring onion.
+  tips: Thin beef needs only a short simmer; longer cooking makes it tough. In Japan, gyudon is often topped with a raw egg yolk or pickled ginger.

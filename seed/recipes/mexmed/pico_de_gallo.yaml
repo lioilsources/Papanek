@@ -1,0 +1,64 @@
+slug: pico_de_gallo
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - quick
+  - side
+  - no_oven
+image_prompt: A plate with a bowl of fresh pico de gallo, finely diced red tomato, white onion, green jalapeño and cilantro, with tortilla chips and a lime wedge.
+ingredients:
+  - ingredient: tomato
+    qty: 4
+    unit: ks
+    note_cs: pevná, zralá
+    note_en: firm, ripe
+  - ingredient: onion
+    qty: 0.5
+    unit: ks
+    note_cs: nejlépe bílá
+    note_en: ideally white
+  - ingredient: jalapeno
+    qty: 1
+    unit: ks
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+  - ingredient: lime
+    qty: 1
+    unit: ks
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+cs:
+  title: Pico de gallo
+  summary: Čerstvá mexická salsa z nadrobno nakrájených rajčat, cibule, jalapeña a koriandru s limetou. Hodí se k chipsům, tacos i grilovanému masu.
+  steps:
+    - text: Rajčata rozkroj na čtvrtky a lžičkou z nich vydlab semínka, aby salsa nebyla vodnatá. Dužinu nakrájej na malé kostičky.
+    - text: Cibuli oloupej a nakrájej najemno.
+    - text: Jalapeño podélně rozkroj, vyškrab semínka a nakrájej ho najemno. Po práci si umyj ruce a nesahej si do očí.
+    - text: Koriandr omyj, osuš a nasekej i s tenkými stonky.
+    - text: Vše dej do mísy, přidej sůl a šťávu z limety a promíchej.
+    - text: Nech salsu 10 minut odležet, aby se chutě propojily.
+      timer_sec: 600
+    - text: Ještě jednou promíchej, ochutnej a podávej.
+  tips: Kdo má rád pálivější salsu, nechá v jalapeňu semínka. Ostrou chuť cibule zjemníš, když ji nakrájenou krátce propláchneš studenou vodou.
+en:
+  title: Pico de gallo
+  summary: A fresh Mexican salsa of finely diced tomatoes, onion, jalapeño and cilantro with lime. Great with chips, tacos and grilled meat.
+  steps:
+    - text: Quarter the tomatoes and scoop out the seeds with a teaspoon so the salsa is not watery. Dice the flesh small.
+    - text: Peel the onion and chop it finely.
+    - text: Halve the jalapeño lengthwise, scrape out the seeds and chop it finely. Wash your hands afterwards and do not touch your eyes.
+    - text: Wash and dry the cilantro and chop it, thin stems included.
+    - text: Put everything in a bowl, add the salt and lime juice and stir.
+    - text: Let the salsa rest for 10 minutes so the flavours come together.
+      timer_sec: 600
+    - text: Stir once more, taste and serve.
+  tips: If you like it hotter, leave the seeds in the jalapeño. To soften the sharpness of the onion, rinse it briefly in cold water after chopping.

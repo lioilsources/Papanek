@@ -1,0 +1,114 @@
+slug: aloo_gobi
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - one_pot
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of aloo gobi with golden turmeric-coated cauliflower florets and potato cubes, garnished with fresh coriander.
+ingredients:
+  - ingredient: cauliflower
+    qty: 1
+    unit: hlava
+    note_cs: rozebraný na růžičky
+    note_en: cut into florets
+  - ingredient: potato
+    qty: 400
+    unit: g
+    note_cs: oloupané, nakrájené na kostky 2 cm
+    note_en: peeled, cut into 2 cm cubes
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: fresh_ginger
+    qty: 1
+    unit: lzicka
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: turmeric
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_powder
+    qty: 0.5
+    unit: lzicka
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: garam_masala
+    qty: 1
+    unit: lzicka
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+    note_cs: na posypání
+    note_en: for garnish
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: salt
+  - ingredient: water
+    qty: 150
+    unit: ml
+cs:
+  title: Aloo gobi
+  summary: Indické jídlo z květáku a brambor obalených v kurkumě a koření. Levné, sytě voňavé a zvládne ho každý.
+  steps:
+    - text: Ve velké pánvi s vysokým okrajem rozehřej olej na středním plameni.
+    - text: Přidej cibuli a smaž ji asi 5 minut, dokud nezměkne a nezesklovatí.
+      timer_sec: 300
+    - text: Přidej zázvor a česnek a míchej asi minutu, až se rozvoní.
+      timer_sec: 60
+    - text: Vsyp kurkumu, chilli a kmín a míchej 30 sekund. Koření nesmí zčernat, jinak zhořkne.
+      timer_sec: 30
+    - text: Přidej rajčata a lžičku soli a dus asi 3 minuty, dokud se nerozpadnou na hustou omáčku.
+      timer_sec: 180
+    - text: Přidej brambory a květák a 2 minuty je promíchávej, aby se obalily kořením.
+      timer_sec: 120
+    - text: Podlij vodou, přikryj pokličkou a dus na mírném plameni asi 15 minut. Občas promíchej.
+      timer_sec: 900
+    - text: Zkus brambory nožem. Když jsou měkké, odkryj pánev, vmíchej garam masalu a nech 2 minuty odpařit zbylou vodu.
+      timer_sec: 120
+    - text: Ochutnej, případně dosol a posyp koriandrem.
+  tips: Brambory krájej menší než růžičky květáku, aby změkly zároveň. Podávej s rýží nebo s indickým chlebem naan.
+en:
+  title: Aloo gobi
+  summary: An Indian dish of cauliflower and potatoes coated in turmeric and spices. Cheap, fragrant and easy for anyone.
+  steps:
+    - text: Heat the oil in a large, deep frying pan over medium heat.
+    - text: Add the onion and fry for about 5 minutes until soft and translucent.
+      timer_sec: 300
+    - text: Add the ginger and garlic and stir for about a minute until fragrant.
+      timer_sec: 60
+    - text: Add the turmeric, chilli and cumin and stir for 30 seconds. Do not let the spices burn or they will turn bitter.
+      timer_sec: 30
+    - text: Add the tomatoes and a teaspoon of salt and cook for about 3 minutes until they break down into a thick sauce.
+      timer_sec: 180
+    - text: Add the potatoes and cauliflower and toss for 2 minutes to coat them in the spices.
+      timer_sec: 120
+    - text: Pour in the water, cover with a lid and simmer over low heat for about 15 minutes, stirring now and then.
+      timer_sec: 900
+    - text: Test the potatoes with a knife. When they are tender, uncover, stir in the garam masala and let any remaining water cook off for 2 minutes.
+      timer_sec: 120
+    - text: Taste, add more salt if needed and sprinkle with coriander.
+  tips: Cut the potatoes smaller than the cauliflower florets so they are done at the same time. Serve with rice or naan bread.

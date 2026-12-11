@@ -1,0 +1,59 @@
+slug: oven_fries
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - side
+  - budget
+  - kids
+  - vegetarian
+  - vegan
+image_prompt: Golden crispy oven-baked potato fries on a white plate with a small bowl of ketchup.
+ingredients:
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: nejlépe moučné nebo přílohové
+    note_en: preferably floury or all-purpose
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: salt
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+    optional: true
+cs:
+  title: Domácí hranolky z trouby
+  summary: Křupavé hranolky upečené v troubě jen s trochou oleje. Zvenku zlaté, uvnitř měkké a bez fritovacího hrnce.
+  steps:
+    - text: Předehřej troubu na 220 °C a plech vylož pečicím papírem.
+    - text: Brambory oloupej a nakrájej na hranolky silné asi 1 cm. Ať jsou stejně velké, upečou se najednou.
+    - text: Namoč hranolky na 10 minut do studené vody, vyplaví se z nich škrob a budou křupavější.
+      timer_sec: 600
+    - text: Slij vodu a hranolky důkladně osuš utěrkou. Mokré by se v troubě dusily.
+    - text: V míse je promíchej s olejem a paprikou, aby byly všechny pokryté.
+    - text: Rozlož hranolky na plech v jedné vrstvě tak, aby se nedotýkaly.
+    - text: Peč 30–35 minut, v polovině je obracečkou otoč. Hotové jsou, když jsou zlatohnědé a křupavé.
+      timer_sec: 2100
+    - text: Hned po vytažení je osol a podávej horké.
+  tips: Když se hranolky na jeden plech nevejdou, rozlož je na dva, na sobě by nezkřupavěly. Solí je až po upečení, sůl z nich před pečením vytahuje vodu.
+en:
+  title: Oven fries
+  summary: Crispy fries baked in the oven with just a little oil. Golden outside, soft inside and no deep fryer needed.
+  steps:
+    - text: Preheat the oven to 220 °C and line a baking tray with parchment paper.
+    - text: Peel the potatoes and cut them into fries about 1 cm thick. Keep them the same size so they bake evenly.
+    - text: Soak the fries in cold water for 10 minutes; this washes out starch and makes them crispier.
+      timer_sec: 600
+    - text: Drain and dry the fries thoroughly with a towel. Wet fries would steam in the oven.
+    - text: In a bowl, toss them with the oil and paprika until they are all coated.
+    - text: Spread the fries on the tray in a single layer so they do not touch.
+    - text: Bake for 30–35 minutes, turning them with a spatula halfway. They are done when golden brown and crisp.
+      timer_sec: 2100
+    - text: Salt them straight out of the oven and serve hot.
+  tips: If they do not fit on one tray, use two; piled up they will not crisp. Salt them only after baking, as salt draws water out of them beforehand.

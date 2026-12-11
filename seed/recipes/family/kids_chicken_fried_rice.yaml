@@ -1,0 +1,99 @@
+slug: kids_chicken_fried_rice
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+  - kids
+  - one_pot
+  - main
+  - no_oven
+image_prompt: A plate of colourful chicken fried rice with peas, sweetcorn, diced carrot and bits of egg, sprinkled with chopped chives.
+ingredients:
+  - ingredient: rice_white
+    qty: 250
+    unit: g
+    note_cs: uvařená předem a vychladlá
+    note_en: cooked ahead and cooled
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+    note_cs: nakrájená na malé kostičky
+    note_en: cut into small cubes
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na malé kostičky
+    note_en: finely diced
+  - ingredient: green_peas
+    qty: 100
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: canned_corn
+    qty: 1
+    unit: plechovka
+    note_cs: scezená
+    note_en: drained
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: chives
+    qty: 2
+    unit: lzice
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Rýže s kuřetem a zeleninou pro děti
+  summary: Barevná smažená rýže s kuřetem, hráškem, kukuřicí a vajíčkem. Mírná chuť pro děti a hotovo na jedné pánvi.
+  steps:
+    - text: Rýži uvař podle návodu na obalu klidně den předem a nech ji úplně vychladnout. Studená rýže se při smažení nelepí.
+    - text: Kuřecí kostičky lehce osol. Na velké pánvi rozehřej 2 lžíce oleje a maso opékej 5 minut, dokud není dozlatova a uvnitř bílé. Vyndej ho na talíř.
+      timer_sec: 300
+    - text: Do pánve přidej zbylý olej, cibuli a mrkev a opékej 4 minuty, dokud cibule nezměkne.
+      timer_sec: 240
+    - text: Přidej hrášek a kukuřici a za stálého míchání opékej 2 minuty.
+      timer_sec: 120
+    - text: Přisyp rýži, rozdrob hrudky a opékej 3 minuty, dokud se rýže neprohřeje.
+      timer_sec: 180
+    - text: Odhrň rýži ke kraji, do volného místa rozklepni vejce a míchej je, dokud se nesrazí na malé kousky. Pak je promíchej s rýží.
+      timer_sec: 120
+    - text: Vrať do pánve maso, přilij sójovou omáčku a vše 1 minutu prohřej. Ochutnej a případně dosol.
+      timer_sec: 60
+    - text: Podávej posypané pažitkou.
+  tips: Pro malé děti dej jen lžíci sójové omáčky, je slaná. Kukuřici a hrášek můžeš nahradit jakoukoli zeleninou, kterou děti jí.
+en:
+  title: Kids chicken fried rice
+  summary: Colourful fried rice with chicken, peas, sweetcorn and egg. A mild taste for kids, all made in one pan.
+  steps:
+    - text: Cook the rice according to the packet, even a day ahead, and let it cool completely. Cold rice does not clump when fried.
+    - text: Lightly salt the chicken. Heat 2 tablespoons of oil in a large frying pan and cook the chicken for 5 minutes until golden and white inside. Move it to a plate.
+      timer_sec: 300
+    - text: Add the remaining oil, the onion and the carrot to the pan and cook for 4 minutes until the onion softens.
+      timer_sec: 240
+    - text: Add the peas and corn and cook for 2 minutes, stirring constantly.
+      timer_sec: 120
+    - text: Add the rice, break up any lumps and fry for 3 minutes until heated through.
+      timer_sec: 180
+    - text: Push the rice to the side, crack the eggs into the empty space and stir until they set into small pieces. Then mix them into the rice.
+      timer_sec: 120
+    - text: Return the chicken to the pan, add the soy sauce and heat everything for 1 minute. Taste and add salt if needed.
+      timer_sec: 60
+    - text: Serve sprinkled with chives.
+  tips: For small kids, use just one tablespoon of soy sauce; it is salty. You can swap the corn and peas for any vegetables your kids eat.

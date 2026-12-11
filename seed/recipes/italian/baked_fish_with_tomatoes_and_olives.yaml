@@ -1,0 +1,68 @@
+slug: baked_fish_with_tomatoes_and_olives
+pack: italian
+cuisine: italian
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - main
+  - quick
+image_prompt: A baked salmon fillet surrounded by with roasted cherry tomatoes and black olives on a plate, sprinkled with parsley.
+ingredients:
+  - ingredient: salmon
+    qty: 600
+    unit: g
+    note_cs: filé bez kůže
+    note_en: fillets without skin
+  - ingredient: cherry_tomato
+    qty: 200
+    unit: g
+  - ingredient: black_olives
+    qty: 50
+    unit: g
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    optional: true
+    note_cs: na posypání
+    note_en: for garnish
+cs:
+  title: Pečený losos s rajčaty a olivami
+  summary: Jednoduchý a zdravý pokrm z jednoho plechu. Losos je šťavnatý a rajčata dodají celému jídlu skvělou chuť.
+  steps:
+    - text: Předehřej troubu na 200 °C.
+    - text: Plech vylož pečicím papírem a potři ho lžící olivového oleje.
+    - text: Rajčata rozkroj na poloviny, česnek nakrájej na tenké plátky a petrželku nasekej.
+    - text: Filety lososa osol a opepři z obou stran a polož je na plech.
+    - text: Okolo ryb rozlož rajčata, olivy a plátky česneku.
+    - text: Vše pokapej zbylým olejem a peč 12–15 minut. Losos je hotový, když uprostřed zbledne a vidličkou se snadno rozdělí na plátky.
+      timer_sec: 900
+    - text: Hotové jídlo posyp nasekanou petrželkou a ihned podávej.
+  tips: Rybu nepeč déle, než je třeba, jinak vyschne. Místo lososa můžeš použít tresku, peč ji stejně dlouho.
+en:
+  title: Baked fish with tomatoes and olives
+  summary: A simple and healthy dish prepared on a single baking sheet. The salmon is juicy and the tomatoes add great flavor to the meal.
+  steps:
+    - text: Preheat the oven to 200 °C.
+    - text: Line a baking sheet with parchment paper and brush it with one tablespoon of olive oil.
+    - text: Cut the cherry tomatoes in half, slice the garlic into thin pieces, and chop the parsley.
+    - text: Season the salmon fillets with salt and pepper on both sides and place them on the baking sheet.
+    - text: Arrange the tomatoes, olives, and garlic slices around the fish.
+    - text: Drizzle everything with the rest of the oil and bake for 12–15 minutes. The salmon is done when it turns opaque in the middle and flakes easily with a fork.
+      timer_sec: 900
+    - text: Garnish with chopped parsley and serve immediately.
+  tips: Do not bake the fish longer than needed or it will dry out. You can use cod instead of salmon; bake it for the same time.

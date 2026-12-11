@@ -1,0 +1,50 @@
+slug: affogato
+pack: italian
+cuisine: italian
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 0
+servings: 4
+tags:
+  - quick
+  - dessert
+  - no_oven
+image_prompt: A glass of vanilla ice cream drowned in hot espresso on a small plate.
+ingredients:
+  - ingredient: ice_cream
+    qty: 4
+    unit: ks
+    note_cs: kopečky vanilkové zmrzliny
+    note_en: scoops of vanilla ice cream
+  - ingredient: coffee
+    qty: 160
+    unit: ml
+    note_cs: silné espresso, horké
+    note_en: strong hot espresso
+  - ingredient: amaretto
+    qty: 4
+    unit: lzicka
+    optional: true
+cs:
+  title: Affogato
+  summary: Italský dezert, kde horké espresso zalije studenou vanilkovou zmrzlinu. Hotový je za pět minut.
+  steps:
+    - text: Dej si na pár minut skleničky nebo šálky do mrazáku, aby se zmrzlina hned nerozpustila.
+    - text: Uvař čtyři silná espressa, každé asi 40 ml.
+    - text: Do každé skleničky dej jeden kopeček vanilkové zmrzliny.
+    - text: Jestli chceš, pokapej zmrzlinu lžičkou amaretta.
+    - text: Horké espresso nalij přímo na zmrzlinu.
+    - text: Podávej hned, dokud je zmrzlina studená a káva horká.
+  tips: Když nemáš kávovar, uvař silnou kávu v moka konvičce. Zmrzlinu naber předem a dej ji do mrazáku rovnou ve skleničkách, ušetříš čas.
+en:
+  title: Affogato
+  summary: An Italian dessert where hot espresso is poured over cold vanilla ice cream. Ready in five minutes.
+  steps:
+    - text: Put the glasses or cups in the freezer for a few minutes so the ice cream does not melt right away.
+    - text: Brew four strong espressos, about 40 ml each.
+    - text: Put one scoop of vanilla ice cream into each glass.
+    - text: If you like, drizzle each scoop with a teaspoon of amaretto.
+    - text: Pour the hot espresso straight over the ice cream.
+    - text: Serve right away, while the ice cream is cold and the coffee is hot.
+  tips: If you have no espresso machine, brew strong coffee in a moka pot. Scoop the ice cream into the glasses ahead of time and keep them in the freezer to save time.

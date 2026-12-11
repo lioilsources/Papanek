@@ -1,0 +1,70 @@
+slug: potato_gnocchi_with_poppy_seeds
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 35
+servings: 4
+tags:
+  - main
+  - vegetarian
+  - kids
+  - budget
+image_prompt: Finger-shaped potato dumplings rolled in ground poppy seeds and powdered sugar and glistening with melted butter on a plate.
+ingredients:
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: moučné
+    note_en: floury
+  - ingredient: flour_coarse
+    qty: 200
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: poppy_seeds
+    qty: 80
+    unit: g
+    note_cs: mletý
+    note_en: ground
+  - ingredient: powdered_sugar
+    qty: 60
+    unit: g
+  - ingredient: butter
+    qty: 80
+    unit: g
+cs:
+  title: Bramborové šišky s mákem
+  summary: Prstové šišky z bramborového těsta, obalené v máku s cukrem a polité máslem. Sladký oběd, na který se děti těší.
+  steps:
+    - text: Brambory uvař ve slupce asi 25 minut doměkka, sceď je a nech vychladnout.
+      timer_sec: 1500
+    - text: Brambory oloupej a nastrouhej najemno do mísy.
+    - text: Přidej vejce, sůl a mouku a rychle zpracuj hladké vláčné těsto. Když se lepí, přidej lžíci mouky.
+    - text: Z těsta na pomoučené desce vyválej válečky silné jako palec a nakrájej je na kousky dlouhé 4 cm. Konce dlaní zakulať do šišky.
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu a šišky do ní vkládej po částech.
+    - text: Vař je 5 minut od chvíle, kdy vyplavou na hladinu. Vyndej je děrovanou lžící.
+      timer_sec: 300
+    - text: Mezitím smíchej mák s moučkovým cukrem a máslo rozpusť.
+    - text: Uvařené šišky polij máslem, obal je v máku s cukrem a podávej teplé.
+  tips: Brambory musí být vychladlé, z teplých je těsto lepivé a potřebuje víc mouky. Místo máku můžeš použít strouhaný perník nebo opraženou strouhanku s cukrem.
+en:
+  title: Potato gnocchi with poppy seeds
+  summary: Finger-shaped potato dumplings rolled in poppy seeds and sugar and drizzled with butter. A sweet lunch kids look forward to.
+  steps:
+    - text: Boil the potatoes in their skins for about 25 minutes until soft, drain and let them cool.
+      timer_sec: 1500
+    - text: Peel the potatoes and grate them finely into a bowl.
+    - text: Add the egg, salt and flour and quickly work it into a smooth soft dough. If it sticks, add a spoonful of flour.
+    - text: On a floured board, roll the dough into logs as thick as your thumb and cut them into 4 cm pieces. Roll the ends between your palms to taper them.
+    - text: Bring salted water to a boil in a large pot and add the dumplings in batches.
+    - text: Cook them for 5 minutes from when they float to the surface. Lift them out with a slotted spoon.
+      timer_sec: 300
+    - text: Meanwhile, mix the poppy seeds with the powdered sugar and melt the butter.
+    - text: Drizzle the cooked dumplings with butter, roll them in the poppy seed sugar and serve warm.
+  tips: The potatoes must be cool; warm ones make a sticky dough that needs more flour. Instead of poppy seeds, use grated gingerbread or toasted breadcrumbs with sugar.

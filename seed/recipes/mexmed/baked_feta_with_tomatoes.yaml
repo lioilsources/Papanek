@@ -1,0 +1,73 @@
+slug: baked_feta_with_tomatoes
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - main
+image_prompt: A plate of pasta tossed with soft baked feta and blistered cherry tomatoes, topped with fresh basil leaves.
+ingredients:
+  - ingredient: feta
+    qty: 200
+    unit: g
+    note_cs: celá kostka
+    note_en: one whole block
+  - ingredient: cherry_tomato
+    qty: 500
+    unit: g
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: pasta
+    qty: 350
+    unit: g
+    note_cs: nebo bageta
+    note_en: or a baguette
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Pečená feta s rajčaty
+  summary: Kostka fety upečená s cherry rajčaty, česnekem a olivovým olejem. Po rozmíchání vznikne krémová omáčka, kterou vmícháš do těstovin.
+  steps:
+    - text: Předehřej troubu na 200 °C.
+    - text: Rajčata omyj a celá je nasyp do zapékací mísy. Česnek oloupej a nakrájej na plátky.
+    - text: Doprostřed mísy polož celou kostku fety a kolem ní rozprostři česnek.
+    - text: Vše pokapej olivovým olejem, posyp oreganem a opepři. Sůl zatím nepřidávej, feta je slaná.
+    - text: Peč asi 25 minut, dokud rajčata nepopraskají a feta nezměkne a na krajích nezezlátne.
+      timer_sec: 1500
+    - text: Mezitím uvař těstoviny v osolené vodě podle návodu na obalu a sceď je.
+      timer_sec: 600
+    - text: Vyndej mísu z trouby a vidličkou rozmačkej fetu s rajčaty na krémovou omáčku.
+    - text: Vmíchej těstoviny, ochutnej a případně dosol.
+    - text: Posyp natrhanou bazalkou a podávej.
+  tips: Místo těstovin můžeš omáčku nabírat čerstvou bagetou. Feta se při pečení úplně nerozteče, jen změkne, to je v pořádku.
+en:
+  title: Baked feta with tomatoes
+  summary: A block of feta baked with cherry tomatoes, garlic and olive oil. Stirred together it turns into a creamy sauce for pasta.
+  steps:
+    - text: Preheat the oven to 200 °C.
+    - text: Wash the tomatoes and tip them whole into a baking dish. Peel the garlic and slice it.
+    - text: Put the whole block of feta in the middle of the dish and scatter the garlic around it.
+    - text: Drizzle everything with olive oil, sprinkle with oregano and season with pepper. Do not add salt yet; feta is salty.
+    - text: Bake for about 25 minutes, until the tomatoes burst and the feta is soft and golden at the edges.
+      timer_sec: 1500
+    - text: Meanwhile, cook the pasta in salted water according to the packet and drain it.
+      timer_sec: 600
+    - text: Take the dish out of the oven and mash the feta and tomatoes with a fork into a creamy sauce.
+    - text: Stir in the pasta, taste and add salt if needed.
+    - text: Scatter with torn basil and serve.
+  tips: Instead of pasta, you can scoop up the sauce with fresh baguette. The feta will not fully melt in the oven, it just softens, and that is fine.

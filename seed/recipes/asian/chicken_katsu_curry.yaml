@@ -1,0 +1,106 @@
+slug: chicken_katsu_curry
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 25
+cook_min: 35
+servings: 4
+tags:
+  - main
+image_prompt: A plate of white rice with a sliced golden panko-crusted chicken cutlet and thick brown Japanese curry sauce with carrot and potato pieces poured beside it.
+ingredients:
+  - ingredient: rice_sushi
+    qty: 300
+    unit: g
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+    note_cs: 2 velká prsa
+    note_en: 2 large breasts
+  - ingredient: flour_plain
+    qty: 70
+    unit: g
+    note_cs: 40 g na obalení, 30 g do omáčky
+    note_en: 40 g for coating, 30 g for the sauce
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: panko
+    qty: 120
+    unit: g
+  - ingredient: sunflower_oil
+    qty: 200
+    unit: ml
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na plátky
+    note_en: sliced
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kousky
+    note_en: cut into chunks
+  - ingredient: potato
+    qty: 250
+    unit: g
+    note_cs: nakrájené na kostky 2 cm
+    note_en: cut into 2 cm cubes
+  - ingredient: curry_powder
+    qty: 2
+    unit: lzice
+  - ingredient: chicken_stock
+    qty: 700
+    unit: ml
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzice
+  - ingredient: honey
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Katsu kari
+  summary: Japonská klasika, křupavý kuřecí řízek v panku s hustou jemnou kari omáčkou se zeleninou a rýží.
+  steps:
+    - text: V hrnci rozpusť máslo a osmahni cibuli asi 5 minut do měkka. Přidej mrkev a brambory a míchej 2 minuty.
+      timer_sec: 420
+    - text: Zasyp 30 g mouky a kari kořením a míchej minutu, aby se mouka opražila.
+      timer_sec: 60
+    - text: Postupně za stálého míchání přilévej vývar, aby nevznikly hrudky. Přidej sójovou omáčku a med a vař pod pokličkou 20 minut, až zelenina změkne a omáčka zhoustne.
+      timer_sec: 1200
+    - text: Mezitím uvař rýži podle návodu na obalu.
+    - text: Kuřecí prsa rozřízni napříč na poloviny, aby vznikly 4 plátky silné asi 1,5 cm. Osol a opepři je.
+    - text: Připrav tři talíře, s moukou, rozšlehanými vejci a pankem. Každý plátek obal v mouce, vejci a nakonec v panku a pořádně přitiskni.
+    - text: Ve velké pánvi rozehřej olej na středním plameni. Je dost horký, když kolem kousku panka hned zasyčí.
+    - text: Smaž řízky asi 4 minuty z každé strany, dokud nejsou zlatohnědé. Uvnitř musí být bílé, bez růžové barvy. Pozor na prskající olej.
+      timer_sec: 480
+    - text: Řízky nech okapat na papírové utěrce a nakrájej je na proužky.
+    - text: Na talíř dej rýži, vedle řízek a přelij ho kari omáčkou.
+  tips: Omáčku můžeš uvařit den předem, odleží se a bude ještě lepší. Pokud chceš omáčku úplně hladkou, rozmixuj ji tyčovým mixérem bez zeleniny.
+en:
+  title: Chicken katsu curry
+  summary: A Japanese classic of crispy panko chicken cutlet with a thick, mild curry sauce with vegetables and rice.
+  steps:
+    - text: Melt the butter in a pot and fry the onion for about 5 minutes until soft. Add the carrot and potatoes and stir for 2 minutes.
+      timer_sec: 420
+    - text: Sprinkle in 30 g of flour and the curry powder and stir for a minute to toast the flour.
+      timer_sec: 60
+    - text: Gradually pour in the stock while stirring so no lumps form. Add the soy sauce and honey and simmer covered for 20 minutes until the vegetables are soft and the sauce thickens.
+      timer_sec: 1200
+    - text: Meanwhile, cook the rice according to the packet.
+    - text: Slice each chicken breast in half horizontally to make 4 cutlets about 1.5 cm thick. Season with salt and pepper.
+    - text: Set up three plates with flour, beaten eggs and panko. Coat each cutlet in flour, then egg and finally panko, pressing it on well.
+    - text: Heat the oil in a large frying pan over medium heat. It is hot enough when a crumb of panko sizzles straight away.
+    - text: Fry the cutlets for about 4 minutes per side until golden brown. They must be white inside with no pink. Watch out for spitting oil.
+      timer_sec: 480
+    - text: Drain the cutlets on kitchen paper and cut them into strips.
+    - text: Put rice on a plate, lay the cutlet next to it and pour the curry sauce over.
+  tips: You can make the sauce a day ahead; it will taste even better. For a completely smooth sauce, blend it with a stick blender without the vegetables.

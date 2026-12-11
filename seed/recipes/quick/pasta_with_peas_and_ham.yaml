@@ -1,0 +1,75 @@
+slug: pasta_with_peas_and_ham
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - kids
+image_prompt: A plate of spaghetti in a light cream sauce with green peas and cubes of ham, sprinkled with chopped parsley.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+  - ingredient: ham
+    qty: 200
+    unit: g
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: green_peas
+    qty: 200
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: cooking_cream
+    qty: 200
+    unit: ml
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Těstoviny s hráškem a šunkou
+  summary: Špagety v krémové omáčce s hráškem a šunkou. Rychlá večeře, kterou mají rády i děti.
+  steps:
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu a vař v ní špagety podle návodu na obalu, obvykle 9–10 minut.
+      timer_sec: 540
+    - text: Mezitím na velké pánvi rozpusť máslo na středním plameni.
+    - text: Přidej šunku a opékej ji asi 3 minuty, dokud se lehce nezatáhne dozlatova.
+      timer_sec: 180
+    - text: Přisyp hrášek a za míchání ho 2 minuty prohřívej se šunkou.
+      timer_sec: 120
+    - text: Přilij smetanu a nech ji 3 minuty mírně probublávat, aby omáčka trochu zhoustla.
+      timer_sec: 180
+    - text: Před scezením odeber hrnkem trochu vody z vaření, pak špagety sceď.
+    - text: Špagety přidej do pánve s omáčkou a promíchej. Když je omáčka moc hustá, přilij trochu odložené vody.
+    - text: Osol, opepři a podávej posypané petrželkou.
+  tips: Šunka je slaná, proto sol až na konci a opatrně. Mražený hrášek není třeba předem rozmrazovat.
+en:
+  title: Pasta with peas and ham
+  summary: Spaghetti in a creamy sauce with peas and ham. A quick dinner that kids like too.
+  steps:
+    - text: Bring a large pot of salted water to a boil and cook the spaghetti according to the packet, usually 9–10 minutes.
+      timer_sec: 540
+    - text: Meanwhile, melt the butter in a large pan over medium heat.
+    - text: Add the ham and fry for about 3 minutes, until lightly golden.
+      timer_sec: 180
+    - text: Add the peas and stir for 2 minutes to heat them through with the ham.
+      timer_sec: 120
+    - text: Pour in the cream and let it simmer gently for 3 minutes so the sauce thickens a little.
+      timer_sec: 180
+    - text: Before draining, scoop out a mug of the cooking water, then drain the spaghetti.
+    - text: Add the spaghetti to the pan with the sauce and toss. If the sauce is too thick, add a little of the reserved water.
+    - text: Season with salt and pepper and serve sprinkled with parsley.
+  tips: Ham is salty, so add salt only at the end and carefully. There is no need to thaw frozen peas first.

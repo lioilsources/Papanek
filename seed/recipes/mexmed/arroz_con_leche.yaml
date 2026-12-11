@@ -1,0 +1,73 @@
+slug: arroz_con_leche
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 40
+servings: 4
+tags:
+  - dessert
+  - no_oven
+  - kids
+  - budget
+image_prompt: A plate with a bowl of creamy Mexican rice pudding dusted with ground cinnamon and topped with a cinnamon stick.
+ingredients:
+  - ingredient: rice_white
+    qty: 150
+    unit: g
+  - ingredient: water
+    qty: 300
+    unit: ml
+  - ingredient: milk
+    qty: 1
+    unit: l
+  - ingredient: sugar
+    qty: 100
+    unit: g
+  - ingredient: cinnamon_stick
+    qty: 1
+    unit: ks
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+    note_cs: jen kůra, oloupaná v pásku
+    note_en: peel only, in one strip
+  - ingredient: cinnamon
+    qty: 0.5
+    unit: lzicka
+    note_cs: mletá, na posypání
+    note_en: ground, for dusting
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Rýžový nákyp arroz con leche
+  summary: Mexický rýžový nákyp vařený v mléce se skořicí a citronovou kůrou. Připravíš ho na sporáku a chutná teplý i vychlazený.
+  steps:
+    - text: Rýži propláchni ve studené vodě, dokud voda není skoro čirá.
+    - text: Do hrnce dej rýži, vodu, skořici a pásek citronové kůry. Přiveď k varu a vař 10 minut, dokud se voda skoro nevsákne.
+      timer_sec: 600
+    - text: Přilij mléko, přidej cukr a špetku soli a znovu přiveď k mírnému varu.
+    - text: Stáhni plamen na minimum a vař bez pokličky asi 25 minut. Často míchej až ke dnu, aby se mléko nepřichytilo.
+      timer_sec: 1500
+    - text: Nákyp je hotový, když je rýže úplně měkká a mléko zhoustne do krémové konzistence. Po vychladnutí ještě zhoustne.
+    - text: Vyndej skořici a citronovou kůru.
+    - text: Podávej teplý, nebo ho nech vychladnout a dej na 2 hodiny do lednice. Před podáváním posyp mletou skořicí.
+      timer_sec: 7200
+  tips: Mléko snadno připálí, proto vař na nejmenším plameni a míchej vařečkou až ke dnu. Pokud nákyp v lednici moc zhoustne, vmíchej do něj trochu studeného mléka.
+en:
+  title: Arroz con leche
+  summary: Mexican rice pudding cooked in milk with cinnamon and lemon peel. It is made on the stove and tastes good warm or chilled.
+  steps:
+    - text: Rinse the rice in cold water until the water runs almost clear.
+    - text: Put the rice, water, cinnamon stick and lemon peel in a pot. Bring to a boil and cook for 10 minutes, until the water is almost absorbed.
+      timer_sec: 600
+    - text: Pour in the milk, add the sugar and a pinch of salt and bring back to a gentle simmer.
+    - text: Turn the heat to low and simmer uncovered for about 25 minutes. Stir often, scraping the bottom, so the milk does not stick.
+      timer_sec: 1500
+    - text: The pudding is done when the rice is completely soft and the milk has thickened to a creamy consistency. It thickens more as it cools.
+    - text: Remove the cinnamon stick and the lemon peel.
+    - text: Serve warm, or let it cool and chill it in the fridge for 2 hours. Dust with ground cinnamon before serving.
+      timer_sec: 7200
+  tips: Milk scorches easily, so keep the heat low and stir with a wooden spoon all the way to the bottom. If the pudding gets too thick in the fridge, stir in a little cold milk.

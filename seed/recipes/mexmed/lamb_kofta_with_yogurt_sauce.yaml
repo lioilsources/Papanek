@@ -1,0 +1,92 @@
+slug: lamb_kofta_with_yogurt_sauce
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 25
+cook_min: 12
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: A plate of browned oval lamb kofta with a bowl of garlicky yoghurt sauce, warm flatbread, sliced red onion and fresh mint.
+ingredients:
+  - ingredient: ground_lamb
+    qty: 500
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: malá
+    note_en: small
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: 2 do masa, 1 do omáčky
+    note_en: 2 for the meat, 1 for the sauce
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+  - ingredient: fresh_mint
+    qty: 1
+    unit: hrst
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: coriander_seed
+    qty: 1
+    unit: lzicka
+    note_cs: mletý
+    note_en: ground
+  - ingredient: cinnamon
+    qty: 0.5
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: 0.5
+    unit: lzicka
+  - ingredient: greek_yoghurt
+    qty: 250
+    unit: g
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: pita
+    qty: 4
+    unit: ks
+    optional: true
+    note_cs: k podávání
+    note_en: for serving
+cs:
+  title: Kofta s jogurtovou omáčkou
+  summary: Kořeněné šišky z jehněčího masa s bylinkami, opečené na pánvi a podávané s česnekovou jogurtovou omáčkou.
+  steps:
+    - text: Cibuli nastrouhej najemno a vymačkej z ní šťávu. Dva stroužky česneku prolis, petrželku a polovinu máty nasekej najemno.
+    - text: V míse smíchej maso, cibuli, česnek, bylinky, římský kmín, koriandr, skořici, sůl a pepř.
+    - text: Směs rukama hněť asi 2 minuty, až je lepivá. Pak drží lépe tvar.
+    - text: Mokrýma rukama z ní vytvaruj 12 podlouhlých šišek asi 8 cm dlouhých.
+    - text: Na omáčku smíchej jogurt, zbylý prolisovaný česnek, šťávu z půlky citronu, zbytek nasekané máty a špetku soli.
+    - text: Na pánvi rozehřej olej na středním plameni a kofty opékej 8–10 minut. Každé 2 minuty je obrať, aby zhnědly ze všech stran.
+      timer_sec: 540
+    - text: Jednu koftu rozkroj. Hotové jsou, když uvnitř nejsou růžové a pouští čirou šťávu.
+    - text: Podávej s jogurtovou omáčkou a teplou pitou.
+  tips: Když necháš tvarované kofty 20 minut v lednici, při opékání se méně rozpadají. Místo jehněčího můžeš použít mleté hovězí.
+en:
+  title: Lamb kofta with yogurt sauce
+  summary: Spiced lamb and herb kofta, pan-fried and served with a garlicky yoghurt sauce.
+  steps:
+    - text: Finely grate the onion and squeeze out the juice. Crush two garlic cloves and finely chop the parsley and half of the mint.
+    - text: In a bowl, mix the meat, onion, garlic, herbs, cumin, coriander, cinnamon, salt and pepper.
+    - text: Knead the mixture with your hands for about 2 minutes, until sticky. It will then hold its shape better.
+    - text: With wet hands, shape it into 12 oval kofta about 8 cm long.
+    - text: For the sauce, mix the yoghurt, the remaining crushed garlic, the juice of half a lemon, the rest of the chopped mint and a pinch of salt.
+    - text: Heat the oil in a pan over medium heat and fry the kofta for 8–10 minutes. Turn them every 2 minutes so they brown on all sides.
+      timer_sec: 540
+    - text: Cut one kofta open. They are done when there is no pink inside and the juices run clear.
+    - text: Serve with the yoghurt sauce and warm pita.
+  tips: If you chill the shaped kofta for 20 minutes, they hold together better when frying. You can use ground beef instead of lamb.

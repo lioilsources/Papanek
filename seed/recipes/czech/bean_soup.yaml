@@ -1,0 +1,94 @@
+slug: bean_soup
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 90
+servings: 4
+tags:
+  - soup
+  - main
+  - budget
+  - vegan
+  - vegetarian
+image_prompt: A bowl of thick Czech bean soup with white beans, potato cubes and carrot, sprinkled with marjoram, with a slice of bread beside it.
+ingredients:
+  - ingredient: beans_white_dry
+    qty: 250
+    unit: g
+    note_cs: namočené přes noc
+    note_en: soaked overnight
+  - ingredient: potato
+    qty: 300
+    unit: g
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+  - ingredient: parsley_root
+    qty: 1
+    unit: ks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: bay_leaf
+    qty: 2
+    unit: ks
+  - ingredient: marjoram
+    qty: 1
+    unit: lzice
+  - ingredient: water
+    qty: 1.5
+    unit: l
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Fazolová polévka
+  summary: Hustá polévka z bílých fazolí s bramborami, kořenovou zeleninou a majoránkou. Zasytí jako hlavní jídlo a druhý den chutná ještě líp.
+  steps:
+    - text: Namočené fazole sceď, propláchni a dej je do hrnce s 1,5 litru čerstvé vody a bobkovým listem. Nesol je, jinak nezměknou.
+    - text: Přiveď k varu a vař pod pokličkou na mírném ohni asi hodinu, dokud fazole nejsou skoro měkké.
+      timer_sec: 3600
+    - text: Mezitím oloupej brambory, mrkev a petržel a nakrájej je na kostičky. Cibuli nakrájej nadrobno.
+    - text: Brambory, mrkev a petržel přidej k fazolím, osol a vař dalších 20 minut, až všechno změkne.
+      timer_sec: 1200
+    - text: Na pánvi rozehřej olej a cibuli na něm smaž asi 5 minut dozlatova.
+      timer_sec: 300
+    - text: Přisyp mouku a za stálého míchání ji opékej 2 minuty, až zezlátne a voní jako sušenky.
+      timer_sec: 120
+    - text: Pánev stáhni z ohně, vmíchej papriku a hned přilij naběračku polévky. Rozmíchej do hladka bez hrudek.
+    - text: Zásmažku vlij do polévky, přidej prolisovaný česnek a majoránku a vař 10 minut, aby se polévka zahustila.
+      timer_sec: 600
+    - text: Vylov bobkový list, dochuť solí a pepřem a podávej s chlebem.
+  tips: Kdo má rád, může do polévky na posledních 10 minut přidat nakrájenou uzenou klobásu. Když nemáš čas na namáčení, použij dvě plechovky bílých fazolí a první vaření vynech.
+en:
+  title: Bean soup
+  summary: A thick white bean soup with potatoes, root vegetables and marjoram. Filling enough for a main meal and even better the next day.
+  steps:
+    - text: Drain and rinse the soaked beans and put them in a pot with 1.5 litres of fresh water and the bay leaves. Do not salt them or they will not soften.
+    - text: Bring to a boil and simmer covered over low heat for about an hour until the beans are almost soft.
+      timer_sec: 3600
+    - text: Meanwhile, peel the potatoes, carrot and parsley root and dice them. Finely chop the onion.
+    - text: Add the potatoes, carrot and parsley root to the beans, salt and cook for another 20 minutes until everything is soft.
+      timer_sec: 1200
+    - text: Heat the oil in a pan and fry the onion for about 5 minutes until golden.
+      timer_sec: 300
+    - text: Add the flour and cook it for 2 minutes, stirring constantly, until it turns golden and smells like biscuits.
+      timer_sec: 120
+    - text: Take the pan off the heat, stir in the paprika and immediately add a ladle of soup. Stir until smooth with no lumps.
+    - text: Pour this roux into the soup, add the crushed garlic and marjoram and simmer for 10 minutes to thicken the soup.
+      timer_sec: 600
+    - text: Remove the bay leaves, season with salt and pepper and serve with bread.
+  tips: If you like, add sliced smoked sausage for the last 10 minutes. If you have no time to soak, use two cans of white beans and skip the first cooking.

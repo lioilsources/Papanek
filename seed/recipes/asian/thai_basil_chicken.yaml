@@ -1,0 +1,96 @@
+slug: thai_basil_chicken
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - main
+  - quick
+  - spicy
+  - no_oven
+image_prompt: Spicy minced chicken stir-fried with garlic, chilies and holy basil over jasmine rice, topped with a crispy fried egg on a plate.
+ingredients:
+  - ingredient: ground_chicken
+    qty: 500
+    unit: g
+  - ingredient: garlic
+    qty: 5
+    unit: strouzek
+  - ingredient: birds_eye_chili
+    qty: 3
+    unit: ks
+    note_cs: méně, když nechceš moc pálivé
+    note_en: fewer if you prefer it milder
+  - ingredient: oyster_sauce
+    qty: 1
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzice
+  - ingredient: fish_sauce
+    qty: 1
+    unit: lzicka
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: water
+    qty: 3
+    unit: lzice
+  - ingredient: holy_basil
+    qty: 2
+    unit: hrst
+    note_cs: lístky, nebo thajská bazalka
+    note_en: leaves, or Thai basil
+  - ingredient: sunflower_oil
+    qty: 4
+    unit: lzice
+    note_cs: 2 na maso, 2 na vejce
+    note_en: 2 for the meat, 2 for the eggs
+  - ingredient: rice_jasmine
+    qty: 300
+    unit: g
+  - ingredient: egg
+    qty: 4
+    unit: ks
+    optional: true
+cs:
+  title: Pad kra pao
+  summary: Mleté kuře prudce orestované s česnekem, chilli a bazalkou, podávané s rýží a smaženým vejcem. Nejoblíbenější thajský oběd, hotový za půl hodiny.
+  steps:
+    - text: Uvař rýži podle návodu na obalu a nech ji pod pokličkou odstát.
+      timer_sec: 1200
+    - text: Mezitím oloupej česnek a nasekej ho s chilli najemno. Po práci s chilli si umyj ruce a nesahej si do očí.
+    - text: V misce smíchej ústřicovou omáčku, sójovou omáčku, rybí omáčku, cukr a vodu.
+    - text: Ve woku nebo velké pánvi rozpal na středně vysokém ohni 2 lžíce oleje. Česnek s chilli v něm míchej asi 30 sekund, dokud nezavoní. Nesmí zhnědnout.
+      timer_sec: 30
+    - text: Přidej mleté kuře a vařečkou ho rozmělni na drobné kousky. Opékej za míchání, dokud není celé bílé, bez růžových míst.
+      timer_sec: 300
+    - text: Vlij omáčku a vař další 2 minuty, dokud se skoro nevsákne a maso se neleskne.
+      timer_sec: 120
+    - text: Vypni oheň, vhoď bazalku a promíchej, ať v teple zvadne.
+    - text: Na druhé pánvi rozpal zbylý olej a smaž vejce po jednom, dokud bílek není ztuhlý a na okrajích křupavý. Žloutek může zůstat tekutý.
+      timer_sec: 120
+    - text: Na talíř dej rýži, vedle maso a navrch smažené vejce.
+  tips: Bazalku posvátnou (kra pao) seženeš v asijských obchodech. Thajská bazalka chutná trochu jinak, ale funguje taky dobře.
+en:
+  title: Thai basil chicken
+  summary: Minced chicken stir-fried hard with garlic, chilies and basil, served with rice and a fried egg. Thailand's favourite lunch, ready in half an hour.
+  steps:
+    - text: Cook the rice according to the package and let it rest covered.
+      timer_sec: 1200
+    - text: Meanwhile, peel the garlic and finely chop it with the chilies. Wash your hands after handling chilies and do not touch your eyes.
+    - text: In a bowl, mix the oyster sauce, soy sauce, fish sauce, sugar and water.
+    - text: Heat 2 tablespoons of oil in a wok or large pan over medium-high heat. Stir the garlic and chilies in it for about 30 seconds until fragrant. They must not brown.
+      timer_sec: 30
+    - text: Add the minced chicken and break it into small crumbs with a wooden spoon. Stir-fry until it is white all over, with no pink spots.
+      timer_sec: 300
+    - text: Pour in the sauce and cook for another 2 minutes until it is almost absorbed and the meat looks glossy.
+      timer_sec: 120
+    - text: Turn off the heat, add the basil and stir so it wilts in the heat.
+    - text: Heat the remaining oil in a second pan and fry the eggs one at a time until the white is set and crispy at the edges. The yolk can stay runny.
+      timer_sec: 120
+    - text: Put rice on each plate, the chicken beside it and a fried egg on top.
+  tips: Holy basil (kra pao) is sold in Asian shops. Thai basil tastes a little different but works well too.

@@ -1,0 +1,63 @@
+slug: caprese_salad
+pack: italian
+cuisine: italian
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - side
+  - no_oven
+image_prompt: Fresh mozzarella slices and tomato slices arranged on a white plate with basil leaves and olive oil drizzle.
+ingredients:
+  - ingredient: mozzarella
+    qty: 300
+    unit: g
+    note_cs: čerstvá, nakrájená na plátky
+    note_en: fresh, sliced
+  - ingredient: tomato
+    qty: 4
+    unit: ks
+    note_cs: pevná, nakrájená na plátky
+    note_en: firm, sliced
+  - ingredient: basil
+    qty: 1
+    unit: svazek
+    note_cs: čerstvý
+    note_en: fresh
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Caprese
+  summary: Klasický italský salát z čerstvé mozzarelly, zralých rajčat a bazalky. Nic se nevaří, jen krájí a skládá.
+  steps:
+    - text: Rajčata omyj a nakrájej na plátky silné asi půl centimetru.
+    - text: Mozzarellu osuš papírovou utěrkou a nakrájej na plátky o stejné tloušťce jako rajčata.
+    - text: Bazalku omyj, osuš a lístky nech celé, nebo je natrhej.
+    - text: Na talíř skládej střídavě plátek rajčete a plátek mozzarelly, aby se překrývaly.
+    - text: Mezi plátky vkládej lístky bazalky.
+    - text: Salát lehce osol a opepři.
+    - text: Pokapej ho olivovým olejem a hned podávej.
+  tips: Použij co nejzralejší rajčata, mají nejvíc chuti. Rajčata ani mozzarellu nedávej do lednice těsně před podáváním, při pokojové teplotě chutnají víc.
+en:
+  title: Caprese salad
+  summary: A classic Italian salad of fresh mozzarella, ripe tomatoes and basil. Nothing is cooked; you just slice and arrange.
+  steps:
+    - text: Wash the tomatoes and slice them into approximately 0.5 cm thick rounds.
+    - text: Pat the mozzarella dry with a paper towel and slice it into rounds of the same thickness as the tomatoes.
+    - text: Wash the basil, dry it, and keep the leaves whole or tear them gently.
+    - text: Arrange alternating slices of tomato and mozzarella on a plate so they overlap.
+    - text: Tuck basil leaves between the slices.
+    - text: Season lightly with salt and black pepper.
+    - text: Drizzle with olive oil and serve right away.
+  tips: Use the ripest tomatoes you can find; they have the most flavour. Do not chill the tomatoes or mozzarella right before serving; they taste better at room temperature.

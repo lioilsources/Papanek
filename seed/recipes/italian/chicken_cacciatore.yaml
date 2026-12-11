@@ -1,0 +1,108 @@
+slug: chicken_cacciatore
+pack: italian
+cuisine: italian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 45
+servings: 4
+tags:
+  - main
+image_prompt: Tender chicken pieces with mushrooms and bell peppers in a thick tomato sauce on a plate, topped with basil leaves.
+ingredients:
+  - ingredient: chicken_thigh
+    qty: 800
+    unit: g
+    note_cs: bez kosti a kůže
+    note_en: boneless skinless
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: bell_pepper
+    qty: 2
+    unit: ks
+    note_cs: červená a zelená, nakrájená na proužky
+    note_en: red and green, sliced into strips
+  - ingredient: button_mushroom
+    qty: 200
+    unit: g
+    note_cs: nakrájená na čtvrtiny
+    note_en: quartered
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: utřený
+    note_en: crushed
+  - ingredient: canned_tomatoes
+    qty: 400
+    unit: g
+    note_cs: celá nebo nakrájená
+    note_en: whole or chopped
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: dried_thyme
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+  - ingredient: basil
+    qty: 1
+    unit: svazek
+    optional: true
+    note_cs: na ozdobu
+    note_en: for garnish
+cs:
+  title: Kuře cacciatore
+  summary: Kuře po myslivecku, tedy kuřecí stehna dušená v rajčatové omáčce s paprikami a houbami. Jednoduché jídlo z jednoho hrnce.
+  steps:
+    - text: Kuřecí stehna osuš papírovou utěrkou (neoplachuj je), nakrájej na větší kousky, osol a opepři.
+    - text: Ve velkém hrnci nebo hluboké pánvi rozehřej olej na středním ohni.
+    - text: Opeč kuřecí kousky ze všech stran dozlatova a vyndej je na talíř. Uvnitř ještě nemusí být hotové, dodusí se.
+      timer_sec: 300
+    - text: Do stejného hrnce dej cibuli a papriky a osmahni je asi 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: Přidej houby a česnek a míchej 2 minuty, dokud houby nepustí vodu.
+      timer_sec: 120
+    - text: Vmíchej protlak, oregano a tymián a minutu opékej.
+      timer_sec: 60
+    - text: Vlij rajčata z plechovky i se šťávou, osol a opepři.
+    - text: Vrať kuře do hrnce, přikryj pokličkou a duš na mírném ohni 30 minut.
+      timer_sec: 1800
+    - text: Odkryj hrnec a vař ještě 10 minut, aby omáčka zhoustla. Kuře je hotové, když je uvnitř bílé, bez růžové barvy.
+      timer_sec: 600
+    - text: Ochutnej, případně dosol a podávej posypané bazalkou.
+  tips: Podávej s chlebem, polentou nebo těstovinami. Když chceš víc omáčky, přilij trochu vody nebo vývaru.
+en:
+  title: Chicken Cacciatore
+  summary: Hunter-style chicken, with chicken thighs simmered in tomato sauce with peppers and mushrooms. A simple one-pot dish.
+  steps:
+    - text: Pat the chicken thighs dry with paper towels (do not rinse them), cut them into large pieces and season with salt and pepper.
+    - text: Heat the oil in a large pot or deep pan over medium heat.
+    - text: Brown the chicken on all sides and set it aside on a plate. It does not have to be cooked through yet; it will finish in the sauce.
+      timer_sec: 300
+    - text: Add the onion and peppers to the same pot and fry for about 5 minutes until soft.
+      timer_sec: 300
+    - text: Add the mushrooms and garlic and stir for 2 minutes until the mushrooms release their water.
+      timer_sec: 120
+    - text: Stir in the tomato paste, oregano and thyme and cook for a minute.
+      timer_sec: 60
+    - text: Pour in the canned tomatoes with their juice and season with salt and pepper.
+    - text: Return the chicken to the pot, cover and simmer over low heat for 30 minutes.
+      timer_sec: 1800
+    - text: Uncover and cook for another 10 minutes so the sauce thickens. The chicken is done when it is white inside with no pink.
+      timer_sec: 600
+    - text: Taste, add salt if needed and serve sprinkled with basil.
+  tips: Serve with bread, polenta or pasta. If you want more sauce, add a little water or stock.

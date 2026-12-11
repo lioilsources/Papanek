@@ -1,0 +1,85 @@
+slug: ratatouille
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 50
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - one_pot
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of rustic ratatouille with soft chunks of zucchini, eggplant and red pepper in a rich tomato sauce, topped with fresh basil leaves and a slice of bread.
+ingredients:
+  - ingredient: eggplant
+    qty: 1
+    unit: ks
+  - ingredient: zucchini
+    qty: 2
+    unit: ks
+  - ingredient: bell_pepper
+    qty: 2
+    unit: ks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: tomato_paste
+    qty: 1
+    unit: lzice
+  - ingredient: herbes_de_provence
+    qty: 1
+    unit: lzicka
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+cs:
+  title: Ratatouille
+  summary: Francouzská dušená zelenina z lilku, cuket, paprik a rajčat s provensálskými bylinkami. Podává se s chlebem, k masu nebo k rýži.
+  steps:
+    - text: Lilek, cukety a papriky zbavené semínek nakrájej na kostky asi 2 cm. Cibuli nakrájej na kostičky a česnek nasekej.
+    - text: V širokém hrnci rozehřej 3 lžíce oleje na středně vysokém plameni a lilek na něm opékej 6 minut, dokud nezačne zlátnout. Přendej ho na talíř.
+      timer_sec: 360
+    - text: Přidej zbylý olej a cibuli s paprikou a smaž 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: Přidej cukety a smaž další 3 minuty.
+      timer_sec: 180
+    - text: Přidej česnek, protlak a bylinky a minutu míchej.
+      timer_sec: 60
+    - text: Vrať lilek do hrnce, přidej rajčata, osol a opepři.
+    - text: Přikryj pokličkou a duš na mírném plameni 30 minut, občas promíchej. Hotovo je, když je všechna zelenina měkká, ale drží tvar.
+      timer_sec: 1800
+    - text: Vmíchej natrhanou bazalku, ochutnej a dosol. Podávej teplé.
+  tips: Lilek opékej zvlášť, jinak nasákne olej a rozvaří se. Ratatouille je druhý den ještě lepší a dá se jíst i studené.
+en:
+  title: Ratatouille
+  summary: French stewed vegetables of eggplant, zucchini, peppers and tomatoes with herbes de Provence. Serve with bread, meat or rice.
+  steps:
+    - text: Cut the eggplant, zucchini and seeded peppers into 2 cm cubes. Dice the onion and chop the garlic.
+    - text: In a wide pot, heat 3 tablespoons of oil over medium-high heat and fry the eggplant for 6 minutes, until it starts to turn golden. Move it to a plate.
+      timer_sec: 360
+    - text: Add the remaining oil, the onion and peppers and fry for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the zucchini and fry for another 3 minutes.
+      timer_sec: 180
+    - text: Add the garlic, tomato paste and herbs and stir for a minute.
+      timer_sec: 60
+    - text: Return the eggplant to the pot, add the tomatoes and season with salt and pepper.
+    - text: Cover and simmer over low heat for 30 minutes, stirring now and then. It is done when all the vegetables are soft but still hold their shape.
+      timer_sec: 1800
+    - text: Stir in torn basil, taste and add salt if needed. Serve warm.
+  tips: Fry the eggplant separately, or it soaks up oil and turns mushy. Ratatouille is even better the next day and can be eaten cold too.

@@ -1,0 +1,114 @@
+slug: chicken_banh_mi
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 15
+servings: 4
+tags:
+- main
+- snack
+image_prompt: A crusty Vietnamese baguette sandwich cut open and filled with lemongrass chicken, pickled carrot and daikon, cucumber, coriander and chili, on a plate.
+ingredients:
+- ingredient: baguette
+  qty: 4
+  unit: ks
+  note_cs: malé, asi 20 cm
+  note_en: small, about 20 cm
+- ingredient: chicken_thigh
+  qty: 500
+  unit: g
+  note_cs: vykostěná, bez kůže
+  note_en: boneless, skinless
+- ingredient: lemongrass
+  qty: 1
+  unit: stonek
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: garlic
+  qty: 2
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: fish_sauce
+  qty: 2
+  unit: lzice
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: 1 lžíce do marinády, 2 na nakládání
+  note_en: 1 tbsp for the marinade, 2 for pickling
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 1
+  unit: lzice
+- ingredient: carrot
+  qty: 1
+  unit: ks
+  note_cs: na tenké nudličky
+  note_en: cut into thin matchsticks
+- ingredient: daikon
+  qty: 150
+  unit: g
+  note_cs: na tenké nudličky
+  note_en: cut into thin matchsticks
+- ingredient: rice_vinegar
+  qty: 100
+  unit: ml
+- ingredient: salt
+- ingredient: mayonnaise
+  qty: 4
+  unit: lzice
+- ingredient: cucumber
+  qty: 0.5
+  unit: ks
+  note_cs: na dlouhé tenké plátky
+  note_en: cut into long thin slices
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: chili_pepper
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: na kolečka
+  note_en: sliced
+- ingredient: soy_sauce
+  qty: 1
+  unit: lzice
+  optional: true
+  note_cs: na pokapání
+  note_en: for drizzling
+cs:
+  title: Bánh mì s kuřetem
+  summary: Křupavá bageta plněná kuřetem s citronovou trávou, rychle nakládanou mrkví a ředkví, okurkou a koriandrem. Vietnamský pouliční sendvič.
+  steps:
+  - text: Mrkev a ředkev smíchej s půl lžičkou soli a po 5 minutách je zmáčkni. Zalij je octem, ve kterém rozmícháš 2 lžíce cukru, a nech nakládat aspoň 20 minut.
+    timer_sec: 1200
+  - text: Kuře nakrájej na proužky a promíchej s citronovou trávou, česnekem, rybí omáčkou, lžící cukru a pepřem. Nech 15 minut marinovat.
+    timer_sec: 900
+  - text: Rozehřej troubu na 200 °C.
+  - text: V pánvi rozehřej olej na středně vysoký plamen a opékej kuře 6–8 minut, až je dozlatova opečené a uvnitř už není růžové.
+    timer_sec: 420
+  - text: Bagety podélně nařízni, ale nepřekroj úplně. Dej je na 4 minuty do trouby, ať zkřupnou.
+    timer_sec: 240
+  - text: Vnitřek baget potři majonézou a vlož do nich kuře.
+  - text: Přidej okapanou nakládanou zeleninu, okurku, koriandr a chilli. Kdo chce, pokape sójovou omáčkou. Podávej hned.
+  tips: Nakládanou zeleninu můžeš udělat den předem, v lednici vydrží týden. Bageta má být tenká s křupavou kůrkou, hutná bageta se špatně kouše.
+en:
+  title: Chicken banh mi
+  summary: A crusty baguette filled with lemongrass chicken, quick-pickled carrot and daikon, cucumber and coriander. Vietnam's street sandwich.
+  steps:
+  - text: Mix the carrot and daikon with half a teaspoon of salt and squeeze them after 5 minutes. Cover them with the vinegar with 2 tablespoons of sugar stirred in and let them pickle for at least 20 minutes.
+    timer_sec: 1200
+  - text: Cut the chicken into strips and mix with the lemongrass, garlic, fish sauce, a tablespoon of sugar and pepper. Let it marinate for 15 minutes.
+    timer_sec: 900
+  - text: Preheat the oven to 200 °C.
+  - text: Heat the oil in a pan over medium-high heat and fry the chicken for 6–8 minutes, until golden and no longer pink inside.
+    timer_sec: 420
+  - text: Slit the baguettes lengthwise without cutting all the way through. Put them in the oven for 4 minutes to crisp up.
+    timer_sec: 240
+  - text: Spread the inside of the baguettes with mayonnaise and fill them with the chicken.
+  - text: Add the drained pickled vegetables, cucumber, coriander and chili. Drizzle with soy sauce if you like. Serve right away.
+  tips: You can make the pickles a day ahead; they keep for a week in the fridge. The baguette should be light with a crisp crust; a dense one is hard to bite through.
