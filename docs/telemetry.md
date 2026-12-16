@@ -115,6 +115,11 @@ Question: does a new user come back (2nd, 3rd, 6th, 11th session; day 1, 2,
 | `start` | enum | `cold`, `resume` |
 | `session_band_first` | bool | the first session of this install in its `session_band` |
 | `days_band_first` | bool | the first session of this install in its `days_band` |
+| `day_first` | bool | the first `app_open` on this device in the local day |
+| `week_first` | bool | the first `app_open` on this device in the local week (from Monday) |
+| `month_first` | bool | the first `app_open` on this device in the local month |
+| `install_week` | int | optional, only with `day_first: true`; the week measuring began (`TelemetryCalendar.week`), missing for installs older than measuring (`days_band: pre`) |
+| `day_index` | int | optional, only with `day_first: true`; days since measuring began (at most 400), missing like `install_week` |
 | `campaign` | campaign | optional; QR campaign of a new install, `^[a-z0-9-]{1,24}$` (not sent by Papánek yet) |
 
 ### `screen_view`
