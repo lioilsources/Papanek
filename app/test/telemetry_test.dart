@@ -7,6 +7,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:ol1n_telemetry/testing.dart';
+import 'package:papanek/telemetry/app_liveops.dart';
 import 'package:papanek/telemetry/app_telemetry.dart';
 import 'package:papanek/telemetry/telemetry_dictionary.dart';
 
@@ -26,7 +27,19 @@ void main() {
   });
 
   test('the code sends only dictionary events, and every one of them', () {
-    expect(telemetryTrackCallProblems(papanekDictionary), isEmpty);
+    // ol1n_liveops sends its events through `meter: Telemetry.track`.
+    final liveOps = TelemetryDictionary.liveOps(coreActions: {kCoreAction}, moments: {kCoreAction}).keys.toSet();
+    final problems = [
+      for (final p in telemetryTrackCallProblems(papanekDictionary))
+        if (p.startsWith('never sent: '))
+          ...(() {
+            final left = p.substring('never sent: '.length).split(', ').toSet().difference(liveOps);
+            return left.isEmpty ? <String>[] : ['never sent: ${left.join(', ')}'];
+          })()
+        else
+          p,
+    ];
+    expect(problems, isEmpty);
   });
 
   test('no key, no network', () async {

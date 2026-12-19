@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../data/app_state.dart';
@@ -26,6 +27,7 @@ class _ShopScreenState extends State<ShopScreen> {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!mounted) return;
         Telemetry.errorShown('purchase');
+        Ol1nLiveOps.review.negativeSignal('purchase_error');
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(l.purchaseFailed(err))));
       });
     }
@@ -158,12 +160,14 @@ void openShop(BuildContext context) {
       settings: const RouteSettings(name: '/shop'),
       builder: (_) => const ShopScreen(),
     ),
-  );
+  ).then((_) => Ol1nLiveOps.paywallClosed()); // no review prompt right after the shop
   reportShopShown(s); // after the push, so the error counts on the shop screen
 }
 
-/// The shop came into view: report the "store unavailable" banner if it shows.
+/// The shop came into view: count the paywall view and report the "store
+/// unavailable" banner if it shows.
 void reportShopShown(AppState s) {
+  Ol1nLiveOps.paywallView();
   final shop = s.shop;
   if (shop == null || (!shop.loading && !shop.available)) Telemetry.errorShown('store_unavailable');
 }

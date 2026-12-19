@@ -343,4 +343,7 @@ class AppLocalizationsKn extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'ಚೆಕ್ ಸಾಂಪ್ರದಾಯಿಕ ಸಿಹಿಗಳು ಮತ್ತು ಜಗತ್ತಿನಾದ್ಯಂತದ ಕುಕೀಸ್';
+
+  @override
+  String get rateApp => 'ಆ್ಯಪ್‌ಗೆ ರೇಟ್ ಮಾಡಿ';
 }

@@ -343,4 +343,7 @@ class AppLocalizationsTe extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'చెక్ సంప్రదాయ తీపి వంటకాలు, ప్రపంచవ్యాప్త కుకీలు';
+
+  @override
+  String get rateApp => 'యాప్‌ను రేట్ చేయండి';
 }

@@ -340,4 +340,7 @@ class AppLocalizationsHr extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Češki klasici i kolačići iz cijelog svijeta';
+
+  @override
+  String get rateApp => 'Ocijeni aplikaciju';
 }

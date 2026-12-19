@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../l10n/app_localizations.dart';
 
-/// Nastavení: zatím jen vypínač anonymních statistik (docs/telemetry.md).
-/// Otevírá se jen v buildu, který statistiky umí poslat.
+/// Nastavení: vypínač anonymních statistik (jen v buildu, který je umí
+/// poslat, docs/telemetry.md) a řádek „Ohodnotit appku“ (stránka ve storu,
+/// nikdy nativní dialog).
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
   @override
@@ -29,6 +31,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 if (mounted) setState(() {});
               },
             ),
+          ListTile(
+            leading: const Icon(Icons.star_outline),
+            title: Text(l.rateApp),
+            onTap: Ol1nLiveOps.review.openStorePage,
+          ),
         ],
       ),
     );

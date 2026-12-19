@@ -3,6 +3,7 @@
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../l10n/app_localizations.dart';
+import 'app_liveops.dart';
 
 /// The app version this build reports; test/telemetry_test.dart keeps it
 /// equal to `version:` in pubspec.yaml, and the release workflows rewrite
@@ -63,5 +64,6 @@ final papanekDictionary = TelemetryDictionary(
         'target': const EnumProp({'all', 'pack'}),
       },
     ),
+    ...TelemetryDictionary.liveOps(coreActions: {kCoreAction}, moments: {kCoreAction}),
   },
 );

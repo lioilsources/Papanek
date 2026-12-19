@@ -338,4 +338,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get christmasBannerBody => 'České klasiky a pečivo z celého sveta';
+
+  @override
+  String get rateApp => 'Ohodnotiť apku';
 }

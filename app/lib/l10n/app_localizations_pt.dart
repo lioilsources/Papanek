@@ -344,6 +344,9 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Clássicos tchecos e biscoitos do mundo todo';
+
+  @override
+  String get rateApp => 'Avaliar o app';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -686,6 +689,9 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get christmasBannerBody =>
       'Clássicos tchecos e biscoitos do mundo todo';
+
+  @override
+  String get rateApp => 'Avaliar o app';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -1028,4 +1034,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   @override
   String get christmasBannerBody =>
       'Clássicos checos e bolachas de todo o mundo';
+
+  @override
+  String get rateApp => 'Avaliar a app';
 }

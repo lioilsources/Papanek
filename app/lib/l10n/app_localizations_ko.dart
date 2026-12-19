@@ -326,4 +326,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get christmasBannerBody => '체코 전통 쿠키와 세계 각국의 쿠키';
+
+  @override
+  String get rateApp => '앱 평가하기';
 }

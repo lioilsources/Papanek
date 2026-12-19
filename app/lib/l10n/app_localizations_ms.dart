@@ -338,4 +338,7 @@ class AppLocalizationsMs extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Biskut klasik Czech dan biskut dari seluruh dunia';
+
+  @override
+  String get rateApp => 'Nilaikan aplikasi';
 }

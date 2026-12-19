@@ -3,6 +3,7 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import 'data/app_state.dart';
@@ -12,6 +13,7 @@ import 'screens/pack.dart';
 import 'screens/pantry.dart';
 import 'screens/shop.dart';
 import 'screens/shopping.dart';
+import 'telemetry/app_liveops.dart';
 import 'telemetry/app_telemetry.dart';
 import 'telemetry/telemetry_dictionary.dart';
 
@@ -22,6 +24,7 @@ Future<void> main() async {
   final state = await AppState.load(ui.PlatformDispatcher.instance.locale.languageCode);
   final readyMs = DateTime.now().difference(launchedAt).inMilliseconds;
   unawaited(startTelemetry(state, launchedAt: launchedAt, readyMs: readyMs)); // the app never waits for it
+  unawaited(startLiveOps());
   runApp(PapanekApp(state: state));
 }
 
@@ -118,6 +121,7 @@ class _HomeState extends State<Home> {
       bottomNavigationBar: NavigationBar(
         selectedIndex: tab,
         onDestinationSelected: (i) {
+          if (kTabScreens[tab] == 'shop' && kTabScreens[i] != 'shop') Ol1nLiveOps.paywallClosed();
           setState(() => tab = i);
           Telemetry.screen(kTabScreens[i]);
           if (kTabScreens[i] == 'shop') reportShopShown(s);

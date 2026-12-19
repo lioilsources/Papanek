@@ -342,4 +342,7 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Czech classics and cookies from all over the world';
+
+  @override
+  String get rateApp => 'Rate the app';
 }

@@ -36,13 +36,11 @@ class CookList extends StatelessWidget {
             },
             child: Text(s.lang == 'cs' ? 'EN' : 'CZ'),
           ),
-          // The only setting is the statistics switch: no switch, no screen.
-          if (Telemetry.isConfigured)
-            IconButton(
-              icon: const Icon(Icons.settings_outlined),
-              tooltip: l.settings,
-              onPressed: () => openSettings(context),
-            ),
+          IconButton(
+            icon: const Icon(Icons.settings_outlined),
+            tooltip: l.settings,
+            onPressed: () => openSettings(context),
+          ),
           PopupMenuButton<bool>(
             onSelected: s.setComic,
             itemBuilder: (_) => [CheckedPopupMenuItem(value: !s.comic, checked: s.comic, child: Text(l.comicPictures))],

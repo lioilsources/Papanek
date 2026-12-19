@@ -342,4 +342,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get christmasBannerBody => 'Clàssics txecs i galetes de tot el món';
+
+  @override
+  String get rateApp => 'Valora l\'app';
 }

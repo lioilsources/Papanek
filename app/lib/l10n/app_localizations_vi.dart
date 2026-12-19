@@ -337,4 +337,7 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Bánh truyền thống Séc và bánh quy khắp thế giới';
+
+  @override
+  String get rateApp => 'Đánh giá ứng dụng';
 }

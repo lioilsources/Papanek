@@ -84,5 +84,7 @@
   "christmasBannerTitle": "Vánoční cukroví",
   "christmasBannerBody": "České klasiky a cukroví z celého světa",
   "@christmasBannerTitle": {"description": "Banner vánočního balíčku cukroví na záložce Recepty (prosinec až Tři králové)"},
-  "@christmasBannerBody": {"description": "Podtitulek banneru: české klasiky a cukroví z celého světa"}
+  "@christmasBannerBody": {"description": "Podtitulek banneru: české klasiky a cukroví z celého světa"},
+  "rateApp": "Ohodnotit appku",
+  "@rateApp": {"description": "Řádek v Nastavení: otevře stránku appky ve storu (App Store / Google Play), kde jde napsat hodnocení"}
 }

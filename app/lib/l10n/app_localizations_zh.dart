@@ -330,6 +330,9 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get christmasBannerBody => '捷克经典与世界各地的饼干';
+
+  @override
+  String get rateApp => '为应用评分';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -658,6 +661,9 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get christmasBannerBody => '捷克经典与世界各地的饼干';
+
+  @override
+  String get rateApp => '为应用评分';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -986,4 +992,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get christmasBannerBody => '捷克經典與世界各地的餅乾';
+
+  @override
+  String get rateApp => '為 App 評分';
 }

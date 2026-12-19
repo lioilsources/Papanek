@@ -342,4 +342,7 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Çek klasikleri ve dünyanın dört bir yanından kurabiyeler';
+
+  @override
+  String get rateApp => 'Uygulamayı değerlendir';
 }

@@ -343,4 +343,7 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Tjeckiska klassiker och kakor från hela världen';
+
+  @override
+  String get rateApp => 'Betygsätt appen';
 }

@@ -335,4 +335,7 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get christmasBannerBody => 'ขนมคลาสสิกของเช็กและคุกกี้จากทั่วโลก';
+
+  @override
+  String get rateApp => 'ให้คะแนนแอป';
 }

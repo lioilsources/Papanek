@@ -341,4 +341,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get christmasBannerBody => 'چیک روایتی مٹھائیاں اور دنیا بھر کی کوکیز';
+
+  @override
+  String get rateApp => 'ایپ کی ریٹنگ دیں';
 }
