@@ -1,0 +1,97 @@
+slug: black_bean_tacos
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 15
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of soft corn tortilla tacos filled with spiced black beans, diced tomato and fresh cilantro, with lime wedges.
+ingredients:
+  - ingredient: beans_black_canned
+    qty: 2
+    unit: plechovka
+    note_cs: propláchnuté a scezené
+    note_en: rinsed and drained
+  - ingredient: tortilla_corn
+    qty: 8
+    unit: ks
+    note_cs: malé, nebo pšeničné
+    note_en: small, or wheat
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+  - ingredient: chilli_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 50
+    unit: ml
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+    note_cs: na kostičky
+    note_en: diced
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: lime
+    qty: 1
+    unit: ks
+    note_cs: na měsíčky
+    note_en: cut into wedges
+cs:
+  title: Vegetariánské tacos s fazolemi
+  summary: Rychlá večeře z ochucených černých fazolí s paprikou, zabalených v teplých tortillách s čerstvým rajčetem a limetou.
+  steps:
+    - text: Cibuli a česnek oloupej, papriku zbav semínek. Vše nakrájej na malé kostičky.
+    - text: Na pánvi rozehřej olej na středním plameni a cibuli na něm smaž asi 3 minuty, dokud nezesklovatí.
+      timer_sec: 180
+    - text: Přidej česnek a papriku a smaž další 2 minuty, dokud paprika nezměkne.
+      timer_sec: 120
+    - text: Přidej fazole, chilli, římský kmín a vodu a promíchej.
+    - text: Duš 5 minut a přitom asi třetinu fazolí rozmačkej vidličkou, aby směs zhoustla.
+      timer_sec: 300
+    - text: Ochutnej, osol a opepři.
+    - text: Tortilly ohřej na suché pánvi asi 20 sekund z každé strany, dokud nezměknou.
+      timer_sec: 40
+    - text: Na každou tortillu dej lžíci fazolí, rajče a koriandr a podávej s měsíčky limety.
+  tips: Ohřáté tortilly drž zabalené v utěrce, zůstanou měkké a teplé. Pikantnější verzi uděláš s nakrájeným jalapeňem.
+en:
+  title: Black bean tacos
+  summary: A quick dinner of seasoned black beans with peppers, wrapped in warm tortillas with fresh tomato and lime.
+  steps:
+    - text: Peel the onion and garlic and seed the pepper. Dice everything finely.
+    - text: Heat the oil in a pan over medium heat and fry the onion for about 3 minutes, until translucent.
+      timer_sec: 180
+    - text: Add the garlic and pepper and fry for another 2 minutes, until the pepper softens.
+      timer_sec: 120
+    - text: Add the beans, chilli powder, cumin and water and stir.
+    - text: Simmer for 5 minutes, mashing about a third of the beans with a fork so the mixture thickens.
+      timer_sec: 300
+    - text: Taste and season with salt and pepper.
+    - text: Warm the tortillas in a dry pan for about 20 seconds per side, until soft.
+      timer_sec: 40
+    - text: Top each tortilla with a spoonful of beans, tomato and cilantro and serve with lime wedges.
+  tips: Keep the warmed tortillas wrapped in a tea towel so they stay soft and warm. For more heat, add a chopped jalapeño.

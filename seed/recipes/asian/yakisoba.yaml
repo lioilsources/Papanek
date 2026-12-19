@@ -1,0 +1,98 @@
+slug: yakisoba
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of Japanese stir-fried noodles with pork strips, shredded cabbage and carrot in a dark sweet and savoury sauce, topped with spring onion.
+ingredients:
+  - ingredient: egg_noodles
+    qty: 300
+    unit: g
+    note_cs: sušené, nebo nudle yakisoba
+    note_en: dried, or yakisoba noodles
+  - ingredient: pork_loin
+    qty: 300
+    unit: g
+    note_cs: nakrájená na tenké nudličky
+    note_en: cut into thin strips
+  - ingredient: white_cabbage
+    qty: 300
+    unit: g
+    note_cs: nakrájené na nudličky
+    note_en: shredded
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké nudličky
+    note_en: cut into thin matchsticks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na plátky
+    note_en: sliced
+  - ingredient: spring_onion
+    qty: 3
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: worcestershire_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: oyster_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: ketchup
+    qty: 1
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Yakisoba
+  summary: Japonské smažené nudle s vepřovým, zelím a mrkví v sladkoslané omáčce. Klasika z pouličních stánků.
+  steps:
+    - text: V misce smíchej worcester, ústřicovou omáčku, kečup, sójovou omáčku a cukr.
+    - text: Nudle uvař podle návodu na obalu, slij je a propláchni studenou vodou, aby se nelepily.
+    - text: Ve velké pánvi rozpal lžíci oleje na vysokém plameni. Maso osol, opepři a opékej asi 4 minuty, dokud nebude zlaté a uvnitř bez růžové barvy. Dej ho stranou.
+      timer_sec: 240
+    - text: Do pánve dej zbylý olej a opékej cibuli s mrkví 2 minuty.
+      timer_sec: 120
+    - text: Přidej zelí a opékej další 3 minuty, aby změklo, ale zůstalo trochu křupavé.
+      timer_sec: 180
+    - text: Vrať maso, přidej nudle a omáčku.
+    - text: Vše promíchej a smaž ještě 2 minuty, až se nudle obalí omáčkou a prohřejí.
+      timer_sec: 120
+    - text: Posyp jarní cibulkou a hned podávej.
+  tips: Nudle míchej dvěma vařečkami nebo kleštěmi, jde to lépe. V Japonsku se yakisoba posypává nakládaným zázvorem.
+en:
+  title: Yakisoba
+  summary: Japanese fried noodles with pork, cabbage and carrot in a sweet and savoury sauce. A street-stall classic.
+  steps:
+    - text: In a bowl, mix the Worcestershire sauce, oyster sauce, ketchup, soy sauce and sugar.
+    - text: Cook the noodles according to the packet, drain and rinse with cold water so they do not stick.
+    - text: Heat a tablespoon of oil in a large frying pan over high heat. Season the pork with salt and pepper and fry for about 4 minutes until golden with no pink inside. Set aside.
+      timer_sec: 240
+    - text: Add the remaining oil and fry the onion and carrot for 2 minutes.
+      timer_sec: 120
+    - text: Add the cabbage and fry for another 3 minutes so it softens but stays a little crisp.
+      timer_sec: 180
+    - text: Return the pork, add the noodles and the sauce.
+    - text: Toss everything and fry for another 2 minutes until the noodles are coated and hot.
+      timer_sec: 120
+    - text: Sprinkle with spring onion and serve straight away.
+  tips: Toss the noodles with two spoons or tongs; it is easier. In Japan, yakisoba is topped with pickled ginger.

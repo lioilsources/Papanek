@@ -1,0 +1,105 @@
+slug: vietnamese_meatballs_in_tomato_sauce
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 30
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: Pork meatballs simmered in a glossy red tomato sauce topped with spring onion and coriander, on a plate next to a crusty baguette.
+ingredients:
+- ingredient: ground_pork
+  qty: 500
+  unit: g
+- ingredient: water_chestnuts
+  qty: 80
+  unit: g
+  note_cs: z konzervy, nasekané nadrobno
+  note_en: canned, finely chopped
+- ingredient: shallot
+  qty: 3
+  unit: ks
+  note_cs: nasekaná, 1 do masa, 2 do omáčky
+  note_en: chopped, 1 for the meat, 2 for the sauce
+- ingredient: garlic
+  qty: 3
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: fish_sauce
+  qty: 3
+  unit: lzice
+  note_cs: 2 lžíce do masa, 1 do omáčky
+  note_en: 2 tbsp for the meat, 1 for the sauce
+- ingredient: sugar
+  qty: 2
+  unit: lzicka
+- ingredient: cornstarch
+  qty: 1
+  unit: lzice
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 2
+  unit: lzice
+- ingredient: tomato
+  qty: 4
+  unit: ks
+  note_cs: zralá, na kostičky
+  note_en: ripe, diced
+- ingredient: tomato_paste
+  qty: 1
+  unit: lzice
+- ingredient: water
+  qty: 250
+  unit: ml
+- ingredient: salt
+- ingredient: spring_onion
+  qty: 2
+  unit: ks
+  note_cs: na kolečka
+  note_en: sliced
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: baguette
+  qty: 2
+  unit: ks
+  note_cs: nebo rýže k podávání
+  note_en: or rice, for serving
+cs:
+  title: Vietnamské masové kuličky v rajčatech
+  summary: Xíu mại. Měkké vepřové kuličky s křupavými kousky vodního kaštanu, dušené v rajčatové omáčce. Ve Vietnamu se jedí k snídani s bagetou.
+  steps:
+  - text: V míse smíchej maso, vodní kaštany, jednu šalotku, polovinu česneku, 2 lžíce rybí omáčky, lžičku cukru, škrob a pepř. Míchej rukou 2 minuty, až je směs lepivá.
+  - text: Navlhčenýma rukama vytvaruj asi 20 kuliček velkých jako vlašský ořech.
+  - text: V hluboké pánvi rozehřej olej na středním plameni a kuličky opékej 5 minut, až jsou ze všech stran dozlatova. Vyndej je na talíř.
+    timer_sec: 300
+  - text: Do pánve dej zbylou šalotku a česnek a míchej 1 minutu, až zavoní.
+    timer_sec: 60
+  - text: Přidej rajčata, protlak, lžici rybí omáčky a lžičku cukru a duš 5 minut, až se rajčata rozpadnou.
+    timer_sec: 300
+  - text: Přilij vodu, přiveď k varu a vrať do omáčky kuličky.
+  - text: Přikryj a duš na mírném plameni 15 minut. Kuličky jsou hotové, když jsou po rozkrojení uvnitř šedobílé bez růžové barvy.
+    timer_sec: 900
+  - text: Ochutnej omáčku a případně dosol. Posyp jarní cibulkou a koriandrem a podávej s bagetou nebo rýží.
+  tips: Vodní kaštany dávají kuličkám typickou křupavost, místo nich můžeš použít nastrouhanou kedlubnu. Kuličky jdou zamrazit i s omáčkou.
+en:
+  title: Vietnamese meatballs in tomato sauce
+  summary: Xíu mại. Tender pork meatballs with crunchy bits of water chestnut, simmered in tomato sauce. In Vietnam they are eaten for breakfast with a baguette.
+  steps:
+  - text: In a bowl, mix the pork, water chestnuts, one shallot, half the garlic, 2 tablespoons of fish sauce, a teaspoon of sugar, the starch and pepper. Mix with your hand for 2 minutes, until the mixture is sticky.
+  - text: With wet hands, shape about 20 balls the size of a walnut.
+  - text: Heat the oil in a deep pan over medium heat and fry the meatballs for 5 minutes, until golden on all sides. Lift them out onto a plate.
+    timer_sec: 300
+  - text: Add the rest of the shallot and garlic to the pan and stir for 1 minute, until fragrant.
+    timer_sec: 60
+  - text: Add the tomatoes, tomato paste, a tablespoon of fish sauce and a teaspoon of sugar and cook for 5 minutes, until the tomatoes break down.
+    timer_sec: 300
+  - text: Pour in the water, bring to a boil and return the meatballs to the sauce.
+  - text: Cover and simmer over low heat for 15 minutes. The meatballs are done when they are greyish-white inside with no pink when cut open.
+    timer_sec: 900
+  - text: Taste the sauce and add salt if needed. Sprinkle with spring onion and coriander and serve with a baguette or rice.
+  tips: Water chestnuts give the meatballs their typical crunch; grated kohlrabi works instead. The meatballs freeze well in their sauce.

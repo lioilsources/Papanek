@@ -1,0 +1,70 @@
+slug: pasta_with_basil_pesto
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 12
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of spaghetti coated in bright green basil pesto, topped with grated parmesan and a few pine nuts.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+  - ingredient: basil
+    qty: 2
+    unit: svazek
+    note_cs: asi 50 g lístků
+    note_en: about 50 g of leaves
+  - ingredient: pine_nuts
+    qty: 30
+    unit: g
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+  - ingredient: parmesan
+    qty: 60
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: olive_oil
+    qty: 100
+    unit: ml
+  - ingredient: salt
+    qty: null
+    unit: ""
+cs:
+  title: Těstoviny s pestem
+  summary: Špagety s domácím bazalkovým pestem z piniových oříšků, parmazánu a olivového oleje. Pesto je hotové za pět minut.
+  steps:
+    - text: Piniové oříšky opraž na suché pánvi asi 3 minuty, dokud nejsou světle zlaté. Často míchej, rychle se připálí.
+      timer_sec: 180
+    - text: Lístky bazalky otrhej ze stonků, omyj a dobře osuš.
+    - text: Do mixéru dej bazalku, oříšky, česnek, špetku soli a olej a krátce rozmixuj na hrubou pastu.
+    - text: Vmíchej lžící parmazán. Pesto ochutnej a případně dosol.
+    - text: Ve velkém hrnci uvař špagety v osolené vodě podle obalu doskusu, tedy aby uprostřed byly ještě lehce pevné.
+      timer_sec: 600
+    - text: Než je sceď, odlij si hrnek vody z vaření.
+    - text: Sceď špagety, vrať je do hrnce mimo oheň, přidej pesto a 3–4 lžíce vody z vaření a promíchej, až je omáčka krémová a lesklá.
+    - text: Hned podávej, případně ozdob lístkem bazalky.
+  tips: Pesto nikdy neohřívej na ohni, bazalka by zhnědla a zhořkla. Zbylé pesto zalij tenkou vrstvou oleje a v lednici vydrží 4 dny.
+en:
+  title: Pasta with basil pesto
+  summary: Spaghetti with homemade basil pesto made from pine nuts, parmesan and olive oil. The pesto is ready in five minutes.
+  steps:
+    - text: Toast the pine nuts in a dry pan for about 3 minutes until pale golden. Stir often; they burn quickly.
+      timer_sec: 180
+    - text: Pick the basil leaves off the stems, wash them and dry them well.
+    - text: Put the basil, pine nuts, garlic, a pinch of salt and the oil in a blender and pulse into a coarse paste.
+    - text: Stir in the parmesan with a spoon. Taste the pesto and add salt if needed.
+    - text: In a large pot, cook the spaghetti in salted water according to the packet until al dente, still slightly firm in the middle.
+      timer_sec: 600
+    - text: Before draining, save a cup of the cooking water.
+    - text: Drain the spaghetti, return it to the pot off the heat, add the pesto and 3–4 tablespoons of cooking water and toss until the sauce is creamy and glossy.
+    - text: Serve right away, garnished with a basil leaf if you like.
+  tips: Never heat pesto on the stove; the basil would turn brown and bitter. Cover leftover pesto with a thin layer of oil; it keeps for 4 days in the fridge.

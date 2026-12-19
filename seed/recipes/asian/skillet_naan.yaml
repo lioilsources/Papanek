@@ -1,0 +1,88 @@
+slug: skillet_naan
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - side
+  - vegetarian
+  - budget
+  - no_oven
+image_prompt: Four puffy golden naan breads with charred spots, brushed with garlic butter and sprinkled with chopped coriander, on a plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 250
+    unit: g
+  - ingredient: yoghurt
+    qty: 125
+    unit: g
+    note_cs: bílý
+    note_en: plain
+  - ingredient: water
+    qty: 60
+    unit: ml
+    note_cs: vlažná
+    note_en: lukewarm
+  - ingredient: baking_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+    note_cs: do těsta
+    note_en: for the dough
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Naan na pánvi
+  summary: Měkké indické placky z jogurtového těsta, upečené na suché pánvi a potřené česnekovým máslem. Trouba není potřeba.
+  steps:
+    - text: V míse promíchej mouku, kypřicí prášek, cukr a sůl.
+    - text: Přidej jogurt, vodu a olej a hněť asi 5 minut, dokud nevznikne hladké měkké těsto. Když se lepí, přisyp lžíci mouky.
+    - text: Těsto přikryj utěrkou a nech 20 minut odpočinout, pak se bude lépe válet.
+      timer_sec: 1200
+    - text: Mezitím v hrnečku rozpusť máslo a vmíchej do něj česnek.
+    - text: Těsto rozděl na 4 díly a každý vyválej na pomoučené desce na oválnou placku silnou asi 5 mm.
+    - text: Rozpal velkou suchou pánev na středně vysokém plameni. Vlož placku a peč asi 2 minuty, dokud se nenafoukne a spodek nebude mít hnědé skvrny.
+      timer_sec: 120
+    - text: Placku obrať a peč ještě asi 1 minutu. Upečená je, když po stisknutí pruží a uvnitř není syrové těsto.
+      timer_sec: 60
+    - text: Hned ji potři česnekovým máslem a posyp koriandrem. Stejně upeč zbylé placky a dej je pod utěrku, aby zůstaly měkké.
+  tips: Pánev musí být dobře rozpálená, jinak se placka nenafoukne. Kdyby se pálila, ztlum plamen.
+en:
+  title: Skillet naan
+  summary: Soft Indian flatbreads from a yoghurt dough, cooked in a dry frying pan and brushed with garlic butter. No oven needed.
+  steps:
+    - text: In a bowl, mix the flour, baking powder, sugar and salt.
+    - text: Add the yoghurt, water and oil and knead for about 5 minutes into a smooth, soft dough. If it is sticky, add a tablespoon of flour.
+    - text: Cover the dough with a tea towel and let it rest for 20 minutes; it will then roll out more easily.
+      timer_sec: 1200
+    - text: Meanwhile, melt the butter in a small pan and stir in the garlic.
+    - text: Divide the dough into 4 pieces and roll each out on a floured board into an oval about 5 mm thick.
+    - text: Heat a large dry frying pan over medium-high heat. Add a flatbread and cook for about 2 minutes until it puffs up and the underside has brown spots.
+      timer_sec: 120
+    - text: Flip it and cook for about 1 more minute. It is done when it springs back when pressed and has no raw dough inside.
+      timer_sec: 60
+    - text: Brush it straight away with the garlic butter and sprinkle with coriander. Cook the rest the same way and keep them under a tea towel so they stay soft.
+  tips: The pan must be very hot or the bread will not puff up. If it starts to burn, lower the heat.

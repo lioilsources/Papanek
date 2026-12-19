@@ -1,0 +1,79 @@
+slug: loaded_nachos
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 10
+servings: 4
+tags:
+  - snack
+  - quick
+  - kids
+  - vegetarian
+  - baking
+image_prompt: A large plate of tortilla chips covered with melted cheddar, black beans, diced tomato, red onion, jalapeño slices, sour cream and cilantro.
+ingredients:
+  - ingredient: nachos
+    qty: 200
+    unit: g
+    note_cs: neochucené
+    note_en: plain
+  - ingredient: beans_black_canned
+    qty: 1
+    unit: plechovka
+    note_cs: propláchnuté a scezené
+    note_en: rinsed and drained
+  - ingredient: cheddar
+    qty: 200
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: jalapenos
+    qty: 3
+    unit: lzice
+    note_cs: nakládaná, na kolečka
+    note_en: pickled, sliced
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+  - ingredient: red_onion
+    qty: 0.5
+    unit: ks
+  - ingredient: lime
+    qty: 0.5
+    unit: ks
+  - ingredient: sour_cream
+    qty: 150
+    unit: g
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+cs:
+  title: Nachos se sýrem
+  summary: Tortillové chipsy zapečené s čedarem a černými fazolemi, navrch čerstvá rajčata, cibule, jalapeños a zakysaná smetana. Rychlá svačina pro celou partu.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Rajčata a cibuli nakrájej na malé kostičky, smíchej je se šťávou z limety a špetkou soli.
+    - text: Polovinu chipsů rozlož na plech, posyp polovinou fazolí a polovinou sýra.
+    - text: Navrch dej zbytek chipsů, fazolí a sýra a rozlož kolečka jalapeños.
+    - text: Peč 6–8 minut, dokud se sýr úplně nerozpustí a nezačne bublat. Hlídej, aby chipsy na okrajích nezčernaly.
+      timer_sec: 420
+    - text: Vyndej plech a navrch rozprostři rajčata s cibulí.
+    - text: Přidej lžíce zakysané smetany, posyp koriandrem a hned podávej, dokud je sýr teplý.
+  tips: Vrstvení na dvakrát zaručí, že sýr se dostane i ke spodním chipsům. Kdo nechce pálivé, vynech jalapeños nebo je dej na stůl zvlášť.
+en:
+  title: Loaded nachos
+  summary: Tortilla chips baked with cheddar and black beans, topped with fresh tomato, onion, jalapeños and sour cream. A quick snack for a crowd.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Finely dice the tomatoes and onion and mix them with the lime juice and a pinch of salt.
+    - text: Spread half of the chips on the tray and scatter with half of the beans and half of the cheese.
+    - text: Top with the rest of the chips, beans and cheese and scatter over the jalapeño slices.
+    - text: Bake for 6–8 minutes, until the cheese has completely melted and is bubbling. Watch that the chips at the edges do not burn.
+      timer_sec: 420
+    - text: Take out the tray and spread the tomato and onion over the top.
+    - text: Add spoonfuls of sour cream, sprinkle with cilantro and serve straight away while the cheese is warm.
+  tips: Layering in two goes makes sure the cheese reaches the bottom chips too. For anyone who does not like heat, leave out the jalapeños or serve them on the side.

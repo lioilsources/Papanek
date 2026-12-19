@@ -1,0 +1,71 @@
+slug: baked_fish_with_fennel
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - main
+image_prompt: A plate with a baked white fish fillet on a bed of golden roasted fennel slices, with lemon rounds and chopped parsley.
+ingredients:
+  - ingredient: fish_fillet
+    qty: 600
+    unit: g
+    note_cs: bílá ryba bez kůže, např. treska nebo štikozubec
+    note_en: skinless white fish, e.g. cod or hake
+  - ingredient: fennel_bulb
+    qty: 2
+    unit: ks
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+    note_cs: na ozdobu
+    note_en: for garnish
+cs:
+  title: Pečená ryba s fenyklem
+  summary: Lehké středomořské jídlo z bílé ryby pečené na plátcích fenyklu s citronem. Fenykl v troubě změkne a zesládne.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Fenyklu odkroj natě a spodek, sundej tvrdou vrchní vrstvu a nakrájej ho na tenké plátky.
+    - text: Česnek oloupej a nakrájej na plátky.
+    - text: Fenykl a česnek rozlož na plech, přelij 2 lžícemi oleje, osol a promíchej.
+    - text: Peč fenykl 15 minut, dokud nezačne měknout a na krajích zlátnout.
+      timer_sec: 900
+    - text: Mezitím rybu osuš papírovou utěrkou, nakrájej na 4 porce, osol a opepři.
+    - text: Citron nakrájej na tenká kolečka.
+    - text: Vyndej plech, polož rybu na fenykl, pokapej zbylým olejem a na rybu dej kolečka citronu.
+    - text: Peč dalších 12–15 minut. Ryba je hotová, když je uvnitř bílá, ne průsvitná, a vidličkou se snadno rozdělí na lupínky.
+      timer_sec: 840
+    - text: Posyp nasekanou petrželkou a hned podávej.
+  tips: Tenký filet se upeče rychleji, proto ho zkontroluj už po 10 minutách. Natě z fenyklu můžeš nasekat a použít místo petrželky.
+en:
+  title: Baked fish with fennel
+  summary: A light Mediterranean dish of white fish baked on sliced fennel with lemon. The fennel softens and turns sweet in the oven.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Trim the fennel fronds and base, remove the tough outer layer and slice the bulb thinly.
+    - text: Peel the garlic and slice it.
+    - text: Spread the fennel and garlic on the tray, drizzle with 2 tablespoons of oil, season with salt and toss.
+    - text: Roast the fennel for 15 minutes, until it starts to soften and turn golden at the edges.
+      timer_sec: 900
+    - text: Meanwhile, pat the fish dry with paper towels, cut it into 4 portions and season with salt and pepper.
+    - text: Slice the lemon into thin rounds.
+    - text: Take out the tray, lay the fish on the fennel, drizzle with the remaining oil and top the fish with the lemon slices.
+    - text: Bake for another 12–15 minutes. The fish is done when it is white, not translucent, inside and flakes easily with a fork.
+      timer_sec: 840
+    - text: Sprinkle with chopped parsley and serve right away.
+  tips: A thin fillet cooks faster, so check it after 10 minutes. You can chop the fennel fronds and use them instead of parsley.

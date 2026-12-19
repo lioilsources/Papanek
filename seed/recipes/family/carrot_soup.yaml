@@ -1,0 +1,81 @@
+slug: carrot_soup
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - soup
+  - vegetarian
+  - kids
+  - budget
+  - no_oven
+image_prompt: A bowl of smooth bright orange carrot soup with a swirl of cream and chopped parsley on top.
+ingredients:
+  - ingredient: carrot
+    qty: 600
+    unit: g
+    note_cs: oloupaná, nakrájená na kolečka
+    note_en: peeled and sliced
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená najemno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: vegetable_stock
+    qty: 1
+    unit: l
+    note_cs: horký
+    note_en: hot
+  - ingredient: cooking_cream
+    qty: 100
+    unit: ml
+    optional: true
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    qty: 2
+    unit: lzice
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Mrkvová polévka
+  summary: Sametová polévka z mrkve s jemně nasládlou chutí, kterou mají rády i malé děti. Stačí hrnec a tyčový mixér.
+  steps:
+    - text: V hrnci rozehřej olej a na mírném plameni osmahni cibuli do sklovita, asi 4 minuty.
+      timer_sec: 240
+    - text: Přidej mrkev a česnek a za občasného míchání opékej 3 minuty, dokud česnek nezavoní.
+      timer_sec: 180
+    - text: Zalij horkým vývarem a přiveď k varu.
+    - text: Přikryj pokličkou a vař na mírném plameni 15–20 minut, dokud mrkev nejde snadno propíchnout vidličkou.
+      timer_sec: 1200
+    - text: Stáhni hrnec z plotny a polévku rozmixuj tyčovým mixérem do hladka. Pozor, horká polévka stříká.
+    - text: Vmíchej smetanu, osol, opepři a krátce prohřej, ale už nevař.
+    - text: Nalij polévku do talířů a posyp petrželkou.
+  tips: Pokud je polévka moc hustá, přilij trochu vody nebo vývaru. Kousek nastrouhaného zázvoru přidaný s mrkví jí dodá svěžest.
+en:
+  title: Carrot soup
+  summary: A velvety carrot soup with a gentle sweetness that even little kids love. All you need is a pot and a stick blender.
+  steps:
+    - text: Heat the oil in a pot and gently fry the onion over low heat until translucent, about 4 minutes.
+      timer_sec: 240
+    - text: Add the carrot and garlic and cook for 3 minutes, stirring now and then, until the garlic smells fragrant.
+      timer_sec: 180
+    - text: Pour in the hot stock and bring to a boil.
+    - text: Cover and simmer over low heat for 15–20 minutes until the carrot is easily pierced with a fork.
+      timer_sec: 1200
+    - text: Take the pot off the heat and blend the soup with a stick blender until smooth. Careful, hot soup splashes.
+    - text: Stir in the cream, season with salt and pepper and heat through briefly without boiling.
+    - text: Ladle the soup into bowls and sprinkle with parsley.
+  tips: If the soup is too thick, add a little water or stock. A bit of grated ginger added with the carrot makes it taste fresher.

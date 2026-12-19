@@ -1,0 +1,77 @@
+slug: chicken_strips_with_rice
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+  - kids
+image_prompt: A white plate with golden paprika chicken strips and onion next to a mound of fluffy white rice.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+    note_cs: nakrájená na nudličky
+    note_en: cut into strips
+  - ingredient: rice_white
+    qty: 300
+    unit: g
+  - ingredient: water
+    qty: 600
+    unit: ml
+    note_cs: na rýži
+    note_en: for the rice
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na proužky
+    note_en: sliced
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Kuřecí nudličky s rýží
+  summary: Rychlá večeře pro celou rodinu. Kuřecí nudličky s cibulí a paprikou, k tomu nadýchaná rýže.
+  steps:
+    - text: Rýži propláchni v sítku studenou vodou, dej ji do hrnce, zalij vodou a přidej špetku soli.
+    - text: Přiveď k varu, přikryj pokličkou, stáhni plamen na minimum a vař 15 minut.
+      timer_sec: 900
+    - text: Mezitím kuřecí prsa osuš papírovou utěrkou a nakrájej na nudličky široké asi 1 cm. Osol, opepři a posyp paprikou.
+    - text: Na pánvi rozehřej olej na středním plameni a smaž na něm cibuli 3 minuty, dokud nezměkne.
+      timer_sec: 180
+    - text: Přidej kuřecí nudličky a česnek a za občasného míchání je opékej 6–7 minut, dokud nejsou zlaté a uvnitř bílé, bez růžové barvy.
+      timer_sec: 420
+    - text: Uvařenou rýži stáhni z plotny a nech ji 5 minut stát pod pokličkou.
+      timer_sec: 300
+    - text: Rýži načechraj vidličkou a podávej s kuřecími nudličkami.
+  tips: Pod pokličku během vaření rýže nenakukuj, unikla by pára a rýže by zůstala tvrdá. K jídlu se hodí okurkový salát.
+en:
+  title: Chicken strips with rice
+  summary: A quick dinner for the whole family. Chicken strips with onion and paprika, served with fluffy rice.
+  steps:
+    - text: Rinse the rice in a sieve under cold water, put it in a pot, add the water and a pinch of salt.
+    - text: Bring to a boil, cover with a lid, turn the heat down to the lowest setting and cook for 15 minutes.
+      timer_sec: 900
+    - text: Meanwhile, pat the chicken dry with a paper towel and cut it into strips about 1 cm wide. Season with salt, pepper and paprika.
+    - text: Heat the oil in a pan over medium heat and fry the onion for 3 minutes, until soft.
+      timer_sec: 180
+    - text: Add the chicken strips and garlic and fry for 6–7 minutes, stirring now and then, until golden and white inside with no pink.
+      timer_sec: 420
+    - text: Take the cooked rice off the heat and let it stand covered for 5 minutes.
+      timer_sec: 300
+    - text: Fluff the rice with a fork and serve with the chicken strips.
+  tips: Do not lift the lid while the rice cooks, or the steam escapes and the rice stays hard. A cucumber salad goes well with this.

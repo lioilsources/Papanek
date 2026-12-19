@@ -1,0 +1,79 @@
+slug: fattoush_salad
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 5
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - quick
+  - side
+  - no_oven
+image_prompt: A plate of colourful fattoush salad with crisp toasted pita pieces, tomatoes, cucumber, radishes, lettuce and herbs dusted with red sumac.
+ingredients:
+  - ingredient: pita
+    qty: 2
+    unit: ks
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+  - ingredient: romaine_lettuce
+    qty: 1
+    unit: hlava
+  - ingredient: tomato
+    qty: 3
+    unit: ks
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+  - ingredient: radish
+    qty: 6
+    unit: ks
+  - ingredient: red_onion
+    qty: 0.5
+    unit: ks
+  - ingredient: fresh_mint
+    qty: 1
+    unit: hrst
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+  - ingredient: sumac
+    qty: 2
+    unit: lzicka
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Fattoush
+  summary: Svěží libanonský salát z čerstvé zeleniny, bylinek a křupavých kousků opečené pity, ochucený citronem a kyselkavým sumakem.
+  steps:
+    - text: Pitu natrhej nebo nakrájej na kousky asi 3 cm velké a promíchej je s 1 lžící oleje.
+    - text: Opékej je na pánvi na středním plameni asi 5 minut a obracej, dokud nejsou zlaté a křupavé. Pak je nech vychladnout.
+      timer_sec: 300
+    - text: Salát nakrájej na proužky. Rajčata, okurku a ředkvičky nakrájej na kousky velké jako sousto.
+    - text: Červenou cibuli nakrájej na tenká půlkolečka.
+    - text: Mátu a petrželku nahrubo nasekej.
+    - text: Vymačkej citron a šťávu prošlehej se zbylým olejem, polovinou sumaku, solí a pepřem.
+    - text: Zeleninu a bylinky dej do velké mísy a přelij je zálivkou.
+    - text: Přidej kousky pity, opatrně promíchej a posyp zbylým sumakem. Podávej hned, dokud je pita křupavá.
+  tips: Pitu přimíchej až těsně před podáváním, jinak v zálivce změkne. Sumak dodává kyselou chuť; když ho nemáš, přidej víc citronu.
+en:
+  title: Fattoush salad
+  summary: A fresh Lebanese salad of raw vegetables, herbs and crisp pieces of toasted pita, dressed with lemon and tangy sumac.
+  steps:
+    - text: Tear or cut the pita into pieces about 3 cm across and toss them with 1 tablespoon of oil.
+    - text: Toast them in a pan over medium heat for about 5 minutes, turning, until golden and crisp. Then let them cool.
+      timer_sec: 300
+    - text: Slice the lettuce into strips. Cut the tomatoes, cucumber and radishes into bite-sized pieces.
+    - text: Slice the red onion into thin half-moons.
+    - text: Roughly chop the mint and parsley.
+    - text: Squeeze the lemon and whisk the juice with the remaining oil, half of the sumac, salt and pepper.
+    - text: Put the vegetables and herbs in a large bowl and pour over the dressing.
+    - text: Add the pita pieces, toss gently and sprinkle with the remaining sumac. Serve right away while the pita is crisp.
+  tips: Add the pita just before serving, or it will go soft in the dressing. Sumac gives a sour flavour; if you do not have it, add more lemon.

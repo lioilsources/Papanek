@@ -1,0 +1,78 @@
+slug: potato_dumplings_with_sauerkraut_and_bacon
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 25
+cook_min: 25
+servings: 4
+tags:
+  - main
+  - budget
+  - no_oven
+image_prompt: Small soft potato dumplings tossed with braised sauerkraut, onion and crispy smoked bacon cubes on a plate.
+ingredients:
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: syrové, moučné
+    note_en: raw, floury
+  - ingredient: flour_coarse
+    qty: 250
+    unit: g
+    note_cs: nebo polohrubá
+    note_en: or semi-coarse flour
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: sauerkraut
+    qty: 500
+    unit: g
+  - ingredient: smoked_pork_belly
+    qty: 200
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: caraway
+    qty: 1
+    unit: lzicka
+  - ingredient: water
+    qty: 100
+    unit: ml
+  - ingredient: black_pepper
+cs:
+  title: Strapačky se zelím
+  summary: Drobné noky ze syrových strouhaných brambor promíchané s dušeným kysaným zelím a opečeným uzeným bůčkem. Poctivé jídlo z Valašska a Slovenska.
+  steps:
+    - text: Bůček nakrájej na kostičky a cibuli nadrobno. Zelí nech okapat a, je-li hodně kyselé, krátce ho propláchni.
+    - text: Na velké pánvi opékej bůček na středním ohni 6 minut, až pustí tuk a je křupavý. Přidej cibuli a smaž ji 4 minuty dozlatova.
+      timer_sec: 600
+    - text: Přidej zelí, kmín a vodu, přikryj pokličkou a duš na mírném ohni 15 minut. Občas promíchej.
+      timer_sec: 900
+    - text: Mezitím ve velkém hrnci přiveď k varu osolenou vodu.
+    - text: Brambory oloupej a nastrouhej najemno. Hned je smíchej s vejcem, solí a moukou na husté lepivé těsto. Brambory jinak zčernají.
+    - text: Těsto po částech dej na prkénko a nožem z jeho okraje seškrabávej do vroucí vody malé kousky. Nůž namáčej ve vodě, těsto se pak nelepí.
+    - text: Vař noky 3–4 minuty od chvíle, kdy vyplavou na hladinu. Pak je vyndej děrovanou lžící a nech okapat.
+      timer_sec: 210
+    - text: Noky přidej do pánve se zelím, opepři a dobře promíchej. Dochuť solí a podávej horké.
+  tips: Rychlejší je strouhat těsto přes struhadlo na halušky, pokud ho máš. Těsto připrav až těsně před vařením, strouhané brambory rychle tmavnou.
+en:
+  title: Potato dumplings with sauerkraut and bacon
+  summary: Small dumplings of raw grated potato tossed with braised sauerkraut and crispy smoked pork belly. Hearty fare from Wallachia and Slovakia.
+  steps:
+    - text: Dice the pork belly and finely chop the onion. Drain the sauerkraut and, if it is very sour, rinse it briefly.
+    - text: Fry the pork belly in a large pan over medium heat for 6 minutes until it releases its fat and is crisp. Add the onion and fry for 4 minutes until golden.
+      timer_sec: 600
+    - text: Add the sauerkraut, caraway and water, cover and braise over low heat for 15 minutes, stirring occasionally.
+      timer_sec: 900
+    - text: Meanwhile, bring a large pot of salted water to a boil.
+    - text: Peel the potatoes and grate them finely. Mix them straight away with the egg, salt and flour into a thick sticky dough, or the potatoes will turn black.
+    - text: Put some dough on a chopping board and scrape small pieces off its edge with a knife into the boiling water. Dip the knife in the water so the dough does not stick.
+    - text: Cook the dumplings for 3–4 minutes from when they float to the surface. Then lift them out with a slotted spoon and let them drain.
+      timer_sec: 210
+    - text: Add the dumplings to the pan with the sauerkraut, season with pepper and mix well. Season with salt and serve hot.
+  tips: If you have a dumpling (spaetzle) grater, pressing the dough through it is quicker. Make the dough right before cooking; grated potatoes darken fast.

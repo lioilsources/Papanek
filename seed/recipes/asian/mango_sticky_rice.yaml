@@ -1,0 +1,79 @@
+slug: mango_sticky_rice
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 15
+cook_min: 30
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - dessert
+  - no_oven
+image_prompt: A plate of glossy white sticky rice next to slices of ripe yellow mango, drizzled with thick coconut sauce and sprinkled with sesame seeds.
+ingredients:
+  - ingredient: rice_glutinous
+    qty: 250
+    unit: g
+  - ingredient: coconut_milk
+    qty: 400
+    unit: ml
+    note_cs: plnotučné, 300 ml do rýže, 100 ml na přelití
+    note_en: full-fat, 300 ml for the rice, 100 ml for drizzling
+  - ingredient: sugar
+    qty: 70
+    unit: g
+    note_cs: 60 g do rýže, 10 g do omáčky
+    note_en: 60 g for the rice, 10 g for the sauce
+  - ingredient: salt
+    qty: 2
+    unit: stipka
+  - ingredient: cornstarch
+    qty: 1
+    unit: lzicka
+  - ingredient: mango
+    qty: 2
+    unit: ks
+    note_cs: zralá
+    note_en: ripe
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzicka
+    optional: true
+    note_cs: opražený
+    note_en: toasted
+cs:
+  title: Mango s lepkavou rýží
+  summary: Thajský dezert z lepkavé rýže prosáklé sladkým kokosovým mlékem se zralým mangem. Rýži je potřeba předem namočit.
+  steps:
+    - text: Rýži propláchni ve studené vodě, dokud voda nebude čirá. Zalij ji čistou vodou a nech namočenou aspoň 4 hodiny, nejlépe přes noc.
+      timer_sec: 14400
+    - text: Do hrnce nalij asi 5 cm vody a přiveď k varu. Do kovového cedníku dej utěrku, nasyp na ni scezenou rýži a cedník postav nad vroucí vodu tak, aby se jí nedotýkal.
+    - text: Přikryj pokličkou a vař v páře 25 minut, v polovině rýži v utěrce obrať. Hotová je, když je průsvitná a měkká.
+      timer_sec: 1500
+    - text: Mezitím v hrnci zahřej 300 ml kokosového mléka s 60 g cukru a špetkou soli, dokud se cukr nerozpustí. Nevař.
+    - text: Horkou rýži přendej do mísy, zalij teplým kokosovým mlékem, promíchej, přikryj a nech 20 minut stát, aby mléko nasála.
+      timer_sec: 1200
+    - text: Na omáčku smíchej zbylé kokosové mléko, 10 g cukru, špetku soli a škrob a za stálého míchání zahřívej asi 2 minuty, až zhoustne.
+      timer_sec: 120
+    - text: Mango oloupej, odkroj dužinu od pecky a nakrájej ji na plátky.
+    - text: Na talíř dej rýži, vedle mango, přelij omáčkou a posyp sezamem.
+  tips: Obyčejná rýže se lepkavou nahradit nedá, koupíš ji v asijských obchodech jako glutinous nebo sticky rice. Rýži podávej vlažnou, v lednici ztvrdne.
+en:
+  title: Mango sticky rice
+  summary: A Thai dessert of sticky rice soaked in sweet coconut milk with ripe mango. The rice needs soaking ahead.
+  steps:
+    - text: Rinse the rice in cold water until the water runs clear. Cover with fresh water and leave to soak for at least 4 hours, ideally overnight.
+      timer_sec: 14400
+    - text: Pour about 5 cm of water into a pot and bring it to the boil. Line a metal sieve with a tea towel, spread the drained rice on it and set the sieve over the boiling water so it does not touch it.
+    - text: Cover with a lid and steam for 25 minutes, turning the rice over in the towel halfway. It is done when translucent and soft.
+      timer_sec: 1500
+    - text: Meanwhile, warm 300 ml of coconut milk with 60 g of sugar and a pinch of salt in a pan until the sugar dissolves. Do not boil.
+    - text: Transfer the hot rice to a bowl, pour over the warm coconut milk, stir, cover and leave for 20 minutes to soak it up.
+      timer_sec: 1200
+    - text: For the sauce, mix the remaining coconut milk, 10 g of sugar, a pinch of salt and the cornstarch and heat for about 2 minutes, stirring all the time, until thick.
+      timer_sec: 120
+    - text: Peel the mango, cut the flesh off the stone and slice it.
+    - text: Put the rice on a plate with the mango beside it, pour over the sauce and sprinkle with sesame seeds.
+  tips: Ordinary rice cannot replace sticky rice; look for glutinous or sticky rice in Asian shops. Serve the rice lukewarm; it hardens in the fridge.

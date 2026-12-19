@@ -1,0 +1,85 @@
+slug: ramen_in_a_jar
+pack: quick
+cuisine: quick
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 10
+servings: 2
+tags:
+  - quick
+  - soup
+  - main
+  - meal_prep
+image_prompt: A bowl of steaming noodle soup with thin noodles, grated carrot, spinach, a halved soft-boiled egg and spring onion, next to the glass jar it was made in.
+ingredients:
+  - ingredient: rice_noodles
+    qty: 100
+    unit: g
+    note_cs: tenké, které stačí zalít vroucí vodou
+    note_en: thin ones that only need soaking in boiling water
+  - ingredient: miso_paste
+    qty: 2
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: ginger_paste
+    qty: 1
+    unit: lzicka
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nastrouhaná nahrubo
+    note_en: coarsely grated
+  - ingredient: spinach
+    qty: 2
+    unit: hrst
+    note_cs: baby špenát
+    note_en: baby spinach
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: water
+    qty: 800
+    unit: ml
+    note_cs: vroucí, až při jídle
+    note_en: boiling, when you eat
+cs:
+  title: Nudlová polévka ve skleničce
+  summary: Instantní polévka, kterou si poskládáš sám do sklenice. Ráno ji vezmeš s sebou a v práci ji jen zaliješ vroucí vodou.
+  steps:
+    - text: Vejce vlož do vroucí vody a vař 7 minut, aby žloutek zůstal měkký.
+      timer_sec: 420
+    - text: Vejce zchlaď studenou vodou, oloupej je a rozkroj napůl.
+    - text: Připrav dvě sklenice s víčkem o objemu aspoň 0,7 l. Na dno každé dej polovinu miso pasty, sójové omáčky, zázvoru a sezamového oleje.
+    - text: Na pastu dej polovinu nudlí, můžeš je nalámat.
+    - text: Navrch vrstvi mrkev, špenát, jarní cibulku a půlky vejce.
+    - text: Sklenice zavři a dej do lednice. Vydrží tam dva dny.
+    - text: Když chceš jíst, vyndej vejce stranou, zalij obsah sklenice 400 ml vroucí vody, zavři a nech 5 minut stát.
+      timer_sec: 300
+    - text: Polévku důkladně promíchej, aby se pasta rozpustila, vrať vejce a jez ze sklenice nebo z misky.
+  tips: Sklenice po zalití pálí, drž ji utěrkou. Místo rýžových nudlí můžeš použít instantní nudle bez sáčku s kořením.
+en:
+  title: Ramen in a jar
+  summary: An instant noodle soup you put together yourself in a jar. Take it with you in the morning and just add boiling water at work.
+  steps:
+    - text: Put the eggs into boiling water and cook for 7 minutes so the yolks stay soft.
+      timer_sec: 420
+    - text: Cool the eggs in cold water, peel them and cut them in half.
+    - text: Get two jars with lids of at least 0.7 l. Put half of the miso paste, soy sauce, ginger and sesame oil at the bottom of each.
+    - text: Add half of the noodles on top of the paste; you can break them up.
+    - text: Layer the carrot, spinach, spring onion and egg halves on top.
+    - text: Close the jars and put them in the fridge. They keep there for two days.
+    - text: When you want to eat, take the egg out, pour 400 ml of boiling water into the jar, close it and let it stand for 5 minutes.
+      timer_sec: 300
+    - text: Stir the soup well so the paste dissolves, put the egg back and eat from the jar or a bowl.
+  tips: The jar gets hot after you pour in the water, so hold it with a towel. Instead of rice noodles you can use instant noodles without the seasoning sachet.

@@ -1,0 +1,77 @@
+slug: chicken_with_lemon_and_olives
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 35
+servings: 4
+tags:
+  - main
+  - one_pot
+  - no_oven
+image_prompt: A plate of golden braised chicken thighs with lemon slices, green olives and a little sauce, sprinkled with parsley.
+ingredients:
+  - ingredient: chicken_thigh
+    qty: 8
+    unit: ks
+    note_cs: vykostěná, bez kůže
+    note_en: boneless, skinless
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+  - ingredient: green_olives
+    qty: 100
+    unit: g
+    note_cs: bez pecek
+    note_en: pitted
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: chicken_stock
+    qty: 150
+    unit: ml
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Kuře s citronem a olivami
+  summary: Kuřecí stehna dušená na pánvi s citronem, česnekem a zelenými olivami. Šťávu vytři chlebem nebo podávej s rýží.
+  steps:
+    - text: Stehna osuš papírovou utěrkou, osol, opepři a posyp oreganem.
+    - text: Česnek nakrájej na plátky. Citron rozpul, z jedné poloviny vymačkej šťávu a druhou nakrájej na tenké plátky.
+    - text: Ve velké pánvi rozehřej olej na středním plameni a stehna opékej 4 minuty z každé strany dozlatova.
+      timer_sec: 480
+    - text: Přendej stehna na talíř.
+    - text: Do pánve dej česnek a míchej asi půl minuty, dokud nezavoní. Nesmí zhnědnout.
+    - text: Přilij vývar a citronovou šťávu a vařečkou seškrab ze dna připečené kousky.
+    - text: Vrať stehna do pánve, přidej olivy a plátky citronu.
+    - text: Přikryj pokličkou a duš na mírném plameni 20 minut, dokud maso uvnitř není bílé, bez růžové barvy, a nepouští čirou šťávu.
+      timer_sec: 1200
+    - text: Posyp nasekanou petrželkou a podávej rovnou z pánve.
+  tips: Olivy jsou slané, proto omáčku dosol až nakonec po ochutnání. Když je šťávy málo, přilij trochu vody.
+en:
+  title: Chicken with lemon and olives
+  summary: Chicken thighs braised in a pan with lemon, garlic and green olives. Mop up the sauce with bread or serve with rice.
+  steps:
+    - text: Pat the thighs dry with paper towel, season with salt and pepper and sprinkle with oregano.
+    - text: Slice the garlic. Halve the lemon, squeeze the juice from one half and slice the other half thinly.
+    - text: Heat the oil in a large pan over medium heat and brown the thighs for 4 minutes per side.
+      timer_sec: 480
+    - text: Move the thighs to a plate.
+    - text: Add the garlic to the pan and stir for about half a minute, until fragrant. It must not brown.
+    - text: Pour in the stock and lemon juice and scrape up the browned bits from the bottom with a wooden spoon.
+    - text: Return the thighs to the pan and add the olives and lemon slices.
+    - text: Cover and simmer over low heat for 20 minutes, until the chicken is white inside with no pink and the juices run clear.
+      timer_sec: 1200
+    - text: Sprinkle with chopped parsley and serve straight from the pan.
+  tips: Olives are salty, so taste the sauce before adding more salt at the end. If there is too little sauce, add a splash of water.

@@ -1,0 +1,113 @@
+slug: bibimbap
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 2
+prep_min: 30
+cook_min: 25
+servings: 4
+tags:
+  - main
+image_prompt: A bowl of bibimbap with white rice topped with separate piles of carrot, zucchini, spinach, mushrooms and beef, a fried egg in the centre and a dab of red gochujang.
+ingredients:
+  - ingredient: rice_white
+    qty: 300
+    unit: g
+  - ingredient: water
+    qty: 450
+    unit: ml
+    note_cs: na rýži
+    note_en: for the rice
+  - ingredient: ground_beef
+    qty: 300
+    unit: g
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: sesame_oil
+    qty: 2
+    unit: lzice
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké nudličky
+    note_en: cut into thin matchsticks
+  - ingredient: zucchini
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké nudličky
+    note_en: cut into thin matchsticks
+  - ingredient: spinach
+    qty: 200
+    unit: g
+  - ingredient: button_mushroom
+    qty: 150
+    unit: g
+    note_cs: nakrájené na plátky
+    note_en: sliced
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: gochujang
+    qty: 4
+    unit: lzice
+    note_cs: korejská pálivá pasta
+    note_en: Korean chilli paste
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzice
+    optional: true
+  - ingredient: salt
+cs:
+  title: Bibimbap
+  summary: Korejská miska rýže s hromádkami zeleniny, hovězím a sázeným vejcem. Až u stolu ji promícháš s pálivou pastou gochujang.
+  steps:
+    - text: Rýži propláchni ve studené vodě, dokud voda nebude čirá. Zalij ji 450 ml vody, přiveď k varu, přikryj a vař na nejmírnějším plameni 15 minut. Pak nech 10 minut stát pod pokličkou.
+      timer_sec: 900
+    - text: Špenát spař 30 sekund ve vroucí vodě, slij, vymačkej z něj vodu a promíchej se lžičkou sezamového oleje a špetkou soli.
+      timer_sec: 30
+    - text: V pánvi rozehřej lžíci slunečnicového oleje a opékej mrkev s cuketou asi 3 minuty, aby změkly, ale zůstaly křupavé. Osol a dej stranou.
+      timer_sec: 180
+    - text: Na stejné pánvi opeč žampiony asi 4 minuty dozlatova, osol a dej stranou.
+      timer_sec: 240
+    - text: Do pánve dej mleté maso a opékej ho asi 6 minut, rozmělňuj ho vařečkou, dokud nebude celé hnědé a bez růžových míst.
+      timer_sec: 360
+    - text: K masu přidej sójovou omáčku, cukr, česnek a lžíci sezamového oleje a míchej ještě minutu.
+      timer_sec: 60
+    - text: Na zbylém oleji usmaž 4 sázená vejce asi 3 minuty, aby bílek ztuhl a žloutek zůstal tekutý.
+      timer_sec: 180
+    - text: Rýži rozděl do misek. Navrch rozlož zeleninu a maso v oddělených hromádkách a doprostřed polož vejce.
+    - text: Přidej lžíci gochujangu, posyp sezamem a před jídlem vše pořádně promíchej.
+  tips: Gochujang je dost pálivý, dětem dej jen trochu nebo ho podávej zvlášť. Zeleninu můžeš obměnit podle toho, co máš doma, třeba fazolovými klíčky.
+en:
+  title: Bibimbap
+  summary: A Korean rice bowl topped with piles of vegetables, beef and a fried egg. You mix it with spicy gochujang paste at the table.
+  steps:
+    - text: Rinse the rice in cold water until the water runs clear. Add 450 ml of water, bring to the boil, cover and cook over the lowest heat for 15 minutes. Then leave it covered for 10 minutes.
+      timer_sec: 900
+    - text: Blanch the spinach in boiling water for 30 seconds, drain, squeeze out the water and toss with a teaspoon of sesame oil and a pinch of salt.
+      timer_sec: 30
+    - text: Heat a tablespoon of sunflower oil in a frying pan and stir-fry the carrot and zucchini for about 3 minutes so they soften but stay crisp. Salt them and set aside.
+      timer_sec: 180
+    - text: In the same pan, fry the mushrooms for about 4 minutes until golden, salt them and set aside.
+      timer_sec: 240
+    - text: Add the minced beef to the pan and fry for about 6 minutes, breaking it up with a spoon, until it is browned all over with no pink left.
+      timer_sec: 360
+    - text: Add the soy sauce, sugar, garlic and a tablespoon of sesame oil to the beef and stir for another minute.
+      timer_sec: 60
+    - text: Fry 4 eggs in the remaining oil for about 3 minutes, until the whites are set and the yolks still runny.
+      timer_sec: 180
+    - text: Divide the rice between bowls. Arrange the vegetables and beef on top in separate piles and place an egg in the middle.
+    - text: Add a spoonful of gochujang, sprinkle with sesame seeds and mix everything well before eating.
+  tips: Gochujang is quite hot, so give children only a little or serve it on the side. Swap the vegetables for whatever you have, such as bean sprouts.

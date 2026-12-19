@@ -1,0 +1,67 @@
+slug: strawberry_crumble
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - dessert
+  - baking
+  - kids
+  - vegetarian
+image_prompt: A portion of warm strawberry crumble with a golden crumbly topping and bubbling red fruit on a white plate.
+ingredients:
+  - ingredient: strawberry
+    qty: 500
+    unit: g
+  - ingredient: sugar
+    qty: 130
+    unit: g
+    note_cs: 50 g do náplně, 80 g do drobenky
+    note_en: 50 g for the filling, 80 g for the crumble
+  - ingredient: cornstarch
+    qty: 1
+    unit: lzice
+  - ingredient: flour_plain
+    qty: 150
+    unit: g
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: studené, nakrájené na kostičky
+    note_en: cold, cubed
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Jahodový koláč s drobenkou
+  summary: Šťavnaté jahody zapečené pod křupavou máslovou drobenkou. Teplý dezert, u kterého děti rády mačkají drobenku.
+  steps:
+    - text: Předehřej troubu na 180 °C.
+    - text: Jahody omyj, odstraň zelené lístky a nakrájej je na poloviny nebo čtvrtky.
+    - text: V zapékací míse asi 20 × 20 cm smíchej jahody s 50 g cukru a škrobem a rozlož je v rovné vrstvě.
+    - text: Ve velké míse smíchej mouku, 80 g cukru a sůl.
+    - text: Přidej studené máslo a prsty ho s moukou rozmělni, dokud nevzniknou hrudky velké jako hrášek.
+    - text: Rovnoměrně posyp drobenkou jahody, netlač ji.
+    - text: Peč 30–35 minut, dokud drobenka nezezlátne a šťáva u okrajů nebublá.
+      timer_sec: 2100
+    - text: Nech koláč 10 minut zchladnout, náplň je velmi horká. Podávej teplý.
+      timer_sec: 600
+  tips: Používej studené máslo, drobenka bude křupavější. Mražené jahody nerozmrazuj a peč o 10 minut déle.
+en:
+  title: Strawberry crumble
+  summary: Juicy strawberries baked under a crunchy buttery crumble. A warm dessert where kids love rubbing the crumble together.
+  steps:
+    - text: Preheat the oven to 180 °C.
+    - text: Wash the strawberries, remove the green tops and cut them into halves or quarters.
+    - text: In a baking dish of about 20 × 20 cm, mix the strawberries with 50 g of sugar and the cornstarch and spread them in an even layer.
+    - text: In a large bowl, mix the flour, 80 g of sugar and the salt.
+    - text: Add the cold butter and rub it into the flour with your fingertips until you have pea-sized lumps.
+    - text: Scatter the crumble evenly over the strawberries without pressing it down.
+    - text: Bake for 30–35 minutes until the crumble is golden and the juices bubble at the edges.
+      timer_sec: 2100
+    - text: Let it cool for 10 minutes, as the filling is very hot. Serve warm.
+      timer_sec: 600
+  tips: Use cold butter for a crunchier crumble. Do not thaw frozen strawberries; just bake 10 minutes longer.

@@ -1,0 +1,76 @@
+slug: saltimbocca
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 15
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: Thin golden veal escalopes topped with prosciutto and crisp sage leaves in a glossy butter and wine sauce on a plate.
+ingredients:
+  - ingredient: veal
+    qty: 8
+    unit: ks
+    note_cs: tenké řízky z kýty, celkem asi 500 g
+    note_en: thin escalopes from the leg, about 500 g in total
+  - ingredient: prosciutto
+    qty: 8
+    unit: platek
+  - ingredient: fresh_sage
+    qty: 8
+    unit: ks
+    note_cs: velké lístky
+    note_en: large leaves
+  - ingredient: flour_plain
+    qty: 30
+    unit: g
+    note_cs: na poprášení
+    note_en: for dusting
+  - ingredient: butter
+    qty: 50
+    unit: g
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+  - ingredient: white_wine
+    qty: 100
+    unit: ml
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Saltimbocca
+  summary: Tenké telecí řízky s prosciuttem a šalvějí, rychle opečené na másle a podlité bílým vínem. Saltimbocca znamená „skoč do pusy“.
+  steps:
+    - text: Řízky přikryj fólií a naklepej je na tloušťku asi půl centimetru. Opepři je; nesol je, prosciutto je slané.
+    - text: Na každý řízek polož plátek prosciutta a lístek šalvěje a připíchni je párátkem.
+    - text: Řízky z masové strany lehce poprach moukou.
+    - text: Na velké pánvi rozehřej olej s polovinou másla, až máslo zpění.
+    - text: Opékej řízky stranou s prosciuttem dolů asi 1 minutu, dokud prosciutto nezkřupne.
+      timer_sec: 60
+    - text: Otoč je a opékej ještě 2 minuty. Maso je hotové, když je uvnitř světlé, bez růžové barvy. Dej je na teplý talíř.
+      timer_sec: 120
+    - text: Do pánve vlij víno a vařečkou seškrab opečené zbytky. Vař 2 minuty, aby se víno zredukovalo na polovinu.
+      timer_sec: 120
+    - text: Stáhni pánev z ohně, vmíchej zbylé máslo, aby omáčka zhoustla, a přelij jí řízky. Párátka před jídlem vyndej.
+  tips: Opékej po dávkách, ať se řízky v pánvi nemačkají. Místo telecího můžeš použít tenké plátky kuřecích nebo krůtích prsou, opékej je o minutu déle.
+en:
+  title: Saltimbocca
+  summary: Thin veal escalopes with prosciutto and sage, quickly fried in butter and finished with white wine. Saltimbocca means “jump into the mouth”.
+  steps:
+    - text: Cover the escalopes with cling film and pound them to about half a centimetre thick. Season with pepper; do not salt them, the prosciutto is salty.
+    - text: Lay a slice of prosciutto and a sage leaf on each escalope and pin them with a toothpick.
+    - text: Lightly dust the meat side of the escalopes with flour.
+    - text: Heat the oil with half the butter in a large pan until the butter foams.
+    - text: Fry the escalopes prosciutto side down for about 1 minute, until the prosciutto is crisp.
+      timer_sec: 60
+    - text: Turn them and fry for another 2 minutes. The meat is done when it is pale inside with no pink. Move them to a warm plate.
+      timer_sec: 120
+    - text: Pour the wine into the pan and scrape up the browned bits with a wooden spoon. Simmer for 2 minutes until reduced by half.
+      timer_sec: 120
+    - text: Take the pan off the heat, stir in the rest of the butter to thicken the sauce and pour it over the escalopes. Remove the toothpicks before eating.
+  tips: Fry in batches so the escalopes are not crowded. Instead of veal, you can use thin slices of chicken or turkey breast; fry them a minute longer.

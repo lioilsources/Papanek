@@ -1,0 +1,73 @@
+slug: tiramisu_in_a_glass
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 0
+servings: 4
+tags:
+  - dessert
+  - no_oven
+image_prompt: A glass of layered tiramisu with coffee-soaked ladyfingers and mascarpone cream, dusted with cocoa, standing on a small plate.
+ingredients:
+  - ingredient: mascarpone
+    qty: 250
+    unit: g
+    note_cs: vychlazené
+    note_en: chilled
+  - ingredient: whipping_cream
+    qty: 200
+    unit: ml
+    note_cs: aspoň 33 % tuku, vychlazená
+    note_en: at least 33 % fat, chilled
+  - ingredient: powdered_sugar
+    qty: 50
+    unit: g
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+    optional: true
+  - ingredient: coffee
+    qty: 200
+    unit: ml
+    note_cs: silná, uvařená a vychladlá
+    note_en: strong, brewed and cooled
+  - ingredient: ladyfingers
+    qty: 16
+    unit: ks
+    note_cs: cukrářské piškoty
+    note_en: sponge fingers
+  - ingredient: cocoa_powder
+    qty: 2
+    unit: lzice
+    note_cs: na posypání
+    note_en: for dusting
+cs:
+  title: Rychlé tiramisu ve skleničce
+  summary: Tiramisu bez syrových vajec, poskládané rovnou do skleniček. Krém z mascarpone a šlehačky se střídá s piškoty namočenými v kávě.
+  steps:
+    - text: Ve větší míse vyšlehej studenou smetanu do tuha. Hotová je, když v ní zůstane stát šlehačka na metle.
+    - text: V druhé míse vymíchej mascarpone s moučkovým a vanilkovým cukrem dohladka.
+    - text: Šlehačku opatrně vmíchej stěrkou do mascarpone, aby krém zůstal nadýchaný.
+    - text: Kávu nalij do mělkého talíře. Piškoty v ní namáčej jen na vteřinu z každé strany a rozlámané je dávej na dno skleniček.
+    - text: Na piškoty dej polovinu krému.
+    - text: Udělej druhou vrstvu piškotů a navrch dej zbytek krému.
+    - text: Skleničky dej aspoň na 30 minut do lednice, aby piškoty změkly a krém ztuhl.
+      timer_sec: 1800
+    - text: Těsně před podáváním posyp povrch kakaem přes sítko.
+  tips: Piškoty namáčej opravdu krátce, jinak se rozmočí a krém bude plavat. Přes noc v lednici bude tiramisu ještě lepší.
+en:
+  title: Tiramisu in a glass
+  summary: Tiramisu without raw eggs, layered straight into glasses. Mascarpone and whipped cream alternate with coffee-dipped sponge fingers.
+  steps:
+    - text: In a large bowl whip the cold cream until stiff. It is ready when it holds its shape on the whisk.
+    - text: In a second bowl mix the mascarpone with the powdered and vanilla sugar until smooth.
+    - text: Gently fold the whipped cream into the mascarpone with a spatula so the cream stays light.
+    - text: Pour the coffee into a shallow dish. Dip the sponge fingers for just a second on each side, break them up and put them at the bottom of the glasses.
+    - text: Spoon half of the cream over the sponge fingers.
+    - text: Make a second layer of sponge fingers and top with the rest of the cream.
+    - text: Put the glasses in the fridge for at least 30 minutes so the sponge fingers soften and the cream sets.
+      timer_sec: 1800
+    - text: Just before serving, dust the top with cocoa through a sieve.
+  tips: Dip the sponge fingers really briefly, or they go soggy and the cream floats. After a night in the fridge the tiramisu is even better.

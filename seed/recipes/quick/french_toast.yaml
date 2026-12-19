@@ -1,0 +1,79 @@
+slug: french_toast
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - breakfast
+  - kids
+  - vegetarian
+image_prompt: A stack of golden-brown French toast slices dusted with powdered sugar and drizzled with maple syrup on a white plate.
+ingredients:
+  - ingredient: bread
+    qty: 8
+    unit: platek
+    note_cs: silnější plátky, ideálně včerejší
+    note_en: thick slices, ideally day-old
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: milk
+    qty: 150
+    unit: ml
+  - ingredient: sugar
+    qty: 2
+    unit: lzicka
+    optional: true
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+    optional: true
+  - ingredient: cinnamon
+    qty: 1
+    unit: stipka
+    optional: true
+  - ingredient: butter
+    qty: 40
+    unit: g
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: powdered_sugar
+    qty: 20
+    unit: g
+    optional: true
+    note_cs: na posypání
+    note_en: for dusting
+cs:
+  title: Francouzský toast
+  summary: Rychlá snídaně z chleba namočeného ve vajíčku s mlékem a opečeného na másle dozlatova.
+  steps:
+    - text: Do mělkého talíře rozklepni vejce a přilij mléko.
+    - text: Přidej cukr, vanilku a skořici a vše prošlehej vidličkou, aby se bílek úplně spojil se žloutkem.
+    - text: Na pánvi rozpusť na středním plameni část másla. Má lehce pěnit, ale nesmí zhnědnout.
+    - text: Plátek chleba namoč do směsi z každé strany asi na 10 sekund, aby nasákl, ale nerozmočil se.
+    - text: Namočené plátky polož na pánev a opékej 2–3 minuty, dokud nejsou zespodu zlatohnědé.
+      timer_sec: 180
+    - text: Otoč je a opékej druhou stranu další 2–3 minuty dozlatova.
+      timer_sec: 180
+    - text: Hotové toasty dej na talíř a stejně opeč zbylé plátky, vždy na kousku čerstvého másla.
+    - text: Podávej teplé, posypané moučkovým cukrem.
+  tips: Včerejší chleba nasákne směs lépe a nerozpadne se. Nedávej plamen na maximum, jinak se toast zvenku spálí a uvnitř zůstane syrový.
+en:
+  title: French toast
+  summary: A quick breakfast of bread soaked in egg and milk and fried in butter until golden.
+  steps:
+    - text: Crack the eggs into a shallow dish and pour in the milk.
+    - text: Add the sugar, vanilla and cinnamon and beat with a fork until the white and yolk are fully combined.
+    - text: Melt part of the butter in a pan over medium heat. It should foam slightly but not brown.
+    - text: Dip a slice of bread into the mixture for about 10 seconds on each side so it soaks in but does not go soggy.
+    - text: Put the soaked slices in the pan and fry for 2–3 minutes, until golden brown underneath.
+      timer_sec: 180
+    - text: Flip them and fry the other side for another 2–3 minutes until golden.
+      timer_sec: 180
+    - text: Move the finished toast to a plate and fry the remaining slices the same way, each time in a little fresh butter.
+    - text: Serve warm, dusted with powdered sugar.
+  tips: Day-old bread soaks up the mixture better and does not fall apart. Do not turn the heat to maximum, or the toast burns outside while staying raw inside.

@@ -1,0 +1,78 @@
+slug: baked_stuffed_peaches
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 4
+tags:
+  - dessert
+  - vegetarian
+image_prompt: Baked peach halves filled with a golden crumbly almond biscuit filling on a plate.
+ingredients:
+  - ingredient: peach
+    qty: 4
+    unit: ks
+    note_cs: zralé, ale pevné
+    note_en: ripe but firm
+  - ingredient: ladyfingers
+    qty: 60
+    unit: g
+    note_cs: místo amaretti, rozdrobené
+    note_en: instead of amaretti, crumbled
+  - ingredient: almonds
+    qty: 40
+    unit: g
+    note_cs: mleté
+    note_en: ground
+  - ingredient: almond_extract
+    qty: 0.5
+    unit: lzicka
+    note_cs: dodá chuť amaretti
+    note_en: gives the amaretti flavour
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+  - ingredient: egg_yolk
+    qty: 1
+    unit: ks
+  - ingredient: butter
+    qty: 30
+    unit: g
+    note_cs: změklé
+    note_en: softened
+  - ingredient: powdered_sugar
+    qty: 1
+    unit: lzice
+    optional: true
+    note_cs: na posypání
+    note_en: for dusting
+cs:
+  title: Pečené broskve s amaretti
+  summary: Půlky broskví plněné křupavou mandlovou náplní a upečené dozlatova. Klasický letní dezert z Piemontu.
+  steps:
+    - text: Předehřej troubu na 180 °C a zapékací mísu vymaž trochou másla.
+    - text: Broskve omyj, rozkroj podél rýhy na poloviny, pootoč půlkami proti sobě a vyndej pecku.
+    - text: Lžičkou z každé půlky vydlab trochu dužiny, aby vznikl důlek. Dužinu nasekej nadrobno.
+    - text: V misce smíchej rozdrobené piškoty, mleté mandle, cukr, mandlové aroma, žloutek, zbylé máslo a nasekanou dužinu.
+    - text: Náplň rozděl do důlků v broskvích a půlky polož do mísy plněnou stranou nahoru.
+    - text: Peč 25 minut, dokud broskve nezměknou a náplň nezezlátne.
+      timer_sec: 1500
+    - text: Nech je 5 minut zchladnout, posyp moučkovým cukrem a podávej teplé.
+      timer_sec: 300
+  tips: Pravé amaretti (italské mandlové sušenky) náplň ještě vylepší, dej je místo piškotů a aroma vynech. K broskvím se hodí kopeček vanilkové zmrzliny.
+en:
+  title: Baked stuffed peaches
+  summary: Peach halves filled with a crunchy almond filling and baked until golden. A classic summer dessert from Piedmont.
+  steps:
+    - text: Preheat the oven to 180 °C and grease a baking dish with a little butter.
+    - text: Wash the peaches, cut them in half along the groove, twist the halves in opposite directions and remove the stone.
+    - text: Scoop a little flesh out of each half with a teaspoon to make a hollow. Finely chop the flesh.
+    - text: In a bowl, mix the crumbled ladyfingers, ground almonds, sugar, almond extract, egg yolk, the rest of the butter and the chopped flesh.
+    - text: Spoon the filling into the hollows and place the halves in the dish filling side up.
+    - text: Bake for 25 minutes, until the peaches are soft and the filling is golden.
+      timer_sec: 1500
+    - text: Let them cool for 5 minutes, dust with powdered sugar and serve warm.
+      timer_sec: 300
+  tips: Real amaretti (Italian almond biscuits) make the filling even better; use them instead of the ladyfingers and skip the extract. A scoop of vanilla ice cream goes well with the peaches.

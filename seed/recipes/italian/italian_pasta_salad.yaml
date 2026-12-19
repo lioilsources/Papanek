@@ -1,0 +1,83 @@
+slug: italian_pasta_salad
+pack: italian
+cuisine: italian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 10
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - side
+  - no_oven
+  - meal_prep
+image_prompt: A colourful pasta salad with penne, cherry tomatoes, mozzarella balls, black olives and basil on a plate.
+ingredients:
+  - ingredient: penne
+    qty: 300
+    unit: g
+  - ingredient: cherry_tomato
+    qty: 200
+    unit: g
+    note_cs: půlené
+    note_en: halved
+  - ingredient: mozzarella
+    qty: 150
+    unit: g
+    note_cs: kuličky nebo kostičky
+    note_en: balls or cubes
+  - ingredient: black_olives
+    qty: 50
+    unit: g
+  - ingredient: red_onion
+    qty: 1
+    unit: ks
+    note_cs: jemně nakrájená
+    note_en: finely chopped
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: balsamic_vinegar
+    qty: 2
+    unit: lzice
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Těstovinový salát
+  summary: Lehký salát z penne s rajčaty, mozzarellou a olivami. Hodí se jako příloha, na piknik i do krabičky.
+  steps:
+    - text: Přiveď k varu osolenou vodu a uvař v ní penne podle obalu doskusu, tedy aby byly uprostřed ještě lehce pevné.
+      timer_sec: 600
+    - text: Těstoviny sceď, propláchni studenou vodou, aby se neslepily, a nech je okapat.
+    - text: Cherry rajčata omyj a rozkroj napůl.
+    - text: Červenou cibuli oloupej a nakrájej na velmi jemné kostičky.
+    - text: Mozzarellu nakrájej na kostičky (kuličky nech celé) a olivy na kolečka.
+    - text: Ve velké míse smíchej vychladlé těstoviny s rajčaty, cibulí, mozzarellou a olivami.
+    - text: Přidej olivový olej a balzamikový ocet, osol a opepři.
+    - text: Vše promíchej, přidej natrhanou bazalku a nech 10 minut odležet, aby se chutě spojily.
+      timer_sec: 600
+  tips: Salát můžeš udělat večer předem, jen před podáváním přidej trochu oleje, těstoviny ho přes noc nasají. Do salátu se hodí i kousky šunky nebo salámu.
+en:
+  title: Italian pasta salad
+  summary: A light penne salad with tomatoes, mozzarella and olives. Good as a side, for a picnic or a lunch box.
+  steps:
+    - text: Bring salted water to a boil and cook the penne according to the packet until al dente, still slightly firm in the middle.
+      timer_sec: 600
+    - text: Drain the pasta, rinse under cold water to prevent sticking, and let it drain well.
+    - text: Wash the cherry tomatoes and cut them in half.
+    - text: Peel the red onion and chop it into very fine cubes.
+    - text: Cut the mozzarella into cubes (leave small balls whole) and slice the olives into rounds.
+    - text: In a large bowl, combine the cooled pasta with tomatoes, onion, mozzarella, and olives.
+    - text: Add the olive oil and balsamic vinegar and season with salt and pepper.
+    - text: Toss everything, add the torn basil and let it rest for 10 minutes so the flavours come together.
+      timer_sec: 600
+  tips: You can make the salad the evening before; just add a little oil before serving, as the pasta soaks it up overnight. Pieces of ham or salami also go well in it.

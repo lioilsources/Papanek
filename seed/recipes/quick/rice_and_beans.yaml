@@ -1,0 +1,95 @@
+slug: rice_and_beans
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - one_pot
+  - budget
+  - main
+image_prompt: A plate of fluffy rice mixed with red kidney beans and sweetcorn, garnished with fresh coriander leaves.
+ingredients:
+  - ingredient: rice_white
+    qty: 250
+    unit: g
+    note_cs: propláchnutá
+    note_en: rinsed
+  - ingredient: beans_kidney_canned
+    qty: 1
+    unit: plechovka
+    note_cs: scezené a propláchnuté
+    note_en: drained and rinsed
+  - ingredient: canned_corn
+    qty: 150
+    unit: g
+    note_cs: scezená
+    note_en: drained
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 500
+    unit: ml
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+  - ingredient: coriander_leaves
+    optional: true
+    note_cs: na posypání
+    note_en: for sprinkling
+cs:
+  title: Rýže s fazolemi
+  summary: Rýže uvařená v jednom hrnci s fazolemi, kukuřicí a kořením. Levné a syté jídlo bez masa.
+  steps:
+    - text: V hrnci s pokličkou rozehřej olej a na středním plameni smaž cibuli asi 4 minuty, dokud nezesklovatí.
+      timer_sec: 240
+    - text: Přidej česnek, kmín a papriku a míchej 30 sekund, až to začne vonět.
+      timer_sec: 30
+    - text: Přisyp propláchnutou rýži a 1 minutu ji za míchání opékej s cibulí.
+      timer_sec: 60
+    - text: Přidej fazole a kukuřici, zalij vodou, osol a opepři a přiveď k varu.
+    - text: Přikryj pokličkou, stáhni plamen na minimum a vař 15 minut, dokud rýže nevsákne všechnu vodu.
+      timer_sec: 900
+    - text: Stáhni hrnec z plotny a nech ho 5 minut stát pod pokličkou.
+      timer_sec: 300
+    - text: Rýži načechraj vidličkou a podávej posypanou koriandrem.
+  tips: Kdo má rád pálivé, přidá k cibuli nakrájenou chilli papričku. K rýži se hodí lžíce zakysané smetany nebo avokádo.
+en:
+  title: Rice and beans
+  summary: Rice cooked in one pot with beans, sweetcorn and spices. A cheap, filling meat-free meal.
+  steps:
+    - text: Heat the oil in a pot with a lid and fry the onion over medium heat for about 4 minutes, until translucent.
+      timer_sec: 240
+    - text: Add the garlic, cumin and paprika and stir for 30 seconds, until fragrant.
+      timer_sec: 30
+    - text: Add the rinsed rice and toast it with the onion for 1 minute, stirring.
+      timer_sec: 60
+    - text: Add the beans and sweetcorn, pour in the water, season with salt and pepper and bring to a boil.
+    - text: Cover with the lid, turn the heat down to the lowest setting and cook for 15 minutes, until the rice has absorbed all the water.
+      timer_sec: 900
+    - text: Take the pot off the heat and let it stand covered for 5 minutes.
+      timer_sec: 300
+    - text: Fluff the rice with a fork and serve sprinkled with coriander.
+  tips: If you like it hot, add a chopped chilli pepper with the onion. A spoonful of sour cream or some avocado goes well with it.

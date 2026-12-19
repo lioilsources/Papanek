@@ -1,0 +1,103 @@
+slug: lemongrass_pork_skewers
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 50
+cook_min: 15
+servings: 4
+tags:
+- main
+image_prompt: Charred lemongrass pork skewers on a plate with rice vermicelli, lettuce, fresh herbs, cucumber and a small bowl of fish sauce dip.
+ingredients:
+- ingredient: pork_neck
+  qty: 600
+  unit: g
+  note_cs: na tenké plátky asi 3 × 5 cm
+  note_en: in thin slices about 3 × 5 cm
+- ingredient: lemongrass
+  qty: 3
+  unit: stonek
+  note_cs: jen spodní měkká část, nasekaná nadrobno
+  note_en: only the soft lower part, finely chopped
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný, 3 do marinády, 1 do omáčky
+  note_en: minced, 3 for the marinade, 1 for the sauce
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: fish_sauce
+  qty: 5
+  unit: lzice
+  note_cs: 2 lžíce do marinády, 3 do omáčky
+  note_en: 2 tbsp for the marinade, 3 for the sauce
+- ingredient: honey
+  qty: 1
+  unit: lzice
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: 1 lžíce do marinády, 2 do omáčky
+  note_en: 1 tbsp for the marinade, 2 for the sauce
+- ingredient: sunflower_oil
+  qty: 2
+  unit: lzice
+- ingredient: black_pepper
+- ingredient: lime
+  qty: 1
+  unit: ks
+  note_cs: šťáva, do omáčky
+  note_en: juice, for the sauce
+- ingredient: water
+  qty: 100
+  unit: ml
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: rice_noodles
+  qty: 300
+  unit: g
+  note_cs: tenké nudle (vermicelli)
+  note_en: thin vermicelli
+- ingredient: butter_lettuce
+  qty: 1
+  unit: hlava
+- ingredient: fresh_mint
+  qty: 1
+  unit: hrst
+- ingredient: cucumber
+  qty: 1
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+cs:
+  title: Vepřové nudličky s citronovou trávou
+  summary: Thịt nướng xả. Tenké plátky vepřové krkovice marinované v citronové trávě a rybí omáčce, napíchnuté na špejle a opečené do karamelova. K tomu nudle, salát a omáčka.
+  steps:
+  - text: Dřevěné špejle namoč do vody, aby na pánvi nebo grilu nechytly.
+  - text: V míse smíchej citronovou trávu, 3 stroužky česneku, šalotku, 2 lžíce rybí omáčky, med, lžíci cukru, olej a pepř. Vmíchej maso a nech 30 minut marinovat.
+    timer_sec: 1800
+  - text: Mezitím uvař nudle podle návodu na obalu, propláchni je studenou vodou a nech okapat.
+  - text: Na omáčku smíchej 3 lžíce rybí omáčky, 2 lžíce cukru, limetkovou šťávu, zbytek česneku a vodu a míchej, až se cukr rozpustí.
+  - text: Maso napichuj na špejle jako harmoniku, plátky nahusto vedle sebe.
+  - text: Grilovací pánev nebo gril rozpal na středně vysoký plamen. Špízy opékej 3–4 minuty z každé strany, až jsou dohněda opečené s tmavšími okraji a uvnitř už nejsou růžové.
+    timer_sec: 420
+  - text: Podávej s nudlemi, salátem, mátou a okurkou. Maso a nudle namáčej do omáčky.
+  tips: Krkovice zůstane šťavnatá, libová panenka by vyschla. Med se rychle připaluje, a když maso tmavne moc brzy, ztlum plamen.
+en:
+  title: Lemongrass pork skewers
+  summary: Thịt nướng xả. Thin slices of pork neck marinated in lemongrass and fish sauce, threaded on skewers and seared until caramelized. Served with noodles, lettuce and dipping sauce.
+  steps:
+  - text: Soak wooden skewers in water so they do not burn in the pan or on the grill.
+  - text: In a bowl, mix the lemongrass, 3 cloves of garlic, shallot, 2 tablespoons of fish sauce, the honey, a tablespoon of sugar, the oil and pepper. Stir in the pork and let it marinate for 30 minutes.
+    timer_sec: 1800
+  - text: Meanwhile, cook the noodles according to the package, rinse them with cold water and let them drain.
+  - text: For the sauce, mix 3 tablespoons of fish sauce, 2 tablespoons of sugar, the lime juice, the rest of the garlic and the water and stir until the sugar dissolves.
+  - text: Thread the meat onto the skewers like an accordion, with the slices packed closely together.
+  - text: Heat a grill pan or grill to medium-high. Cook the skewers for 3–4 minutes on each side, until well browned with darker edges and no longer pink inside.
+    timer_sec: 420
+  - text: Serve with the noodles, lettuce, mint and cucumber. Dip the meat and noodles in the sauce.
+  tips: Pork neck stays juicy, while lean tenderloin would dry out. Honey scorches quickly, so turn the heat down if the meat darkens too soon.

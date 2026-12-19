@@ -1,0 +1,51 @@
+slug: vietnamese_iced_coffee
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 5
+servings: 4
+tags:
+- quick
+- no_oven
+image_prompt: A tall glass of Vietnamese iced coffee with layers of dark coffee and creamy condensed milk over ice, on a plate beside a small metal phin filter.
+ingredients:
+- ingredient: coffee
+  qty: 60
+  unit: g
+  note_cs: mletá, tmavě pražená
+  note_en: ground, dark roast
+- ingredient: water
+  qty: 300
+  unit: ml
+  note_cs: těsně pod bodem varu
+  note_en: just off the boil
+- ingredient: condensed_milk
+  qty: 8
+  unit: lzice
+- ingredient: ice
+  qty: 400
+  unit: g
+cs:
+  title: Ledová káva s kondenzovaným mlékem
+  summary: Cà phê sữa đá. Hodně silná černá káva přelitá přes led a sladké kondenzované mléko. Ve Vietnamu se kape přes malý kovový filtr phin, doma stačí french press nebo moka.
+  steps:
+  - text: Do každé sklenice dej 2 lžíce kondenzovaného mléka.
+  - text: Kávu nasyp do french pressu a zalij ji horkou vodou. Promíchej a přiklop.
+  - text: Nech 4 minuty louhovat, pak stlač píst.
+    timer_sec: 240
+  - text: Kávu rozlij do sklenic na kondenzované mléko a dobře promíchej, až se mléko rozpustí.
+  - text: Sklenice doplň ledem, promíchej a podávej hned.
+  tips: Káva musí být mnohem silnější než obvykle, led ji naředí. S filtrem phin dej do každého asi 15 g kávy a nech ji pomalu kapat přímo do sklenice.
+en:
+  title: Vietnamese iced coffee
+  summary: Cà phê sữa đá. Very strong black coffee poured over ice and sweet condensed milk. In Vietnam it drips through a small metal phin filter; at home a French press or moka pot works fine.
+  steps:
+  - text: Put 2 tablespoons of condensed milk in each glass.
+  - text: Put the coffee in a French press and pour over the hot water. Stir and put the lid on.
+  - text: Let it steep for 4 minutes, then press the plunger.
+    timer_sec: 240
+  - text: Pour the coffee into the glasses over the condensed milk and stir well until the milk dissolves.
+  - text: Fill the glasses with ice, stir and serve right away.
+  tips: The coffee must be much stronger than usual, as the ice dilutes it. With a phin filter, use about 15 g of coffee per filter and let it drip slowly straight into the glass.

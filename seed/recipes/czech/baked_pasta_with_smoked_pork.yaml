@@ -1,0 +1,90 @@
+slug: baked_pasta_with_smoked_pork
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - main
+  - budget
+  - kids
+image_prompt: A portion of baked macaroni with diced smoked pork, set egg and a golden cheese crust on a plate next to a pickle.
+ingredients:
+  - ingredient: macaroni
+    qty: 400
+    unit: g
+  - ingredient: smoked_pork
+    qty: 300
+    unit: g
+    note_cs: bez kosti, nakrájené na kostičky
+    note_en: boneless, diced
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: milk
+    qty: 250
+    unit: ml
+  - ingredient: eidam
+    qty: 100
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: butter
+    qty: 20
+    unit: g
+    note_cs: na vymazání
+    note_en: for greasing
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: pickles
+    qty: 4
+    unit: ks
+    optional: true
+    note_cs: k podávání
+    note_en: to serve
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Zapečené těstoviny s uzeným
+  summary: Kolínka s uzeným masem a cibulkou, zalitá vejci s mlékem a zapečená pod sýrem. Klasika české jídelny, ke které patří kyselá okurka.
+  steps:
+    - text: Předehřej troubu na 190 °C a zapékací mísu vymaž máslem.
+    - text: Kolínka uvař v osolené vodě o 2 minuty kratší dobu, než je napsáno na obalu, a sceď je.
+      timer_sec: 480
+    - text: Cibuli nakrájej nadrobno. Na pánvi rozehřej olej a cibuli na středním ohni smaž asi 5 minut, až zesklovatí.
+      timer_sec: 300
+    - text: Přidej uzené maso a opékej ho 3 minuty, až začne vonět.
+      timer_sec: 180
+    - text: Těstoviny smíchej s uzeným a cibulí a rozprostři je do mísy.
+    - text: Vejce rozšlehej s mlékem, špetkou soli a pepřem a rovnoměrně je nalij na těstoviny.
+    - text: Posyp vše strouhaným sýrem.
+    - text: Peč 25 minut. Hotové je, když vejce ztuhnou a sýr je zlatavý a bublá.
+      timer_sec: 1500
+    - text: Nech 5 minut odpočinout a podávej s kyselou okurkou.
+      timer_sec: 300
+  tips: Uzené bývá slané, takže sůl do vajec přidávej opatrně. Místo uzeného masa můžeš použít šunku nebo zbytek pečeně.
+en:
+  title: Baked pasta with smoked pork
+  summary: Macaroni with smoked pork and onion, covered with eggs and milk and baked under cheese. A Czech canteen classic that goes with a pickle.
+  steps:
+    - text: Preheat the oven to 190 °C and grease a baking dish with butter.
+    - text: Cook the macaroni in salted water for 2 minutes less than the packet says and drain.
+      timer_sec: 480
+    - text: Finely chop the onion. Heat the oil in a pan and cook the onion over medium heat for about 5 minutes until translucent.
+      timer_sec: 300
+    - text: Add the smoked pork and fry it for 3 minutes until fragrant.
+      timer_sec: 180
+    - text: Mix the pasta with the pork and onion and spread it in the dish.
+    - text: Whisk the eggs with the milk, a pinch of salt and pepper and pour evenly over the pasta.
+    - text: Sprinkle the grated cheese over everything.
+    - text: Bake for 25 minutes. It is done when the eggs have set and the cheese is golden and bubbling.
+      timer_sec: 1500
+    - text: Let it rest for 5 minutes and serve with a pickle.
+      timer_sec: 300
+  tips: Smoked pork is often salty, so go easy on the salt in the eggs. You can use ham or leftover roast instead of smoked pork.

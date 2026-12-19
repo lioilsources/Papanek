@@ -1,0 +1,104 @@
+slug: vietnamese_chicken_salad
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 25
+cook_min: 25
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: A plate of Vietnamese chicken salad with shredded poached chicken, finely shredded cabbage, carrot, red onion, mint, chopped peanuts and crispy shallots.
+ingredients:
+- ingredient: chicken_breast
+  qty: 500
+  unit: g
+- ingredient: fresh_ginger
+  qty: 20
+  unit: g
+  note_cs: na plátky
+  note_en: sliced
+- ingredient: salt
+- ingredient: white_cabbage
+  qty: 400
+  unit: g
+  note_cs: na velmi tenké nudličky
+  note_en: very finely shredded
+- ingredient: carrot
+  qty: 1
+  unit: ks
+  note_cs: nastrouhaná
+  note_en: grated
+- ingredient: red_onion
+  qty: 1
+  unit: ks
+  note_cs: na tenké plátky
+  note_en: thinly sliced
+- ingredient: rice_vinegar
+  qty: 2
+  unit: lzice
+- ingredient: fish_sauce
+  qty: 3
+  unit: lzice
+- ingredient: lime
+  qty: 2
+  unit: ks
+  note_cs: šťáva
+  note_en: juice
+- ingredient: sugar
+  qty: 2
+  unit: lzice
+- ingredient: garlic
+  qty: 2
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: chili_pepper
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: nasekaná
+  note_en: chopped
+- ingredient: fresh_mint
+  qty: 1
+  unit: hrst
+- ingredient: vietnamese_coriander
+  qty: 1
+  unit: hrst
+  optional: true
+  note_cs: nebo obyčejný koriandr
+  note_en: or regular coriander
+- ingredient: peanuts
+  qty: 50
+  unit: g
+  note_cs: pražené, nahrubo nasekané
+  note_en: roasted, roughly chopped
+cs:
+  title: Kuřecí salát s mátou
+  summary: Gỏi gà, křupavý salát z jemně nakrouhaného zelí, mrkve a pošírovaného kuřete s mátou a arašídy v zálivce z rybí omáčky a limetky.
+  steps:
+  - text: Kuře dej do hrnce se zázvorem a lžičkou soli, zalij studenou vodou, aby bylo ponořené, a přiveď k varu.
+  - text: Ztlum na mírný plamen a vař 10 minut. Pak hrnec vypni, přikryj a nech kuře 10 minut dojít ve vodě. Je hotové, když je uvnitř celé bílé.
+    timer_sec: 1200
+  - text: Mezitím promíchej cibuli s octem a nech ji odležet, ztratí ostrou chuť.
+  - text: Na zálivku smíchej rybí omáčku, limetkovou šťávu, cukr, česnek a chilli a míchej, až se cukr rozpustí.
+  - text: Kuře vyndej, nech trochu vychladnout a natrhej ho prsty na tenké nudličky.
+  - text: Ve velké míse smíchej zelí, mrkev, okapanou cibuli a kuře.
+  - text: Zalij zálivkou, přidej natrhanou mátu a koriandr a dobře promíchej.
+  - text: Přendej na talíř, posyp arašídy a podávej hned.
+  tips: Zelí krouhej co nejtenčeji, salát bude křehčí. Zálivku přidávej až těsně před jídlem, jinak zelí zvadne.
+en:
+  title: Vietnamese chicken salad
+  summary: Gỏi gà, a crunchy salad of finely shredded cabbage, carrot and poached chicken with mint and peanuts in a fish sauce and lime dressing.
+  steps:
+  - text: Put the chicken in a pot with the ginger and a teaspoon of salt, cover with cold water and bring to a boil.
+  - text: Turn the heat down and simmer for 10 minutes. Then turn off the heat, cover and let the chicken finish in the water for 10 minutes. It is done when it is white all the way through.
+    timer_sec: 1200
+  - text: Meanwhile, mix the onion with the vinegar and let it sit; it loses its sharpness.
+  - text: For the dressing, mix the fish sauce, lime juice, sugar, garlic and chili and stir until the sugar dissolves.
+  - text: Lift out the chicken, let it cool a little and shred it into thin strips with your fingers.
+  - text: In a large bowl, mix the cabbage, carrot, drained onion and chicken.
+  - text: Pour over the dressing, add the torn mint and coriander and toss well.
+  - text: Transfer to a plate, sprinkle with peanuts and serve right away.
+  tips: Shred the cabbage as thinly as you can; the salad will be more tender. Add the dressing just before eating, or the cabbage will wilt.

@@ -1,0 +1,92 @@
+slug: hummus_veggie_wrap
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 0
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - vegan
+  - no_oven
+  - main
+image_prompt: Wheat tortilla wraps filled with hummus and crunchy fresh vegetables, cut in half on a white plate.
+ingredients:
+  - ingredient: tortilla_wheat
+    qty: 4
+    unit: ks
+    note_cs: velké
+    note_en: large
+  - ingredient: chickpeas_canned
+    qty: 1
+    unit: plechovka
+    note_cs: scezená, nebo 250 g hotového hummusu
+    note_en: drained, or 250 g ready-made hummus
+  - ingredient: tahini
+    qty: 2
+    unit: lzice
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+    note_cs: na šťávu
+    note_en: for juice
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 3
+    unit: lzice
+    note_cs: studená
+    note_en: cold
+  - ingredient: salt
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké proužky
+    note_en: cut into thin strips
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nastrouhaná nahrubo
+    note_en: coarsely grated
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké proužky
+    note_en: cut into thin strips
+  - ingredient: romaine_lettuce
+    qty: 4
+    unit: hrst
+    note_cs: natrhané lístky
+    note_en: torn leaves
+cs:
+  title: Hummus wrap se zeleninou
+  summary: Tortilly plné domácího hummusu a křupavé zeleniny. Rychlý veganský oběd bez vaření.
+  steps:
+    - text: Do mixéru dej cizrnu, tahini, šťávu z půlky citronu, česnek, olej, vodu a špetku soli.
+    - text: Mixuj asi 2 minuty dohladka. Když je hummus moc hustý, přidej další lžíci vody a ochutnej sůl.
+    - text: Okurku a papriku nakrájej na tenké proužky a mrkev nastrouhej nahrubo.
+    - text: Tortilly krátce prohřej na suché pánvi, asi 20 sekund z každé strany, aby byly vláčné.
+    - text: Každou tortillu namaž dvěma až třemi lžícemi hummusu, ke kraji nech 2 cm volné.
+    - text: Doprostřed dej salát a zeleninu.
+    - text: Zahni spodní okraj přes náplň, přehni boky dovnitř a pevně sroluj.
+    - text: Wrapy rozkroj šikmo napůl a podávej.
+  tips: Hotový hummus z obchodu ušetří čas, pak stačí jen nakrájet zeleninu. Když wrap neplníš moc, lépe se roluje a nerozpadá se.
+en:
+  title: Hummus veggie wrap
+  summary: Tortillas filled with homemade hummus and crunchy vegetables. A quick no-cook vegan lunch.
+  steps:
+    - text: Put the chickpeas, tahini, juice of half a lemon, garlic, oil, water and a pinch of salt in a blender.
+    - text: Blend for about 2 minutes until smooth. If the hummus is too thick, add another spoonful of water and taste for salt.
+    - text: Cut the cucumber and bell pepper into thin strips and coarsely grate the carrot.
+    - text: Warm the tortillas briefly in a dry pan, about 20 seconds per side, so they are soft.
+    - text: Spread each tortilla with two or three spoonfuls of hummus, leaving 2 cm free at the edge.
+    - text: Put the lettuce and vegetables in the middle.
+    - text: Fold the bottom edge over the filling, fold in the sides and roll up tightly.
+    - text: Cut the wraps in half diagonally and serve.
+  tips: Ready-made hummus from the shop saves time; then you only need to cut the vegetables. A wrap that is not overfilled rolls more easily and holds together.

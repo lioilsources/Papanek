@@ -1,0 +1,85 @@
+slug: apple_strudel
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 25
+cook_min: 30
+servings: 6
+tags:
+  - dessert
+  - baking
+  - vegetarian
+image_prompt: A slice of apple strudel with flaky golden pastry and a filling of apples, raisins and walnuts, dusted with powdered sugar on a plate.
+ingredients:
+  - ingredient: puff_pastry
+    qty: 1
+    unit: balicek
+    note_cs: asi 275 g, vyndej z lednice 10 minut předem
+    note_en: about 275 g, take out of the fridge 10 minutes ahead
+  - ingredient: apple
+    qty: 4
+    unit: ks
+    note_cs: kyselejší odrůda
+    note_en: a tart variety
+  - ingredient: raisins
+    qty: 50
+    unit: g
+  - ingredient: walnuts
+    qty: 40
+    unit: g
+    optional: true
+    note_cs: nasekané
+    note_en: chopped
+  - ingredient: sugar
+    qty: 3
+    unit: lzice
+  - ingredient: cinnamon
+    qty: 1
+    unit: lzicka
+  - ingredient: breadcrumbs
+    qty: 3
+    unit: lzice
+  - ingredient: butter
+    qty: 30
+    unit: g
+    note_cs: rozpuštěné
+    note_en: melted
+  - ingredient: powdered_sugar
+    qty: 1
+    unit: lzice
+    optional: true
+    note_cs: na posypání
+    note_en: for dusting
+cs:
+  title: Jablečný závin
+  summary: Křupavý závin z listového těsta s náplní z jablek, rozinek a skořice. Tradiční český dezert v jednoduché verzi pro začátečníky.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Jablka oloupej, vykroj jádřince a nakrájej je na tenké plátky nebo nastrouhej nahrubo.
+    - text: V míse smíchej jablka, rozinky, ořechy, cukr a skořici.
+    - text: Listové těsto rozbal na pečicím papíru a lehce ho rozválej do většího obdélníku.
+    - text: Prostřední pruh těsta posyp strouhankou, aby nasákla šťávu z jablek, a na ni rozlož náplň. Po stranách nech asi 3 cm volného těsta.
+    - text: Kratší konce přehni přes náplň a pak těsto pevně sroluj do závinu.
+    - text: Závin polož spojem dolů na plech, potři ho rozpuštěným máslem a nožem udělej navrchu pár šikmých zářezů, kudy bude unikat pára.
+    - text: Peč 25–30 minut, dokud není závin zlatohnědý a nafouknutý.
+      timer_sec: 1800
+    - text: Nech závin aspoň 10 minut vychladnout, posyp ho moučkovým cukrem a nakrájej.
+      timer_sec: 600
+  tips: Jablka nepřipravuj moc dopředu, pustí šťávu a těsto by zespodu změklo. Místo rozinek můžeš dát nakrájené sušené švestky.
+en:
+  title: Apple strudel
+  summary: A crisp puff pastry strudel filled with apples, raisins and cinnamon. A traditional Czech dessert in an easy beginner version.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Peel the apples, cut out the cores and slice them thinly or grate them coarsely.
+    - text: In a bowl, mix the apples, raisins, walnuts, sugar and cinnamon.
+    - text: Unroll the puff pastry on the parchment paper and roll it out lightly into a larger rectangle.
+    - text: Sprinkle breadcrumbs along the middle strip of the pastry to soak up the apple juice and spread the filling on top. Leave about 3 cm of pastry free on the sides.
+    - text: Fold the short ends over the filling, then roll the pastry up tightly into a log.
+    - text: Place the strudel seam side down on the tray, brush it with melted butter and cut a few slanted slits on top for steam to escape.
+    - text: Bake for 25–30 minutes until the strudel is golden brown and puffed.
+      timer_sec: 1800
+    - text: Let the strudel cool for at least 10 minutes, dust it with powdered sugar and slice.
+      timer_sec: 600
+  tips: Do not prepare the apples too far ahead; they release juice and the pastry would go soggy underneath. You can use chopped prunes instead of raisins.

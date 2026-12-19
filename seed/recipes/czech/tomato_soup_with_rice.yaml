@@ -1,0 +1,80 @@
+slug: tomato_soup_with_rice
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - soup
+  - budget
+  - vegetarian
+  - one_pot
+image_prompt: A bowl of smooth red tomato soup with grains of white rice, a knob of butter and chopped parsley.
+ingredients:
+  - ingredient: passata
+    qty: 500
+    unit: ml
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: vegetable_stock
+    qty: 700
+    unit: ml
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: flour_plain
+    qty: 1
+    unit: lzice
+  - ingredient: rice_white
+    qty: 80
+    unit: g
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: bay_leaf
+    qty: 1
+    unit: ks
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Rajská polévka s rýží
+  summary: Jemná nasládlá rajská polévka s rýží a máslem, jak ji znáš z jídelny. Hotová za půl hodiny z věcí, které máš ve spíži.
+  steps:
+    - text: Cibuli nakrájej nadrobno.
+    - text: V hrnci rozpusť máslo a cibuli na něm na mírném ohni smaž 5 minut, až zesklovatí.
+      timer_sec: 300
+    - text: Přisyp mouku a minutu ji za stálého míchání opékej. Pak vmíchej protlak a opékej ho další minutu.
+      timer_sec: 120
+    - text: Postupně přilij vývar a metlou rozšlehej dohladka. Přidej passatu a bobkový list.
+    - text: Přiveď k varu, přisyp propláchnutou rýži a vař na mírném ohni 15 minut, až je rýže měkká. Občas zamíchej, rýže se lepí ke dnu.
+      timer_sec: 900
+    - text: Vylov bobkový list a dochuť cukrem, solí a pepřem, aby byla polévka příjemně nasládlá.
+    - text: Podávej posypanou petrželkou.
+  tips: Polévka po vychladnutí zhoustne, protože rýže nasaje tekutinu, při ohřívání přilij vodu. Kdo chce, přidá do talíře lžíci smetany.
+en:
+  title: Tomato soup with rice
+  summary: A mild, slightly sweet tomato soup with rice and butter, just like in a school canteen. Ready in half an hour from pantry staples.
+  steps:
+    - text: Finely chop the onion.
+    - text: Melt the butter in a pot and fry the onion over low heat for 5 minutes until translucent.
+      timer_sec: 300
+    - text: Add the flour and cook it for a minute, stirring constantly. Then stir in the tomato paste and cook for another minute.
+      timer_sec: 120
+    - text: Gradually pour in the stock and whisk until smooth. Add the passata and bay leaf.
+    - text: Bring to a boil, add the rinsed rice and simmer over low heat for 15 minutes until the rice is soft. Stir now and then as rice sticks to the bottom.
+      timer_sec: 900
+    - text: Remove the bay leaf and season with sugar, salt and pepper so the soup is pleasantly sweet.
+    - text: Serve sprinkled with parsley.
+  tips: The soup thickens as it cools because the rice soaks up liquid; add water when reheating. Add a spoonful of cream to each bowl if you like.

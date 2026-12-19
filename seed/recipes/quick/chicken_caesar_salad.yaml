@@ -1,0 +1,90 @@
+slug: chicken_caesar_salad
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+image_prompt: A plate of crisp romaine lettuce with sliced golden chicken breast, crunchy croutons, shaved parmesan and creamy Caesar dressing.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 500
+    unit: g
+  - ingredient: romaine_lettuce
+    qty: 1
+    unit: hlava
+  - ingredient: bread
+    qty: 3
+    unit: platek
+    note_cs: bílý, nakrájený na kostičky
+    note_en: white, cut into cubes
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: mayonnaise
+    qty: 5
+    unit: lzice
+  - ingredient: lemon_juice_bottled
+    qty: 1
+    unit: lzice
+  - ingredient: mustard
+    qty: 1
+    unit: lzicka
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: worcestershire_sauce
+    qty: 1
+    unit: lzicka
+    optional: true
+  - ingredient: anchovy
+    qty: 2
+    unit: ks
+    optional: true
+    note_cs: rozmačkané, pro typickou chuť
+    note_en: mashed, for the classic flavour
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Kuřecí caesar salát
+  summary: Římský salát s opečeným kuřetem, křupavými krutony, parmazánem a krémovou zálivkou. Hotovo za půl hodiny.
+  steps:
+    - text: Kuřecí prsa osuš, podélně je rozkroj na dva tenčí plátky, osol a opepři.
+    - text: Na pánvi rozehřej lžíci oleje a kuře opékej na středním plameni 5–6 minut z každé strany. Uvnitř musí být bílé, bez růžové barvy.
+      timer_sec: 660
+    - text: Kuře dej na prkénko a nech 5 minut odpočinout.
+      timer_sec: 300
+    - text: Do stejné pánve dej zbylý olej a kostky chleba a za míchání je opékej asi 4 minuty, dokud nejsou zlaté a křupavé.
+      timer_sec: 240
+    - text: V misce smíchej majonézu, citronovou šťávu, hořčici, česnek, polovinu parmazánu a případně worcester a ančovičky. Když je zálivka moc hustá, přidej lžíci vody.
+    - text: Salát omyj, osuš a natrhej na kousky.
+    - text: Kuře nakrájej na proužky.
+    - text: Salát promíchej se zálivkou, rozděl na talíře, navrch dej kuře a krutony a posyp zbytkem parmazánu.
+  tips: Krutony přidávej až těsně před podáváním, aby nezvlhly. Salát musí být dobře osušený, jinak se zálivka nepřichytí.
+en:
+  title: Chicken Caesar salad
+  summary: Romaine lettuce with pan-fried chicken, crunchy croutons, parmesan and a creamy dressing. Ready in half an hour.
+  steps:
+    - text: Pat the chicken breasts dry, slice each one horizontally into two thinner fillets and season with salt and pepper.
+    - text: Heat one tablespoon of oil in a pan and fry the chicken over medium heat for 5–6 minutes on each side. It must be white inside with no pink.
+      timer_sec: 660
+    - text: Move the chicken to a board and let it rest for 5 minutes.
+      timer_sec: 300
+    - text: Put the remaining oil and the bread cubes in the same pan and fry for about 4 minutes, stirring, until golden and crisp.
+      timer_sec: 240
+    - text: In a bowl mix the mayonnaise, lemon juice, mustard, garlic, half the parmesan and the Worcestershire sauce and anchovies if using. If the dressing is too thick, add a spoonful of water.
+    - text: Wash the lettuce, dry it and tear it into pieces.
+    - text: Slice the chicken into strips.
+    - text: Toss the lettuce with the dressing, divide it between plates, top with the chicken and croutons and sprinkle with the rest of the parmesan.
+  tips: Add the croutons just before serving so they stay crisp. The lettuce must be well dried or the dressing will not cling to it.

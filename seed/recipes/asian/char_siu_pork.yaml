@@ -1,0 +1,80 @@
+slug: char_siu_pork
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 15
+cook_min: 40
+servings: 4
+tags:
+  - main
+image_prompt: Slices of glossy red-brown glazed char siu pork with caramelised edges on a plate with steamed rice and green bok choy.
+ingredients:
+  - ingredient: pork_neck
+    qty: 800
+    unit: g
+    note_cs: nakrájená podélně na pruhy silné 4 cm
+    note_en: cut lengthwise into 4 cm thick strips
+  - ingredient: hoisin_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: honey
+    qty: 3
+    unit: lzice
+    note_cs: 2 do marinády, 1 na glazování
+    note_en: 2 for the marinade, 1 for glazing
+  - ingredient: rice_wine
+    qty: 1
+    unit: lzice
+    optional: true
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: five_spice
+    qty: 0.5
+    unit: lzicka
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: water
+    qty: 200
+    unit: ml
+    note_cs: do plechu
+    note_en: for the roasting tin
+cs:
+  title: Char siu vepřové
+  summary: Kantonské pečené vepřové v lepkavé sladkoslané glazuře z hoisin omáčky a medu. Krájí se na plátky a podává s rýží.
+  steps:
+    - text: V míse smíchej hoisin, sójovou omáčku, 2 lžíce medu, rýžové víno, česnek, pět koření a sezamový olej. Odeber 3 lžíce marinády stranou na glazování.
+    - text: Pruhy masa obal ve zbylé marinádě, přikryj a nech v lednici aspoň hodinu, nejlépe přes noc.
+      timer_sec: 3600
+    - text: Předehřej troubu na 200 °C. Do pekáčku nalij vodu a polož na něj mřížku, na kterou dáš maso.
+    - text: Peč 20 minut.
+      timer_sec: 1200
+    - text: Odebranou marinádu smíchej se lžící medu. Maso otoč a potři ho glazurou.
+    - text: Peč dalších 15–20 minut, dokud okraje lehce nezkaramelizují. Rozkrojený kus musí být uvnitř bez růžové šťávy.
+      timer_sec: 1080
+    - text: Vyndej maso, nech ho 10 minut odpočinout a nakrájej na tenké plátky.
+      timer_sec: 600
+  tips: Voda v pekáčku zabrání tomu, aby kapající med připálil. Zbytky jsou skvělé do smažené rýže nebo do nudlí.
+en:
+  title: Char siu pork
+  summary: Cantonese roast pork in a sticky sweet and savoury glaze of hoisin sauce and honey. Sliced and served with rice.
+  steps:
+    - text: In a bowl, mix the hoisin, soy sauce, 2 tablespoons of honey, rice wine, garlic, five-spice and sesame oil. Set 3 tablespoons of the marinade aside for glazing.
+    - text: Coat the pork strips in the remaining marinade, cover and leave in the fridge for at least an hour, ideally overnight.
+      timer_sec: 3600
+    - text: Preheat the oven to 200 °C. Pour the water into a roasting tin and set a rack over it for the meat.
+    - text: Roast for 20 minutes.
+      timer_sec: 1200
+    - text: Mix the reserved marinade with a tablespoon of honey. Turn the meat over and brush it with the glaze.
+    - text: Roast for another 15–20 minutes until the edges are lightly caramelised. A piece cut open must show no pink juices.
+      timer_sec: 1080
+    - text: Take the meat out, let it rest for 10 minutes and cut it into thin slices.
+      timer_sec: 600
+  tips: The water in the tin stops dripping honey from burning. Leftovers are great in fried rice or noodles.

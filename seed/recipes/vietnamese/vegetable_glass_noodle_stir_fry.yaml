@@ -1,0 +1,103 @@
+slug: vegetable_glass_noodle_stir_fry
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 25
+cook_min: 15
+servings: 4
+tags:
+- main
+- vegan
+- vegetarian
+- no_oven
+image_prompt: A plate of glossy stir-fried glass noodles with golden tofu strips, wood ear mushrooms, carrot, cabbage and spring onion.
+ingredients:
+- ingredient: glass_noodles
+  qty: 200
+  unit: g
+- ingredient: wood_ear
+  qty: 10
+  unit: g
+  note_cs: sušené
+  note_en: dried
+- ingredient: tofu
+  qty: 300
+  unit: g
+  note_cs: pevné, na proužky
+  note_en: firm, cut into strips
+- ingredient: sunflower_oil
+  qty: 4
+  unit: lzice
+- ingredient: onion
+  qty: 1
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+- ingredient: garlic
+  qty: 3
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: carrot
+  qty: 1
+  unit: ks
+  note_cs: na tenké nudličky
+  note_en: cut into thin matchsticks
+- ingredient: white_cabbage
+  qty: 200
+  unit: g
+  note_cs: na tenké nudličky
+  note_en: thinly shredded
+- ingredient: soy_sauce
+  qty: 4
+  unit: lzice
+- ingredient: sugar
+  qty: 1
+  unit: lzicka
+- ingredient: water
+  qty: 4
+  unit: lzice
+- ingredient: black_pepper
+- ingredient: spring_onion
+  qty: 3
+  unit: ks
+  note_cs: na kousky 4 cm
+  note_en: cut into 4 cm pieces
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+cs:
+  title: Zelenina s tofu a nudlemi
+  summary: Miến xào chay. Skleněné nudle orestované s tofu, houbami jidášovo ucho a zeleninou. Lehké veganské jídlo na jednu pánev.
+  steps:
+  - text: Nudle a houby namoč odděleně na 15 minut do teplé vody. Nudle pak sceď a nastříhej nůžkami na kratší kusy, houby nakrájej na nudličky.
+    timer_sec: 900
+  - text: V misce smíchej sójovou omáčku, cukr a vodu.
+  - text: Ve woku nebo velké pánvi rozehřej 2 lžíce oleje na středně vysoký plamen. Tofu opékej 5 minut, až je zlatavé, a vyndej ho na talíř.
+    timer_sec: 300
+  - text: Přilij zbylý olej a orestuj cibuli a česnek 1 minutu, až zavoní.
+    timer_sec: 60
+  - text: Přidej mrkev, zelí a houby a restuj 3 minuty, až zelenina zvadne, ale zůstane křupavá.
+    timer_sec: 180
+  - text: Přidej nudle a omáčku a za stálého míchání restuj 2–3 minuty, až nudle nasáknou omáčku a zprůsvitní.
+    timer_sec: 150
+  - text: Vrať tofu, přidej jarní cibulku, opepři a promíchej. Podávej posypané koriandrem.
+  tips: Skleněné nudle se rády lepí, proto je nastříhej a při restování míchej dvěma vidličkami nebo hůlkami. Kdo nejí vegansky, může přidat lžíci rybí omáčky.
+en:
+  title: Vegetable glass noodle stir-fry
+  summary: Miến xào chay. Glass noodles stir-fried with tofu, wood ear mushrooms and vegetables. A light vegan one-pan meal.
+  steps:
+  - text: Soak the noodles and mushrooms separately in warm water for 15 minutes. Then drain the noodles and snip them into shorter lengths with scissors, and slice the mushrooms into strips.
+    timer_sec: 900
+  - text: In a small bowl, mix the soy sauce, sugar and water.
+  - text: Heat 2 tablespoons of oil in a wok or large pan over medium-high heat. Fry the tofu for 5 minutes, until golden, and set it aside on a plate.
+    timer_sec: 300
+  - text: Add the rest of the oil and fry the onion and garlic for 1 minute, until fragrant.
+    timer_sec: 60
+  - text: Add the carrot, cabbage and mushrooms and stir-fry for 3 minutes, until the vegetables wilt but stay crisp.
+    timer_sec: 180
+  - text: Add the noodles and sauce and stir-fry for 2–3 minutes, until the noodles soak up the sauce and turn translucent.
+    timer_sec: 150
+  - text: Return the tofu, add the spring onion and pepper and toss. Serve sprinkled with coriander.
+  tips: Glass noodles tend to stick, so snip them and toss them with two forks or chopsticks while frying. If you are not cooking vegan, you can add a tablespoon of fish sauce.

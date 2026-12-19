@@ -1,0 +1,80 @@
+slug: oyakodon
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: A bowl of white rice topped with tender chicken pieces and soft, just-set egg in a light soy broth, sprinkled with spring onion.
+ingredients:
+  - ingredient: rice_sushi
+    qty: 300
+    unit: g
+    note_cs: nebo jiná kulatozrnná rýže
+    note_en: or other short-grain rice
+  - ingredient: chicken_thigh
+    qty: 500
+    unit: g
+    note_cs: vykostěná, nakrájená na kousky 2 cm
+    note_en: boneless, cut into 2 cm pieces
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké půlměsíčky
+    note_en: cut into thin half-moons
+  - ingredient: egg
+    qty: 5
+    unit: ks
+  - ingredient: dashi
+    qty: 250
+    unit: ml
+    note_cs: nebo voda
+    note_en: or water
+  - ingredient: soy_sauce
+    qty: 4
+    unit: lzice
+  - ingredient: mirin
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+cs:
+  title: Oyakodon
+  summary: Japonská miska rýže s kuřetem a vejcem dušenými ve sladkoslaném vývaru. Název znamená „rodič a dítě“.
+  steps:
+    - text: Rýži propláchni, dokud voda nebude čirá, a uvař ji podle návodu na obalu.
+    - text: Do široké pánve nalij dashi, sójovou omáčku, mirin a cukr a přiveď k varu.
+    - text: Přidej cibuli a vař 3 minuty, až změkne.
+      timer_sec: 180
+    - text: Přidej kuře a vař na mírném plameni 8 minut, občas ho obrať. Rozkrojený kousek musí být uvnitř bílý.
+      timer_sec: 480
+    - text: Vejce v misce jen lehce prošlehej vidličkou, bílky a žloutky nemusí být úplně spojené.
+    - text: Vejce rovnoměrně nalij na kuře, přikryj pokličkou a vař na mírném plameni asi 2 minuty, dokud vejce nebude téměř ztuhlé, ale ještě vláčné.
+      timer_sec: 120
+    - text: Rýži rozděl do misek, navrch opatrně sesuň kuře s vejcem a trochou vývaru a posyp jarní cibulkou.
+  tips: Vejce nepřevař, má zůstat krémové. Kdo chce mít jistotu, nechá ho pod pokličkou o minutu déle.
+en:
+  title: Oyakodon
+  summary: A Japanese rice bowl with chicken and egg simmered in a sweet and savoury broth. The name means "parent and child".
+  steps:
+    - text: Rinse the rice until the water runs clear and cook it according to the packet.
+    - text: Pour the dashi, soy sauce, mirin and sugar into a wide frying pan and bring to the boil.
+    - text: Add the onion and simmer for 3 minutes until soft.
+      timer_sec: 180
+    - text: Add the chicken and simmer over low heat for 8 minutes, turning it now and then. A piece cut open must be white inside.
+      timer_sec: 480
+    - text: Beat the eggs in a bowl only lightly with a fork; the whites and yolks do not have to be fully combined.
+    - text: Pour the eggs evenly over the chicken, cover and cook over low heat for about 2 minutes until the egg is almost set but still soft.
+      timer_sec: 120
+    - text: Divide the rice between bowls, carefully slide the chicken and egg with a little broth on top and sprinkle with spring onion.
+  tips: Do not overcook the egg; it should stay creamy. If you want to be sure, leave it under the lid a minute longer.

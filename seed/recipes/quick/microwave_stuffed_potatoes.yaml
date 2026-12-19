@@ -1,0 +1,77 @@
+slug: microwave_stuffed_potatoes
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 18
+servings: 4
+tags:
+  - quick
+  - no_oven
+  - vegetarian
+  - budget
+  - main
+image_prompt: Halved jacket potatoes on a plate filled with creamy cheesy mashed potato, topped with sour cream and chopped chives.
+ingredients:
+  - ingredient: potato
+    qty: 4
+    unit: ks
+    note_cs: velké, asi 250 g
+    note_en: large, about 250 g each
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: milk
+    qty: 50
+    unit: ml
+  - ingredient: cheddar
+    qty: 80
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: sour_cream
+    qty: 4
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: chives
+    qty: 0.5
+    unit: svazek
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Plněné brambory z mikrovlnky
+  summary: Brambory upečené v mikrovlnce a naplněné sýrovou bramborovou kaší. Levná večeře bez trouby.
+  steps:
+    - text: Brambory důkladně omyj a vidličkou je na několika místech propíchej, aby nepraskly.
+    - text: Polož je na talíř vhodný do mikrovlnky a peč na plný výkon 7 minut.
+      timer_sec: 420
+    - text: Brambory otoč a peč dalších 7 minut. Jsou hotové, když do nich nůž vjede bez odporu; jinak přidej 2 minuty.
+      timer_sec: 420
+    - text: Nech je 2 minuty vychladnout, jsou velmi horké. Drž je utěrkou.
+      timer_sec: 120
+    - text: Každou bramboru podélně rozkroj a lžičkou vydlab většinu dužiny do misky. Okolo slupky nech asi půl centimetru, aby vznikla lodička.
+    - text: Dužinu rozmačkej vidličkou s máslem, mlékem a polovinou sýra, osol a opepři.
+    - text: Kaši vrať do slupek, posyp zbytkem sýra a ohřej v mikrovlnce 1 minutu, aby se sýr rozpustil.
+      timer_sec: 60
+    - text: Na každou půlku dej lžíci zakysané smetany, posyp pažitkou a podávej.
+  tips: Brambory vždy propíchej, jinak mohou v mikrovlnce prasknout. Do náplně se hodí i nakrájená šunka nebo kukuřice.
+en:
+  title: Microwave stuffed potatoes
+  summary: Potatoes baked in the microwave and filled with cheesy mash. A cheap dinner without an oven.
+  steps:
+    - text: Scrub the potatoes well and prick them in several places with a fork so they do not burst.
+    - text: Put them on a microwave-safe plate and cook on full power for 7 minutes.
+      timer_sec: 420
+    - text: Turn the potatoes over and cook for another 7 minutes. They are done when a knife slides in easily; if not, add 2 minutes.
+      timer_sec: 420
+    - text: Let them cool for 2 minutes; they are very hot. Hold them with a towel.
+      timer_sec: 120
+    - text: Cut each potato in half lengthwise and scoop most of the flesh into a bowl with a teaspoon. Leave about half a centimetre around the skin to make a boat.
+    - text: Mash the flesh with a fork together with the butter, milk and half the cheese, and season with salt and pepper.
+    - text: Spoon the mash back into the skins, sprinkle with the rest of the cheese and heat in the microwave for 1 minute to melt the cheese.
+      timer_sec: 60
+    - text: Top each half with a spoonful of sour cream, sprinkle with chives and serve.
+  tips: Always prick the potatoes, or they may burst in the microwave. Chopped ham or sweetcorn is nice in the filling too.

@@ -1,0 +1,68 @@
+slug: fruit_skewers_with_yogurt_dip
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - snack
+  - kids
+  - no_oven
+image_prompt: Colourful fruit skewers with strawberries, banana and kiwi on a white plate next to a small bowl of white honey yogurt dip.
+ingredients:
+  - ingredient: banana
+    qty: 2
+    unit: ks
+    note_cs: pevné, ne přezrálé
+    note_en: firm, not overripe
+  - ingredient: strawberry
+    qty: 12
+    unit: ks
+  - ingredient: kiwi
+    qty: 2
+    unit: ks
+  - ingredient: grape
+    qty: 150
+    unit: g
+    note_cs: bez pecek
+    note_en: seedless
+  - ingredient: yoghurt
+    qty: 200
+    unit: g
+    note_cs: bílý, nejlépe hustý
+    note_en: plain, preferably thick
+  - ingredient: honey
+    qty: 1
+    unit: lzice
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+    optional: true
+cs:
+  title: Ovocné špízy s jogurtem
+  summary: Barevné ovoce na špejlích s medovým jogurtem na namáčení. Rychlá svačina, kterou si děti rády poskládají samy.
+  steps:
+    - text: Jahody a hroznové víno omyj a osuš utěrkou.
+    - text: Jahodám odstraň zelené lístky a velké rozkroj napůl.
+    - text: Kiwi oloupej a nakrájej na kolečka silná asi 1,5 cm, větší kolečka rozpul.
+    - text: Banány oloupej a nakrájej na kolečka silná asi 2 cm.
+    - text: Na špejle střídavě napichuj jahody, kiwi, banán a hroznové víno, aby se barvy střídaly.
+    - text: V misce rozmíchej jogurt s medem a vanilkovým cukrem do hladka.
+    - text: Špízy rozlož na talíř a podávej s miskou jogurtu na namáčení.
+  tips: Malým dětem ustřihni ostré špičky špejlí nebo použij brčka. Banán nakrájej až těsně před podáváním, jinak zhnědne.
+en:
+  title: Fruit skewers with yogurt dip
+  summary: Colourful fruit on skewers with honey yogurt for dipping. A quick snack kids love assembling themselves.
+  steps:
+    - text: Wash the strawberries and grapes and pat them dry with a towel.
+    - text: Remove the green tops from the strawberries and cut large ones in half.
+    - text: Peel the kiwis and slice them into rounds about 1.5 cm thick; halve larger slices.
+    - text: Peel the bananas and slice them into rounds about 2 cm thick.
+    - text: Thread strawberries, kiwi, banana and grapes alternately onto the skewers so the colours alternate.
+    - text: In a small bowl, stir the yogurt with the honey and vanilla sugar until smooth.
+    - text: Arrange the skewers on a plate and serve with the bowl of yogurt for dipping.
+  tips: For small kids, snip off the sharp tips of the skewers or use drinking straws instead. Slice the banana just before serving, or it will turn brown.

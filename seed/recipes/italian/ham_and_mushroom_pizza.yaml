@@ -1,0 +1,83 @@
+slug: ham_and_mushroom_pizza
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 15
+servings: 4
+tags:
+  - main
+  - baking
+  - kids
+image_prompt: A round homemade pizza with tomato sauce, melted mozzarella, ham and sliced mushrooms on a plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 500
+    unit: g
+  - ingredient: water
+    qty: 320
+    unit: ml
+    note_cs: vlažná
+    note_en: lukewarm
+  - ingredient: yeast_dry
+    qty: 7
+    unit: g
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 10
+    unit: g
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: passata
+    qty: 200
+    unit: ml
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: mozzarella
+    qty: 250
+    unit: g
+    note_cs: natrhaná, okapaná
+    note_en: torn, drained
+  - ingredient: ham
+    qty: 150
+    unit: g
+  - ingredient: button_mushroom
+    qty: 200
+    unit: g
+cs:
+  title: Pizza s houbami a šunkou
+  summary: Domácí pizza z kynutého těsta se šunkou, žampiony a mozzarellou. Z tohoto množství upečeš dva velké plechy.
+  steps:
+    - text: V míse smíchej mouku, droždí, cukr a sůl. Přilij vlažnou vodu a 2 lžíce oleje a hněť 8–10 minut, až je těsto hladké a pružné.
+    - text: Přikryj mísu utěrkou a nech těsto kynout na teplém místě hodinu, dokud nezdvojnásobí objem.
+      timer_sec: 3600
+    - text: Předehřej troubu na nejvyšší teplotu, aspoň 250 °C, a dva plechy vylož pečicím papírem.
+    - text: Passatu smíchej s oregánem a špetkou soli. Žampiony a šunku nakrájej na tenké plátky.
+    - text: Těsto rozděl na dva díly a každý rukama roztáhni na plech na tenkou placku. Okraje nech trochu silnější.
+    - text: Rozetři na těsto omáčku, poklaď ho šunkou a žampiony a navrch dej mozzarellu. Pokapej zbylým olejem.
+    - text: Peč každý plech 10–13 minut, dokud nejsou okraje zlatohnědé a sýr nebublá.
+      timer_sec: 720
+    - text: Nech pizzu 2 minuty odpočinout, nakrájej ji a podávej.
+      timer_sec: 120
+  tips: Mozzarellu nech před pečením okapat na sítku, jinak pizza zvlhne. Těsto můžeš udělat ráno a nechat ho kynout v lednici do večera.
+en:
+  title: Ham and mushroom pizza
+  summary: Homemade yeast-dough pizza with ham, mushrooms and mozzarella. This amount makes two large trays.
+  steps:
+    - text: In a bowl, mix the flour, yeast, sugar and salt. Add the lukewarm water and 2 tablespoons of oil and knead for 8–10 minutes until the dough is smooth and elastic.
+    - text: Cover the bowl with a towel and let the dough rise in a warm place for an hour, until doubled in size.
+      timer_sec: 3600
+    - text: Preheat the oven to its highest setting, at least 250 °C, and line two baking trays with parchment paper.
+    - text: Mix the passata with the oregano and a pinch of salt. Thinly slice the mushrooms and ham.
+    - text: Divide the dough in two and stretch each piece by hand into a thin base on a tray. Leave the edges a little thicker.
+    - text: Spread the sauce over the dough, top with ham and mushrooms and then the mozzarella. Drizzle with the rest of the oil.
+    - text: Bake each tray for 10–13 minutes, until the edges are golden brown and the cheese bubbles.
+      timer_sec: 720
+    - text: Let the pizza rest for 2 minutes, slice it and serve.
+      timer_sec: 120
+  tips: Drain the mozzarella in a sieve before baking or the pizza will go soggy. You can make the dough in the morning and let it rise in the fridge until evening.

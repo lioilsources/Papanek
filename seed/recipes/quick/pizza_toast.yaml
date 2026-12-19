@@ -1,0 +1,71 @@
+slug: pizza_toast
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - snack
+  - kids
+  - budget
+image_prompt: Golden toast slices topped with tomato sauce, ham and bubbling melted mozzarella, sprinkled with oregano on a white plate.
+ingredients:
+  - ingredient: toast_bread
+    qty: 8
+    unit: platek
+  - ingredient: passata
+    qty: 8
+    unit: lzice
+  - ingredient: ham
+    qty: 4
+    unit: platek
+    optional: true
+    note_cs: nakrájená na čtvrtky
+    note_en: cut into quarters
+  - ingredient: mozzarella
+    qty: 150
+    unit: g
+    note_cs: nastrouhaná nebo nakrájená na plátky
+    note_en: grated or sliced
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+    note_cs: sušené
+    note_en: dried
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Pizza toast
+  summary: Toastový chléb s rajčatovou omáčkou, šunkou a mozzarellou, zapečený jako malá pizza. Svačina za dvacet minut.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Plátky chleba rozlož na plech a horní stranu tence potři olejem.
+    - text: Passatu smíchej se špetkou soli a polovinou oregana.
+    - text: Na každý plátek rozetři lžíci omáčky, nech kousek volného okraje.
+    - text: Navrch dej šunku a sýr.
+    - text: Peč 8–10 minut, dokud se sýr nerozpustí a nezačne bublat a okraje chleba nejsou zlatavé.
+      timer_sec: 540
+    - text: Posyp zbytkem oregana, nech 2 minuty zchladnout a podávej.
+      timer_sec: 120
+  tips: Omáčky dávej jen tenkou vrstvu, jinak chleba rozmokne. Místo šunky můžeš použít salám, papriku nebo kukuřici.
+en:
+  title: Pizza toast
+  summary: Toast bread with tomato sauce, ham and mozzarella, baked like a mini pizza. A snack in twenty minutes.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Lay the bread slices on the tray and lightly brush the tops with oil.
+    - text: Mix the passata with a pinch of salt and half the oregano.
+    - text: Spread a spoonful of sauce on each slice, leaving a little edge free.
+    - text: Top with ham and cheese.
+    - text: Bake for 8–10 minutes, until the cheese melts and bubbles and the edges of the bread are golden.
+      timer_sec: 540
+    - text: Sprinkle with the rest of the oregano, let cool for 2 minutes and serve.
+      timer_sec: 120
+  tips: Use only a thin layer of sauce or the bread goes soggy. You can use salami, bell pepper or sweetcorn instead of ham.

@@ -1,0 +1,62 @@
+slug: cacio_e_pepe
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 10
+cook_min: 15
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - main
+image_prompt: A plate of spaghetti in a glossy creamy pecorino sauce speckled with coarse black pepper.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+  - ingredient: pecorino
+    qty: 180
+    unit: g
+    note_cs: najemno nastrouhané
+    note_en: finely grated
+  - ingredient: black_pepper
+    qty: 2
+    unit: lzicka
+    note_cs: celý, hrubě drcený
+    note_en: whole, coarsely crushed
+  - ingredient: salt
+    qty: 1
+    unit: lzice
+    note_cs: do vody na těstoviny
+    note_en: for the pasta water
+cs:
+  title: Cacio e pepe
+  summary: Římské špagety jen se sýrem pecorino a černým pepřem. Celé tajemství je ve škrobové vodě z těstovin a v tom, aby se sýr nepřehřál.
+  steps:
+    - text: Pepř hrubě podrť v hmoždíři nebo pod dnem hrnce a na suché pánvi ho minutu opékej, dokud nezavoní.
+      timer_sec: 60
+    - text: Uvař špagety v 3 litrech vody se lžící soli doskusu, tedy aby uprostřed byly ještě lehce pevné. Vody dej méně než obvykle, ať je škrobovější.
+      timer_sec: 600
+    - text: Než je sceď, odlij si dva hrnky vody z vaření a nech ji minutu dvě vychladnout, aby nebyla vroucí.
+    - text: V míse smíchej pecorino s trochou vody z vaření (asi 80 ml) na hustou hladkou pastu.
+    - text: Do pánve s pepřem přilij hrnek vody z vaření, přidej scezené špagety a 2 minuty je v ní na ohni promíchávej.
+      timer_sec: 120
+    - text: Stáhni pánev z ohně, chvilku počkej a vmíchej sýrovou pastu. Rychle míchej kleštěmi, dokud nevznikne lesklá krémová omáčka.
+    - text: Když je omáčka moc hustá, přilij lžíci vody z vaření. Hned podávej.
+  tips: Kdyby se sýr srazil do hrudek, byla pánev moc horká; příště ji nech déle vychladnout. Pecorino strouhej na nejjemnějším struhadle, rychleji se rozpustí.
+en:
+  title: Cacio e pepe
+  summary: Roman spaghetti with nothing but pecorino cheese and black pepper. The whole secret is the starchy pasta water and not overheating the cheese.
+  steps:
+    - text: Coarsely crush the pepper in a mortar or under the bottom of a pot and toast it in a dry pan for a minute until fragrant.
+      timer_sec: 60
+    - text: Cook the spaghetti in 3 litres of water with a tablespoon of salt until al dente, still slightly firm in the middle. Use less water than usual so it gets starchier.
+      timer_sec: 600
+    - text: Before draining, save two cups of the cooking water and let it cool for a minute or two so it is not boiling.
+    - text: In a bowl, mix the pecorino with a little cooking water (about 80 ml) into a thick smooth paste.
+    - text: Pour a cup of cooking water into the pan with the pepper, add the drained spaghetti and toss over the heat for 2 minutes.
+      timer_sec: 120
+    - text: Take the pan off the heat, wait a moment and stir in the cheese paste. Toss quickly with tongs until a glossy creamy sauce forms.
+    - text: If the sauce is too thick, add a spoonful of cooking water. Serve right away.
+  tips: If the cheese clumps, the pan was too hot; next time let it cool longer. Grate the pecorino on the finest grater so it melts faster.

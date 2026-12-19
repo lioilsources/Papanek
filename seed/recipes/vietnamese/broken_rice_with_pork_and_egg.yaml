@@ -1,0 +1,113 @@
+slug: broken_rice_with_pork_and_egg
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 25
+cook_min: 40
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: A plate of steamed rice with a wedge of steamed pork and egg loaf with a golden yolk top, cucumber and tomato slices, scallion oil and a small bowl of fish sauce dip.
+ingredients:
+- ingredient: rice_jasmine
+  qty: 300
+  unit: g
+  note_cs: místo lámané rýže
+  note_en: instead of broken rice
+- ingredient: ground_pork
+  qty: 400
+  unit: g
+- ingredient: egg
+  qty: 5
+  unit: ks
+- ingredient: glass_noodles
+  qty: 20
+  unit: g
+- ingredient: wood_ear
+  qty: 5
+  unit: g
+  note_cs: sušené
+  note_en: dried
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: fish_sauce
+  qty: 5
+  unit: lzice
+  note_cs: 2 lžíce do masa, 3 do omáčky
+  note_en: 2 tbsp for the meat, 3 for the sauce
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: 1 lžíce do masa, 2 do omáčky
+  note_en: 1 tbsp for the meat, 2 for the sauce
+- ingredient: black_pepper
+- ingredient: lime
+  qty: 1
+  unit: ks
+  note_cs: šťáva
+  note_en: juice
+- ingredient: garlic
+  qty: 2
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: water
+  qty: 100
+  unit: ml
+- ingredient: spring_onion
+  qty: 4
+  unit: ks
+  note_cs: na kolečka
+  note_en: sliced
+- ingredient: sunflower_oil
+  qty: 3
+  unit: lzice
+- ingredient: cucumber
+  qty: 1
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+- ingredient: tomato
+  qty: 2
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+cs:
+  title: Rýže s vepřovým a vejcem
+  summary: Saigonská klasika cơm tấm. Rýže s dušenou sekanou z vepřového a vajec se zlatým žloutkovým povrchem, s cibulkovým olejem a rybí omáčkou.
+  steps:
+  - text: Skleněné nudle a houby namoč na 15 minut do teplé vody. Mezitím uvař rýži podle návodu na obalu.
+    timer_sec: 900
+  - text: Nudle i houby sceď, nastříhej nůžkami na krátké kousky a dej do mísy.
+  - text: Jedno vejce rozděl a žloutek dej stranou. Do mísy přidej mleté maso, čtyři vejce, bílek, šalotku, 2 lžíce rybí omáčky, lžíci cukru a pepř. Dobře promíchej.
+  - text: Směs přendej do žáruvzdorné misky vymazané olejem a uhlaď. Do širokého hrnce nalij 3 cm vody, misku do něj postav na obrácený talířek a přiveď vodu k varu.
+  - text: Hrnec přikryj pokličkou a duš v páře 30 minut na středním plameni. Sekaná je hotová, když je pevná a po propíchnutí z ní vytéká čirá šťáva.
+    timer_sec: 1800
+  - text: Žloutek rozšlehej, potři jím povrch sekané a duš ještě 3 minuty, až žloutek ztuhne.
+    timer_sec: 180
+  - text: Mezitím připrav omáčku. Smíchej 3 lžíce rybí omáčky, 2 lžíce cukru, limetkovou šťávu, česnek a vodu.
+  - text: Na cibulkový olej zahřej v malém hrnci olej, až se zavlní, a zalij jím jarní cibulku v misce.
+  - text: Sekanou nakrájej na dílky. Podávej s rýží, okurkou a rajčaty, rýži přelij cibulkovým olejem a sekanou pokapej omáčkou.
+  tips: Vodu v hrnci hlídej, a kdyby se vyvařila, dolij vroucí. K jídlu se hodí i nakládaná mrkev a ředkev.
+en:
+  title: Broken rice with pork and egg
+  summary: A Saigon classic, cơm tấm. Rice with a steamed pork and egg loaf topped with golden yolk, served with scallion oil and fish sauce dip.
+  steps:
+  - text: Soak the glass noodles and mushrooms in warm water for 15 minutes. Meanwhile, cook the rice according to the package.
+    timer_sec: 900
+  - text: Drain the noodles and mushrooms, snip them into short pieces with scissors and put them in a bowl.
+  - text: Separate one egg and set the yolk aside. Add the ground pork, four eggs, the egg white, shallot, 2 tablespoons of fish sauce, a tablespoon of sugar and pepper to the bowl. Mix well.
+  - text: Spread the mixture in an oiled heatproof bowl and smooth the top. Pour 3 cm of water into a wide pot, stand the bowl on an upturned saucer inside and bring the water to a boil.
+  - text: Cover the pot with a lid and steam for 30 minutes over medium heat. The loaf is done when it is firm and clear juices run out when you pierce it.
+    timer_sec: 1800
+  - text: Beat the yolk, brush it over the top of the loaf and steam for another 3 minutes, until the yolk sets.
+    timer_sec: 180
+  - text: Meanwhile, make the sauce. Mix 3 tablespoons of fish sauce, 2 tablespoons of sugar, the lime juice, garlic and water.
+  - text: For the scallion oil, heat the oil in a small pan until it shimmers and pour it over the spring onion in a bowl.
+  - text: Cut the loaf into wedges. Serve with rice, cucumber and tomato, drizzle the rice with scallion oil and spoon the sauce over the loaf.
+  tips: Keep an eye on the water in the pot and top it up with boiling water if it runs low. Pickled carrot and daikon go well with it too.

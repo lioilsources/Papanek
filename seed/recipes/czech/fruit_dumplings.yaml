@@ -1,0 +1,97 @@
+slug: fruit_dumplings
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 75
+servings: 4
+tags:
+  - dessert
+  - kids
+  - vegetarian
+  - no_oven
+image_prompt: Fluffy round yeast dumplings cut open to show juicy plums, topped with grated quark, sugar and melted butter on a plate.
+ingredients:
+  - ingredient: flour_semi
+    qty: 400
+    unit: g
+  - ingredient: milk
+    qty: 200
+    unit: ml
+    note_cs: vlažné
+    note_en: lukewarm
+  - ingredient: yeast_fresh
+    qty: 15
+    unit: g
+    note_cs: nebo 7 g sušeného droždí
+    note_en: or 7 g of dry yeast
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: egg_yolk
+    qty: 1
+    unit: ks
+  - ingredient: butter
+    qty: 120
+    unit: g
+    note_cs: 20 g do těsta, zbytek rozpuštěný na polití
+    note_en: 20 g for the dough, the rest melted for drizzling
+  - ingredient: plum
+    qty: 16
+    unit: ks
+    note_cs: nebo meruňky či jahody
+    note_en: or apricots or strawberries
+  - ingredient: tvaroh
+    qty: 250
+    unit: g
+    note_cs: tvrdý, na posypání
+    note_en: firm, for topping
+  - ingredient: powdered_sugar
+    qty: 80
+    unit: g
+    note_cs: na posypání
+    note_en: for sprinkling
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Kynuté ovocné knedlíky
+  summary: Nadýchané kynuté knedlíky s celými švestkami uvnitř, posypané tvarohem a cukrem a polité máslem. Sladký oběd, na který se v létě těší celá rodina.
+  steps:
+    - text: Droždí rozdrob do hrnku, přidej cukr a trochu vlažného mléka a nech 10 minut stát, až začne pěnit.
+      timer_sec: 600
+    - text: Do mísy dej mouku a sůl, přidej žloutek, 20 g rozpuštěného másla, zbytek mléka a droždí.
+    - text: Hněť asi 5 minut, až je těsto hladké a nelepí se. Když se lepí, přidej lžíci mouky.
+      timer_sec: 300
+    - text: Mísu přikryj utěrkou a nech těsto na teplém místě 45 minut kynout, až zdvojnásobí objem.
+      timer_sec: 2700
+    - text: Švestky umyj, osuš a nožem z nich vyndej pecky, ale nech je vcelku.
+    - text: Těsto rozděl na 16 dílů. Každý v dlani roztlač na placku, zabal do ní švestku a uzavři ho tak, aby nikde nebyla škvíra.
+    - text: Knedlíky polož spojem dolů na pomoučenou desku, přikryj je utěrkou a nech 15 minut dokynout.
+      timer_sec: 900
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu. Vař po 4–5 knedlících pod pokličkou 4 minuty, pak je otoč a vař ještě 3 minuty.
+      timer_sec: 420
+    - text: Knedlíky vyndej děrovanou lžící a hned je propíchni vidličkou, aby nesplaskly. Hotové jsou, když jsou nadýchané a uvnitř nejsou syrové.
+    - text: Na talíři je posyp nastrouhaným tvarohem a moučkovým cukrem a polij rozpuštěným máslem.
+  tips: Vodu během vaření udržuj jen v mírném varu, prudký var knedlíky roztrhá. Jahody do knedlíků nemyj na poslední chvíli, musí být suché, jinak těsto nepřilne.
+en:
+  title: Fruit dumplings
+  summary: Fluffy yeast dumplings with whole plums inside, topped with quark and sugar and drizzled with butter. A sweet summer lunch the whole family looks forward to.
+  steps:
+    - text: Crumble the yeast into a mug, add the sugar and a little lukewarm milk and let it stand for 10 minutes until foamy.
+      timer_sec: 600
+    - text: Put the flour and salt in a bowl and add the egg yolk, 20 g of melted butter, the rest of the milk and the yeast.
+    - text: Knead for about 5 minutes until the dough is smooth and not sticky. If it sticks, add a spoonful of flour.
+      timer_sec: 300
+    - text: Cover the bowl with a towel and let the dough rise in a warm place for 45 minutes until doubled.
+      timer_sec: 2700
+    - text: Wash and dry the plums and remove the stones with a knife, keeping them whole.
+    - text: Divide the dough into 16 pieces. Flatten each in your palm, wrap it around a plum and seal it so there are no gaps.
+    - text: Place the dumplings seam side down on a floured board, cover with a towel and let them rise for 15 minutes.
+      timer_sec: 900
+    - text: Bring salted water to a boil in a large pot. Cook 4–5 dumplings at a time, covered, for 4 minutes, then turn them and cook for 3 more minutes.
+      timer_sec: 420
+    - text: Lift them out with a slotted spoon and prick them with a fork right away so they do not collapse. They are done when fluffy and not raw inside.
+    - text: On the plate, sprinkle them with grated quark and powdered sugar and drizzle with melted butter.
+  tips: Keep the water at a gentle boil; a rolling boil tears the dumplings. If you use strawberries, wash them well ahead so they are dry, or the dough will not stick.

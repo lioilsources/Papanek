@@ -1,0 +1,71 @@
+slug: tuna_and_bean_salad
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of white bean and tuna salad with halved cherry tomatoes, thin red onion rings and chopped parsley, glossy with olive oil.
+ingredients:
+  - ingredient: canned_tuna
+    qty: 2
+    unit: plechovka
+    note_cs: scezený
+    note_en: drained
+  - ingredient: beans_white_canned
+    qty: 2
+    unit: plechovka
+    note_cs: scezené a propláchnuté
+    note_en: drained and rinsed
+  - ingredient: cherry_tomato
+    qty: 250
+    unit: g
+    note_cs: rozpůlená
+    note_en: halved
+  - ingredient: red_onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenká kolečka
+    note_en: thinly sliced
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: lemon_juice_bottled
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Salát s tuňákem a fazolemi
+  summary: Sytý salát z bílých fazolí, tuňáka a cherry rajčat. Bez vaření za deset minut, hodí se k obědu i do krabičky.
+  steps:
+    - text: Fazole sceď v sítku, propláchni studenou vodou a nech okapat.
+    - text: Tuňáka sceď a vidličkou ho rozeber na větší kousky.
+    - text: Cherry rajčata omyj a rozpůl.
+    - text: Červenou cibuli oloupej a nakrájej na co nejtenčí kolečka.
+    - text: Ve velké míse smíchej olivový olej, citronovou šťávu, sůl a pepř.
+    - text: Přidej fazole, rajčata, cibuli a petrželku a promíchej, aby se vše obalilo zálivkou.
+    - text: Navrch dej tuňáka, opatrně promíchej a podávej s chlebem.
+  tips: Salát můžeš připravit předem, v lednici vydrží do druhého dne. Když je cibule moc ostrá, nech ji 5 minut ve studené vodě.
+en:
+  title: Tuna and bean salad
+  summary: A filling salad of white beans, tuna and cherry tomatoes. No cooking, ten minutes, good for lunch or a lunchbox.
+  steps:
+    - text: Drain the beans in a sieve, rinse them under cold water and let them drip dry.
+    - text: Drain the tuna and break it into large flakes with a fork.
+    - text: Wash and halve the cherry tomatoes.
+    - text: Peel the red onion and slice it into rings as thin as you can.
+    - text: In a large bowl mix the olive oil, lemon juice, salt and pepper.
+    - text: Add the beans, tomatoes, onion and parsley and toss so everything is coated in the dressing.
+    - text: Put the tuna on top, toss gently and serve with bread.
+  tips: You can make the salad ahead; it keeps in the fridge until the next day. If the onion is too sharp, soak it in cold water for 5 minutes.

@@ -1,0 +1,90 @@
+slug: chicken_soup_with_vegetables
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 90
+servings: 4
+tags:
+  - soup
+  - budget
+  - one_pot
+image_prompt: A bowl of clear golden chicken soup with carrot rounds, parsley root, green peas and shredded chicken, sprinkled with parsley.
+ingredients:
+  - ingredient: chicken_thigh
+    qty: 2
+    unit: ks
+    note_cs: celá stehna s kostí, asi 600 g
+    note_en: whole legs on the bone, about 600 g
+  - ingredient: water
+    qty: 2
+    unit: l
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+  - ingredient: parsley_root
+    qty: 1
+    unit: ks
+  - ingredient: celeriac
+    qty: 80
+    unit: g
+  - ingredient: green_peas
+    qty: 100
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: bay_leaf
+    qty: 1
+    unit: ks
+  - ingredient: black_pepper
+    qty: 6
+    unit: ks
+    note_cs: celá zrnka
+    note_en: whole peppercorns
+  - ingredient: allspice
+    qty: 3
+    unit: ks
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+cs:
+  title: Kuřecí vývar se zeleninou
+  summary: Čirý kuřecí vývar z kuřecích stehen s mrkví, petrželí a hráškem. Zahřeje, spraví žaludek a uvaří ho každý.
+  steps:
+    - text: Stehna opláchni, dej je do hrnce a zalij 2 litry studené vody.
+    - text: Přiveď k varu a lžící sbírej šedou pěnu, která vystoupá na hladinu.
+    - text: Přidej oloupanou cibuli vcelku, bobkový list, pepř a nové koření a osol. Stáhni plamen, aby vývar jen mírně probublával, a vař 50 minut.
+      timer_sec: 3000
+    - text: Mezitím oloupej mrkev, petržel a celer a nakrájej je na kolečka nebo kostičky.
+    - text: Stehna vyndej a nech je chvíli vychladnout. Vývar sceď do čistého hrnce, cibuli a koření vyhoď.
+    - text: Do vývaru dej nakrájenou zeleninu a vař ji 15 minut, dokud nezměkne.
+      timer_sec: 900
+    - text: Maso obeber od kůže a kostí a natrhej ho na kousky. Kuře je uvařené, když maso samo odpadá od kosti.
+    - text: Maso a hrášek přidej do polévky a vař ještě 3 minuty.
+      timer_sec: 180
+    - text: Dochuť solí a podávej posypané petrželkou.
+  tips: Vývar nenech prudce vařit, zakalil by se. Chceš-li sytější polévku, uvař zvlášť nudle nebo rýži a přidej je až do talíře.
+en:
+  title: Chicken soup with vegetables
+  summary: A clear chicken soup made from chicken legs with carrot, parsley root and peas. Warming, soothing and easy for anyone.
+  steps:
+    - text: Rinse the chicken legs, put them in a pot and cover with 2 litres of cold water.
+    - text: Bring to a boil and skim off the grey foam that rises to the surface with a spoon.
+    - text: Add the whole peeled onion, bay leaf, peppercorns and allspice and salt. Lower the heat so the soup only bubbles gently and simmer for 50 minutes.
+      timer_sec: 3000
+    - text: Meanwhile, peel the carrots, parsley root and celeriac and cut them into rounds or cubes.
+    - text: Take out the chicken and let it cool a little. Strain the broth into a clean pot and discard the onion and spices.
+    - text: Add the vegetables to the broth and cook for 15 minutes until soft.
+      timer_sec: 900
+    - text: Pull the meat off the skin and bones and tear it into pieces. The chicken is done when the meat falls off the bone by itself.
+    - text: Add the meat and peas to the soup and cook for another 3 minutes.
+      timer_sec: 180
+    - text: Season with salt and serve sprinkled with parsley.
+  tips: Do not let the soup boil hard or it will turn cloudy. For a heartier soup, cook noodles or rice separately and add them in the bowl.

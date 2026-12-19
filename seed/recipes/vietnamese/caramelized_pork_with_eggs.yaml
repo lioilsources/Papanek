@@ -1,0 +1,96 @@
+slug: caramelized_pork_with_eggs
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 75
+servings: 4
+tags:
+- main
+- one_pot
+- no_oven
+image_prompt: Cubes of pork belly and halved brown-glazed boiled eggs in a dark caramel sauce on a plate with steamed rice and sliced spring onion.
+ingredients:
+- ingredient: pork_belly
+  qty: 800
+  unit: g
+  note_cs: s kůží, na kostky 3 cm
+  note_en: skin-on, cut into 3 cm cubes
+- ingredient: egg
+  qty: 6
+  unit: ks
+- ingredient: shallot
+  qty: 3
+  unit: ks
+  note_cs: nasekaná
+  note_en: chopped
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: fish_sauce
+  qty: 4
+  unit: lzice
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: 1 lžíce do marinády, 2 na karamel
+  note_en: 1 tbsp for the marinade, 2 for the caramel
+- ingredient: black_pepper
+- ingredient: water
+  qty: 600
+  unit: ml
+  note_cs: ve Vietnamu se používá kokosová voda
+  note_en: in Vietnam coconut water is used
+- ingredient: spring_onion
+  qty: 2
+  unit: ks
+  note_cs: na kolečka
+  note_en: sliced
+- ingredient: rice_jasmine
+  qty: 300
+  unit: g
+  note_cs: k podávání
+  note_en: for serving
+cs:
+  title: Karamelové vepřové s vejci
+  summary: Thịt kho trứng, vietnamská domácí klasika. Vepřový bůček a vejce natvrdo pomalu dušené v karamelu s rybí omáčkou, až je maso měkké a omáčka tmavá a lesklá.
+  steps:
+  - text: Maso promíchej s rybí omáčkou, lžící cukru, šalotkou, česnekem a pepřem a nech 20 minut marinovat.
+    timer_sec: 1200
+  - text: Mezitím vař vejce 9 minut, pak je zchlaď ve studené vodě a oloupej.
+    timer_sec: 540
+  - text: Do širokého hrnce dej 2 lžíce cukru a 2 lžíce vody. Zahřívej na středním plameni a jen kruž hrncem, až vznikne zlatohnědý karamel, asi 4 minuty.
+    timer_sec: 240
+  - text: Přidej maso i s marinádou a míchej 5 minut, až se obalí karamelem a lehce zbarví.
+    timer_sec: 300
+  - text: Zalij vodou, aby bylo maso skoro ponořené, a přiveď k varu. Lžící sesbírej pěnu.
+  - text: Přikryj pokličkou, ztlum na mírný plamen a duš 45 minut.
+    timer_sec: 2700
+  - text: Přidej vejce a duš bez pokličky ještě 20 minut. Vejce občas otoč, ať se zbarví dohněda. Hotovo je, když je bůček měkký a omáčka ztmavne a trochu zhoustne.
+    timer_sec: 1200
+  - text: Mezitím uvař rýži podle návodu na obalu.
+  - text: Ochutnej a případně dochuť rybí omáčkou. Posyp jarní cibulkou a podávej s rýží.
+  tips: Den druhý je ještě lepší, tuk z vychladlé omáčky pak snadno sebereš lžící. K jídlu se hodí okurka nebo nakládaná zelenina.
+en:
+  title: Caramelized pork with eggs
+  summary: Thịt kho trứng, a Vietnamese home classic. Pork belly and hard-boiled eggs slowly braised in caramel with fish sauce until the meat is tender and the sauce dark and glossy.
+  steps:
+  - text: Mix the pork with the fish sauce, a tablespoon of sugar, the shallot, garlic and pepper and let it marinate for 20 minutes.
+    timer_sec: 1200
+  - text: Meanwhile, boil the eggs for 9 minutes, then cool them in cold water and peel.
+    timer_sec: 540
+  - text: Put 2 tablespoons of sugar and 2 tablespoons of water in a wide pot. Heat over medium heat, only swirling the pot, until you have a golden-brown caramel, about 4 minutes.
+    timer_sec: 240
+  - text: Add the pork with its marinade and stir for 5 minutes, until coated in caramel and lightly coloured.
+    timer_sec: 300
+  - text: Pour in water until the meat is nearly covered and bring to a boil. Skim off the foam with a spoon.
+  - text: Cover with a lid, turn the heat down low and braise for 45 minutes.
+    timer_sec: 2700
+  - text: Add the eggs and braise uncovered for another 20 minutes. Turn the eggs now and then so they brown evenly. It is done when the pork is tender and the sauce has darkened and thickened a little.
+    timer_sec: 1200
+  - text: Meanwhile, cook the rice according to the package.
+  - text: Taste and add a little more fish sauce if needed. Sprinkle with spring onion and serve with rice.
+  tips: It is even better the next day, and the fat on the cold sauce is easy to lift off with a spoon. Cucumber or pickled vegetables go well with it.

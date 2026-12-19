@@ -1,0 +1,71 @@
+slug: sheet_pan_sausages_and_vegetables
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - main
+  - kids
+image_prompt: A plate of browned roasted sausages with roasted bell pepper chunks, onion wedges and zucchini slices.
+ingredients:
+  - ingredient: fresh_sausage
+    qty: 8
+    unit: ks
+    note_cs: syrové klobásy, ne párky
+    note_en: raw sausages, not frankfurters
+  - ingredient: bell_pepper
+    qty: 2
+    unit: ks
+    note_cs: různé barvy
+    note_en: different colours
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: velká
+    note_en: large
+  - ingredient: zucchini
+    qty: 1
+    unit: ks
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Klobásy a zelenina z plechu
+  summary: Klobásy a barevná zelenina upečené na jednom plechu. Zelenina se na okrajích opeče a klobásy zůstanou šťavnaté.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Cibuli oloupej a nakrájej na měsíčky. Z paprik vykroj semínka a nakrájej je na větší kousky.
+    - text: Cuketu omyj a nakrájej na kolečka silná asi 1 cm.
+    - text: Zeleninu dej na plech, pokapej olejem, posyp paprikou, solí a pepřem a rukama promíchej.
+    - text: Mezi zeleninu polož klobásy tak, aby vše leželo v jedné vrstvě.
+    - text: Peč 12 minut.
+      timer_sec: 720
+    - text: Vyndej plech, klobásy otoč a zeleninu promíchej.
+    - text: Peč dalších 12–15 minut, dokud nejsou klobásy dozlatova opečené a zelenina měkká s opečenými okraji.
+      timer_sec: 780
+    - text: Jednu klobásu rozkroj. Uvnitř nesmí být růžová; jinak peč ještě 5 minut. Pak podávej, třeba s chlebem nebo hořčicí.
+  tips: Když je plech moc plný, zelenina se dusí místo pečení; vezmi raději dva plechy. Ke klobásám se hodí hořčice a čerstvý chleba.
+en:
+  title: Sheet-pan sausages and vegetables
+  summary: Sausages and colourful vegetables roasted on one tray. The vegetables crisp at the edges and the sausages stay juicy.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Peel the onion and cut it into wedges. Remove the seeds from the peppers and cut them into large pieces.
+    - text: Wash the zucchini and slice it into rounds about 1 cm thick.
+    - text: Put the vegetables on the tray, drizzle with oil, sprinkle with paprika, salt and pepper and toss with your hands.
+    - text: Place the sausages between the vegetables so everything lies in a single layer.
+    - text: Roast for 12 minutes.
+      timer_sec: 720
+    - text: Take out the tray, turn the sausages and stir the vegetables.
+    - text: Roast for another 12–15 minutes, until the sausages are golden brown and the vegetables are tender with browned edges.
+      timer_sec: 780
+    - text: Cut one sausage open. There must be no pink inside; if there is, roast for 5 more minutes. Then serve, for example with bread or mustard.
+  tips: If the tray is too full, the vegetables steam instead of roasting; use two trays instead. Mustard and fresh bread go well with the sausages.

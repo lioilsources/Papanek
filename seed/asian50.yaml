@@ -1,0 +1,54 @@
+# Balíček Asijská, první vlna 50 jídel (10. 12. 2026): Čína, Japonsko, Korea, Thajsko,
+# Indie a jihovýchodní Asie. Bez jídel z free50 a vietnamské kuchyně.
+# level: 1 = zvládne každý, 2 = potřebuje trochu pozornosti, 3 = náročnější
+asian:
+  - {cs: Kuře na sladkokyselý způsob, en: Sweet and sour chicken, level: 1}
+  - {cs: Kuře s kešu ořechy, en: Cashew chicken, level: 1}
+  - {cs: Hovězí s brokolicí, en: Beef and broccoli, level: 1}
+  - {cs: Mapo tofu, en: Mapo tofu, level: 2}
+  - {cs: Smažená rýže s vejcem, en: Egg fried rice, level: 1}
+  - {cs: Čínské nudle lo mein, en: Chicken lo mein, level: 1}
+  - {cs: Dan dan nudle, en: Dan dan noodles, level: 2}
+  - {cs: Knedlíčky jiaozi, en: Pork dumplings, level: 3}
+  - {cs: Kyselo-pálivá polévka, en: Hot and sour soup, level: 1}
+  - {cs: Vaječná polévka, en: Egg drop soup, level: 1}
+  - {cs: Rajčata s vejci, en: Tomato and egg stir-fry, level: 1}
+  - {cs: Lilek s česnekovou omáčkou, en: Garlic sauce eggplant, level: 1}
+  - {cs: Char siu vepřové, en: Char siu pork, level: 2}
+  - {cs: Katsu kari, en: Chicken katsu curry, level: 2}
+  - {cs: Oyakodon, en: Oyakodon, level: 1}
+  - {cs: Gyudon, en: Gyudon beef bowl, level: 1}
+  - {cs: Ramen s kuřetem, en: Chicken ramen, level: 2}
+  - {cs: Yakisoba, en: Yakisoba, level: 1}
+  - {cs: Onigiri, en: Onigiri rice balls, level: 1}
+  - {cs: Sushi bowl s lososem, en: Salmon sushi bowl, level: 1}
+  - {cs: Okonomiyaki, en: Okonomiyaki, level: 2}
+  - {cs: Japonská vaječná omeleta, en: Tamagoyaki, level: 2}
+  - {cs: Losos teriyaki, en: Salmon teriyaki, level: 1}
+  - {cs: Okurkový salát se sezamem, en: Sesame cucumber salad, level: 1}
+  - {cs: Bibimbap, en: Bibimbap, level: 2}
+  - {cs: Bulgogi, en: Beef bulgogi, level: 1}
+  - {cs: Korejské smažené kuře, en: Korean fried chicken, level: 2}
+  - {cs: Kimchi smažená rýže, en: Kimchi fried rice, level: 1}
+  - {cs: Kimchi polévka, en: Kimchi stew, level: 1}
+  - {cs: Japchae, en: Japchae glass noodles, level: 2}
+  - {cs: Korejské placky s jarní cibulkou, en: Scallion pancakes, level: 1}
+  - {cs: Pad kra pao, en: Thai basil chicken, level: 1}
+  - {cs: Červené kari s hovězím, en: Red beef curry, level: 1}
+  - {cs: Massaman kari, en: Massaman curry, level: 2}
+  - {cs: Polévka tom kha gai, en: Tom kha gai, level: 1}
+  - {cs: Polévka tom yum s krevetami, en: Tom yum shrimp soup, level: 1}
+  - {cs: Thajská smažená rýže, en: Thai fried rice, level: 1}
+  - {cs: Pad see ew, en: Pad see ew, level: 2}
+  - {cs: Larb s kuřetem, en: Chicken larb, level: 1}
+  - {cs: Mango s lepkavou rýží, en: Mango sticky rice, level: 2}
+  - {cs: Kuře tikka masala, en: Chicken tikka masala, level: 2}
+  - {cs: Máslové kuře, en: Butter chicken, level: 2}
+  - {cs: Chana masala, en: Chana masala, level: 1}
+  - {cs: Palak paneer, en: Palak paneer, level: 2}
+  - {cs: Aloo gobi, en: Aloo gobi, level: 1}
+  - {cs: Zeleninové biryani, en: Vegetable biryani, level: 2}
+  - {cs: Naan na pánvi, en: Skillet naan, level: 2}
+  - {cs: Okurková raita, en: Cucumber raita, level: 1}
+  - {cs: Nasi goreng, en: Nasi goreng, level: 1}
+  - {cs: Kuřecí satay s arašídovou omáčkou, en: Chicken satay with peanut sauce, level: 1}

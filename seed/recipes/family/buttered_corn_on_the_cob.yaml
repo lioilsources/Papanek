@@ -1,0 +1,55 @@
+slug: buttered_corn_on_the_cob
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 15
+servings: 4
+tags:
+  - side
+  - quick
+  - vegetarian
+  - kids
+  - no_oven
+image_prompt: Four ears of yellow corn on the cob glistening with melted butter on a white plate.
+ingredients:
+  - ingredient: sweet_corn
+    qty: 4
+    unit: ks
+    note_cs: celé klasy
+    note_en: whole cobs
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: salt
+  - ingredient: black_pepper
+    optional: true
+cs:
+  title: Kukuřice s máslem
+  summary: Vařená kukuřice na klasu potřená rozpuštěným máslem. Rychlá letní příloha ke grilovanému masu i samostatná svačina.
+  steps:
+    - text: Z klasů oloupej zelené listy a otrhej všechna vlákna. Klasy opláchni.
+    - text: Ve velkém hrnci přiveď k varu tolik vody, aby klasy celé ponořila. Vodu nesol, kukuřice by ztvrdla.
+    - text: Vlož klasy do vroucí vody. Dlouhé klasy můžeš předem přelomit napůl.
+    - text: Vař na středním plameni 8–10 minut, dokud zrna nejsou měkká. Ochutnej jedno zrnko.
+      timer_sec: 600
+    - text: Kleštěmi klasy vytáhni a nech je chvilku okapat.
+    - text: Máslo rozpusť v malém hrnci nebo v mikrovlnce.
+    - text: Potři horké klasy máslem ze všech stran.
+    - text: Osol, případně opepři a podávej hned, dokud je kukuřice horká.
+  tips: Do klasu z obou konců zapíchni vidličku nebo špejli, děti ho pak udrží bez spálených prstů. Pro pikantní verzi posyp kukuřici sladkou nebo uzenou paprikou.
+en:
+  title: Buttered corn on the cob
+  summary: Boiled corn on the cob brushed with melted butter. A quick summer side for grilled meat, or a snack on its own.
+  steps:
+    - text: Strip the green husks from the cobs and pull off all the silk. Rinse the cobs.
+    - text: In a large pot, bring enough water to a boil to cover the cobs completely. Do not salt the water; it makes corn tough.
+    - text: Put the cobs into the boiling water. You can snap long cobs in half first.
+    - text: Cook over medium heat for 8–10 minutes until the kernels are tender. Taste one kernel.
+      timer_sec: 600
+    - text: Lift the cobs out with tongs and let them drain for a moment.
+    - text: Melt the butter in a small pan or in the microwave.
+    - text: Brush the hot cobs with butter on all sides.
+    - text: Season with salt and pepper if you like and serve straight away while hot.
+  tips: Stick a fork or skewer into each end of the cob so kids can hold it without burning their fingers. For a spicy version, sprinkle the corn with sweet or smoked paprika.

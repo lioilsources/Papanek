@@ -1,0 +1,56 @@
+slug: zabaglione_with_strawberries
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 10
+cook_min: 10
+servings: 4
+tags:
+  - dessert
+  - quick
+  - no_oven
+image_prompt: A glass of fresh sliced strawberries topped with a warm, airy pale yellow custard foam.
+ingredients:
+  - ingredient: egg_yolk
+    qty: 4
+    unit: ks
+  - ingredient: sugar
+    qty: 60
+    unit: g
+  - ingredient: white_wine
+    qty: 80
+    unit: ml
+    note_cs: sladké, ideálně marsala nebo moscato
+    note_en: sweet, ideally Marsala or Moscato
+  - ingredient: strawberry
+    qty: 400
+    unit: g
+cs:
+  title: Zabaione s jahodami
+  summary: Teplý nadýchaný krém ze žloutků, cukru a sladkého vína, ušlehaný nad párou a podávaný na čerstvých jahodách.
+  steps:
+    - text: Jahody omyj, odstopkuj, nakrájej na čtvrtky a rozděl do čtyř skleniček.
+    - text: Do hrnce nalij asi 3 cm vody a přiveď ji k mírnému varu. Vyber kovovou nebo skleněnou mísu, která na hrnec sedne tak, aby se dnem nedotýkala vody.
+    - text: V míse mimo oheň prošlehej žloutky s cukrem metličkou asi minutu, dokud nezesvětlají.
+    - text: Přilij víno a mísu postav na hrnec s vodou.
+    - text: Šlehej bez přestání 6–8 minut, dokud krém nezdvojnásobí objem a nezhoustne tak, že metlička v něm nechává stopu. Když mísa začne být moc horká, na chvilku ji sundej.
+      timer_sec: 480
+    - text: Sundej mísu z hrnce a šlehej ještě 30 sekund.
+      timer_sec: 30
+    - text: Krém nalij na jahody a hned podávej, dokud je teplý a nadýchaný.
+  tips: Když se krém začne srážet do hrudek, je pára moc silná; stáhni oheň a šlehej mimo hrnec. Zbylé bílky schovej na sněhové pusinky.
+en:
+  title: Zabaglione with strawberries
+  summary: A warm, airy custard of egg yolks, sugar and sweet wine, whisked over steam and served on fresh strawberries.
+  steps:
+    - text: Wash and hull the strawberries, cut them into quarters and divide them among four glasses.
+    - text: Pour about 3 cm of water into a pot and bring it to a gentle simmer. Choose a metal or glass bowl that sits on the pot without its bottom touching the water.
+    - text: In the bowl, off the heat, whisk the yolks with the sugar for about a minute until pale.
+    - text: Add the wine and set the bowl on the pot of water.
+    - text: Whisk non-stop for 6–8 minutes, until the cream doubles in volume and is thick enough for the whisk to leave a trail. If the bowl gets too hot, lift it off for a moment.
+      timer_sec: 480
+    - text: Take the bowl off the pot and whisk for another 30 seconds.
+      timer_sec: 30
+    - text: Pour the cream over the strawberries and serve right away, while it is warm and fluffy.
+  tips: If the cream starts to curdle into lumps, the steam is too strong; turn down the heat and whisk off the pot. Save the leftover egg whites for meringues.

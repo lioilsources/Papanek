@@ -1,0 +1,114 @@
+slug: tofu_banh_mi
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 35
+cook_min: 15
+servings: 4
+tags:
+- main
+- snack
+- vegetarian
+image_prompt: A crusty Vietnamese baguette sandwich on a plate filled with golden lemongrass tofu slices, pickled carrot and daikon, cucumber, coriander and red chili.
+ingredients:
+- ingredient: baguette
+  qty: 4
+  unit: ks
+  note_cs: malé, asi 20 cm
+  note_en: small, about 20 cm
+- ingredient: tofu
+  qty: 400
+  unit: g
+  note_cs: pevné
+  note_en: firm
+- ingredient: soy_sauce
+  qty: 3
+  unit: lzice
+- ingredient: lemongrass
+  qty: 1
+  unit: stonek
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: garlic
+  qty: 2
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: 1 lžíce do marinády, 2 na nakládání
+  note_en: 1 tbsp for the marinade, 2 for pickling
+- ingredient: sunflower_oil
+  qty: 3
+  unit: lzice
+- ingredient: carrot
+  qty: 1
+  unit: ks
+  note_cs: na tenké nudličky
+  note_en: cut into thin matchsticks
+- ingredient: daikon
+  qty: 150
+  unit: g
+  note_cs: na tenké nudličky
+  note_en: cut into thin matchsticks
+- ingredient: rice_vinegar
+  qty: 100
+  unit: ml
+- ingredient: salt
+- ingredient: mayonnaise
+  qty: 4
+  unit: lzice
+- ingredient: sriracha
+  qty: 1
+  unit: lzice
+  optional: true
+- ingredient: cucumber
+  qty: 0.5
+  unit: ks
+  note_cs: na dlouhé tenké plátky
+  note_en: cut into long thin slices
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: chili_pepper
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: na kolečka
+  note_en: sliced
+cs:
+  title: Bánh mì s tofu
+  summary: Vegetariánská verze vietnamského sendviče. Křupavá bageta s opečeným tofu v citronové trávě, nakládanou mrkví a ředkví, okurkou a koriandrem.
+  steps:
+  - text: Mrkev a ředkev smíchej s půl lžičkou soli a po 5 minutách je zmáčkni. Zalij je octem, ve kterém rozmícháš 2 lžíce cukru, a nech nakládat aspoň 20 minut.
+    timer_sec: 1200
+  - text: Tofu osuš papírovou utěrkou a nakrájej na plátky silné 1 cm.
+  - text: Smíchej sójovou omáčku, citronovou trávu, česnek a lžíci cukru. Tofu v marinádě obal a nech 15 minut odležet.
+    timer_sec: 900
+  - text: Rozehřej troubu na 200 °C.
+  - text: V pánvi rozehřej olej na středně vysoký plamen. Tofu opékej 3–4 minuty z každé strany, až je zlatohnědé a na okrajích křupavé. Na konci do pánve vlij zbylou marinádu, ať tofu obalí.
+    timer_sec: 420
+  - text: Bagety podélně nařízni, ale nepřekroj úplně. Dej je na 4 minuty do trouby, ať zkřupnou.
+    timer_sec: 240
+  - text: Majonézu smíchej se srirachou a potři jí vnitřek baget.
+  - text: Vlož tofu, okapanou nakládanou zeleninu, okurku, koriandr a chilli. Podávej hned.
+  tips: Tofu před krájením zatěžkej na 10 minut prkénkem, pustí vodu a lépe se opeče. Pro veganskou verzi použij veganskou majonézu.
+en:
+  title: Tofu banh mi
+  summary: A vegetarian take on the Vietnamese sandwich. A crusty baguette with seared lemongrass tofu, pickled carrot and daikon, cucumber and coriander.
+  steps:
+  - text: Mix the carrot and daikon with half a teaspoon of salt and squeeze them after 5 minutes. Cover them with the vinegar with 2 tablespoons of sugar stirred in and let them pickle for at least 20 minutes.
+    timer_sec: 1200
+  - text: Pat the tofu dry with paper towels and cut it into 1 cm slices.
+  - text: Mix the soy sauce, lemongrass, garlic and a tablespoon of sugar. Coat the tofu in the marinade and let it sit for 15 minutes.
+    timer_sec: 900
+  - text: Preheat the oven to 200 °C.
+  - text: Heat the oil in a pan over medium-high heat. Fry the tofu for 3–4 minutes on each side, until golden brown and crisp at the edges. At the end, pour the leftover marinade into the pan to glaze the tofu.
+    timer_sec: 420
+  - text: Slit the baguettes lengthwise without cutting all the way through. Put them in the oven for 4 minutes to crisp up.
+    timer_sec: 240
+  - text: Mix the mayonnaise with the sriracha and spread it inside the baguettes.
+  - text: Fill with the tofu, drained pickled vegetables, cucumber, coriander and chili. Serve right away.
+  tips: Weigh the tofu down with a board for 10 minutes before slicing; it releases water and browns better. For a vegan version, use vegan mayonnaise.

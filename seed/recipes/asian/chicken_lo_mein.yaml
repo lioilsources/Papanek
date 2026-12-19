@@ -1,0 +1,104 @@
+slug: chicken_lo_mein
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of glossy Chinese egg noodles tossed with chicken strips, carrot, cabbage and bean sprouts, sprinkled with spring onion.
+ingredients:
+  - ingredient: egg_noodles
+    qty: 300
+    unit: g
+    note_cs: sušené
+    note_en: dried
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+    note_cs: nakrájená na tenké nudličky
+    note_en: cut into thin strips
+  - ingredient: cornstarch
+    qty: 1
+    unit: lzicka
+  - ingredient: soy_sauce
+    qty: 4
+    unit: lzice
+  - ingredient: oyster_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: sesame_oil
+    qty: 2
+    unit: lzicka
+  - ingredient: rapeseed_oil
+    qty: 2
+    unit: lzice
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: nasekaný nadrobno
+    note_en: finely chopped
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na tenké nudličky
+    note_en: cut into thin matchsticks
+  - ingredient: white_cabbage
+    qty: 200
+    unit: g
+    note_cs: nakrájené na tenké nudličky
+    note_en: finely shredded
+  - ingredient: bean_sprouts
+    qty: 100
+    unit: g
+  - ingredient: spring_onion
+    qty: 4
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: black_pepper
+cs:
+  title: Čínské nudle lo mein
+  summary: Vaječné nudle promíchané s kuřetem a zeleninou v sójové omáčce. Na stole do půl hodiny.
+  steps:
+    - text: Kuře promíchej se škrobem, lžící sójové omáčky a trochou pepře a nech 10 minut odležet.
+      timer_sec: 600
+    - text: V misce smíchej zbylou sójovou omáčku, ústřicovou omáčku a cukr.
+    - text: Nudle uvař v osolené vodě podle návodu na obalu, obvykle 4 minuty. Slij je, propláchni studenou vodou a promíchej s lžičkou sezamového oleje, aby se neslepily.
+      timer_sec: 240
+    - text: Ve woku nebo velké pánvi rozpal olej na vysokém plameni. Opékej kuře asi 4 minuty, dokud nebude zlaté a uvnitř bílé. Dej ho stranou.
+      timer_sec: 240
+    - text: Do pánve dej česnek a mrkev a za stálého míchání smaž minutu.
+      timer_sec: 60
+    - text: Přidej zelí a klíčky a smaž 2 minuty, aby zelenina změkla, ale zůstala křupavá.
+      timer_sec: 120
+    - text: Vrať kuře, přidej nudle a omáčku. Vše promíchej a prohřívej 2 minuty, až se nudle obalí a zlesknou.
+      timer_sec: 120
+    - text: Pokap zbylým sezamovým olejem, posyp jarní cibulkou a hned podávej.
+  tips: Nudle a omáčku míchej dvěma vařečkami nebo kleštěmi, jde to snáz. Zeleninu klidně vyměň za papriku nebo brokolici.
+en:
+  title: Chicken lo mein
+  summary: Egg noodles tossed with chicken and vegetables in soy sauce. On the table in half an hour.
+  steps:
+    - text: Mix the chicken with the cornstarch, a tablespoon of soy sauce and a little pepper and leave for 10 minutes.
+      timer_sec: 600
+    - text: In a bowl, mix the remaining soy sauce, the oyster sauce and the sugar.
+    - text: Cook the noodles in salted water according to the packet, usually 4 minutes. Drain, rinse with cold water and toss with a teaspoon of sesame oil so they do not stick.
+      timer_sec: 240
+    - text: Heat the oil in a wok or large frying pan over high heat. Fry the chicken for about 4 minutes until golden and white inside. Set aside.
+      timer_sec: 240
+    - text: Add the garlic and carrot to the pan and stir-fry for a minute.
+      timer_sec: 60
+    - text: Add the cabbage and bean sprouts and stir-fry for 2 minutes so the vegetables soften but stay crisp.
+      timer_sec: 120
+    - text: Return the chicken, add the noodles and the sauce. Toss everything and heat for 2 minutes until the noodles are coated and glossy.
+      timer_sec: 120
+    - text: Drizzle with the remaining sesame oil, sprinkle with spring onion and serve straight away.
+  tips: Toss the noodles and sauce with two spoons or tongs; it is easier. Swap the vegetables for peppers or broccoli if you like.

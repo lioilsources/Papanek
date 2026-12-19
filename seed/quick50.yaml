@@ -1,0 +1,54 @@
+# Balíček Rychlá a studentská, první vlna 50 jídel (10. 12. 2026): do 30 minut, levně,
+# s jedním hrncem nebo pánví. Bez jídel z free50 a ostatních balíčků.
+# level: 1 = zvládne každý, 2 = potřebuje trochu pozornosti, 3 = náročnější
+quick:
+  - {cs: Vejce ve slámě, en: Fried egg on toast, level: 1}
+  - {cs: Avokádový toast s vejcem, en: Avocado toast with egg, level: 1}
+  - {cs: Ovesná kaše s ovocem, en: Oatmeal with fruit, level: 1}
+  - {cs: Overnight oats, en: Overnight oats, level: 1}
+  - {cs: Jogurt s granolou, en: Yogurt granola bowl, level: 1}
+  - {cs: Banánové lívanečky ze dvou surovin, en: Two-ingredient banana pancakes, level: 1}
+  - {cs: Francouzský toast, en: French toast, level: 1}
+  - {cs: Smoothie bowl, en: Smoothie bowl, level: 1}
+  - {cs: Těstoviny s česnekem a sýrem, en: Garlic butter pasta, level: 1}
+  - {cs: Těstoviny s tuňákem a rajčaty, en: One-pot tuna tomato pasta, level: 1}
+  - {cs: Těstoviny s hráškem a šunkou, en: Pasta with peas and ham, level: 1}
+  - {cs: Těstoviny se špenátem a smetanou, en: Creamy spinach pasta, level: 1}
+  - {cs: Těstoviny z jednoho hrnce, en: One-pot pasta, level: 1}
+  - {cs: Instantní nudle vylepšené, en: Upgraded instant noodles, level: 1}
+  - {cs: Sezamové nudle, en: Cold sesame noodles, level: 1}
+  - {cs: Rýže s vejcem a sójovou omáčkou, en: Soy sauce egg rice, level: 1}
+  - {cs: Rýže s fazolemi, en: Rice and beans, level: 1}
+  - {cs: Kuřecí rýže z jedné pánve, en: One-pan chicken and rice, level: 1}
+  - {cs: Rychlé kuřecí kari, en: Quick chicken curry, level: 1}
+  - {cs: Cizrnové kari, en: Chickpea curry, level: 1}
+  - {cs: Čočka s rajčaty, en: Lentils with tomatoes, level: 1}
+  - {cs: Fazole s klobásou, en: Beans and sausage skillet, level: 1}
+  - {cs: Párky s fazolemi, en: Hot dogs with baked beans, level: 1}
+  - {cs: Kuřecí nudličky s rýží, en: Chicken strips with rice, level: 1}
+  - {cs: Kuře z pánve se zeleninou, en: Chicken and vegetable skillet, level: 1}
+  - {cs: Plněné brambory z mikrovlnky, en: Microwave stuffed potatoes, level: 1}
+  - {cs: Bramborová pánev s vejcem, en: Potato hash with egg, level: 1}
+  - {cs: Gnocchi z pánve, en: Skillet gnocchi, level: 1}
+  - {cs: Bageta se sýrem a šunkou, en: Ham and cheese baguette, level: 1}
+  - {cs: Klubový sendvič, en: Club sandwich, level: 1}
+  - {cs: Kuřecí caesar salát, en: Chicken Caesar salad, level: 1}
+  - {cs: Salát s tuňákem a fazolemi, en: Tuna and bean salad, level: 1}
+  - {cs: Kuskusový salát, en: Couscous salad, level: 1}
+  - {cs: Bulgur se zeleninou, en: Bulgur with vegetables, level: 1}
+  - {cs: Rajčatová polévka z konzervy, en: Quick tomato soup, level: 1}
+  - {cs: Dýňová polévka, en: Pumpkin soup, level: 1}
+  - {cs: Brokolicová polévka, en: Broccoli cheddar soup, level: 1}
+  - {cs: Pizza z tortilly, en: Tortilla pizza, level: 1}
+  - {cs: Pizza toast, en: Pizza toast, level: 1}
+  - {cs: Nudlová polévka ve skleničce, en: Ramen in a jar, level: 1}
+  - {cs: Hrnková omeleta, en: Mug omelette, level: 1}
+  - {cs: Hrnkový koláč, en: Mug cake, level: 1}
+  - {cs: Losos z trouby s brokolicí, en: Sheet-pan salmon with broccoli, level: 1}
+  - {cs: Klobásy a zelenina z plechu, en: Sheet-pan sausages and vegetables, level: 1}
+  - {cs: Hamburger doma, en: Homemade burger, level: 1}
+  - {cs: Kuřecí quesadilla se špenátem, en: Spinach chicken quesadilla, level: 1}
+  - {cs: Hummus wrap se zeleninou, en: Hummus veggie wrap, level: 1}
+  - {cs: Sýrové těstoviny s brokolicí, en: Broccoli cheese pasta, level: 1}
+  - {cs: Rychlé tiramisu ve skleničce, en: Tiramisu in a glass, level: 1}
+  - {cs: Banánový chlebík, en: Banana bread, level: 1}

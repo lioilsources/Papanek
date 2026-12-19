@@ -1,0 +1,81 @@
+slug: pasta_with_zucchini
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of spaghetti with golden fried zucchini rounds, grated parmesan and basil leaves.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+  - ingredient: zucchini
+    qty: 3
+    unit: ks
+    note_cs: menší, asi 600 g
+    note_en: small, about 600 g
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+    optional: true
+    note_cs: nastrouhaná kůra
+    note_en: grated zest
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Těstoviny se cuketou
+  summary: Špagety s osmaženou cuketou, česnekem a parmazánem. Jednoduché letní jídlo za dvacet minut.
+  steps:
+    - text: Cukety nakrájej na tenká kolečka, česnek na plátky. Postav vařit velký hrnec osolené vody.
+    - text: Na velké pánvi rozehřej olej a opékej cuketu na středním ohni asi 10 minut, občas zamíchej, dokud není měkká a místy zlatavá.
+      timer_sec: 600
+    - text: Přidej česnek, osol a míchej ještě minutu.
+      timer_sec: 60
+    - text: Mezitím uvař špagety podle obalu doskusu, tedy aby uprostřed byly ještě lehce pevné.
+      timer_sec: 600
+    - text: Odlij si hrnek vody z vaření a špagety sceď.
+    - text: Vsyp je do pánve k cuketě, přidej polovinu parmazánu a trochu vody z vaření a míchej, dokud nevznikne krémová omáčka.
+    - text: Opepři, přidej citronovou kůru a bazalku a podávej posypané zbylým parmazánem.
+  tips: Cuketu nesol hned na začátku, pustila by vodu a dusila se místo opékání. Menší cukety mají méně vody a víc chuti.
+en:
+  title: Pasta with zucchini
+  summary: Spaghetti with fried zucchini, garlic and parmesan. A simple summer meal in twenty minutes.
+  steps:
+    - text: Slice the zucchini into thin rounds and the garlic into slices. Put a large pot of salted water on to boil.
+    - text: Heat the oil in a large pan and fry the zucchini over medium heat for about 10 minutes, stirring now and then, until soft and golden in places.
+      timer_sec: 600
+    - text: Add the garlic, season with salt and stir for another minute.
+      timer_sec: 60
+    - text: Meanwhile, cook the spaghetti according to the packet until al dente, still slightly firm in the middle.
+      timer_sec: 600
+    - text: Save a cup of the cooking water and drain the spaghetti.
+    - text: Tip it into the pan with the zucchini, add half the parmesan and a little cooking water and toss until a creamy sauce forms.
+    - text: Season with pepper, add the lemon zest and basil and serve sprinkled with the rest of the parmesan.
+  tips: Do not salt the zucchini at the start, or it releases water and steams instead of browning. Smaller zucchini have less water and more flavour.

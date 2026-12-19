@@ -1,0 +1,130 @@
+slug: beef_pho
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 210
+servings: 4
+tags:
+- soup
+- main
+image_prompt: A steaming bowl of Vietnamese beef pho with rice noodles, slices of brisket and pink rare beef in clear broth, topped with herbs, with bean sprouts and lime wedges on the side.
+ingredients:
+- ingredient: beef_bones
+  qty: 1500
+  unit: g
+  note_cs: nejlépe morkové
+  note_en: preferably marrow bones
+- ingredient: beef_brisket
+  qty: 500
+  unit: g
+  note_cs: vcelku
+  note_en: in one piece
+- ingredient: onion
+  qty: 2
+  unit: ks
+  note_cs: neoloupaná, rozpůlená
+  note_en: unpeeled, halved
+- ingredient: fresh_ginger
+  qty: 60
+  unit: g
+  note_cs: neoloupaný, podélně rozpůlený
+  note_en: unpeeled, halved lengthwise
+- ingredient: star_anise
+  qty: 4
+  unit: ks
+- ingredient: cinnamon_stick
+  qty: 1
+  unit: ks
+- ingredient: cloves
+  qty: 4
+  unit: ks
+- ingredient: coriander_seed
+  qty: 1
+  unit: lzicka
+- ingredient: water
+  qty: 4
+  unit: l
+- ingredient: fish_sauce
+  qty: 4
+  unit: lzice
+- ingredient: sugar
+  qty: 1
+  unit: lzice
+- ingredient: salt
+- ingredient: rice_noodles
+  qty: 400
+  unit: g
+  note_cs: ploché, sušené
+  note_en: flat, dried
+- ingredient: beef_sirloin
+  qty: 250
+  unit: g
+  note_cs: na co nejtenčí plátky
+  note_en: sliced as thin as possible
+- ingredient: bean_sprouts
+  qty: 200
+  unit: g
+- ingredient: spring_onion
+  qty: 3
+  unit: ks
+  note_cs: nakrájená na kolečka
+  note_en: sliced
+- ingredient: thai_basil
+  qty: 1
+  unit: hrst
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: lime
+  qty: 2
+  unit: ks
+  note_cs: na měsíčky
+  note_en: cut into wedges
+- ingredient: chili_pepper
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: na kolečka
+  note_en: sliced
+cs:
+  title: Hovězí phở
+  summary: Vietnamská polévka s čirým, voňavým hovězím vývarem, rýžovými nudlemi a tenkými plátky masa. Vývar se vaří tři hodiny, zbytek je hotový za chvíli.
+  steps:
+  - text: Kosti a hrudí dej do velkého hrnce, zalij studenou vodou a přiveď k varu. Vař 5 minut, pak vodu slij a kosti i maso opláchni. Hrnec vymyj. Díky tomu bude vývar čirý.
+    timer_sec: 300
+  - text: Cibuli a zázvor polož řeznou stranou dolů na suchou pánev a opékej na vysokém plameni asi 8 minut, až zčernají. Na další 2 minuty přidej badyán, skořici, hřebíček a koriandr, ať zavoní.
+    timer_sec: 600
+  - text: Kosti, hrudí, cibuli, zázvor a koření dej zpátky do hrnce a zalij 4 litry studené vody. Přiveď k varu a hned ztlum na mírný plamen, aby se hladina jen lehce chvěla.
+  - text: Vař bez pokličky. Pěnu, která se tvoří na hladině, sbírej lžící.
+    timer_sec: 7200
+  - text: Po 2 hodinách vytáhni hrudí. Je hotové, když jde snadno propíchnout vidličkou. Dej ho do misky se studenou vodou, ať neztmavne, a vývar vař ještě hodinu.
+    timer_sec: 3600
+  - text: Vývar přeceď přes jemné sítko do čistého hrnce. Ochuť rybí omáčkou a cukrem, ochutnej a dosol. Udržuj ho těsně pod varem.
+  - text: Nudle namoč na 30 minut do vlažné vody, pak je dej na 1 minutu do vroucí vody, sceď a rozděl do misek.
+    timer_sec: 1800
+  - text: Hrudí nakrájej na tenké plátky. Na nudle v každé misce rozlož plátky hrudí a syrové plátky svíčkové.
+  - text: Vývar přiveď k prudkému varu a zalij jím maso v miskách. Vroucí vývar syrové plátky hned dovaří, za minutu zrůžoví a zesvětlí.
+  - text: Posyp jarní cibulkou a podávej s klíčky, bazalkou, koriandrem, limetkou a chilli. Každý si přidá podle chuti.
+  tips: Vývar nikdy nenech prudce vřít, jinak se zakalí. Maso na tenké plátky nakrájíš snadno, když ho předtím dáš na 30 minut do mrazáku.
+en:
+  title: Beef pho
+  summary: A Vietnamese soup of clear, fragrant beef broth with rice noodles and thin slices of beef. The broth simmers for three hours; the rest is ready in minutes.
+  steps:
+  - text: Put the bones and brisket in a large pot, cover with cold water and bring to a boil. Boil for 5 minutes, then pour the water away and rinse the bones and meat. Wash the pot. This keeps the broth clear.
+    timer_sec: 300
+  - text: Place the onion and ginger cut side down in a dry pan and sear over high heat for about 8 minutes, until blackened. Add the star anise, cinnamon, cloves and coriander seeds for another 2 minutes, until fragrant.
+    timer_sec: 600
+  - text: Return the bones, brisket, onion, ginger and spices to the pot and pour in 4 litres of cold water. Bring to a boil, then turn the heat right down so the surface barely trembles.
+  - text: Simmer uncovered. Skim off the foam that forms on the surface with a spoon.
+    timer_sec: 7200
+  - text: After 2 hours, lift out the brisket. It is done when a fork slides in easily. Put it in a bowl of cold water so it does not darken, and simmer the broth for another hour.
+    timer_sec: 3600
+  - text: Strain the broth through a fine sieve into a clean pot. Season with the fish sauce and sugar, taste and add salt. Keep it just below a simmer.
+  - text: Soak the noodles in lukewarm water for 30 minutes, then put them in boiling water for 1 minute, drain and divide among bowls.
+    timer_sec: 1800
+  - text: Slice the brisket thinly. Arrange the brisket and the raw sirloin slices on the noodles in each bowl.
+  - text: Bring the broth to a rolling boil and ladle it over the meat. The boiling broth cooks the raw slices straight away; within a minute they lose their redness and turn pale.
+  - text: Sprinkle with spring onion and serve with bean sprouts, basil, coriander, lime and chili. Everyone adds what they like.
+  tips: Never let the broth boil hard, or it will turn cloudy. Beef is easy to slice thinly if you put it in the freezer for 30 minutes first.

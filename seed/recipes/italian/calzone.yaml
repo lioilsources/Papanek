@@ -1,0 +1,97 @@
+slug: calzone
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 20
+servings: 4
+tags:
+  - main
+  - baking
+image_prompt: A golden half-moon calzone cut open on a plate, showing melted mozzarella, ricotta and ham inside.
+ingredients:
+  - ingredient: flour_plain
+    qty: 500
+    unit: g
+  - ingredient: water
+    qty: 300
+    unit: ml
+    note_cs: vlažná
+    note_en: lukewarm
+  - ingredient: yeast_fresh
+    qty: 15
+    unit: g
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 10
+    unit: g
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: passata
+    qty: 150
+    unit: ml
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: ricotta
+    qty: 150
+    unit: g
+  - ingredient: mozzarella
+    qty: 200
+    unit: g
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: ham
+    qty: 150
+    unit: g
+    note_cs: nakrájená na proužky
+    note_en: cut into strips
+  - ingredient: egg
+    qty: 1
+    unit: ks
+    note_cs: na potření
+    note_en: for brushing
+cs:
+  title: Calzone
+  summary: Přeložená pizza z kynutého těsta plněná šunkou, ricottou a mozzarellou. Upeče se dozlatova a uvnitř zůstane šťavnatá.
+  steps:
+    - text: Droždí rozmíchej s cukrem ve vlažné vodě a nech 10 minut stát, dokud nezačne pěnit.
+      timer_sec: 600
+    - text: V míse smíchej mouku se solí, přilij vodu s droždím a olej a hněť 8–10 minut, až je těsto hladké a nelepí se.
+    - text: Přikryj ho utěrkou a nech kynout na teplém místě asi hodinu, dokud nezdvojnásobí objem.
+      timer_sec: 3600
+    - text: Předehřej troubu na 230 °C a plech vylož pečicím papírem.
+    - text: Passatu smíchej s oregánem a špetkou soli.
+    - text: Těsto rozděl na 4 díly a každý rozválej na placku o průměru asi 22 cm.
+    - text: Na polovinu každé placky dej lžíci omáčky, ricottu, šunku a mozzarellu. Kolem okraje nech 2 cm volné.
+    - text: Druhou polovinu přelož přes náplň a okraje pevně přimáčkni vidličkou. Nahoře udělej nožem malý zářez, aby unikala pára.
+    - text: Calzone přendej na plech a potři rozšlehaným vejcem.
+    - text: Peč 15–18 minut, dokud nejsou nafouklé a zlatohnědé.
+      timer_sec: 1020
+    - text: Nech je 5 minut zchladnout, náplň uvnitř je velmi horká.
+      timer_sec: 300
+  tips: Náplň nedávej moc mokrou a mozzarellu před plněním osuš papírovou utěrkou, jinak těsto zvlhne. Zbylou passatu ohřej a podávej ji k namáčení.
+en:
+  title: Calzone
+  summary: Folded pizza made from yeast dough and filled with ham, ricotta and mozzarella. It bakes golden outside and stays juicy inside.
+  steps:
+    - text: Stir the yeast and sugar into the lukewarm water and let it stand for 10 minutes until foamy.
+      timer_sec: 600
+    - text: In a bowl, mix the flour with the salt, add the yeasty water and the oil and knead for 8–10 minutes until the dough is smooth and no longer sticky.
+    - text: Cover it with a towel and let it rise in a warm place for about an hour, until doubled in size.
+      timer_sec: 3600
+    - text: Preheat the oven to 230 °C and line a baking tray with parchment paper.
+    - text: Mix the passata with the oregano and a pinch of salt.
+    - text: Divide the dough into 4 pieces and roll each into a circle about 22 cm across.
+    - text: On one half of each circle put a spoonful of sauce, ricotta, ham and mozzarella. Leave a 2 cm border free.
+    - text: Fold the other half over the filling and press the edges firmly with a fork. Cut a small slit on top so steam can escape.
+    - text: Move the calzones to the tray and brush them with beaten egg.
+    - text: Bake for 15–18 minutes, until puffed and golden brown.
+      timer_sec: 1020
+    - text: Let them cool for 5 minutes; the filling inside is very hot.
+      timer_sec: 300
+  tips: Keep the filling fairly dry and pat the mozzarella with a paper towel, or the dough will go soggy. Warm the leftover passata and serve it for dipping.

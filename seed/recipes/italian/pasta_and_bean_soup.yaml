@@ -1,0 +1,97 @@
+slug: pasta_and_bean_soup
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - soup
+  - main
+  - vegetarian
+  - one_pot
+  - budget
+  - no_oven
+image_prompt: A bowl of thick bean and small pasta soup in a light tomato broth, drizzled with olive oil and sprinkled with parmesan.
+ingredients:
+  - ingredient: beans_white_canned
+    qty: 2
+    unit: plechovka
+    note_cs: nejlépe borlotti, okapané, 2 × 400 g
+    note_en: ideally borlotti, drained, 2 × 400 g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+  - ingredient: celery
+    qty: 1
+    unit: stonek
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: fresh_rosemary
+    qty: 1
+    unit: snitka
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: vegetable_stock
+    qty: 1.2
+    unit: l
+  - ingredient: pasta
+    qty: 150
+    unit: g
+    note_cs: drobné těstoviny, např. kolínka
+    note_en: small pasta, e.g. ditalini or elbows
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: parmesan
+    qty: 40
+    unit: g
+    optional: true
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Pasta e fagioli
+  summary: Hustá italská polévka z fazolí a drobných těstovin s rozmarýnem. Levná, sytá a stačí jako celý oběd.
+  steps:
+    - text: Cibuli, mrkev a celer nakrájej na drobné kostičky, česnek nasekej.
+    - text: V hrnci rozehřej olej a duš zeleninu s rozmarýnem asi 8 minut, dokud nezměkne.
+      timer_sec: 480
+    - text: Přidej česnek a protlak a minutu míchej.
+      timer_sec: 60
+    - text: Přidej fazole a vývar, přiveď k varu a vař 10 minut.
+      timer_sec: 600
+    - text: Vyndej rozmarýn. Asi třetinu polévky rozmixuj tyčovým mixérem nebo rozmačkej, aby zhoustla.
+    - text: Vsyp těstoviny a vař je v polévce podle obalu, obvykle 10 minut, a často míchej, aby se nepřichytily ke dnu.
+      timer_sec: 600
+    - text: Ochutnej, osol a opepři. Polévka má být hustá; když je moc hustá, přilij trochu vody.
+    - text: Podávej pokapanou olivovým olejem a posypanou parmazánem.
+  tips: Těstoviny v polévce dál nasávají, takže druhý den ji zřeď vodou. Kůrku z parmazánu můžeš vařit v polévce s fazolemi, dodá jí chuť.
+en:
+  title: Pasta and bean soup
+  summary: A thick Italian soup of beans and small pasta with rosemary. Cheap, filling and enough for a whole lunch.
+  steps:
+    - text: Finely dice the onion, carrot and celery and chop the garlic.
+    - text: Heat the oil in a pot and cook the vegetables with the rosemary for about 8 minutes until soft.
+      timer_sec: 480
+    - text: Add the garlic and tomato paste and stir for a minute.
+      timer_sec: 60
+    - text: Add the beans and stock, bring to a boil and simmer for 10 minutes.
+      timer_sec: 600
+    - text: Remove the rosemary. Blend or mash about a third of the soup so it thickens.
+    - text: Add the pasta and cook it in the soup according to the packet, usually 10 minutes, stirring often so it does not stick to the bottom.
+      timer_sec: 600
+    - text: Taste and season with salt and pepper. The soup should be thick; if it is too thick, add a little water.
+    - text: Serve drizzled with olive oil and sprinkled with parmesan.
+  tips: The pasta keeps soaking up liquid, so thin the soup with water the next day. A parmesan rind simmered with the beans adds flavour.

@@ -1,0 +1,76 @@
+slug: cucumber_raita
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - side
+  - no_oven
+image_prompt: A white bowl filled with creamy cucumber raita garnished with fresh mint leaves and a sprinkle of ground cumin.
+ingredients:
+  - ingredient: cucumber
+    qty: 2
+    unit: ks
+    note_cs: oloupané a nastrouhané na hrubém struhadle
+    note_en: peeled and coarsely grated
+  - ingredient: yoghurt
+    qty: 300
+    unit: g
+    note_cs: plný bílý jogurt
+    note_en: full-fat plain yoghurt
+  - ingredient: garlic
+    qty: 1
+    unit: strouzek
+    note_cs: prolisovaný nebo velmi jemně nasekaný
+    note_en: crushed or finely minced
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+  - ingredient: cumin
+    qty: 0.5
+    unit: lzicka
+    optional: true
+    note_cs: mletý
+    note_en: ground
+  - ingredient: fresh_mint
+    qty: 1
+    unit: hrst
+    note_cs: jemně nasekaná
+    note_en: finely chopped
+  - ingredient: lemon_juice_bottled
+    qty: 1
+    unit: lzicka
+    optional: true
+    note_cs: pro svěží chuť
+    note_en: for a fresh taste
+cs:
+  title: Okurková raita
+  summary: Chladivá a svěží indická omáčka z jogurtu a okurky, která se skvěle hodí ke kari nebo grilovanému masu.
+  steps:
+    - text: Okurku oloupej a nastrouhej na hrubém struhadle do misky.
+    - text: Okurku posyp solí a nech 10 minut stát, aby pustila vodu.
+      timer_sec: 600
+    - text: Okurku vezmi do hrsti a vymačkej z ní co nejvíc vody.
+    - text: Do misky s okurkou přidej jogurt, prolisovaný česnek a nasekanou mátu.
+    - text: Vše promíchej, ochuť citronovou šťávou a posyp kmínem.
+    - text: Raitu nech 5 minut odležet, aby se chutě propojily.
+      timer_sec: 300
+  tips: Okurku pořádně vymačkej, jinak bude raita řídká. Když máš čas, dej ji na hodinu do lednice, bude ještě lepší.
+en:
+  title: Cucumber raita
+  summary: A cooling and fresh Indian yogurt and cucumber sauce, perfect served with curry or grilled meat.
+  steps:
+    - text: Peel the cucumber and grate it on a coarse grater into a bowl.
+    - text: Sprinkle the cucumber with salt and let it sit for 10 minutes to release water.
+      timer_sec: 600
+    - text: Take the cucumber in your hand and squeeze out as much water as you can.
+    - text: Add yoghurt, crushed garlic, and chopped mint to the bowl with the cucumber.
+    - text: Mix everything, season with lemon juice and sprinkle with cumin.
+    - text: Let the raita rest for 5 minutes so the flavors can meld.
+      timer_sec: 300
+  tips: Squeeze the cucumber well or the raita will be watery. If you have time, chill it in the fridge for an hour; it will be even better.

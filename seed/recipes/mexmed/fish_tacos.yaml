@@ -1,0 +1,81 @@
+slug: fish_tacos
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of soft tortilla tacos filled with flaked golden white fish, shredded cabbage, creamy lime sauce and cilantro, with lime wedges.
+ingredients:
+  - ingredient: fish_fillet
+    qty: 600
+    unit: g
+    note_cs: bílá ryba bez kůže, např. treska
+    note_en: skinless white fish, e.g. cod
+  - ingredient: chilli_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: garlic_powder
+    qty: 0.5
+    unit: lzicka
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: tortilla_wheat
+    qty: 8
+    unit: ks
+    note_cs: malé, nebo kukuřičné
+    note_en: small, or corn
+  - ingredient: white_cabbage
+    qty: 200
+    unit: g
+  - ingredient: lime
+    qty: 2
+    unit: ks
+  - ingredient: sour_cream
+    qty: 150
+    unit: g
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Rybí tacos
+  summary: Lehká mexická večeře z kořeněné bílé ryby, křupavého zelí a limetkové omáčky v teplých tortillách.
+  steps:
+    - text: Zelí nakrouhej na tenké nudličky, osol ho, pokapej šťávou z poloviny limety a promni rukama.
+    - text: Smíchej zakysanou smetanu se šťávou z poloviny limety, špetkou soli a polovinou nasekaného koriandru.
+    - text: Rybu osuš papírovou utěrkou a posyp ji ze všech stran chilli, římským kmínem, česnekem, solí a pepřem.
+    - text: Na pánvi rozehřej olej na středním plameni a rybu opékej 3–4 minuty z každé strany. Je hotová, když je uvnitř bílá, ne průsvitná, a vidličkou se rozpadá na lupínky.
+      timer_sec: 420
+    - text: Rybu vidličkou rozděl na větší kousky.
+    - text: Tortilly ohřej na suché pánvi asi 15 sekund z každé strany.
+      timer_sec: 30
+    - text: Na každou tortillu dej zelí, rybu a lžíci omáčky a posyp zbylým koriandrem.
+    - text: Druhou limetu nakrájej na měsíčky a podávej je k tacos.
+  tips: Rybu při opékání obracej jen jednou a opatrně širokou obracečkou, jinak se rozpadne. Místo limety můžeš použít citron.
+en:
+  title: Fish tacos
+  summary: A light Mexican dinner of spiced white fish, crunchy cabbage and a lime sauce in warm tortillas.
+  steps:
+    - text: Finely shred the cabbage, salt it, sprinkle with the juice of half a lime and scrunch it with your hands.
+    - text: Mix the sour cream with the juice of half a lime, a pinch of salt and half of the chopped cilantro.
+    - text: Pat the fish dry with paper towel and sprinkle it all over with the chilli powder, cumin, garlic powder, salt and pepper.
+    - text: Heat the oil in a pan over medium heat and fry the fish for 3–4 minutes per side. It is done when it is white, not translucent, inside and flakes with a fork.
+      timer_sec: 420
+    - text: Break the fish into large flakes with a fork.
+    - text: Warm the tortillas in a dry pan for about 15 seconds per side.
+      timer_sec: 30
+    - text: Top each tortilla with cabbage, fish and a spoonful of sauce and sprinkle with the remaining cilantro.
+    - text: Cut the second lime into wedges and serve them with the tacos.
+  tips: Turn the fish only once, carefully, with a wide spatula, or it will fall apart. You can use lemon instead of lime.

@@ -1,0 +1,76 @@
+slug: granola_bars
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 10
+tags:
+  - snack
+  - kids
+  - baking
+  - vegetarian
+  - meal_prep
+image_prompt: Rectangular golden oat granola bars with pieces of dried apricot and almonds stacked on a white plate.
+ingredients:
+  - ingredient: oats_rolled
+    qty: 200
+    unit: g
+  - ingredient: honey
+    qty: 80
+    unit: g
+  - ingredient: butter
+    qty: 60
+    unit: g
+  - ingredient: brown_sugar
+    qty: 40
+    unit: g
+  - ingredient: apricots_dried
+    qty: 60
+    unit: g
+    note_cs: nakrájené na kostičky
+    note_en: diced
+  - ingredient: raisins
+    qty: 40
+    unit: g
+  - ingredient: almonds
+    qty: 50
+    unit: g
+    note_cs: hrubě nasekané
+    note_en: roughly chopped
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Granola tyčinky
+  summary: Domácí ovesné tyčinky se sušeným ovocem a mandlemi, slepené medem a máslem. Do batůžku na výlet i do školy.
+  steps:
+    - text: Předehřej troubu na 170 °C a formu asi 20 × 20 cm vylož pečicím papírem.
+    - text: Ve velké míse smíchej vločky, meruňky, rozinky, mandle a sůl.
+    - text: V malém hrnci na mírném plameni rozpusť máslo s medem a cukrem. Míchej, dokud se cukr nerozpustí a směs nezačne bublat, asi 2 minuty.
+      timer_sec: 120
+    - text: Nalij horkou směs do mísy a vařečkou promíchej, aby byly všechny vločky obalené.
+    - text: Přendej hmotu do formy a dnem sklenice ji pevně udusej. Čím víc ji stlačíš, tím líp budou tyčinky držet.
+    - text: Peč 20–25 minut, dokud nejsou okraje zlatohnědé.
+      timer_sec: 1500
+    - text: Nech hmotu ve formě úplně vychladnout, aspoň hodinu. Teplá se rozpadá.
+      timer_sec: 3600
+    - text: Vyklop ji i s papírem na prkénko a ostrým nožem nakrájej 10 tyčinek.
+  tips: Tyčinky vydrží v uzavřené krabičce týden. Sušené ovoce a ořechy můžeš libovolně vyměnit, třeba za brusinky a slunečnicová semínka.
+en:
+  title: Granola bars
+  summary: Homemade oat bars with dried fruit and almonds, held together with honey and butter. Perfect for a day trip or a school bag.
+  steps:
+    - text: Preheat the oven to 170 °C and line a roughly 20 × 20 cm tin with parchment paper.
+    - text: In a large bowl, mix the oats, apricots, raisins, almonds and salt.
+    - text: In a small pot over low heat, melt the butter with the honey and sugar. Stir until the sugar dissolves and the mixture starts to bubble, about 2 minutes.
+      timer_sec: 120
+    - text: Pour the hot mixture into the bowl and stir with a wooden spoon until all the oats are coated.
+    - text: Tip the mixture into the tin and press it down firmly with the bottom of a glass. The harder you press, the better the bars hold together.
+    - text: Bake for 20–25 minutes until the edges are golden brown.
+      timer_sec: 1500
+    - text: Let it cool completely in the tin, at least an hour. It crumbles while warm.
+      timer_sec: 3600
+    - text: Lift it out on the paper onto a board and cut it into 10 bars with a sharp knife.
+  tips: The bars keep in a closed box for a week. Swap the dried fruit and nuts as you like, for example cranberries and sunflower seeds.

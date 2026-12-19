@@ -1,0 +1,66 @@
+slug: avocado_toast_with_egg
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 5
+servings: 2
+tags:
+  - quick
+  - breakfast
+  - vegetarian
+image_prompt: Two slices of golden toast spread with mashed avocado and topped with a fried egg with a runny yolk on a white plate.
+ingredients:
+  - ingredient: bread
+    qty: 2
+    unit: platek
+    note_cs: větší plátky kváskového chleba
+    note_en: large slices of sourdough bread
+  - ingredient: avocado
+    qty: 1
+    unit: ks
+    note_cs: zralé
+    note_en: ripe
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+    optional: true
+    note_cs: na šťávu
+    note_en: for juice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzicka
+    note_cs: na smažení
+    note_en: for frying
+cs:
+  title: Avokádový toast s vejcem
+  summary: Rychlá snídaně z opečeného chleba, rozmačkaného avokáda a volského oka. Hotovo za deset minut.
+  steps:
+    - text: Avokádo rozkroj napůl, vyndej pecku a dužinu vyber lžící do misky.
+    - text: Přidej šťávu z půlky citronu, sůl a pepř a vidličkou rozmačkej na hrubou kaši.
+    - text: Plátky chleba opeč v toustovači nebo na suché pánvi dozlatova.
+    - text: Na pánvi rozehřej olej na středním plameni.
+    - text: Rozklepni vejce na pánev a smaž je asi 3 minuty, dokud bílek neztuhne a žloutek je ještě tekutý.
+      timer_sec: 180
+    - text: Toasty namaž avokádem a polož je na talíř.
+    - text: Na každý toast opatrně přendej jedno vejce, osol, opepři a hned podávej, dokud je chleba křupavý.
+  tips: Avokádo s citronovou šťávou nezhnědne tak rychle. Kdo má rád pálivé, posype toast trochou chilli vloček.
+en:
+  title: Avocado toast with egg
+  summary: A quick breakfast of toasted bread, mashed avocado and a fried egg. Ready in ten minutes.
+  steps:
+    - text: Cut the avocado in half, remove the pit and scoop the flesh into a bowl with a spoon.
+    - text: Add the juice of half a lemon, salt and pepper and mash with a fork into a chunky paste.
+    - text: Toast the bread slices in a toaster or in a dry pan until golden.
+    - text: Heat the oil in a pan over medium heat.
+    - text: Crack the eggs into the pan and fry for about 3 minutes, until the whites are set but the yolks are still runny.
+      timer_sec: 180
+    - text: Spread the toasts with the avocado and put them on a plate.
+    - text: Carefully slide one egg onto each toast, season with salt and pepper and serve right away while the bread is crisp.
+  tips: Lemon juice keeps the avocado from browning so quickly. If you like it hot, sprinkle the toast with a few chilli flakes.

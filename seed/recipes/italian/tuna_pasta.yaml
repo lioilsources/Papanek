@@ -1,0 +1,88 @@
+slug: tuna_pasta
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of spaghetti in tomato sauce with flakes of tuna, capers and chopped parsley.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+  - ingredient: canned_tuna
+    qty: 2
+    unit: plechovka
+    note_cs: v oleji, okapaný, asi 2 × 160 g
+    note_en: in oil, drained, about 2 × 160 g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: krájená, 400 g
+    note_en: chopped, 400 g
+  - ingredient: capers
+    qty: 1
+    unit: lzice
+    optional: true
+  - ingredient: chilli_flakes
+    qty: 1
+    unit: stipka
+    optional: true
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Těstoviny s tuňákem
+  summary: Rychlé špagety s rajčatovou omáčkou a tuňákem z konzervy. Večeře ze spíže za dvacet minut.
+  steps:
+    - text: Cibuli nakrájej na kostičky, česnek na tenké plátky. Postav vařit velký hrnec osolené vody.
+    - text: Na pánvi rozehřej olej a osmahni cibuli asi 5 minut do sklovata. Přidej česnek a chilli a míchej minutu.
+      timer_sec: 360
+    - text: Přidej rajčata a kapary, osol, opepři a vař 10 minut, dokud omáčka nezhoustne.
+      timer_sec: 600
+    - text: Mezitím uvař špagety podle obalu o minutu kratší dobu. Odlij si hrnek vody z vaření.
+      timer_sec: 540
+    - text: Do omáčky přidej okapaného tuňáka, rozdrob ho na větší kousky a minutu prohřej.
+      timer_sec: 60
+    - text: Sceď špagety, vsyp je do pánve a promíchej. Když je omáčka moc hustá, přilij trochu vody z vaření.
+    - text: Posyp petrželkou a podávej.
+  tips: Tuňáka přidávej až na konci, dlouhým vařením by vyschl. Olej z konzervy můžeš použít místo olivového na osmahnutí cibule.
+en:
+  title: Tuna pasta
+  summary: Quick spaghetti with tomato sauce and canned tuna. A pantry dinner in twenty minutes.
+  steps:
+    - text: Dice the onion and thinly slice the garlic. Put a large pot of salted water on to boil.
+    - text: Heat the oil in a pan and fry the onion for about 5 minutes until translucent. Add the garlic and chilli and stir for a minute.
+      timer_sec: 360
+    - text: Add the tomatoes and capers, season with salt and pepper and simmer for 10 minutes until the sauce thickens.
+      timer_sec: 600
+    - text: Meanwhile, cook the spaghetti for one minute less than the packet says. Save a cup of the cooking water.
+      timer_sec: 540
+    - text: Add the drained tuna to the sauce, break it into large flakes and warm it for a minute.
+      timer_sec: 60
+    - text: Drain the spaghetti, tip it into the pan and toss. If the sauce is too thick, add a little cooking water.
+    - text: Sprinkle with parsley and serve.
+  tips: Add the tuna only at the end; long cooking dries it out. You can use the oil from the can instead of olive oil to fry the onion.

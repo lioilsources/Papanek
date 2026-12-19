@@ -1,0 +1,89 @@
+slug: chilaquiles
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 4
+tags:
+  - breakfast
+  - main
+  - vegetarian
+  - no_oven
+image_prompt: A plate of crispy corn tortilla chips coated in red salsa, topped with a fried egg, crumbled white cheese, sour cream, sliced onion and cilantro.
+ingredients:
+  - ingredient: tortilla_corn
+    qty: 12
+    unit: ks
+    note_cs: malé
+    note_en: small
+  - ingredient: sunflower_oil
+    qty: 150
+    unit: ml
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: jalapeno
+    qty: 1
+    unit: ks
+  - ingredient: water
+    qty: 150
+    unit: ml
+  - ingredient: salt
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: feta
+    qty: 100
+    unit: g
+    note_cs: místo mexického sýra queso fresco, který v ontologii nemáme
+    note_en: stands in for queso fresco
+  - ingredient: sour_cream
+    qty: 4
+    unit: lzice
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+cs:
+  title: Chilaquiles
+  summary: Mexická snídaně z křupavých kousků kukuřičných tortill obalených v pikantní rajčatové salse, se sázeným vejcem a sýrem.
+  steps:
+    - text: Tortilly nakrájej na šestiny jako dort. Čtvrtinu cibule nakrájej na tenká kolečka na ozdobu, zbytek nahrubo.
+    - text: Rajčata, nahrubo nakrájenou cibuli, česnek, jalapeño bez semínek a vodu rozmixuj tyčovým mixérem do hladka.
+    - text: V pánvi rozehřej olej. Kousek tortilly do něj ponoř; když kolem něj začne hned bublat, je olej připravený.
+    - text: Tortilly smaž po dávkách 2–3 minuty, dokud nejsou zlaté a křupavé. Vyndej je na papírovou utěrku a osol. Pozor, olej prská.
+      timer_sec: 150
+    - text: Z pánve slij olej až na 1 lžíci. Vlij salsu, osol a vař 8 minut, dokud trochu nezhoustne.
+      timer_sec: 480
+    - text: Mezitím na jiné pánvi usmaž 4 vejce, dokud bílek neztuhne a žloutek je ještě tekutý.
+      timer_sec: 240
+    - text: Do salsy vsyp tortilly a minutu je v ní obracej, aby se obalily, ale zůstaly trochu křupavé.
+      timer_sec: 60
+    - text: Rozděl na talíře, na každý dej vejce a posyp rozdrobeným sýrem, kolečky cibule a koriandrem. Přidej lžíci zakysané smetany a hned podávej.
+  tips: Tortilly vmíchej do salsy až těsně před podáváním, jinak se rozmočí. Rychlejší verzi uděláš s kupovanými tortillovými chipsy.
+en:
+  title: Chilaquiles
+  summary: A Mexican breakfast of crisp corn tortilla pieces tossed in spicy tomato salsa, topped with a fried egg and cheese.
+  steps:
+    - text: Cut the tortillas into sixths like a cake. Slice a quarter of the onion into thin rings for garnish and roughly chop the rest.
+    - text: Blend the tomatoes, chopped onion, garlic, seeded jalapeño and water with a stick blender until smooth.
+    - text: Heat the oil in a pan. Dip a piece of tortilla in it; when it bubbles straight away, the oil is ready.
+    - text: Fry the tortillas in batches for 2–3 minutes, until golden and crisp. Drain them on paper towel and salt them. Careful, the oil spits.
+      timer_sec: 150
+    - text: Pour off all but 1 tablespoon of the oil. Pour in the salsa, season with salt and simmer for 8 minutes, until it thickens a little.
+      timer_sec: 480
+    - text: Meanwhile, fry 4 eggs in another pan, until the whites are set but the yolks are still runny.
+      timer_sec: 240
+    - text: Add the tortillas to the salsa and turn them for a minute, so they are coated but still a little crisp.
+      timer_sec: 60
+    - text: Divide among plates, top each with an egg and sprinkle with crumbled cheese, onion rings and cilantro. Add a spoonful of sour cream and serve right away.
+  tips: Toss the tortillas into the salsa just before serving, or they go soggy. For a quicker version, use store-bought tortilla chips.

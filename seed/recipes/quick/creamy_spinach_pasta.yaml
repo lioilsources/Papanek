@@ -1,0 +1,70 @@
+slug: creamy_spinach_pasta
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - main
+image_prompt: A white plate of pasta in a creamy sauce with wilted spinach, topped with grated parmesan.
+ingredients:
+  - ingredient: pasta
+    qty: 400
+    unit: g
+  - ingredient: spinach
+    qty: 250
+    unit: g
+    note_cs: čerstvý
+    note_en: fresh
+  - ingredient: cooking_cream
+    qty: 200
+    unit: ml
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Těstoviny se špenátem a smetanou
+  summary: Rychlá krémová večeře, kterou zvládne každý. Špenát se krátce podusí se smetanou a spojí s těstovinami.
+  steps:
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu a vař v ní těstoviny podle návodu na obalu, obvykle 10 minut.
+      timer_sec: 600
+    - text: Mezitím oloupej česnek a nakrájej ho na tenké plátky.
+    - text: Na velké pánvi rozehřej olej na středním plameni, přidej česnek a smaž ho 1 minutu, dokud nezačne vonět. Nesmí zhnědnout.
+      timer_sec: 60
+    - text: Přidej špenát a míchej 2–3 minuty, dokud nezvadne a nezmenší objem.
+      timer_sec: 180
+    - text: Přilij smetanu a zahřívej, dokud nezačne jemně bublat. Vmíchej polovinu parmazánu.
+    - text: Před scezením odeber hrnkem trochu vody z vaření, pak těstoviny sceď.
+    - text: Těstoviny přidej do pánve k omáčce a promíchej. Když je omáčka moc hustá, přilij trochu odložené vody.
+    - text: Osol, opepři a podávej posypané zbytkem parmazánu.
+  tips: Místo čerstvého špenátu můžeš použít mražený, jen ho nech rozmrznout a vymačkej z něj vodu. Do omáčky se hodí i trocha nastrouhané citronové kůry.
+en:
+  title: Creamy spinach pasta
+  summary: A quick creamy dinner anyone can make. Spinach is briefly wilted in cream and tossed with pasta.
+  steps:
+    - text: Bring a large pot of salted water to a boil and cook the pasta according to the packet, usually 10 minutes.
+      timer_sec: 600
+    - text: Meanwhile, peel the garlic and slice it thinly.
+    - text: Heat the oil in a large pan over medium heat, add the garlic and fry for 1 minute, until fragrant. It must not brown.
+      timer_sec: 60
+    - text: Add the spinach and stir for 2–3 minutes, until it wilts and shrinks.
+      timer_sec: 180
+    - text: Pour in the cream and heat until it simmers gently. Stir in half the parmesan.
+    - text: Before draining, scoop out a mug of the cooking water, then drain the pasta.
+    - text: Add the pasta to the pan with the sauce and toss. If the sauce is too thick, add a little of the reserved water.
+    - text: Season with salt and pepper and serve sprinkled with the rest of the parmesan.
+  tips: You can use frozen spinach instead of fresh; just thaw it and squeeze out the water. A little grated lemon zest is nice in the sauce too.

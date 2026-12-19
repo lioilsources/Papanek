@@ -1,0 +1,83 @@
+slug: dill_sauce_with_eggs
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - main
+  - vegetarian
+  - budget
+image_prompt: Creamy pale dill sauce with halved hard-boiled eggs and boiled potatoes on a plate, sprinkled with fresh dill.
+ingredients:
+  - ingredient: egg
+    qty: 8
+    unit: ks
+  - ingredient: butter
+    qty: 50
+    unit: g
+  - ingredient: flour_plain
+    qty: 50
+    unit: g
+  - ingredient: milk
+    qty: 500
+    unit: ml
+  - ingredient: water
+    qty: 250
+    unit: ml
+  - ingredient: whipping_cream
+    qty: 200
+    unit: ml
+  - ingredient: dill
+    qty: 1
+    unit: svazek
+    note_cs: nebo 2 lžíce sušeného
+    note_en: or 2 tablespoons dried
+  - ingredient: white_vinegar
+    qty: 1
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzice
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: k podávání
+    note_en: to serve
+  - ingredient: salt
+cs:
+  title: Koprová omáčka s vejcem
+  summary: Smetanová koprová omáčka, jemně sladkokyselá, s vejci natvrdo a vařenými bramborami. Levný a rychlý oběd bez masa.
+  steps:
+    - text: Brambory oloupej, nakrájej na stejně velké kusy a vař je v osolené vodě 20 minut doměkka.
+      timer_sec: 1200
+    - text: Vejce dej do studené vody, přiveď k varu a vař 10 minut. Pak je zchlaď ve studené vodě a oloupej.
+      timer_sec: 600
+    - text: V hrnci rozpusť máslo, přisyp mouku a za stálého míchání ji opékej 2 minuty. Mouka má zůstat světlá.
+      timer_sec: 120
+    - text: Přilévej po částech mléko a vodu a pokaždé metlou rozšlehej dohladka, aby nevznikly hrudky.
+    - text: Omáčku vař na mírném ohni 10 minut a často míchej, aby se nepřipálila.
+      timer_sec: 600
+    - text: Přilij smetanu, přidej nasekaný kopr, cukr, ocet a sůl a nech jen krátce přejít varem.
+    - text: Ochutnej. Omáčka má být smetanová a jemně sladkokyselá, podle potřeby přidej cukr nebo ocet.
+    - text: Brambory sceď. Na talíř dej brambory, vejce rozpůlená podélně a vše přelij omáčkou.
+  tips: Část kopru si nech na posypání, čerstvý voní nejvíc. Omáčka se hodí i k vařenému hovězímu nebo ke knedlíku.
+en:
+  title: Dill sauce with eggs
+  summary: A creamy dill sauce, gently sweet and sour, with hard-boiled eggs and boiled potatoes. A cheap and quick meatless lunch.
+  steps:
+    - text: Peel the potatoes, cut them into even pieces and cook them in salted water for 20 minutes until soft.
+      timer_sec: 1200
+    - text: Put the eggs in cold water, bring to a boil and cook for 10 minutes. Then cool them in cold water and peel.
+      timer_sec: 600
+    - text: Melt the butter in a pot, add the flour and cook for 2 minutes, stirring constantly. The flour should stay pale.
+      timer_sec: 120
+    - text: Add the milk and water a little at a time, whisking until smooth after each addition so no lumps form.
+    - text: Simmer the sauce over low heat for 10 minutes, stirring often so it does not burn.
+      timer_sec: 600
+    - text: Pour in the cream, add the chopped dill, sugar, vinegar and salt and just bring it back to a boil.
+    - text: Taste. The sauce should be creamy and gently sweet and sour; add sugar or vinegar as needed.
+    - text: Drain the potatoes. Put potatoes and eggs halved lengthwise on each plate and pour the sauce over them.
+  tips: Keep some dill for sprinkling on top; fresh dill smells the best. The sauce also goes with boiled beef or dumplings.

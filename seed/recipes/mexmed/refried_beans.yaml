@@ -1,0 +1,74 @@
+slug: refried_beans
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 15
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - quick
+  - side
+  - budget
+  - no_oven
+image_prompt: A plate of creamy refried beans sprinkled with chopped cilantro, with tortilla chips and a lime wedge.
+ingredients:
+  - ingredient: beans_black_canned
+    qty: 2
+    unit: plechovka
+    note_cs: scezené, nálev si nech; místo strakatých fazolí pinto
+    note_en: drained, liquid kept; instead of pinto beans
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: cumin
+    qty: 0.5
+    unit: lzicka
+  - ingredient: water
+    qty: 100
+    unit: ml
+    note_cs: nebo nálev z fazolí
+    note_en: or the bean liquid
+  - ingredient: salt
+  - ingredient: lime
+    qty: 0.5
+    unit: ks
+    optional: true
+cs:
+  title: Refritos
+  summary: Mexická krémová kaše z fazolí osmažených s cibulí a česnekem. Příloha k tacos, burritu i vejcím, nebo dip k chipsům.
+  steps:
+    - text: Cibuli nakrájej najemno a česnek prolis.
+    - text: Na pánvi rozehřej olej na středním plameni a cibuli na něm smaž 5 minut, dokud nezměkne a nezačne zlátnout.
+      timer_sec: 300
+    - text: Přidej česnek a římský kmín a míchej půl minuty, dokud nezavoní.
+    - text: Přidej fazole a polovinu vody a nech je 2 minuty prohřát.
+      timer_sec: 120
+    - text: Fazole rozmačkej šťouchadlem na brambory nebo vidličkou na hustou kaši. Pár kousků může zůstat.
+    - text: Duš na mírném plameni 5 minut za častého míchání. Když je kaše moc hustá, přilij zbytek vody. Má mít konzistenci hustého pyré.
+      timer_sec: 300
+    - text: Osol, pokapej limetou a podávej teplé.
+  tips: Refritos po vychladnutí zhoustnou, při ohřívání je proto zřeď trochou vody. Pokud seženeš strakaté fazole, jsou na refritos nejtradičnější.
+en:
+  title: Refried beans
+  summary: A creamy Mexican mash of beans fried with onion and garlic. A side for tacos, burritos and eggs, or a dip for chips.
+  steps:
+    - text: Finely chop the onion and crush the garlic.
+    - text: Heat the oil in a pan over medium heat and fry the onion for 5 minutes, until soft and starting to turn golden.
+      timer_sec: 300
+    - text: Add the garlic and cumin and stir for half a minute, until fragrant.
+    - text: Add the beans and half of the water and let them heat through for 2 minutes.
+      timer_sec: 120
+    - text: Mash the beans with a potato masher or fork into a thick purée. A few pieces can stay whole.
+    - text: Cook over low heat for 5 minutes, stirring often. If the mash is too thick, add the rest of the water. It should be like a thick purée.
+      timer_sec: 300
+    - text: Season with salt, squeeze over the lime and serve warm.
+  tips: Refried beans thicken as they cool, so loosen them with a little water when reheating. If you can find pinto beans, they are the most traditional choice.

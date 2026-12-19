@@ -1,0 +1,77 @@
+slug: orecchiette_with_broccoli
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 15
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of small ear-shaped pasta tossed with soft green broccoli, garlic, chilli and grated pecorino.
+ingredients:
+  - ingredient: pasta
+    qty: 400
+    unit: g
+    note_cs: orecchiette (ouška), nebo jiné krátké těstoviny
+    note_en: orecchiette, or other short pasta
+  - ingredient: broccoli
+    qty: 500
+    unit: g
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: chilli_flakes
+    qty: 0.5
+    unit: lzicka
+  - ingredient: anchovy
+    qty: 4
+    unit: ks
+    optional: true
+    note_cs: filety; bez nich je jídlo vegetariánské
+    note_en: fillets; leave them out to keep it vegetarian
+  - ingredient: pecorino
+    qty: 40
+    unit: g
+    note_cs: nastrouhané
+    note_en: grated
+  - ingredient: salt
+    qty: null
+    unit: ""
+cs:
+  title: Těstoviny s brokolicí
+  summary: Jednoduchá jihoitalská klasika, ve které se brokolice vaří s těstovinami a pak rozpadne na zelenou omáčku s česnekem a chilli.
+  steps:
+    - text: Brokolici rozděl na malé růžičky, oloupaný stonek nakrájej na tenká kolečka. Česnek nakrájej na plátky.
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu.
+    - text: Vsyp do ní těstoviny a brokolici a vař je spolu podle doby na obalu těstovin, obvykle 12 minut.
+      timer_sec: 720
+    - text: Mezitím na velké pánvi rozehřej olej na mírném ohni, přidej česnek, chilli a ančovičky a míchej asi 2 minuty, dokud se ančovičky nerozpadnou a česnek nezavoní. Česnek nesmí zhnědnout.
+      timer_sec: 120
+    - text: Odlij si hrnek vody z vaření a těstoviny s brokolicí sceď.
+    - text: Vsyp je do pánve, přilij trochu vody z vaření a 2 minuty míchej na ohni, dokud se brokolice nerozpadne na hustou zelenou omáčku.
+      timer_sec: 120
+    - text: Ochutnej, případně dosol, a podávej posypané pecorinem.
+  tips: Brokolice má být hodně měkká, právě z ní vznikne omáčka. Místo brokolice můžeš použít cime di rapa, pak je to pravá apulijská verze.
+en:
+  title: Orecchiette with broccoli
+  summary: A simple southern Italian classic where broccoli cooks with the pasta and then breaks down into a green sauce with garlic and chilli.
+  steps:
+    - text: Cut the broccoli into small florets and slice the peeled stem into thin rounds. Slice the garlic.
+    - text: Bring a large pot of salted water to a boil.
+    - text: Add the pasta and broccoli and cook them together for the time on the pasta packet, usually 12 minutes.
+      timer_sec: 720
+    - text: Meanwhile, heat the oil in a large pan over low heat, add the garlic, chilli and anchovies and stir for about 2 minutes, until the anchovies melt and the garlic smells fragrant. The garlic must not brown.
+      timer_sec: 120
+    - text: Save a cup of the cooking water and drain the pasta and broccoli.
+    - text: Tip them into the pan, add a little cooking water and stir over the heat for 2 minutes, until the broccoli breaks down into a thick green sauce.
+      timer_sec: 120
+    - text: Taste, add salt if needed and serve sprinkled with pecorino.
+  tips: The broccoli should be very soft; it turns into the sauce. Use cime di rapa instead of broccoli for the true Apulian version.

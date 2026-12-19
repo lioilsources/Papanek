@@ -1,0 +1,126 @@
+slug: lemongrass_beef_noodle_bowl
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 15
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: A bowl of cold rice vermicelli topped with stir-fried lemongrass beef and onion, lettuce, cucumber, mint, pickled carrot, chopped peanuts and fish sauce dressing.
+ingredients:
+- ingredient: beef_sirloin
+  qty: 500
+  unit: g
+  note_cs: na tenké plátky
+  note_en: thinly sliced
+- ingredient: lemongrass
+  qty: 2
+  unit: stonek
+  note_cs: nasekaná nadrobno
+  note_en: finely chopped
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný, 3 do masa, 1 do omáčky
+  note_en: minced, 3 for the meat, 1 for the sauce
+- ingredient: fish_sauce
+  qty: 5
+  unit: lzice
+  note_cs: 2 lžíce do masa, 3 do omáčky
+  note_en: 2 tbsp for the meat, 3 for the sauce
+- ingredient: sugar
+  qty: 3
+  unit: lzice
+  note_cs: 1 lžíce do masa, 2 do omáčky
+  note_en: 1 tbsp for the meat, 2 for the sauce
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 2
+  unit: lzice
+- ingredient: onion
+  qty: 1
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+- ingredient: lime
+  qty: 1
+  unit: ks
+  note_cs: šťáva, do omáčky
+  note_en: juice, for the sauce
+- ingredient: water
+  qty: 120
+  unit: ml
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: chili_pepper
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: nasekaná, do omáčky
+  note_en: chopped, for the sauce
+- ingredient: rice_noodles
+  qty: 300
+  unit: g
+  note_cs: tenké nudle (vermicelli)
+  note_en: thin vermicelli
+- ingredient: butter_lettuce
+  qty: 0.5
+  unit: hlava
+  note_cs: natrhaný
+  note_en: torn
+- ingredient: cucumber
+  qty: 1
+  unit: ks
+  note_cs: na nudličky
+  note_en: cut into strips
+- ingredient: carrot
+  qty: 1
+  unit: ks
+  note_cs: nastrouhaná
+  note_en: grated
+- ingredient: fresh_mint
+  qty: 1
+  unit: hrst
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: peanuts
+  qty: 50
+  unit: g
+  note_cs: pražené, nahrubo nasekané
+  note_en: roasted, roughly chopped
+cs:
+  title: Hovězí s rýžovými nudlemi a bylinkami
+  summary: Bún bò xào. Studené rýžové nudle se salátem, okurkou a bylinkami, navrch horké hovězí orestované s citronovou trávou, arašídy a sladkokyselá omáčka.
+  steps:
+  - text: Maso promíchej s citronovou trávou, 3 stroužky česneku, 2 lžícemi rybí omáčky, lžící cukru a pepřem a nech 15 minut marinovat.
+    timer_sec: 900
+  - text: Mezitím připrav omáčku. Smíchej 3 lžíce rybí omáčky, 2 lžíce cukru, limetkovou šťávu, vodu, zbytek česneku a chilli a míchej, až se cukr rozpustí. Do omáčky přidej mrkev.
+  - text: Nudle uvař podle návodu na obalu, sceď a propláchni studenou vodou. Nech je dobře okapat.
+  - text: Do misek rozděl salát, okurku, nudle a polovinu bylinek.
+  - text: Ve woku nebo velké pánvi rozpal olej na vysokém plameni. Přidej cibuli a opékej 1 minutu.
+    timer_sec: 60
+  - text: Přidej maso a za stálého míchání ho opékej 2–3 minuty, až není růžové a začne se lehce opékat. Plátky jsou tenké, takže jsou rychle hotové.
+    timer_sec: 150
+  - text: Horké maso s cibulí rozlož na nudle. Posyp arašídy a zbytkem bylinek.
+  - text: Podávej s omáčkou, každý si ji naleje do misky a vše promíchá.
+  tips: Maso nakrájíš tence snadno, když ho předem dáš na 30 minut do mrazáku. Pánev nepřeplňuj, jinak se maso místo opékání dusí; když je ho hodně, opékej ho ve dvou dávkách.
+en:
+  title: Lemongrass beef noodle bowl
+  summary: Bún bò xào. Cold rice noodles with lettuce, cucumber and herbs, topped with hot lemongrass stir-fried beef, peanuts and a sweet and sour sauce.
+  steps:
+  - text: Mix the beef with the lemongrass, 3 cloves of garlic, 2 tablespoons of fish sauce, a tablespoon of sugar and pepper and let it marinate for 15 minutes.
+    timer_sec: 900
+  - text: Meanwhile, make the sauce. Mix 3 tablespoons of fish sauce, 2 tablespoons of sugar, the lime juice, water, the rest of the garlic and the chili and stir until the sugar dissolves. Add the carrot to the sauce.
+  - text: Cook the noodles according to the package, drain and rinse with cold water. Let them drain well.
+  - text: Divide the lettuce, cucumber, noodles and half the herbs among bowls.
+  - text: Heat the oil in a wok or large pan over high heat. Add the onion and fry for 1 minute.
+    timer_sec: 60
+  - text: Add the beef and stir-fry for 2–3 minutes, until no longer pink and starting to brown. The slices are thin, so they cook quickly.
+    timer_sec: 150
+  - text: Spread the hot beef and onion over the noodles. Sprinkle with peanuts and the rest of the herbs.
+  - text: Serve with the sauce; everyone pours it into their bowl and tosses everything together.
+  tips: Beef is easy to slice thinly if you put it in the freezer for 30 minutes first. Do not overcrowd the pan or the meat will steam instead of browning; if there is a lot, fry it in two batches.

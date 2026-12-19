@@ -1,0 +1,80 @@
+slug: pumpkin_soup
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - soup
+  - quick
+  - vegetarian
+  - vegan
+  - one_pot
+image_prompt: A bowl of smooth bright orange pumpkin soup with a swirl of coconut milk and a sprinkle of pumpkin seeds.
+ingredients:
+  - ingredient: hokkaido_pumpkin
+    qty: 800
+    unit: g
+    note_cs: bez semínek, nakrájená na kostky
+    note_en: seeded and cubed
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená najemno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: vegetable_stock
+    qty: 700
+    unit: ml
+  - ingredient: coconut_milk
+    qty: 200
+    unit: ml
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: pumpkin_seeds
+    qty: 2
+    unit: lzice
+    optional: true
+    note_cs: na posypání
+    note_en: for sprinkling
+cs:
+  title: Dýňová polévka
+  summary: Krémová polévka z dýně hokkaido s kokosovým mlékem. Hokkaido se nemusí loupat, takže je hotová za půl hodiny.
+  steps:
+    - text: Dýni omyj, rozpůl, lžící vyber semínka a nakrájej ji i se slupkou na kostky asi 2 cm.
+    - text: V hrnci rozehřej olej a na středním plameni smaž cibuli asi 5 minut, dokud nezesklovatí.
+      timer_sec: 300
+    - text: Přidej česnek a míchej 1 minutu, až začne vonět.
+      timer_sec: 60
+    - text: Přidej dýni a zalij ji vývarem.
+    - text: Přiveď k varu, přikryj pokličkou a vař na mírném plameni 15 minut, dokud dýně není úplně měkká.
+      timer_sec: 900
+    - text: Stáhni hrnec z plotny a polévku rozmixuj tyčovým mixérem dohladka.
+    - text: Vmíchej kokosové mléko, osol, opepři a ještě krátce prohřej.
+    - text: Podávej horkou, posypanou dýňovými semínky.
+  tips: Slupka dýně hokkaido po rozmixování zmizí, loupat ji nemusíš. Když je polévka moc hustá, přilij trochu horké vody.
+en:
+  title: Pumpkin soup
+  summary: A creamy Hokkaido pumpkin soup with coconut milk. Hokkaido does not need peeling, so it is ready in half an hour.
+  steps:
+    - text: Wash the pumpkin, halve it, scoop out the seeds with a spoon and cut it, skin and all, into cubes of about 2 cm.
+    - text: Heat the oil in a pot and fry the onion over medium heat for about 5 minutes, until translucent.
+      timer_sec: 300
+    - text: Add the garlic and stir for 1 minute, until fragrant.
+      timer_sec: 60
+    - text: Add the pumpkin and pour in the stock.
+    - text: Bring to a boil, cover with a lid and simmer over low heat for 15 minutes, until the pumpkin is completely soft.
+      timer_sec: 900
+    - text: Take the pot off the heat and blend the soup with a stick blender until smooth.
+    - text: Stir in the coconut milk, season with salt and pepper and heat briefly again.
+    - text: Serve hot, sprinkled with pumpkin seeds.
+  tips: Hokkaido skin disappears when blended, so you do not need to peel it. If the soup is too thick, add a little hot water.

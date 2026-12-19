@@ -1,0 +1,95 @@
+slug: beef_roulade_with_rice
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 3
+prep_min: 40
+cook_min: 100
+servings: 4
+tags:
+  - main
+image_prompt: Two beef roulades cut open to show bacon, sausage, egg and pickle inside, in a brown onion gravy with white rice on a plate.
+ingredients:
+  - ingredient: beef_stew
+    qty: 4
+    unit: platek
+    note_cs: asi 150 g, 1 cm silné
+    note_en: about 150 g each, 1 cm thick
+  - ingredient: mustard
+    qty: 2
+    unit: lzice
+  - ingredient: bacon
+    qty: 8
+    unit: platek
+  - ingredient: frankfurter
+    qty: 2
+    unit: ks
+    note_cs: podélně rozpůlené
+    note_en: halved lengthwise
+  - ingredient: egg
+    qty: 2
+    unit: ks
+    note_cs: natvrdo, rozčtvrcená
+    note_en: hard-boiled, quartered
+  - ingredient: pickles
+    qty: 2
+    unit: ks
+    note_cs: podélně rozčtvrcené
+    note_en: quartered lengthwise
+  - ingredient: onion
+    qty: 2
+    unit: ks
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: beef_stock
+    qty: 600
+    unit: ml
+  - ingredient: rice_white
+    qty: 300
+    unit: g
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Španělský ptáček
+  summary: Hovězí plátky potřené hořčicí a zabalené se slaninou, párkem, vejcem a okurkou, podušené v cibulové omáčce. Podává se s rýží.
+  steps:
+    - text: Plátky masa přikryj fólií a paličkou je naklepej na tloušťku asi 5 mm. Z obou stran je osol, opepři a jednu stranu potři hořčicí.
+    - text: Na každý plátek polož dva plátky slaniny, půlku párku, dvě čtvrtky vejce a dvě čtvrtky okurky.
+    - text: Delší strany přehni dovnitř a plátek pevně sroluj. Rolku sepni párátky nebo převaž provázkem.
+    - text: Ptáčky obal v mouce. V hrnci s pokličkou rozpal olej a ptáčky opékej ze všech stran asi 6 minut dohněda. Vyndej je na talíř.
+      timer_sec: 360
+    - text: Do výpeku dej nakrájenou cibuli a smaž ji 8 minut, až zhnědne. Pozor, olej může prskat.
+      timer_sec: 480
+    - text: Ptáčky vrať do hrnce, zalij vývarem a přikryj pokličkou. Duš na mírném ohni 1,5 hodiny a občas je otoč. Když se tekutina vyvaří, přilij vodu.
+      timer_sec: 5400
+    - text: Mezitím propláchni rýži a uvař ji podle návodu na obalu.
+      timer_sec: 1200
+    - text: Maso je hotové, když ho vidlička snadno propíchne. Ptáčky vyndej a odstraň párátka nebo provázek.
+    - text: Omáčku rozmixuj ponorným mixérem dohladka. Je-li řídká, povař ji bez pokličky 5 minut, dochuť solí a pepřem.
+      timer_sec: 300
+    - text: Ptáčky vrať do omáčky, prohřej a podávej s rýží.
+  tips: Maso krájej z hovězího zadního, třeba z válečku nebo spodního šálu, tenké plátky ti nakrájí i řezník. Párátka si spočítej, ať žádné nezůstane v jídle.
+en:
+  title: Beef roulade with rice
+  summary: Beef slices brushed with mustard and rolled around bacon, sausage, egg and pickle, then braised in onion gravy. Served with rice.
+  steps:
+    - text: Cover the meat slices with cling film and pound them to about 5 mm thick. Season both sides with salt and pepper and spread mustard on one side.
+    - text: Place two slices of bacon, half a sausage, two egg quarters and two pickle quarters on each slice.
+    - text: Fold in the long sides and roll each slice up tightly. Secure the roll with toothpicks or tie it with string.
+    - text: Coat the rolls in flour. Heat the oil in a pot with a lid and brown the rolls on all sides for about 6 minutes. Set them aside on a plate.
+      timer_sec: 360
+    - text: Add the sliced onion to the drippings and fry for 8 minutes until browned. Careful, the oil may spit.
+      timer_sec: 480
+    - text: Return the rolls to the pot, pour in the stock and cover. Braise over low heat for 1.5 hours, turning occasionally. If the liquid cooks away, add water.
+      timer_sec: 5400
+    - text: Meanwhile, rinse the rice and cook it according to the packet.
+      timer_sec: 1200
+    - text: The meat is done when a fork goes in easily. Take the rolls out and remove the toothpicks or string.
+    - text: Blend the sauce smooth with a stick blender. If it is thin, simmer it uncovered for 5 minutes and season with salt and pepper.
+      timer_sec: 300
+    - text: Return the rolls to the sauce, heat through and serve with rice.
+  tips: Use beef from the hindquarter such as topside or silverside; your butcher can slice it thinly for you. Count the toothpicks so none ends up in the food.

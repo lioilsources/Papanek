@@ -1,0 +1,86 @@
+slug: lentils_with_tomatoes
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - one_pot
+  - main
+  - vegetarian
+  - vegan
+  - budget
+image_prompt: A plate of thick brown lentil stew with tomatoes and carrot, sprinkled with parsley, with a slice of bread.
+ingredients:
+  - ingredient: lentils_brown
+    qty: 250
+    unit: g
+    note_cs: propláchnutá
+    note_en: rinsed
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: krájená
+    note_en: chopped
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 600
+    unit: ml
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Čočka s rajčaty
+  summary: Hustá čočka s rajčaty a mrkví z jednoho hrnce. Levný a sytý oběd za necelou hodinu.
+  steps:
+    - text: V hrnci rozehřej olej a na středním plameni smaž cibuli s mrkví asi 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: Přidej česnek a papriku a míchej 1 minutu, až to začne vonět.
+      timer_sec: 60
+    - text: Přisyp propláchnutou čočku a promíchej.
+    - text: Zalij vodou, přidej rajčata a přiveď k varu.
+    - text: Stáhni plamen, přikryj pokličkou a vař 25 minut. Občas zamíchej a když se voda moc vyvaří, přilij trochu další.
+      timer_sec: 1500
+    - text: Ochutnej čočku. Je hotová, když je měkká, ale drží tvar, a omáčka zhoustla. Pokud je ještě tvrdá, vař dalších 5 minut.
+    - text: Osol, opepři a podávej posypané petrželkou, třeba s chlebem.
+  tips: Hnědá čočka se vaří déle než červená, ale nerozvaří se na kaši. Sůl přidávej až na konci, čočka pak rychleji změkne.
+en:
+  title: Lentils with tomatoes
+  summary: Thick one-pot lentils with tomatoes and carrot. A cheap, filling lunch in under an hour.
+  steps:
+    - text: Heat the oil in a pot and fry the onion and carrot over medium heat for about 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic and paprika and stir for 1 minute, until fragrant.
+      timer_sec: 60
+    - text: Add the rinsed lentils and stir.
+    - text: Pour in the water, add the tomatoes and bring to a boil.
+    - text: Turn the heat down, cover with a lid and cook for 25 minutes. Stir now and then and add a little more water if it cooks away.
+      timer_sec: 1500
+    - text: Taste the lentils. They are done when they are soft but hold their shape and the sauce has thickened. If they are still hard, cook for 5 more minutes.
+    - text: Season with salt and pepper and serve sprinkled with parsley, for example with bread.
+  tips: Brown lentils take longer than red ones but do not turn to mush. Add salt only at the end; the lentils soften faster that way.

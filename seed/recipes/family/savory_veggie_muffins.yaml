@@ -1,0 +1,87 @@
+slug: savory_veggie_muffins
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 6
+tags:
+  - vegetarian
+  - breakfast
+  - snack
+  - kids
+  - baking
+  - meal_prep
+image_prompt: Golden savoury muffins flecked with grated courgette, carrot and melted cheese on a white plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: baking_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: milk
+    qty: 150
+    unit: ml
+  - ingredient: sunflower_oil
+    qty: 60
+    unit: ml
+  - ingredient: zucchini
+    qty: 150
+    unit: g
+    note_cs: nastrouhaná nahrubo
+    note_en: coarsely grated
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+    note_cs: nastrouhaná najemno
+    note_en: finely grated
+  - ingredient: eidam
+    qty: 100
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: 1
+    unit: stipka
+cs:
+  title: Zeleninové muffiny se sýrem
+  summary: Slané muffiny s cuketou, mrkví a sýrem. Hodí se ke snídani, na svačinu do školy i na výlet.
+  steps:
+    - text: Předehřej troubu na 180 °C a formu na 12 muffinů vylož papírovými košíčky.
+    - text: Cuketu nastrouhej, posyp špetkou soli a nech 5 minut stát. Pak z ní rukama vymačkej co nejvíc vody.
+      timer_sec: 300
+    - text: Ve velké míse smíchej mouku, kypřicí prášek, sůl a pepř.
+    - text: V jiné misce rozšlehej vejce s mlékem a olejem.
+    - text: Vlij tekutou směs do mouky a vařečkou krátce promíchej, jen aby se spojila.
+    - text: Vmíchej cuketu, mrkev a tři čtvrtiny sýra.
+    - text: Rozděl těsto lžící do košíčků zhruba do tří čtvrtin a posyp zbylým sýrem.
+    - text: Peč 20–25 minut, dokud muffiny nejsou zlatavé a špejle zapíchnutá doprostřed nevyjde suchá.
+      timer_sec: 1500
+    - text: Nech je 5 minut zchladnout ve formě a pak je přendej na mřížku.
+      timer_sec: 300
+  tips: Těsto nemíchej dlouho, jinak budou muffiny tuhé. Vydrží 3 dny v lednici a dají se i zamrazit.
+en:
+  title: Savory veggie muffins
+  summary: Savoury muffins with courgette, carrot and cheese. Great for breakfast, a school snack or a day out.
+  steps:
+    - text: Preheat the oven to 180 °C and line a 12-hole muffin tin with paper cases.
+    - text: Grate the courgette, sprinkle with a pinch of salt and leave for 5 minutes. Then squeeze out as much water as you can with your hands.
+      timer_sec: 300
+    - text: In a large bowl, mix the flour, baking powder, salt and pepper.
+    - text: In another bowl, whisk the eggs with the milk and oil.
+    - text: Pour the wet mixture into the flour and stir briefly with a wooden spoon, just until combined.
+    - text: Stir in the courgette, carrot and three quarters of the cheese.
+    - text: Spoon the batter into the cases about three quarters full and sprinkle with the rest of the cheese.
+    - text: Bake for 20–25 minutes until the muffins are golden and a skewer in the middle comes out dry.
+      timer_sec: 1500
+    - text: Let them cool in the tin for 5 minutes, then move them to a wire rack.
+      timer_sec: 300
+  tips: Do not overmix the batter or the muffins will be tough. They keep in the fridge for 3 days and can be frozen.

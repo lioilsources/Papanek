@@ -1,0 +1,86 @@
+slug: quick_chicken_curry
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - quick
+  - main
+  - one_pot
+image_prompt: A plate of creamy yellow chicken curry with chunks of chicken, carrot and bell pepper next to white rice, garnished with coriander leaves.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+    note_cs: nakrájená na kostky
+    note_en: cut into cubes
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: curry_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: coconut_milk
+    qty: 400
+    unit: ml
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na tenká kolečka
+    note_en: thinly sliced
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostky
+    note_en: diced
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: coriander_leaves
+    optional: true
+    note_cs: na posypání
+    note_en: for sprinkling
+cs:
+  title: Rychlé kuřecí kari
+  summary: Krémové kari z kuřecích prsou, mrkve a papriky v kokosovém mléce. Hotové za půl hodiny.
+  steps:
+    - text: Ve větší pánvi rozehřej olej a na středně vysokém plameni opékej kuřecí kostky asi 5 minut, dokud nejsou ze všech stran zlatavé.
+      timer_sec: 300
+    - text: Přidej cibuli a česnek a smaž asi 3 minuty, dokud cibule nezměkne.
+      timer_sec: 180
+    - text: Přisyp kari koření a za stálého míchání ho 30 sekund opékej, až začne vonět.
+      timer_sec: 30
+    - text: Přilij kokosové mléko, přidej mrkev a papriku a promíchej.
+    - text: Přikryj pokličkou a na mírném plameni vař 15 minut, dokud mrkev nezměkne a omáčka trochu nezhoustne.
+      timer_sec: 900
+    - text: Rozkroj největší kousek kuřete; uvnitř musí být bílý, bez růžové barvy.
+    - text: Osol, opepři, posyp koriandrem a podávej s rýží nebo s plackou naan.
+  tips: Kdo má rád pálivé, přidá s kari kořením špetku chilli. Místo kuřecích prsou můžeš použít stehna bez kosti, zůstanou šťavnatější.
+en:
+  title: Quick chicken curry
+  summary: A creamy curry of chicken breast, carrot and bell pepper in coconut milk. Ready in half an hour.
+  steps:
+    - text: Heat the oil in a large pan and fry the chicken cubes over medium-high heat for about 5 minutes, until golden on all sides.
+      timer_sec: 300
+    - text: Add the onion and garlic and fry for about 3 minutes, until the onion softens.
+      timer_sec: 180
+    - text: Add the curry powder and stir constantly for 30 seconds, until fragrant.
+      timer_sec: 30
+    - text: Pour in the coconut milk, add the carrot and bell pepper and stir.
+    - text: Cover with a lid and simmer over low heat for 15 minutes, until the carrot is soft and the sauce has thickened a little.
+      timer_sec: 900
+    - text: Cut open the largest piece of chicken; it must be white inside with no pink.
+    - text: Season with salt and pepper, sprinkle with coriander and serve with rice or naan bread.
+  tips: If you like it hot, add a pinch of chilli with the curry powder. Boneless chicken thighs work instead of breast and stay juicier.

@@ -1,0 +1,105 @@
+slug: korean_fried_chicken
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 30
+servings: 4
+tags:
+  - main
+  - spicy
+  - no_oven
+image_prompt: Crispy golden fried chicken pieces coated in a glossy red sweet and spicy gochujang glaze on a plate, sprinkled with sesame seeds and spring onion.
+ingredients:
+  - ingredient: chicken_thigh
+    qty: 800
+    unit: g
+    note_cs: vykostěná, nakrájená na kousky 4 cm
+    note_en: boneless, cut into 4 cm pieces
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: 0.5
+    unit: lzicka
+  - ingredient: cornstarch
+    qty: 80
+    unit: g
+  - ingredient: flour_plain
+    qty: 40
+    unit: g
+  - ingredient: water
+    qty: 150
+    unit: ml
+    note_cs: studená
+    note_en: cold
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: l
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: gochujang
+    qty: 2
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: honey
+    qty: 3
+    unit: lzice
+  - ingredient: rice_vinegar
+    qty: 1
+    unit: lzice
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: ginger_paste
+    qty: 1
+    unit: lzicka
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzicka
+    optional: true
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    optional: true
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+cs:
+  title: Korejské smažené kuře
+  summary: Dvakrát smažené kousky kuřete, které zůstanou křupavé i v lepkavé sladkopálivé glazuře z gochujangu.
+  steps:
+    - text: Kuře osol a opepři. V míse rozmíchej škrob, mouku a studenou vodu na hladké řídké těstíčko a obal v něm kuře.
+    - text: Do širokého hrnce nalij olej, aby sahal aspoň 4 cm vysoko, a zahřej ho na 170 °C. Bez teploměru to poznáš tak, že kolem dřevěné vařečky ponořené do oleje začnou stoupat bublinky.
+    - text: Smaž kuře po dávkách 6 minut, dokud nebude světle zlaté. Vyndej ho na mřížku nebo papírovou utěrku. Pozor, olej prská, kousky vkládej opatrně lžící.
+      timer_sec: 360
+    - text: Nech všechny kousky 5 minut odpočinout.
+      timer_sec: 300
+    - text: Zvyš teplotu oleje na 180 °C a smaž kuře podruhé 2 minuty, až bude tmavě zlaté a křupavé. Rozkrojený kousek musí být uvnitř bílý.
+      timer_sec: 120
+    - text: Ve velké pánvi smíchej gochujang, sójovou omáčku, med, ocet, česnek a zázvor a vař na mírném plameni 2 minuty, až omáčka začne bublat a zhoustne.
+      timer_sec: 120
+    - text: Vsyp kuře do omáčky a rychle ho promíchej, aby se obalil každý kousek.
+    - text: Posyp sezamem a jarní cibulkou a hned podávej.
+  tips: Kuře obaluj v omáčce až těsně před podáváním, jinak změkne. Olej po vychladnutí přeceď a můžeš ho použít ještě jednou.
+en:
+  title: Korean fried chicken
+  summary: Double-fried chicken pieces that stay crispy even in a sticky sweet and spicy gochujang glaze.
+  steps:
+    - text: Season the chicken with salt and pepper. In a bowl, mix the cornstarch, flour and cold water into a smooth thin batter and coat the chicken in it.
+    - text: Pour the oil into a wide pot so it is at least 4 cm deep and heat it to 170 °C. Without a thermometer, it is ready when bubbles rise around a wooden spoon dipped into the oil.
+    - text: Fry the chicken in batches for 6 minutes until pale golden. Lift it onto a rack or kitchen paper. Careful, the oil spits; lower the pieces in gently with a spoon.
+      timer_sec: 360
+    - text: Let all the pieces rest for 5 minutes.
+      timer_sec: 300
+    - text: Raise the oil temperature to 180 °C and fry the chicken again for 2 minutes until deep golden and crisp. A piece cut open must be white inside.
+      timer_sec: 120
+    - text: In a large frying pan, mix the gochujang, soy sauce, honey, vinegar, garlic and ginger and cook over low heat for 2 minutes until the sauce bubbles and thickens.
+      timer_sec: 120
+    - text: Tip the chicken into the sauce and toss quickly so every piece is coated.
+    - text: Sprinkle with sesame seeds and spring onion and serve straight away.
+  tips: Coat the chicken in the sauce just before serving or it will go soft. Once cool, strain the oil and you can use it once more.

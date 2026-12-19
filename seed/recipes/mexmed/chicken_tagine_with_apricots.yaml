@@ -1,0 +1,95 @@
+slug: chicken_tagine_with_apricots
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 2
+prep_min: 15
+cook_min: 40
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: A plate of fluffy couscous topped with tender chicken pieces in a golden spiced sauce with plump dried apricots and chopped parsley.
+ingredients:
+  - ingredient: chicken_thigh
+    qty: 600
+    unit: g
+    note_cs: vykostěná, bez kůže
+    note_en: boneless, skinless
+  - ingredient: apricots_dried
+    qty: 120
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: ground_ginger
+    qty: 1
+    unit: lzicka
+  - ingredient: cinnamon
+    qty: 0.5
+    unit: lzicka
+  - ingredient: honey
+    qty: 1
+    unit: lzice
+  - ingredient: chicken_stock
+    qty: 300
+    unit: ml
+  - ingredient: couscous
+    qty: 250
+    unit: g
+  - ingredient: water
+    qty: 300
+    unit: ml
+    note_cs: vroucí, na kuskus
+    note_en: boiling, for the couscous
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Kuskus s kuřetem a meruňkami
+  summary: Kuře dušené po marocku se sušenými meruňkami, zázvorem a skořicí, podávané s nadýchaným kuskusem.
+  steps:
+    - text: Maso nakrájej na kousky asi 3 cm, osol a opepři. Cibuli nakrájej na kostičky, česnek prolis a meruňky rozkroj napůl.
+    - text: V hlubší pánvi rozehřej olej a maso na něm opékej asi 6 minut ze všech stran dozlatova. Přendej ho na talíř.
+      timer_sec: 360
+    - text: Na stejném tuku smaž cibuli 5 minut, dokud nezesklovatí.
+      timer_sec: 300
+    - text: Přidej česnek, římský kmín, zázvor a skořici a míchej půl minuty, dokud koření nezavoní.
+    - text: Vrať maso do pánve, přidej meruňky, med a vývar a přiveď k varu.
+    - text: Přikryj pokličkou a duš na mírném plameni 20 minut, dokud maso nezměkne a omáčka trochu nezhoustne.
+      timer_sec: 1200
+    - text: Mezitím dej kuskus do mísy, osol ho, zalij vroucí vodou a hned přikryj talířem.
+    - text: Nech kuskus 5 minut stát, dokud nevsákne všechnu vodu.
+      timer_sec: 300
+    - text: Kuskus načechrej vidličkou, navrch dej kuře s omáčkou a posyp nasekanou petrželkou.
+  tips: Kuskus se nevaří, stačí ho zalít vroucí vodou a nechat přikrytý. Pro pikantnější verzi přidej ke koření špetku chilli.
+en:
+  title: Chicken tagine with apricots
+  summary: Moroccan-style chicken braised with dried apricots, ginger and cinnamon, served over fluffy couscous.
+  steps:
+    - text: Cut the chicken into pieces about 3 cm across and season with salt and pepper. Dice the onion, crush the garlic and halve the apricots.
+    - text: Heat the oil in a deep pan and brown the chicken on all sides for about 6 minutes. Move it to a plate.
+      timer_sec: 360
+    - text: In the same fat, fry the onion for 5 minutes, until translucent.
+      timer_sec: 300
+    - text: Add the garlic, cumin, ginger and cinnamon and stir for half a minute, until the spices smell fragrant.
+    - text: Return the chicken to the pan, add the apricots, honey and stock and bring to a boil.
+    - text: Cover and simmer over low heat for 20 minutes, until the chicken is tender and the sauce has thickened a little.
+      timer_sec: 1200
+    - text: Meanwhile, put the couscous in a bowl, salt it, pour over the boiling water and cover it straight away with a plate.
+    - text: Let the couscous stand for 5 minutes, until it has absorbed all the water.
+      timer_sec: 300
+    - text: Fluff the couscous with a fork, top it with the chicken and sauce and sprinkle with chopped parsley.
+  tips: Couscous does not need boiling; just pour boiling water over it and leave it covered. For a spicier version, add a pinch of chilli with the spices.

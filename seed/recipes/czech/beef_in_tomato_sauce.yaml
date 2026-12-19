@@ -1,0 +1,109 @@
+slug: beef_in_tomato_sauce
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 140
+servings: 4
+tags:
+  - main
+image_prompt: Slices of tender braised beef in a smooth sweet-and-sour red tomato sauce with bread dumplings on a plate.
+ingredients:
+  - ingredient: beef_stew
+    qty: 700
+    unit: g
+    note_cs: vcelku
+    note_en: in one piece
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+  - ingredient: parsley_root
+    qty: 1
+    unit: ks
+  - ingredient: celeriac
+    qty: 80
+    unit: g
+  - ingredient: bay_leaf
+    qty: 2
+    unit: ks
+  - ingredient: allspice
+    qty: 4
+    unit: ks
+  - ingredient: black_pepper
+    qty: 6
+    unit: ks
+    note_cs: celá zrnka
+    note_en: whole peppercorns
+  - ingredient: cinnamon_stick
+    qty: 1
+    unit: ks
+    note_cs: kousek
+    note_en: a small piece
+  - ingredient: water
+    qty: 1.2
+    unit: l
+  - ingredient: butter
+    qty: 50
+    unit: g
+  - ingredient: flour_plain
+    qty: 50
+    unit: g
+  - ingredient: tomato_paste
+    qty: 140
+    unit: g
+  - ingredient: sugar
+    qty: 3
+    unit: lzice
+  - ingredient: white_vinegar
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+  - ingredient: knedlik_houskovy
+    qty: 1
+    unit: ks
+    note_cs: k podávání
+    note_en: to serve
+cs:
+  title: Rajská omáčka s hovězím
+  summary: Hovězí maso uvařené doměkka s kořením a podávané ve sladkokyselé rajské omáčce s houskovým knedlíkem. Jedna z nejoblíbenějších českých omáček.
+  steps:
+    - text: Maso opláchni, dej ho do hrnce, zalij 1,2 litru vody, přidej bobkový list, nové koření, pepř a skořici a osol.
+    - text: Přiveď k varu, sbírej pěnu a pak vař pod pokličkou na mírném ohni hodinu.
+      timer_sec: 3600
+    - text: Mrkev, petržel, celer a cibuli oloupej, nakrájej na kousky a přidej k masu. Vař další hodinu. Maso je hotové, když do něj vidlička vjede bez odporu.
+      timer_sec: 3600
+    - text: Maso vyndej a přikryj, aby neoschlo. Vývar sceď, zeleninu a koření vyhoď.
+    - text: V hrnci rozpusť máslo, přisyp mouku a za stálého míchání ji opékej 2 minuty do světle zlaté barvy.
+      timer_sec: 120
+    - text: Vmíchej rajčatový protlak a 1 minutu ho opékej, aby nebyl kyselý.
+      timer_sec: 60
+    - text: Postupně přilévej asi 800 ml vývaru a pokaždé metlou rozšlehej dohladka.
+    - text: Omáčku vař 15 minut na mírném ohni a často míchej, ať se nepřipálí.
+      timer_sec: 900
+    - text: Dochuť cukrem, octem a solí, aby byla příjemně sladkokyselá.
+    - text: Maso nakrájej napříč vlákny na plátky, ohřej ho v omáčce a podávej s houskovým knedlíkem.
+  tips: Kdo chce omáčku jemnější, rozmixuje do ní část uvařené zeleniny. Zbylý vývar se hodí na polévku.
+en:
+  title: Beef in tomato sauce
+  summary: Beef simmered until tender with spices and served in a sweet-and-sour tomato sauce with bread dumplings. One of the most loved Czech sauces.
+  steps:
+    - text: Rinse the meat, put it in a pot, cover with 1.2 litres of water, add the bay leaves, allspice, peppercorns and cinnamon and salt.
+    - text: Bring to a boil, skim off the foam and simmer covered over low heat for an hour.
+      timer_sec: 3600
+    - text: Peel the carrot, parsley root, celeriac and onion, cut them into pieces and add them to the meat. Simmer for another hour. The meat is done when a fork goes in without resistance.
+      timer_sec: 3600
+    - text: Take out the meat and cover it so it does not dry out. Strain the stock and discard the vegetables and spices.
+    - text: Melt the butter in a pot, add the flour and cook for 2 minutes, stirring constantly, until pale golden.
+      timer_sec: 120
+    - text: Stir in the tomato paste and cook it for 1 minute so it is not sour.
+      timer_sec: 60
+    - text: Gradually add about 800 ml of the stock, whisking until smooth after each addition.
+    - text: Simmer the sauce for 15 minutes over low heat, stirring often so it does not burn.
+      timer_sec: 900
+    - text: Season with sugar, vinegar and salt so it is pleasantly sweet and sour.
+    - text: Slice the meat across the grain, warm it in the sauce and serve with bread dumplings.
+  tips: For a smoother sauce, blend some of the cooked vegetables into it. Use the leftover stock for soup.

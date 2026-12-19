@@ -1,0 +1,84 @@
+slug: spinach_and_feta_pie
+pack: mexmed
+cuisine: mediterranean
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 50
+servings: 6
+tags:
+  - vegetarian
+  - main
+  - baking
+image_prompt: A plate with a square slice of spanakopita showing crisp golden layers of filo pastry and a green spinach and feta filling.
+ingredients:
+  - ingredient: phyllo
+    qty: 1
+    unit: balicek
+    note_cs: asi 250 g, rozmrazené podle návodu
+    note_en: about 250 g, thawed according to the packet
+  - ingredient: spinach
+    qty: 600
+    unit: g
+    note_cs: mražený listový, rozmrazený
+    note_en: frozen whole-leaf, thawed
+  - ingredient: feta
+    qty: 250
+    unit: g
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: spring_onion
+    qty: 4
+    unit: ks
+  - ingredient: dill
+    qty: 1
+    unit: hrst
+  - ingredient: olive_oil
+    qty: 100
+    unit: ml
+    note_cs: 2 lžíce na cibuli, zbytek na potírání
+    note_en: 2 tablespoons for the onion, the rest for brushing
+  - ingredient: nutmeg
+    qty: 1
+    unit: stipka
+  - ingredient: black_pepper
+cs:
+  title: Spanakopita
+  summary: Řecký koláč z tenkých listů filo těsta plněný špenátem, fetou a koprem. Zvenku křupavý, uvnitř šťavnatý.
+  steps:
+    - text: Rozmrazený špenát dej do utěrky a vymačkej z něj co nejvíc vody. Pak ho nahrubo nasekej.
+    - text: Cibuli a jarní cibulku nakrájej najemno. Na pánvi rozehřej 2 lžíce oleje a cibule na něm smaž 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: V míse smíchej špenát, cibuli, rozdrobenou fetu, nasekaný kopr, vejce, muškátový oříšek a pepř. Nesol, feta je slaná.
+    - text: Předehřej troubu na 180 °C a zapékací mísu asi 20 × 30 cm vymaž olejem.
+    - text: Rozbal filo těsto a přikryj ho vlhkou utěrkou, jinak rychle vyschne a láme se.
+    - text: Do mísy pokládej polovinu listů jeden po druhém, každý lehce potři olejem. Přesahující okraje nech viset přes kraj.
+    - text: Rozetři náplň, přehni přes ni přesahující okraje a navrch pokládej zbylé listy, opět každý potřený olejem.
+    - text: Vrch potři olejem a ostrým nožem ho nakroj na čtverce, jen horní vrstvy, ne až na dno.
+    - text: Peč 45–50 minut, dokud není povrch tmavě zlatý a křupavý.
+      timer_sec: 2850
+    - text: Nech 15 minut vychladnout a pak dokroj podle naříznutých čtverců.
+      timer_sec: 900
+  tips: Špenát musí být pořádně vymačkaný, jinak bude spodek rozmočený. Spanakopita chutná teplá i studená a dobře se nosí s sebou.
+en:
+  title: Spinach and feta pie
+  summary: A Greek pie of thin filo sheets filled with spinach, feta and dill. Crisp outside, moist inside.
+  steps:
+    - text: Put the thawed spinach in a towel and squeeze out as much water as you can. Then chop it roughly.
+    - text: Finely chop the onion and spring onions. Heat 2 tablespoons of oil in a pan and fry them for 5 minutes, until soft.
+      timer_sec: 300
+    - text: In a bowl, mix the spinach, onions, crumbled feta, chopped dill, eggs, nutmeg and pepper. Do not salt; feta is salty.
+    - text: Preheat the oven to 180 °C and oil a baking dish about 20 × 30 cm.
+    - text: Unwrap the filo and cover it with a damp tea towel, or it dries out quickly and cracks.
+    - text: Lay half of the sheets in the dish one at a time, brushing each lightly with oil. Let the edges hang over the sides.
+    - text: Spread the filling, fold the overhanging edges over it and lay the remaining sheets on top, again brushing each with oil.
+    - text: Brush the top with oil and score it into squares with a sharp knife, cutting only through the top layers, not to the bottom.
+    - text: Bake for 45–50 minutes, until the top is deep golden and crisp.
+      timer_sec: 2850
+    - text: Let it cool for 15 minutes, then cut along the scored squares.
+      timer_sec: 900
+  tips: The spinach must be squeezed well, or the bottom will be soggy. Spanakopita is good warm or cold and travels well.

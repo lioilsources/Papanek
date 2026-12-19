@@ -1,0 +1,101 @@
+slug: vegetarian_bean_chili
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 35
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - one_pot
+  - main
+  - budget
+  - spicy
+  - no_oven
+image_prompt: A plate holding a bowl of thick red bean chili with kidney and black beans, topped with chopped cilantro, with tortilla chips on the side.
+ingredients:
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: chilli_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: cumin
+    qty: 2
+    unit: lzicka
+  - ingredient: smoked_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: beans_kidney_canned
+    qty: 1
+    unit: plechovka
+    note_cs: scezené a propláchnuté
+    note_en: drained and rinsed
+  - ingredient: beans_black_canned
+    qty: 1
+    unit: plechovka
+    note_cs: scezené a propláchnuté
+    note_en: drained and rinsed
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: water
+    qty: 200
+    unit: ml
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Fazolové chilli
+  summary: Sytné a pikantní chilli z červených a černých fazolí s paprikou, rajčaty a římským kmínem. Uvaříš ho v jednom hrnci a druhý den je ještě lepší.
+  steps:
+    - text: Cibuli a papriku nakrájej na kostičky, česnek prolis.
+    - text: V hrnci rozehřej olej na středním plameni a cibuli s paprikou na něm smaž 5 minut, dokud nezměknou.
+      timer_sec: 300
+    - text: Přidej česnek, chilli, římský kmín, uzenou papriku a oregano a míchej půl minuty, aby koření zavonělo, ale nespálilo se.
+    - text: Přidej protlak a minutu míchej.
+      timer_sec: 60
+    - text: Přidej fazole, rajčata a vodu, promíchej a přiveď k varu.
+    - text: Stáhni plamen a vař pod pokličkou 20 minut, občas promíchej.
+      timer_sec: 1200
+    - text: Sundej pokličku, část fazolí rozmačkej o stěnu hrnce a vař ještě 5 minut, dokud chilli nezhoustne.
+      timer_sec: 300
+    - text: Osol, opepři a posyp nasekaným koriandrem.
+  tips: Chilli je dost pálivé; pro děti dej jen 1 lžičku mletého chilli. Podávej s rýží, tortillovými chipsy nebo se lžící zakysané smetany.
+en:
+  title: Vegetarian bean chili
+  summary: A hearty, spicy chili of kidney and black beans with peppers, tomatoes and cumin. Made in one pot, and even better the next day.
+  steps:
+    - text: Dice the onion and pepper and crush the garlic.
+    - text: Heat the oil in a pot over medium heat and fry the onion and pepper for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic, chilli powder, cumin, smoked paprika and oregano and stir for half a minute so the spices become fragrant but do not burn.
+    - text: Add the tomato paste and stir for a minute.
+      timer_sec: 60
+    - text: Add the beans, tomatoes and water, stir and bring to a boil.
+    - text: Turn down the heat and simmer covered for 20 minutes, stirring now and then.
+      timer_sec: 1200
+    - text: Remove the lid, mash some of the beans against the side of the pot and simmer for 5 more minutes, until the chili thickens.
+      timer_sec: 300
+    - text: Season with salt and pepper and sprinkle with chopped cilantro.
+  tips: This chili is fairly hot; for children use just 1 teaspoon of chilli powder. Serve with rice, tortilla chips or a spoonful of sour cream.

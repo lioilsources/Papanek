@@ -1,0 +1,88 @@
+slug: fruit_sponge_traybake
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 35
+servings: 12
+tags:
+  - dessert
+  - baking
+  - kids
+  - vegetarian
+image_prompt: A square of light golden sponge traybake studded with sunken cherries and apricots, dusted with powdered sugar on a plate.
+ingredients:
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: sugar
+    qty: 150
+    unit: g
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+  - ingredient: sunflower_oil
+    qty: 100
+    unit: ml
+  - ingredient: milk
+    qty: 200
+    unit: ml
+  - ingredient: flour_semi
+    qty: 300
+    unit: g
+  - ingredient: baking_powder
+    qty: 1
+    unit: balicek
+  - ingredient: sour_cherry
+    qty: 500
+    unit: g
+    note_cs: nebo jiné ovoce podle sezóny
+    note_en: or other seasonal fruit
+  - ingredient: butter
+    qty: 10
+    unit: g
+    note_cs: na vymazání
+    note_en: for greasing
+  - ingredient: powdered_sugar
+    qty: 2
+    unit: lzice
+    note_cs: na posypání
+    note_en: for dusting
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Ovocná bublanina
+  summary: Vláčný piškotový koláč na plechu, do kterého při pečení zapadne čerstvé ovoce. Nejrychlejší sladkost ze sezónního ovoce.
+  steps:
+    - text: Předehřej troubu na 180 °C. Plech asi 25 × 35 cm vymaž máslem a vysyp moukou, nebo ho vylož pečicím papírem.
+    - text: Ovoce umyj, nech okapat a odpeckuj ho. Větší kusy nakrájej.
+    - text: Vejce, cukr, vanilkový cukr a sůl šlehej metlou nebo mixérem asi 3 minuty, až je směs světlá a pěnová.
+      timer_sec: 180
+    - text: Za stálého šlehání přilij olej a mléko.
+    - text: Mouku smíchej s kypřicím práškem a lžící ji vmíchej do těsta jen tak, aby se spojilo.
+    - text: Těsto vylij na plech a rozetři ho do rovné vrstvy.
+    - text: Ovoce rovnoměrně rozlož po povrchu, nemačkej ho, zapadne samo.
+    - text: Peč 30–35 minut, dokud není bublanina zlatá. Špejle zapíchnutá do těsta musí vyjít suchá.
+      timer_sec: 2100
+    - text: Nech ji na plechu vychladnout aspoň 15 minut, posyp moučkovým cukrem a nakrájej na čtverce.
+      timer_sec: 900
+  tips: Hodí se třešně, meruňky, rybíz, borůvky i švestky. Velmi šťavnaté ovoce nejdřív obal v lžíci mouky, ať se těsto nerozmočí.
+en:
+  title: Fruit sponge traybake
+  summary: A soft sponge baked on a tray with fresh fruit that sinks in as it bakes. The quickest sweet to make from seasonal fruit.
+  steps:
+    - text: Preheat the oven to 180 °C. Grease a tray of about 25 × 35 cm with butter and dust it with flour, or line it with parchment paper.
+    - text: Wash the fruit, let it drain and remove the stones. Cut larger fruit into pieces.
+    - text: Whisk the eggs, sugar, vanilla sugar and salt with a whisk or mixer for about 3 minutes until pale and foamy.
+      timer_sec: 180
+    - text: Keep whisking while you pour in the oil and milk.
+    - text: Mix the flour with the baking powder and stir it into the batter with a spoon just until combined.
+    - text: Pour the batter onto the tray and spread it evenly.
+    - text: Scatter the fruit over the top without pressing it in; it will sink on its own.
+    - text: Bake for 30–35 minutes until golden. A skewer pushed into the cake must come out dry.
+      timer_sec: 2100
+    - text: Let it cool on the tray for at least 15 minutes, dust with powdered sugar and cut into squares.
+      timer_sec: 900
+  tips: Cherries, apricots, currants, blueberries and plums all work. Toss very juicy fruit in a spoonful of flour first so the batter does not go soggy.

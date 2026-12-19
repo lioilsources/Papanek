@@ -1,0 +1,107 @@
+slug: chicken_pozole
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 50
+servings: 4
+tags:
+  - soup
+  - main
+  - one_pot
+  - spicy
+  - no_oven
+image_prompt: A plate holding a bowl of red chicken pozole with corn kernels and shredded chicken, topped with sliced radish, shredded cabbage, oregano and a lime wedge.
+ingredients:
+  - ingredient: chicken_thigh
+    qty: 800
+    unit: g
+    note_cs: s kostí, bez kůže
+    note_en: bone-in, skinless
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 4
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: chilli_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: smoked_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: oregano
+    qty: 2
+    unit: lzicka
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: chicken_stock
+    qty: 1.5
+    unit: l
+  - ingredient: canned_corn
+    qty: 2
+    unit: plechovka
+    note_cs: náhrada za mexickou kukuřici hominy, kterou v ontologii nemáme
+    note_en: stands in for hominy, which is not in our pantry list
+  - ingredient: salt
+  - ingredient: white_cabbage
+    qty: 150
+    unit: g
+    note_cs: najemno nakrouhané, na posypání
+    note_en: finely shredded, for topping
+  - ingredient: radish
+    qty: 6
+    unit: ks
+    note_cs: na plátky
+    note_en: sliced
+  - ingredient: lime
+    qty: 2
+    unit: ks
+    note_cs: na měsíčky
+    note_en: cut into wedges
+cs:
+  title: Pozole s kuřetem
+  summary: Sytá mexická polévka s kuřecím masem, kukuřicí a pikantním červeným vývarem. Na stole si ji každý dozdobí zelím, ředkvičkami a limetou.
+  steps:
+    - text: Cibuli nakrájej na kostičky a česnek nasekej.
+    - text: Ve velkém hrnci rozehřej olej a cibuli na něm smaž 5 minut, dokud nezměkne.
+      timer_sec: 300
+    - text: Přidej česnek, chilli, uzenou papriku, římský kmín a polovinu oregana a míchej půl minuty, dokud koření nezavoní.
+    - text: Přidej rajčata, vývar a kuřecí stehna. Přiveď k varu.
+    - text: Stáhni plamen, přikryj pokličkou a vař mírně 35 minut, dokud maso samo neodpadává od kosti.
+      timer_sec: 2100
+    - text: Vyndej stehna na talíř a nech je 5 minut zchladnout.
+      timer_sec: 300
+    - text: Mezitím sceď a propláchni kukuřici a přidej ji do polévky.
+    - text: Maso oddělej od kostí, roztrhej ho dvěma vidličkami na nudličky a vrať do hrnce. Kosti vyhoď.
+    - text: Vař ještě 5 minut a osol podle chuti.
+      timer_sec: 300
+    - text: Nalij do misek a podávej se zelím, ředkvičkami, zbylým oreganem a měsíčky limety.
+  tips: Ozdoby dej na stůl zvlášť, ať si každý přidá, kolik chce. Pokud máš rád ostřejší polévku, přidej do ní na konci ještě špetku chilli.
+en:
+  title: Chicken pozole
+  summary: A hearty Mexican soup with chicken, corn and a spicy red broth. Everyone tops their own bowl with cabbage, radish and lime.
+  steps:
+    - text: Dice the onion and chop the garlic.
+    - text: Heat the oil in a large pot and fry the onion for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic, chilli powder, smoked paprika, cumin and half of the oregano and stir for half a minute, until the spices smell fragrant.
+    - text: Add the tomatoes, stock and chicken thighs. Bring to a boil.
+    - text: Turn down the heat, cover and simmer gently for 35 minutes, until the meat falls off the bone.
+      timer_sec: 2100
+    - text: Lift the thighs onto a plate and let them cool for 5 minutes.
+      timer_sec: 300
+    - text: Meanwhile, drain and rinse the corn and add it to the soup.
+    - text: Pull the meat off the bones, shred it with two forks and return it to the pot. Discard the bones.
+    - text: Simmer for 5 more minutes and season with salt.
+      timer_sec: 300
+    - text: Ladle into bowls and serve with the cabbage, radishes, remaining oregano and lime wedges.
+  tips: Put the toppings on the table separately so everyone can add as much as they like. If you like it hotter, add another pinch of chilli at the end.

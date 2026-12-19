@@ -1,0 +1,101 @@
+slug: stir_fried_noodles_with_beef
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 35
+cook_min: 10
+servings: 4
+tags:
+- main
+- no_oven
+image_prompt: A plate of stir-fried flat rice noodles with tender beef slices, choy sum, bean sprouts and spring onion in a glossy brown sauce.
+ingredients:
+- ingredient: rice_noodles
+  qty: 400
+  unit: g
+  note_cs: ploché, sušené
+  note_en: flat, dried
+- ingredient: beef_sirloin
+  qty: 400
+  unit: g
+  note_cs: na tenké plátky
+  note_en: thinly sliced
+- ingredient: garlic
+  qty: 4
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: oyster_sauce
+  qty: 3
+  unit: lzice
+- ingredient: soy_sauce
+  qty: 2
+  unit: lzice
+- ingredient: fish_sauce
+  qty: 1
+  unit: lzice
+- ingredient: sugar
+  qty: 1
+  unit: lzicka
+- ingredient: cornstarch
+  qty: 1
+  unit: lzicka
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 3
+  unit: lzice
+- ingredient: onion
+  qty: 1
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+- ingredient: choy_sum
+  qty: 250
+  unit: g
+  note_cs: na kousky 5 cm
+  note_en: cut into 5 cm pieces
+- ingredient: bean_sprouts
+  qty: 150
+  unit: g
+- ingredient: spring_onion
+  qty: 3
+  unit: ks
+  note_cs: na kousky 4 cm
+  note_en: cut into 4 cm pieces
+cs:
+  title: Smažené nudle s hovězím
+  summary: Phở xào bò. Ploché rýžové nudle orestované s tenkými plátky hovězího, zeleninou a klíčky v omáčce z ústřicové a sójové omáčky.
+  steps:
+  - text: Nudle namoč na 30 minut do vlažné vody, až změknou, ale zůstanou pružné. Sceď je.
+    timer_sec: 1800
+  - text: Mezitím maso promíchej s polovinou česneku, lžící ústřicové omáčky, škrobem a pepřem a nech odležet.
+  - text: V misce smíchej zbytek ústřicové omáčky, sójovou a rybí omáčku a cukr.
+  - text: Ve woku nebo velké pánvi rozpal lžíci oleje na vysokém plameni. Maso opékej 2 minuty, až není růžové, a vyndej ho na talíř.
+    timer_sec: 120
+  - text: Přilij lžíci oleje, přidej cibuli, zbytek česneku a choy sum a restuj 2 minuty.
+    timer_sec: 120
+  - text: Přidej zbytek oleje a nudle, zalij omáčkou a za stálého míchání restuj 2–3 minuty, až nudle nasáknou omáčku a změknou. Kdyby se lepily, přilij 2 lžíce vody.
+    timer_sec: 150
+  - text: Vrať maso, přidej klíčky a jarní cibulku a promíchávej ještě minutu.
+    timer_sec: 60
+  - text: Podávej hned.
+  tips: Nudle nevař, jen je namoč, jinak se při restování rozpadnou. Maso opékej krátce, převařené ztvrdne.
+en:
+  title: Stir-fried noodles with beef
+  summary: Phở xào bò. Flat rice noodles stir-fried with thin slices of beef, greens and bean sprouts in an oyster and soy sauce.
+  steps:
+  - text: Soak the noodles in lukewarm water for 30 minutes, until soft but still springy. Drain.
+    timer_sec: 1800
+  - text: Meanwhile, mix the beef with half the garlic, a tablespoon of oyster sauce, the starch and pepper and let it sit.
+  - text: In a small bowl, mix the rest of the oyster sauce, the soy sauce, fish sauce and sugar.
+  - text: Heat a tablespoon of oil in a wok or large pan over high heat. Fry the beef for 2 minutes, until no longer pink, and set it aside on a plate.
+    timer_sec: 120
+  - text: Add a tablespoon of oil, the onion, the rest of the garlic and the choy sum and stir-fry for 2 minutes.
+    timer_sec: 120
+  - text: Add the rest of the oil and the noodles, pour over the sauce and stir-fry for 2–3 minutes, until the noodles soak up the sauce and soften. If they stick, add 2 tablespoons of water.
+    timer_sec: 150
+  - text: Return the beef, add the bean sprouts and spring onion and toss for another minute.
+    timer_sec: 60
+  - text: Serve right away.
+  tips: Do not boil the noodles, just soak them, or they will fall apart in the pan. Cook the beef only briefly; overcooked, it turns tough.

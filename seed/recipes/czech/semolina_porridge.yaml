@@ -1,0 +1,72 @@
+slug: semolina_porridge
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 2
+cook_min: 10
+servings: 4
+tags:
+  - breakfast
+  - quick
+  - vegetarian
+  - kids
+  - budget
+  - no_oven
+image_prompt: A plate of smooth semolina porridge sprinkled with cocoa sugar and drizzled with melted butter.
+ingredients:
+  - ingredient: milk
+    qty: 1
+    unit: l
+  - ingredient: semolina
+    qty: 100
+    unit: g
+    note_cs: dětská krupice
+    note_en: fine semolina
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: butter
+    qty: 40
+    unit: g
+    note_cs: rozpuštěné, na polití
+    note_en: melted, for drizzling
+  - ingredient: cocoa_powder
+    qty: 2
+    unit: lzice
+    note_cs: na posypání
+    note_en: for sprinkling
+  - ingredient: powdered_sugar
+    qty: 2
+    unit: lzice
+    note_cs: na posypání
+    note_en: for sprinkling
+cs:
+  title: Krupicová kaše
+  summary: Hladká sladká kaše z mléka a krupice, posypaná kakaem s cukrem a politá máslem. Chuť dětství, hotová za deset minut.
+  steps:
+    - text: Do hrnce nalij mléko, přidej cukr a sůl a přiveď na středním ohni téměř k varu. Hlídej ho, mléko rychle překypí.
+    - text: Stáhni plamen na mírný a za stálého míchání metlou pomalu sypej krupici, aby nevznikly hrudky.
+    - text: Vař 5 minut a pořád míchej, ať se kaše nepřipálí ke dnu. Hotová je, když zhoustne a táhne se ze lžíce.
+      timer_sec: 300
+    - text: Stáhni z ohně a nech 2 minuty pod pokličkou dojít, ještě trochu zhoustne.
+      timer_sec: 120
+    - text: Kakao smíchej s moučkovým cukrem.
+    - text: Kaši rozdej do talířů, posyp kakaem s cukrem a polij rozpuštěným máslem.
+  tips: Když je kaše moc hustá, vmíchej trochu teplého mléka. Místo kakaa můžeš kaši posypat skořicí nebo strouhanou čokoládou.
+en:
+  title: Semolina porridge
+  summary: Smooth sweet porridge of milk and semolina, sprinkled with cocoa sugar and drizzled with butter. A taste of childhood, ready in ten minutes.
+  steps:
+    - text: Pour the milk into a pot, add the sugar and salt and bring it almost to a boil over medium heat. Watch it; milk boils over quickly.
+    - text: Lower the heat and slowly sprinkle in the semolina while whisking constantly so no lumps form.
+    - text: Cook for 5 minutes, stirring all the time so it does not stick to the bottom. It is ready when it thickens and coats the spoon.
+      timer_sec: 300
+    - text: Take it off the heat and let it stand covered for 2 minutes; it will thicken a little more.
+      timer_sec: 120
+    - text: Mix the cocoa with the powdered sugar.
+    - text: Spoon the porridge onto plates, sprinkle with the cocoa sugar and drizzle with melted butter.
+  tips: If the porridge is too thick, stir in a little warm milk. Instead of cocoa, you can top it with cinnamon or grated chocolate.

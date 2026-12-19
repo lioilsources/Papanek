@@ -1,0 +1,73 @@
+slug: stracciatella_soup
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 4
+tags:
+  - soup
+  - quick
+  - one_pot
+  - budget
+  - no_oven
+image_prompt: A bowl of clear golden broth with soft ribbons of egg and parmesan, sprinkled with parsley.
+ingredients:
+  - ingredient: chicken_stock
+    qty: 1.2
+    unit: l
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: najemno nastrouhaný
+    note_en: finely grated
+  - ingredient: nutmeg
+    qty: 1
+    unit: stipka
+  - ingredient: parsley
+    qty: 2
+    unit: lzice
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: spinach
+    qty: 100
+    unit: g
+    optional: true
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Stracciatella polévka
+  summary: Římská polévka z vývaru, do kterého se vmíchají vejce s parmazánem. Vytvoří jemné cáry, odtud jméno stracciatella.
+  steps:
+    - text: Vývar přiveď v hrnci k varu.
+    - text: Jestli chceš špenát, přidej ho teď a vař 2 minuty, dokud nesplaskne.
+      timer_sec: 120
+    - text: V misce rozšlehej vidličkou vejce s parmazánem, muškátovým oříškem, petrželkou a špetkou pepře.
+    - text: Ztlum oheň, aby vývar jen mírně probublával.
+    - text: Vidličkou krouživě míchej vývar a za stálého míchání do něj tenkým proudem vlévej vaječnou směs.
+    - text: Vař ještě asi minutu, dokud se vejce nesrazí do jemných cárů.
+      timer_sec: 60
+    - text: Ochutnej, případně osol, a hned podávej.
+  tips: Čím lepší vývar, tím lepší polévka; nejlepší je domácí. Když vliješ vejce najednou, vzniknou velké hrudky místo jemných cárů.
+en:
+  title: Stracciatella soup
+  summary: A Roman soup of broth with eggs and parmesan stirred in. They set into fine shreds, which is where the name stracciatella comes from.
+  steps:
+    - text: Bring the stock to a boil in a pot.
+    - text: If using spinach, add it now and cook for 2 minutes until wilted.
+      timer_sec: 120
+    - text: In a bowl, beat the eggs with a fork together with the parmesan, nutmeg, parsley and a pinch of pepper.
+    - text: Lower the heat so the stock only simmers gently.
+    - text: Stir the stock in circles with a fork and, while stirring, pour in the egg mixture in a thin stream.
+    - text: Cook for about another minute, until the egg sets into fine shreds.
+      timer_sec: 60
+    - text: Taste, add salt if needed and serve right away.
+  tips: The better the stock, the better the soup; homemade is best. If you pour the egg in all at once, you get big lumps instead of fine shreds.

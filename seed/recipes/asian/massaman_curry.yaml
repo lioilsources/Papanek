@@ -1,0 +1,97 @@
+slug: massaman_curry
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 15
+cook_min: 120
+servings: 4
+tags:
+  - main
+  - one_pot
+  - no_oven
+image_prompt: A bowl of massaman curry with tender beef chunks, potato pieces and roasted peanuts in a thick reddish-brown coconut sauce, next to jasmine rice.
+ingredients:
+  - ingredient: beef_chuck
+    qty: 700
+    unit: g
+    note_cs: nakrájené na kostky 4 cm
+    note_en: cut into 4 cm cubes
+  - ingredient: massaman_curry_paste
+    qty: 4
+    unit: lzice
+  - ingredient: coconut_milk
+    qty: 800
+    unit: ml
+    note_cs: 2 plechovky
+    note_en: 2 cans
+  - ingredient: water
+    qty: 200
+    unit: ml
+  - ingredient: potato
+    qty: 500
+    unit: g
+    note_cs: oloupané, nakrájené na kousky 3 cm
+    note_en: peeled, cut into 3 cm chunks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na měsíčky
+    note_en: cut into wedges
+  - ingredient: peanuts
+    qty: 60
+    unit: g
+    note_cs: pražené, nesolené
+    note_en: roasted, unsalted
+  - ingredient: fish_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: brown_sugar
+    qty: 2
+    unit: lzice
+    note_cs: místo palmového cukru
+    note_en: in place of palm sugar
+  - ingredient: tamarind
+    qty: 1
+    unit: lzice
+    note_cs: pasta, nebo šťáva z půl limetky
+    note_en: paste, or juice of half a lime
+  - ingredient: cinnamon_stick
+    qty: 1
+    unit: ks
+    optional: true
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+cs:
+  title: Massaman kari
+  summary: Jemné thajské kari s dlouho dušeným hovězím, bramborami a arašídy v husté kokosové omáčce. Voní skořicí a není pálivé.
+  steps:
+    - text: V širokém hrnci rozehřej olej a opékej maso po dávkách asi 5 minut, dokud nebude ze všech stran hnědé. Dej ho stranou.
+      timer_sec: 300
+    - text: Do hrnce nalij asi 200 ml kokosového mléka z horní, husté části plechovky a přidej kari pastu. Míchej 2 minuty, až se rozvoní a na povrchu se objeví olej.
+      timer_sec: 120
+    - text: Vrať maso, přilij zbylé kokosové mléko a vodu, přidej skořici a přiveď k varu.
+    - text: Stáhni plamen na minimum, přikryj a dus 1 hodinu. Občas promíchej.
+      timer_sec: 3600
+    - text: Přidej brambory, cibuli a arašídy a vař bez pokličky dalších 30 minut, dokud brambory nezměknou a maso se nebude rozpadat.
+      timer_sec: 1800
+    - text: Vmíchej rybí omáčku, cukr a tamarind. Ochutnej, mělo by být sladkoslané s lehce kyselým tónem.
+    - text: Vylov skořici a podávej s jasmínovou rýží.
+  tips: Hovězí z plece potřebuje čas, kratší vaření by ho nechalo tuhé. Druhý den je kari ještě lepší.
+en:
+  title: Massaman curry
+  summary: A mild Thai curry of slow-simmered beef, potatoes and peanuts in a thick coconut sauce. Fragrant with cinnamon and not hot.
+  steps:
+    - text: Heat the oil in a wide pot and brown the beef in batches for about 5 minutes until browned all over. Set aside.
+      timer_sec: 300
+    - text: Pour about 200 ml of the thick coconut milk from the top of the can into the pot and add the curry paste. Stir for 2 minutes until fragrant and oil appears on the surface.
+      timer_sec: 120
+    - text: Return the beef, pour in the remaining coconut milk and the water, add the cinnamon and bring to the boil.
+    - text: Turn the heat to the lowest setting, cover and simmer for 1 hour, stirring now and then.
+      timer_sec: 3600
+    - text: Add the potatoes, onion and peanuts and simmer uncovered for another 30 minutes until the potatoes are soft and the beef falls apart.
+      timer_sec: 1800
+    - text: Stir in the fish sauce, sugar and tamarind. Taste; it should be sweet and salty with a slightly sour note.
+    - text: Remove the cinnamon and serve with jasmine rice.
+  tips: Beef chuck needs time; shorter cooking would leave it tough. The curry is even better the next day.

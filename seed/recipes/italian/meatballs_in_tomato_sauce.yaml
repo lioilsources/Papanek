@@ -1,0 +1,90 @@
+slug: meatballs_in_tomato_sauce
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 30
+servings: 4
+tags:
+  - main
+  - kids
+  - no_oven
+image_prompt: Browned meatballs in thick red tomato sauce with grated parmesan and basil leaves on a plate.
+ingredients:
+  - ingredient: ground_mixed_meat
+    qty: 500
+    unit: g
+  - ingredient: breadcrumbs
+    qty: 40
+    unit: g
+  - ingredient: milk
+    qty: 60
+    unit: ml
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: parmesan
+    qty: 40
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: canned_tomatoes
+    qty: 2
+    unit: plechovka
+    note_cs: krájená, 2 × 400 g
+    note_en: chopped, 2 × 400 g
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Masové kuličky v rajčatech
+  summary: Šťavnaté kuličky z mletého masa s parmazánem, dušené v rajčatové omáčce s bazalkou. Podávej se špagetami nebo s chlebem.
+  steps:
+    - text: Strouhanku zalij v míse mlékem a nech 5 minut nasáknout.
+      timer_sec: 300
+    - text: Přidej maso, vejce, parmazán, jeden prolisovaný stroužek česneku, lžičku soli a pepř a rukama dobře promíchej.
+    - text: Mokrýma rukama tvaruj kuličky velké jako vlašský ořech, vyjde jich asi 20.
+    - text: Na pánvi rozehřej 2 lžíce oleje a kuličky opékej asi 6 minut, dokud nejsou ze všech stran hnědé. Uvnitř ještě nemusí být hotové. Dej je na talíř.
+      timer_sec: 360
+    - text: Na zbylém oleji osmahni nadrobno nakrájenou cibuli 4 minuty, přidej zbylý nasekaný česnek a míchej 30 sekund.
+      timer_sec: 270
+    - text: Přidej rajčata a pár lístků bazalky, osol a vař 5 minut.
+      timer_sec: 300
+    - text: Vlož kuličky do omáčky, přikryj a duš na mírném ohni 15 minut. Jsou hotové, když po rozkrojení nejsou uvnitř růžové.
+      timer_sec: 900
+    - text: Posyp zbylou bazalkou a podávej.
+  tips: Kuličky se lépe tvarují, když máš ruce namočené ve studené vodě. Omáčku po dušení ochutnej; když je kyselá, přidej špetku cukru.
+en:
+  title: Meatballs in tomato sauce
+  summary: Juicy meatballs with parmesan simmered in tomato sauce with basil. Serve with spaghetti or bread.
+  steps:
+    - text: Pour the milk over the breadcrumbs in a bowl and let them soak for 5 minutes.
+      timer_sec: 300
+    - text: Add the meat, egg, parmesan, one crushed garlic clove, a teaspoon of salt and pepper and mix well with your hands.
+    - text: With wet hands, shape walnut-sized balls; you will get about 20.
+    - text: Heat 2 tablespoons of oil in a pan and fry the meatballs for about 6 minutes until browned all over. They do not need to be cooked through yet. Set them on a plate.
+      timer_sec: 360
+    - text: In the remaining oil, fry the finely chopped onion for 4 minutes, add the rest of the chopped garlic and stir for 30 seconds.
+      timer_sec: 270
+    - text: Add the tomatoes and a few basil leaves, season with salt and simmer for 5 minutes.
+      timer_sec: 300
+    - text: Put the meatballs into the sauce, cover and simmer over low heat for 15 minutes. They are done when they are not pink inside when cut open.
+      timer_sec: 900
+    - text: Sprinkle with the remaining basil and serve.
+  tips: The balls are easier to shape with hands dipped in cold water. Taste the sauce after simmering; if it is sour, add a pinch of sugar.

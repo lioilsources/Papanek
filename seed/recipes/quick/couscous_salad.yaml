@@ -1,0 +1,69 @@
+slug: couscous_salad
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 5
+servings: 4
+tags:
+  - quick
+  - side
+  - vegetarian
+  - no_oven
+image_prompt: A plate of fluffy couscous salad with diced tomato, cucumber, crumbled feta and chopped parsley.
+ingredients:
+  - ingredient: couscous
+    qty: 200
+    unit: g
+  - ingredient: water
+    qty: 250
+    unit: ml
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+    note_cs: na šťávu
+    note_en: for juice
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+  - ingredient: cucumber
+    qty: 1
+    unit: ks
+  - ingredient: feta
+    qty: 100
+    unit: g
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Kuskusový salát
+  summary: Svěží salát z kuskusu se zeleninou a fetou. Hodí se jako příloha i jako lehký oběd.
+  steps:
+    - text: V hrnci přiveď k varu vodu se špetkou soli.
+    - text: Vypni plamen, vsyp kuskus, přikryj pokličkou a nech 5 minut nabobtnat.
+      timer_sec: 300
+    - text: Sundej pokličku, kuskus načechraj vidličkou a nech ho trochu vychladnout.
+    - text: Rajčata a okurku omyj a nakrájej na malé kostičky.
+    - text: Fetu nakrájej na kostičky nebo rozdrob a petrželku nasekej najemno.
+    - text: V míse smíchej kuskus, zeleninu, fetu a petrželku.
+    - text: Přidej olivový olej a citronovou šťávu, opatrně osol (feta je slaná), opepři a promíchej.
+  tips: Kuskus se nevaří, stačí ho zalít horkou vodou. Salát chutná nejlépe, když 15 minut odpočine v lednici.
+en:
+  title: Couscous salad
+  summary: A fresh couscous salad with vegetables and feta. Good as a side or a light lunch.
+  steps:
+    - text: Bring the water with a pinch of salt to a boil in a pot.
+    - text: Turn off the heat, add the couscous, cover with a lid and let it swell for 5 minutes.
+      timer_sec: 300
+    - text: Take off the lid, fluff the couscous with a fork and let it cool a little.
+    - text: Wash the tomatoes and cucumber and cut them into small cubes.
+    - text: Cut the feta into cubes or crumble it, and finely chop the parsley.
+    - text: In a bowl combine the couscous, vegetables, feta and parsley.
+    - text: Add the olive oil and lemon juice, season carefully with salt (feta is salty) and pepper and toss.
+  tips: Couscous is not boiled, just soaked in hot water. The salad tastes best after resting in the fridge for 15 minutes.

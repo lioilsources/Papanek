@@ -1,0 +1,72 @@
+slug: mushroom_and_egg_scramble
+pack: czech
+cuisine: czech
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - one_pot
+image_prompt: A plate of Czech mushroom and egg scramble with sliced mushrooms, onion and caraway, sprinkled with chives, with a slice of bread.
+ingredients:
+  - ingredient: button_mushroom
+    qty: 500
+    unit: g
+    note_cs: nebo čerstvé lesní houby
+    note_en: or fresh wild mushrooms
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: caraway
+    qty: 1
+    unit: lzicka
+  - ingredient: egg
+    qty: 6
+    unit: ks
+  - ingredient: chives
+    qty: 1
+    unit: svazek
+    optional: true
+  - ingredient: bread
+    qty: 4
+    unit: platek
+    note_cs: k podávání
+    note_en: to serve
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Houbová smaženice
+  summary: Houby opečené na másle s cibulkou a kmínem, zalité vejci. Rychlá česká večeře s chlebem, nejlepší z hub, které sám nasbíráš.
+  steps:
+    - text: Cibuli nakrájej nadrobno. Houby očisti a nakrájej na plátky, větší nejdřív rozpůl.
+    - text: Vejce rozklepni do misky, osol, opepři a rozšlehej vidličkou.
+    - text: Na velké pánvi rozpusť máslo a cibuli na něm na středním ohni smaž 4 minuty, až zesklovatí.
+      timer_sec: 240
+    - text: Přidej houby a kmín a opékej asi 10 minut za občasného míchání. Houby nejdřív pustí vodu, smaž je, dokud se neodpaří a houby nezačnou zlátnout.
+      timer_sec: 600
+    - text: Houby lehce osol. Stáhni plamen na mírný a nalij na ně vejce.
+    - text: Vařečkou pomalu míchej asi 2 minuty, až vejce ztuhnou, ale zůstanou vláčná a lesklá.
+      timer_sec: 120
+    - text: Hned stáhni z ohně, posyp pažitkou a podávej s chlebem.
+  tips: Vejce nepřepékej, na horké pánvi tuhnou i po stažení z ohně. Lesní houby (hřiby, bedly, křemenáče) dají smaženici mnohem víc chuti než žampiony.
+en:
+  title: Mushroom and egg scramble
+  summary: Mushrooms fried in butter with onion and caraway, then scrambled with eggs. A quick Czech supper with bread, best made with mushrooms you picked yourself.
+  steps:
+    - text: Finely chop the onion. Clean and slice the mushrooms, halving larger ones first.
+    - text: Crack the eggs into a bowl, season with salt and pepper and beat with a fork.
+    - text: Melt the butter in a large pan and fry the onion over medium heat for 4 minutes until translucent.
+      timer_sec: 240
+    - text: Add the mushrooms and caraway and fry for about 10 minutes, stirring now and then. The mushrooms first release water; keep frying until it evaporates and they start to turn golden.
+      timer_sec: 600
+    - text: Lightly salt the mushrooms. Lower the heat to medium-low and pour in the eggs.
+    - text: Stir slowly with a wooden spoon for about 2 minutes until the eggs are set but still soft and glossy.
+      timer_sec: 120
+    - text: Take it off the heat right away, sprinkle with chives and serve with bread.
+  tips: Do not overcook the eggs; they keep setting in a hot pan even off the heat. Wild mushrooms such as porcini or parasols give far more flavour than button mushrooms.

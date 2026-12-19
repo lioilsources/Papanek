@@ -1,0 +1,64 @@
+slug: tamagoyaki
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 2
+prep_min: 5
+cook_min: 10
+servings: 2
+tags:
+  - quick
+  - breakfast
+  - vegetarian
+  - no_oven
+image_prompt: Thick slices of a golden Japanese rolled omelette showing thin spiral layers, on a plate.
+ingredients:
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: sugar
+    qty: 2
+    unit: lzicka
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzicka
+  - ingredient: mirin
+    qty: 1
+    unit: lzice
+    optional: true
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: rapeseed_oil
+    qty: 2
+    unit: lzicka
+cs:
+  title: Japonská vaječná omeleta
+  summary: Tamagoyaki, sladkoslaná omeleta stočená z tenkých vrstev do roličky. K snídani nebo do krabičky na oběd.
+  steps:
+    - text: Vejce rozšlehej s cukrem, sójovou omáčkou, mirinem a solí, dokud se cukr nerozpustí. Nešlehej do pěny.
+    - text: Malou pánev, ideálně obdélníkovou, rozehřej na středně mírném plameni a potři ji papírovou utěrkou namočenou v oleji.
+    - text: Nalij asi čtvrtinu směsi a nakloň pánev, aby pokryla celé dno. Bubliny propíchni.
+    - text: Když je vrstva skoro ztuhlá, ale nahoře ještě vlhká, sviň ji obracečkou od vzdáleného okraje k sobě.
+    - text: Roličku posuň zpátky na vzdálený okraj a volné místo znovu potři olejem.
+    - text: Nalij další čtvrtinu směsi a nadzvedni roličku, aby vejce zateklo i pod ni.
+    - text: Až vrstva skoro ztuhne, sviň ji znovu k sobě i s roličkou. Stejně zpracuj zbylou směs.
+    - text: Hotovou omeletu přendej na prkénko a nech ji 2 minuty odpočinout, aby se zpevnila.
+      timer_sec: 120
+    - text: Nakrájej ji na plátky silné asi 2 cm a podávej teplou nebo studenou.
+  tips: Plamen drž spíš mírnější, omeleta má zůstat žlutá, ne hnědá. V kulaté pánvi to jde také, okraje roličky pak jen zarovnáš nožem.
+en:
+  title: Tamagoyaki
+  summary: A sweet and savoury Japanese omelette rolled up from thin layers. For breakfast or a packed lunch.
+  steps:
+    - text: Beat the eggs with the sugar, soy sauce, mirin and salt until the sugar dissolves. Do not whisk until frothy.
+    - text: Heat a small pan, ideally rectangular, over medium-low heat and wipe it with kitchen paper dipped in oil.
+    - text: Pour in about a quarter of the mixture and tilt the pan to cover the base. Pop any bubbles.
+    - text: When the layer is almost set but still moist on top, roll it with a spatula from the far edge towards you.
+    - text: Push the roll back to the far edge and oil the empty space again.
+    - text: Pour in another quarter of the mixture and lift the roll so the egg flows underneath it too.
+    - text: When the layer is almost set, roll it towards you again together with the roll. Use up the rest of the mixture the same way.
+    - text: Move the finished omelette to a board and let it rest for 2 minutes to firm up.
+      timer_sec: 120
+    - text: Cut it into slices about 2 cm thick and serve warm or cold.
+  tips: Keep the heat on the gentle side; the omelette should stay yellow, not brown. A round pan works too; just trim the ends of the roll with a knife.

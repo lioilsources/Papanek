@@ -1,0 +1,95 @@
+slug: vietnamese_pork_omelette
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+- main
+- quick
+- budget
+- no_oven
+image_prompt: A thick golden Vietnamese omelette studded with pork and spring onion, cut into wedges on a plate with steamed rice, cucumber slices and a small bowl of fish sauce.
+ingredients:
+- ingredient: egg
+  qty: 6
+  unit: ks
+- ingredient: ground_pork
+  qty: 200
+  unit: g
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: nasekaná
+  note_en: chopped
+- ingredient: garlic
+  qty: 1
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: spring_onion
+  qty: 3
+  unit: ks
+  note_cs: na kolečka
+  note_en: sliced
+- ingredient: fish_sauce
+  qty: 1.5
+  unit: lzice
+- ingredient: sugar
+  qty: 0.5
+  unit: lzicka
+- ingredient: black_pepper
+- ingredient: sunflower_oil
+  qty: 3
+  unit: lzice
+- ingredient: lime
+  qty: 0.5
+  unit: ks
+  note_cs: šťáva, do omáčky
+  note_en: juice, for the sauce
+- ingredient: rice_jasmine
+  qty: 300
+  unit: g
+  note_cs: k podávání
+  note_en: for serving
+- ingredient: cucumber
+  qty: 1
+  unit: ks
+  note_cs: na plátky
+  note_en: sliced
+cs:
+  title: Vietnamská omeleta s masem
+  summary: Trứng chiên thịt. Silná zlatá omeleta s mletým vepřovým, šalotkou a jarní cibulkou. Obyčejná vietnamská večeře s rýží, okurkou a rybí omáčkou.
+  steps:
+  - text: Uvař rýži podle návodu na obalu.
+  - text: V pánvi o průměru asi 24 cm rozehřej lžíci oleje a na středním plameni opékej šalotku a česnek 1 minutu.
+    timer_sec: 60
+  - text: Přidej maso, rozdrob ho vařečkou a opékej 4 minuty, až už není růžové. Přendej ho do mísy a nech 2 minuty chladnout.
+    timer_sec: 240
+  - text: Do mísy rozklepni vejce, přidej rybí omáčku, cukr, pepř a jarní cibulku a vidličkou vše promíchej.
+  - text: Pánev vytři papírovou utěrkou, nalij zbytek oleje a rozehřej ho na středním plameni. Vlij směs a uhlaď ji.
+  - text: Přikryj pokličkou, ztlum na mírný plamen a peč 5 minut, až je spodek zlatý a vršek skoro ztuhlý.
+    timer_sec: 300
+  - text: Omeletu sesuň na talíř, přiklop pánví a obrať ji zpátky do pánve. Opékej ještě 2–3 minuty, až je i druhá strana zlatá.
+    timer_sec: 150
+  - text: Nakrájej na dílky a podávej s rýží, okurkou a miskou rybí omáčky s kapkou limetky na namáčení.
+  tips: Maso předem opeč, v syrovém stavu by se v omeletě nemuselo propéct. Kdo má rád nadýchanější omeletu, přidá do vajec 2 lžíce vody.
+en:
+  title: Vietnamese pork omelette
+  summary: Trứng chiên thịt. A thick golden omelette with ground pork, shallot and spring onion. An everyday Vietnamese dinner with rice, cucumber and fish sauce.
+  steps:
+  - text: Cook the rice according to the package.
+  - text: Heat a tablespoon of oil in a pan about 24 cm wide and fry the shallot and garlic over medium heat for 1 minute.
+    timer_sec: 60
+  - text: Add the pork, break it up with a wooden spoon and fry for 4 minutes, until no longer pink. Transfer it to a bowl and let it cool for 2 minutes.
+    timer_sec: 240
+  - text: Crack the eggs into the bowl, add the fish sauce, sugar, pepper and spring onion and mix everything with a fork.
+  - text: Wipe the pan with a paper towel, add the rest of the oil and heat it over medium heat. Pour in the mixture and smooth it out.
+  - text: Cover with a lid, turn the heat down low and cook for 5 minutes, until the bottom is golden and the top is almost set.
+    timer_sec: 300
+  - text: Slide the omelette onto a plate, cover it with the pan and flip it back into the pan. Cook for another 2–3 minutes, until the second side is golden too.
+    timer_sec: 150
+  - text: Cut into wedges and serve with rice, cucumber and a small bowl of fish sauce with a squeeze of lime for dipping.
+  tips: Cook the pork first; raw, it might not cook through inside the omelette. For a fluffier omelette, add 2 tablespoons of water to the eggs.

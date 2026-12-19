@@ -1,0 +1,70 @@
+slug: brownies
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 12
+tags:
+  - dessert
+  - baking
+  - vegetarian
+  - kids
+image_prompt: Fudgy dark chocolate brownie squares with a shiny crackled top stacked on a white plate.
+ingredients:
+  - ingredient: dark_chocolate
+    qty: 150
+    unit: g
+    note_cs: nalámaná na kousky
+    note_en: broken into pieces
+  - ingredient: butter
+    qty: 120
+    unit: g
+  - ingredient: sugar
+    qty: 180
+    unit: g
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: flour_plain
+    qty: 80
+    unit: g
+  - ingredient: cocoa_powder
+    qty: 20
+    unit: g
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Brownies
+  summary: Vláčné čokoládové brownies s lesklou popraskanou kůrčičkou. Těsto zamícháš v jednom hrnci.
+  steps:
+    - text: Předehřej troubu na 180 °C a formu asi 20 × 20 cm vylož pečicím papírem.
+    - text: V hrnci rozpusť na mírném plameni máslo s čokoládou a míchej, dokud není hladká. Stáhni hrnec z plotny.
+    - text: Vmíchej cukr a nech směs 5 minut zchladnout, aby se vejce nesrazila.
+      timer_sec: 300
+    - text: Po jednom vmíchej vejce. Míchej metličkou, dokud směs nezhoustne a nezačne se lesknout.
+    - text: Přisyp mouku, kakao a sůl a stěrkou jen krátce promíchej, dokud nezmizí bílé ostrůvky mouky.
+    - text: Nalij těsto do formy a uhlaď ho.
+    - text: Peč 22–25 minut. Hotové jsou, když je povrch popraskaný a okraje pevné, ale špejle zapíchnutá do středu vyjde s pár vlhkými drobky.
+      timer_sec: 1500
+    - text: Nech brownies ve formě úplně vychladnout, aspoň hodinu, a pak je nakrájej na 12 čtverců.
+      timer_sec: 3600
+  tips: Radši je vytáhni o minutu dřív než později, dopečou se ve formě a zůstanou vláčné. Teplé se drolí, krájej je až vychladlé.
+en:
+  title: Brownies
+  summary: Fudgy chocolate brownies with a shiny crackled top. The batter is mixed in a single pot.
+  steps:
+    - text: Preheat the oven to 180 °C and line a roughly 20 × 20 cm tin with parchment paper.
+    - text: Melt the butter and chocolate in a pot over low heat, stirring until smooth. Take the pot off the heat.
+    - text: Stir in the sugar and let the mixture cool for 5 minutes so the eggs do not scramble.
+      timer_sec: 300
+    - text: Stir in the eggs one at a time. Whisk until the mixture thickens and turns glossy.
+    - text: Add the flour, cocoa and salt and fold briefly with a spatula, just until no white streaks of flour remain.
+    - text: Pour the batter into the tin and smooth the top.
+    - text: Bake for 22–25 minutes. They are done when the top is crackled and the edges are firm, but a skewer in the centre comes out with a few moist crumbs.
+      timer_sec: 1500
+    - text: Let the brownies cool completely in the tin, at least an hour, then cut them into 12 squares.
+      timer_sec: 3600
+  tips: Take them out a minute early rather than late; they finish cooking in the tin and stay fudgy. They crumble when warm, so cut them only once cool.

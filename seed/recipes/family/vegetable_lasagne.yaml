@@ -1,0 +1,115 @@
+slug: vegetable_lasagne
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 60
+servings: 6
+tags:
+  - vegetarian
+  - main
+  - baking
+image_prompt: A square portion of vegetable lasagne with visible layers of pasta, spinach and ricotta, tomato sauce and a golden melted cheese top on a white plate.
+ingredients:
+  - ingredient: lasagne_sheets
+    qty: 12
+    unit: ks
+    note_cs: sušené, bez předvaření
+    note_en: dried, no pre-cooking needed
+  - ingredient: canned_tomatoes
+    qty: 2
+    unit: plechovka
+    note_cs: drcená, po 400 g
+    note_en: chopped, 400 g each
+  - ingredient: zucchini
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na malé kostičky
+    note_en: finely diced
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: water
+    qty: 150
+    unit: ml
+  - ingredient: dried_basil
+    qty: 1
+    unit: lzicka
+  - ingredient: spinach
+    qty: 300
+    unit: g
+    note_cs: mražený, rozmražený a vymačkaný
+    note_en: frozen, thawed and squeezed dry
+  - ingredient: ricotta
+    qty: 250
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: mozzarella
+    qty: 150
+    unit: g
+    note_cs: nastrouhaná
+    note_en: grated
+  - ingredient: parmesan
+    qty: 30
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Domácí lasagne se zeleninou
+  summary: Vrstvy těstovin, rajčatové omáčky s cuketou a krémové náplně z ricotty se špenátem pod sýrovou kůrkou. Zabere čas, ale není složitá.
+  steps:
+    - text: V hrnci rozehřej olej a na mírném plameni osmahni cibuli 4 minuty do sklovita. Přidej česnek a cuketu a opékej další 3 minuty.
+      timer_sec: 420
+    - text: Přidej rajčata, vodu a sušenou bazalku, osol a opepři. Vař bez pokličky 10 minut. Omáčka má zůstat spíš řidší, těstoviny z ní v troubě nasají tekutinu.
+      timer_sec: 600
+    - text: Mezitím předehřej troubu na 180 °C.
+    - text: Ze špenátu vymačkej rukama co nejvíc vody. V míse ho smíchej s ricottou, vejcem, polovinou parmazánu, solí a pepřem.
+    - text: Na dno zapékací mísy asi 20 × 30 cm rozetři čtvrtinu omáčky a polož na ni vrstvu těstovinových plátů. Nesmí se překrývat, klidně je nalam.
+    - text: Na pláty rozetři třetinu špenátové náplně, přidej čtvrtinu omáčky a posyp trochou mozzarelly.
+    - text: Vrstvy zopakuj ještě dvakrát. Nahoru dej poslední vrstvu plátů, zbytek omáčky, zbylou mozzarellu a parmazán. Pláty musí být úplně zakryté omáčkou.
+    - text: Přikryj mísu alobalem a peč 25 minut.
+      timer_sec: 1500
+    - text: Sundej alobal a peč dalších 15–20 minut, dokud sýr nezezlátne a nůž projede těstovinami bez odporu.
+      timer_sec: 1200
+    - text: Nech lasagne 10 minut odpočinout, jinak se při krájení rozjedou. Podávej s lístky bazalky.
+      timer_sec: 600
+  tips: Pokud tvoje pláty vyžadují předvaření, uvař je podle obalu a vodu do omáčky nepřidávej. Lasagne můžeš složit den předem a upéct je až před jídlem, pečení se prodlouží asi o 10 minut.
+en:
+  title: Vegetable lasagne
+  summary: Layers of pasta, tomato and courgette sauce and a creamy ricotta and spinach filling under a cheesy crust. It takes time but is not difficult.
+  steps:
+    - text: Heat the oil in a pot and gently fry the onion over low heat for 4 minutes until translucent. Add the garlic and courgette and cook for another 3 minutes.
+      timer_sec: 420
+    - text: Add the tomatoes, water and dried basil and season with salt and pepper. Simmer uncovered for 10 minutes. The sauce should stay fairly thin, as the pasta soaks up liquid in the oven.
+      timer_sec: 600
+    - text: Meanwhile, preheat the oven to 180 °C.
+    - text: Squeeze as much water as you can out of the spinach with your hands. In a bowl, mix it with the ricotta, egg, half of the parmesan, salt and pepper.
+    - text: Spread a quarter of the sauce over the bottom of a roughly 20 × 30 cm baking dish and cover with a layer of pasta sheets. They must not overlap; break them if needed.
+    - text: Spread a third of the spinach filling over the sheets, add a quarter of the sauce and sprinkle with a little mozzarella.
+    - text: Repeat the layers twice more. Finish with a layer of sheets, the rest of the sauce and the remaining mozzarella and parmesan. The sheets must be completely covered with sauce.
+    - text: Cover the dish with foil and bake for 25 minutes.
+      timer_sec: 1500
+    - text: Remove the foil and bake for another 15–20 minutes until the cheese is golden and a knife slides through the pasta with no resistance.
+      timer_sec: 1200
+    - text: Let the lasagne rest for 10 minutes, or it falls apart when cut. Serve with basil leaves.
+      timer_sec: 600
+  tips: If your sheets need pre-cooking, cook them as the packet says and leave the water out of the sauce. You can assemble the lasagne a day ahead and bake it just before the meal; it will need about 10 minutes longer.

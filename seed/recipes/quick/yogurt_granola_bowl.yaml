@@ -1,0 +1,75 @@
+slug: yogurt_granola_bowl
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - breakfast
+  - vegetarian
+  - baking
+image_prompt: A bowl of creamy white yogurt topped with crunchy golden granola clusters, strawberries, blueberries and a drizzle of honey.
+ingredients:
+  - ingredient: yoghurt
+    qty: 800
+    unit: g
+    note_cs: bílý, plnotučný
+    note_en: plain, full-fat
+  - ingredient: oats_rolled
+    qty: 200
+    unit: g
+  - ingredient: honey
+    qty: 80
+    unit: g
+    note_cs: 60 g do granoly, zbytek na pokapání
+    note_en: 60 g for the granola, the rest for drizzling
+  - ingredient: coconut_oil
+    qty: 30
+    unit: g
+    note_cs: rozpuštěný
+    note_en: melted
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: cinnamon
+    qty: 0.5
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: strawberry
+    qty: 200
+    unit: g
+  - ingredient: blueberry
+    qty: 100
+    unit: g
+cs:
+  title: Jogurt s granolou
+  summary: Bílý jogurt s domácí křupavou granolou a čerstvým ovocem. Granolu upečeš jednou a vydrží ti na několik snídaní.
+  steps:
+    - text: Předehřej troubu na 160 °C a plech vylož pečicím papírem.
+    - text: V míse smíchej vločky, rozpuštěný kokosový olej, 60 g medu, vanilku, skořici a sůl, aby byly všechny vločky obalené.
+    - text: Směs rozprostři na plech v tenké vrstvě.
+    - text: Peč 10 minut, pak granolu promíchej, aby se opékala rovnoměrně.
+      timer_sec: 600
+    - text: Peč dalších 8–10 minut, dokud není zlatavá. Pak ji nech na plechu úplně vychladnout, teprve tak ztvrdne a zkřupne.
+      timer_sec: 600
+    - text: Mezitím jahody omyj a nakrájej na čtvrtky, borůvky propláchni.
+    - text: Jogurt rozděl do čtyř misek, posyp granolou a ovocem a pokapej zbylým medem.
+  tips: Vychladlou granolu skladuj v uzavřené dóze, vydrží křupavá asi dva týdny. Granolu na plechu hlídej ke konci pečení, rychle se připálí.
+en:
+  title: Yogurt granola bowl
+  summary: Plain yogurt with homemade crunchy granola and fresh fruit. Bake the granola once and it lasts for several breakfasts.
+  steps:
+    - text: Preheat the oven to 160 °C and line a baking tray with parchment paper.
+    - text: In a bowl mix the oats, melted coconut oil, 60 g of honey, vanilla, cinnamon and salt so all the oats are coated.
+    - text: Spread the mixture over the tray in a thin layer.
+    - text: Bake for 10 minutes, then stir the granola so it toasts evenly.
+      timer_sec: 600
+    - text: Bake for another 8–10 minutes, until golden. Then let it cool completely on the tray; only then does it harden and turn crunchy.
+      timer_sec: 600
+    - text: Meanwhile, wash and quarter the strawberries and rinse the blueberries.
+    - text: Divide the yogurt between four bowls, top with granola and fruit and drizzle with the remaining honey.
+  tips: Store the cooled granola in a closed jar; it stays crunchy for about two weeks. Watch the granola towards the end of baking, as it burns quickly.

@@ -1,0 +1,92 @@
+slug: chicken_noodle_soup
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 30
+servings: 4
+tags:
+  - soup
+  - main
+  - one_pot
+  - kids
+image_prompt: A bowl of clear chicken noodle soup with egg noodles, carrot and celery slices, chicken pieces and chopped parsley.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: egg_noodles
+    qty: 150
+    unit: g
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: celery
+    qty: 2
+    unit: stonek
+    note_cs: nakrájený na plátky
+    note_en: sliced
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená najemno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: chicken_stock
+    qty: 1.5
+    unit: l
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    qty: 2
+    unit: lzice
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Kuřecí nudlová polévka
+  summary: Zahřívací polévka s kuřecím masem, zeleninou a vaječnými nudlemi. Celá se uvaří v jednom hrnci.
+  steps:
+    - text: V hrnci rozehřej olej na středním plameni a osmahni cibuli, dokud nezměkne a nezesklovatí, asi 3 minuty.
+      timer_sec: 180
+    - text: Přidej česnek, mrkev a celer a za míchání opékej další 2 minuty.
+      timer_sec: 120
+    - text: Přidej kuřecí kostičky a opékej je 3–4 minuty, dokud nejsou ze všech stran bílé.
+      timer_sec: 240
+    - text: Zalij vývarem a přiveď k varu.
+    - text: Stáhni plamen na mírný, přikryj pokličkou a vař 15 minut, dokud zelenina nezměkne a maso není uvnitř celé bílé.
+      timer_sec: 900
+    - text: Vsyp nudle a vař je podle návodu na obalu, obvykle 5–7 minut, dokud nejsou měkké.
+      timer_sec: 420
+    - text: Polévku osol a opepři.
+    - text: Nalij ji do talířů a posyp petrželkou.
+  tips: Pokud polévku vaříš dopředu, uvař nudle zvlášť a přidávej je až do talíře, jinak nasáknou vývar a rozvaří se. Z kuřecích stehen bez kosti bude polévka ještě chutnější.
+en:
+  title: Chicken noodle soup
+  summary: A warming soup with chicken, vegetables and egg noodles. Everything cooks in one pot.
+  steps:
+    - text: Heat the oil in a pot over medium heat and fry the onion until soft and translucent, about 3 minutes.
+      timer_sec: 180
+    - text: Add the garlic, carrot and celery and cook for another 2 minutes, stirring.
+      timer_sec: 120
+    - text: Add the chicken and cook for 3–4 minutes until white on all sides.
+      timer_sec: 240
+    - text: Pour in the stock and bring to a boil.
+    - text: Turn the heat down to low, cover and simmer for 15 minutes until the vegetables are soft and the chicken is white all the way through.
+      timer_sec: 900
+    - text: Add the noodles and cook them according to the packet, usually 5–7 minutes, until tender.
+      timer_sec: 420
+    - text: Season the soup with salt and pepper.
+    - text: Ladle it into bowls and sprinkle with parsley.
+  tips: If you make the soup ahead, cook the noodles separately and add them only in the bowl, otherwise they soak up the stock and turn mushy. Boneless chicken thighs make the soup even tastier.

@@ -1,0 +1,99 @@
+slug: greek_stuffed_tomatoes
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 2
+prep_min: 30
+cook_min: 75
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - main
+  - baking
+image_prompt: A plate with two baked stuffed tomatoes with wrinkled golden tops and lids, filled with herby rice, beside a spoon of yoghurt.
+ingredients:
+  - ingredient: tomato
+    qty: 8
+    unit: ks
+    note_cs: velká, pevná
+    note_en: large, firm
+  - ingredient: rice_white
+    qty: 150
+    unit: g
+    note_cs: kulatozrnná nebo dlouhozrnná
+    note_en: short- or long-grain
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 6
+    unit: lzice
+  - ingredient: tomato_paste
+    qty: 1
+    unit: lzice
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+  - ingredient: fresh_mint
+    qty: 1
+    unit: hrst
+  - ingredient: sugar
+    qty: 1
+    unit: stipka
+  - ingredient: water
+    qty: 150
+    unit: ml
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: greek_yoghurt
+    qty: 200
+    unit: g
+    optional: true
+    note_cs: k podávání
+    note_en: for serving
+cs:
+  title: Gemista
+  summary: Řecká rajčata plněná rýží s cibulí, mátou a petrželkou, pečená v troubě, dokud nezměknou a nezačnou se na povrchu karamelizovat.
+  steps:
+    - text: Předehřej troubu na 190 °C.
+    - text: Rajčatům odřízni vršek jako víčko a odlož ho. Lžící vydlab dužinu, stěny nech asi 1 cm silné, aby rajče drželo tvar.
+    - text: Dužinu rozmixuj nebo najemno nasekej. Vnitřek rajčat lehce osol, posyp špetkou cukru a postav je do zapékací mísy.
+    - text: Cibuli a česnek nakrájej najemno. Na pánvi rozehřej 2 lžíce oleje a cibuli na něm smaž 5 minut, dokud nezměkne.
+      timer_sec: 300
+    - text: Přidej česnek, protlak a rýži a minutu míchej.
+      timer_sec: 60
+    - text: Přidej polovinu rajčatové dužiny a vař 5 minut, dokud rýže nenasákne většinu šťávy. Rýže bude ještě tvrdá, dovaří se v troubě.
+      timer_sec: 300
+    - text: Stáhni z plotny, vmíchej nasekanou petrželku a mátu, osol a opepři.
+    - text: Rajčata naplň náplní asi do tří čtvrtin, rýže ještě nabobtná. Přikryj je víčky.
+    - text: Do mísy kolem rajčat nalij zbytek dužiny a vodu a vše pokapej zbylým olejem.
+    - text: Peč 60–75 minut, dokud rajčata nezměknou, nezačnou na povrchu hnědnout a rýže není měkká. Pokud se vršky moc pečou, přikryj mísu alobalem.
+      timer_sec: 4200
+    - text: Nech 10 minut odpočinout a podávej s jogurtem.
+      timer_sec: 600
+  tips: Rajčata naplň jen do tří čtvrtin, rýže při pečení nabobtná a jinak by přetekla. Gemista chutná i vlažná, druhý den je ještě lepší.
+en:
+  title: Greek stuffed tomatoes
+  summary: Greek tomatoes stuffed with rice, onion, mint and parsley, baked until soft and starting to caramelise on top.
+  steps:
+    - text: Preheat the oven to 190 °C.
+    - text: Cut a lid off each tomato and set it aside. Scoop out the flesh with a spoon, leaving walls about 1 cm thick so the tomato keeps its shape.
+    - text: Blend or finely chop the flesh. Lightly salt the inside of the tomatoes, sprinkle with a pinch of sugar and stand them in a baking dish.
+    - text: Finely chop the onion and garlic. Heat 2 tablespoons of oil in a pan and fry the onion for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic, tomato paste and rice and stir for a minute.
+      timer_sec: 60
+    - text: Add half of the tomato pulp and cook for 5 minutes, until the rice soaks up most of the juice. The rice will still be hard; it finishes in the oven.
+      timer_sec: 300
+    - text: Take off the heat, stir in the chopped parsley and mint and season with salt and pepper.
+    - text: Fill the tomatoes about three quarters full, as the rice will swell. Cover with the lids.
+    - text: Pour the rest of the pulp and the water into the dish around the tomatoes and drizzle everything with the remaining oil.
+    - text: Bake for 60–75 minutes, until the tomatoes are soft and browning on top and the rice is tender. If the tops brown too fast, cover the dish with foil.
+      timer_sec: 4200
+    - text: Let rest for 10 minutes and serve with yoghurt.
+      timer_sec: 600
+  tips: Fill the tomatoes only three quarters full; the rice swells as it bakes and would spill over. Gemista is good lukewarm too, and even better the next day.

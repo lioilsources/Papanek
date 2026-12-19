@@ -1,0 +1,53 @@
+# Balíček Italská, první vlna 50 jídel (10. 12. 2026). Bez jídel z free50 a christmas50.
+# level: 1 = zvládne každý, 2 = potřebuje trochu pozornosti, 3 = náročnější
+italian:
+  - {cs: Penne all'arrabbiata, en: Penne arrabbiata, level: 1}
+  - {cs: Cacio e pepe, en: Cacio e pepe, level: 2}
+  - {cs: Spaghetti alle vongole, en: Spaghetti with clams, level: 2}
+  - {cs: Těstoviny s pestem, en: Pasta with basil pesto, level: 1}
+  - {cs: Lasagne alla bolognese, en: Lasagne bolognese, level: 2}
+  - {cs: Penne s kuřetem a smetanou, en: Creamy chicken penne, level: 1}
+  - {cs: Těstoviny s tuňákem, en: Tuna pasta, level: 1}
+  - {cs: Amatriciana, en: Bucatini all'amatriciana, level: 1}
+  - {cs: Puttanesca, en: Spaghetti puttanesca, level: 1}
+  - {cs: Těstoviny s brokolicí, en: Orecchiette with broccoli, level: 1}
+  - {cs: Pasta e fagioli, en: Pasta and bean soup, level: 1}
+  - {cs: Těstoviny se cuketou, en: Pasta with zucchini, level: 1}
+  - {cs: Těstoviny s lososem, en: Salmon pasta, level: 1}
+  - {cs: Zapečené těstoviny, en: Baked ziti, level: 1}
+  - {cs: Bramborové noky s máslem a šalvějí, en: Potato gnocchi with sage butter, level: 2}
+  - {cs: Ricottové noky, en: Ricotta gnudi, level: 2}
+  - {cs: Rizoto alla milanese, en: Saffron risotto, level: 2}
+  - {cs: Rizoto s hráškem, en: Risi e bisi, level: 1}
+  - {cs: Dýňové rizoto, en: Pumpkin risotto, level: 2}
+  - {cs: Arancini, en: Arancini, level: 3}
+  - {cs: Polenta se sýrem, en: Cheesy polenta, level: 1}
+  - {cs: Ribollita, en: Ribollita, level: 1}
+  - {cs: Rajčatová polévka s chlebem, en: Pappa al pomodoro, level: 1}
+  - {cs: Stracciatella polévka, en: Stracciatella soup, level: 1}
+  - {cs: Kuřecí piccata, en: Chicken piccata, level: 2}
+  - {cs: Saltimbocca, en: Saltimbocca, level: 2}
+  - {cs: Kuře cacciatore, en: Chicken cacciatore, level: 1}
+  - {cs: Masové kuličky v rajčatech, en: Meatballs in tomato sauce, level: 1}
+  - {cs: Kuřecí parmigiana, en: Chicken parmigiana, level: 2}
+  - {cs: Lilek alla parmigiana, en: Eggplant parmigiana, level: 2}
+  - {cs: Ossobuco, en: Ossobuco, level: 3}
+  - {cs: Pečený losos s rajčaty a olivami, en: Baked fish with tomatoes and olives, level: 1}
+  - {cs: Krevety s česnekem a citronem, en: Garlic lemon shrimp, level: 1}
+  - {cs: Caprese, en: Caprese salad, level: 1}
+  - {cs: Panzanella, en: Panzanella, level: 1}
+  - {cs: Těstovinový salát, en: Italian pasta salad, level: 1}
+  - {cs: Focaccia, en: Focaccia, level: 2}
+  - {cs: Calzone, en: Calzone, level: 2}
+  - {cs: Pizza s houbami a šunkou, en: Ham and mushroom pizza, level: 2}
+  - {cs: Piadina, en: Piadina, level: 1}
+  - {cs: Pečená zelenina s bylinkami, en: Roasted Mediterranean vegetables, level: 1}
+  - {cs: Caponata, en: Caponata, level: 1}
+  - {cs: Plněné žampiony, en: Stuffed mushrooms, level: 1}
+  - {cs: Fazole s rozmarýnem, en: Tuscan white beans, level: 1}
+  - {cs: Panna cotta, en: Panna cotta, level: 1}
+  - {cs: Affogato, en: Affogato, level: 1}
+  - {cs: Citronový koláč s ricottou, en: Lemon ricotta cake, level: 1}
+  - {cs: Čokoládový salám, en: Chocolate salami, level: 1}
+  - {cs: Pečené broskve s amaretti, en: Baked stuffed peaches, level: 1}
+  - {cs: Zabaione s jahodami, en: Zabaglione with strawberries, level: 2}

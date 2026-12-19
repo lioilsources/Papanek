@@ -1,0 +1,98 @@
+slug: kimchi_stew
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - soup
+  - main
+  - one_pot
+  - spicy
+  - no_oven
+image_prompt: A steaming bowl of red kimchi stew with soft tofu cubes, pork belly slices, kimchi and spring onion.
+ingredients:
+  - ingredient: kimchi
+    qty: 400
+    unit: g
+    note_cs: nakrájené na kousky, i s nálevem
+    note_en: chopped, with its juice
+  - ingredient: pork_belly
+    qty: 250
+    unit: g
+    note_cs: bez kůže, nakrájený na tenké plátky
+    note_en: skinless, thinly sliced
+  - ingredient: tofu
+    qty: 300
+    unit: g
+    note_cs: nakrájené na kostky
+    note_en: cut into cubes
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na plátky
+    note_en: sliced
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: gochujang
+    qty: 1
+    unit: lzice
+  - ingredient: chilli_flakes
+    qty: 1
+    unit: lzicka
+    optional: true
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: water
+    qty: 700
+    unit: ml
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzice
+  - ingredient: spring_onion
+    qty: 3
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: salt
+cs:
+  title: Kimchi polévka
+  summary: Korejský kimchi jjigae, hustá pálivá polévka s kimchi, vepřovým bůčkem a tofu. Zahřeje a zasytí.
+  steps:
+    - text: V hrnci rozehřej sezamový olej a opékej bůček asi 5 minut, dokud nezezlátne a nepustí tuk.
+      timer_sec: 300
+    - text: Přidej kimchi, cibuli a česnek a opékej 3 minuty.
+      timer_sec: 180
+    - text: Vmíchej gochujang, chilli a cukr.
+    - text: Zalij vodou a nálevem z kimchi, přidej sójovou omáčku a přiveď k varu.
+    - text: Stáhni plamen a vař pod pokličkou 15 minut, aby kimchi změklo a polévka získala chuť.
+      timer_sec: 900
+    - text: Přidej tofu a vař ještě 5 minut.
+      timer_sec: 300
+    - text: Ochutnej, případně dosol, a posyp jarní cibulkou. Podávej s rýží.
+  tips: Kimchi je slané, sůl přidávej až po ochutnání. Čím je kimchi kyselejší, tím je polévka lepší.
+en:
+  title: Kimchi stew
+  summary: Korean kimchi jjigae, a thick spicy stew with kimchi, pork belly and tofu. Warming and filling.
+  steps:
+    - text: Heat the sesame oil in a pot and fry the pork belly for about 5 minutes until golden and the fat runs.
+      timer_sec: 300
+    - text: Add the kimchi, onion and garlic and fry for 3 minutes.
+      timer_sec: 180
+    - text: Stir in the gochujang, chilli and sugar.
+    - text: Pour in the water and the kimchi juice, add the soy sauce and bring to the boil.
+    - text: Lower the heat and simmer covered for 15 minutes so the kimchi softens and the stew gains flavour.
+      timer_sec: 900
+    - text: Add the tofu and simmer for 5 more minutes.
+      timer_sec: 300
+    - text: Taste, add salt if needed and sprinkle with spring onion. Serve with rice.
+  tips: Kimchi is salty, so add salt only after tasting. The more sour the kimchi, the better the stew.

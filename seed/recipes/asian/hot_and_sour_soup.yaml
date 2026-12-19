@@ -1,0 +1,109 @@
+slug: hot_and_sour_soup
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 25
+cook_min: 15
+servings: 4
+tags:
+  - soup
+  - spicy
+  - vegetarian
+  - no_oven
+image_prompt: A bowl of thick brown hot and sour soup with tofu strips, shiitake, wood ear mushrooms, bamboo shoots, egg ribbons and spring onion.
+ingredients:
+  - ingredient: dried_mushrooms
+    qty: 15
+    unit: g
+    note_cs: sušené shiitake
+    note_en: dried shiitake
+  - ingredient: wood_ear
+    qty: 5
+    unit: g
+    note_cs: sušené (jidášovo ucho)
+    note_en: dried
+  - ingredient: vegetable_stock
+    qty: 1
+    unit: l
+  - ingredient: tofu
+    qty: 200
+    unit: g
+    note_cs: pevné, nakrájené na nudličky
+    note_en: firm, cut into strips
+  - ingredient: bamboo_shoots
+    qty: 100
+    unit: g
+    note_cs: z konzervy, nakrájené na nudličky
+    note_en: canned, cut into strips
+  - ingredient: soy_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: rice_vinegar
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: white_pepper
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_oil
+    qty: 2
+    unit: lzicka
+  - ingredient: cornstarch
+    qty: 3
+    unit: lzice
+  - ingredient: water
+    qty: 5
+    unit: lzice
+    note_cs: studená
+    note_en: cold
+  - ingredient: egg
+    qty: 2
+    unit: ks
+    note_cs: rozšlehaná
+    note_en: beaten
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: spring_onion
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: salt
+cs:
+  title: Kyselo-pálivá polévka
+  summary: Hustá čínská polévka s houbami, tofu a vejcem. Kyselost jí dává ocet a pálivost bílý pepř.
+  steps:
+    - text: Sušené houby zalij horkou vodou a nech 20 minut namočené.
+      timer_sec: 1200
+    - text: Houby vymačkej, odkroj tvrdé nožičky shiitake a nakrájej je na nudličky.
+    - text: Vývar přiveď k varu, přidej houby a bambusové výhonky a vař 5 minut.
+      timer_sec: 300
+    - text: Přidej tofu, sójovou omáčku, cukr a bílý pepř a vař 2 minuty.
+      timer_sec: 120
+    - text: Škrob rozmíchej ve studené vodě, za stálého míchání ho vlij do polévky a vař minutu, až zhoustne.
+      timer_sec: 60
+    - text: Stáhni plamen, aby polévka jen jemně bublala. Za pomalého míchání vlévej tenkým pramínkem vejce, srazí se do nitek.
+    - text: Odstav, vmíchej ocet, chilli olej a sezamový olej. Ochutnej a dosol.
+    - text: Rozlij do misek a posyp jarní cibulkou.
+  tips: Ocet přidávej až na konci, varem by vyprchal. Chceš-li polévku s masem, vař v ní od začátku 100 g vepřového nakrájeného na nudličky.
+en:
+  title: Hot and sour soup
+  summary: A thick Chinese soup with mushrooms, tofu and egg. Vinegar makes it sour and white pepper makes it hot.
+  steps:
+    - text: Cover the dried mushrooms with hot water and leave to soak for 20 minutes.
+      timer_sec: 1200
+    - text: Squeeze out the mushrooms, cut off the tough shiitake stems and slice them into strips.
+    - text: Bring the stock to the boil, add the mushrooms and bamboo shoots and simmer for 5 minutes.
+      timer_sec: 300
+    - text: Add the tofu, soy sauce, sugar and white pepper and simmer for 2 minutes.
+      timer_sec: 120
+    - text: Stir the cornstarch into the cold water, pour it into the soup while stirring and cook for a minute until thick.
+      timer_sec: 60
+    - text: Lower the heat so the soup bubbles only gently. While stirring slowly, pour in the egg in a thin stream; it will set into ribbons.
+    - text: Take off the heat and stir in the vinegar, chilli oil and sesame oil. Taste and add salt.
+    - text: Ladle into bowls and sprinkle with spring onion.
+  tips: Add the vinegar only at the end, as boiling would weaken it. For a soup with meat, simmer 100 g of pork cut into strips from the start.

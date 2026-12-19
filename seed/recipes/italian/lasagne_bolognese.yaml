@@ -1,0 +1,119 @@
+slug: lasagne_bolognese
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 120
+servings: 6
+tags:
+  - main
+  - baking
+  - meal_prep
+image_prompt: A square slice of lasagne on a plate showing layers of pasta, red meat sauce and creamy white sauce under a golden cheese top.
+ingredients:
+  - ingredient: lasagne_sheets
+    qty: 250
+    unit: g
+    note_cs: bez předvaření
+    note_en: no-boil
+  - ingredient: ground_mixed_meat
+    qty: 500
+    unit: g
+    note_cs: hovězí a vepřové
+    note_en: beef and pork
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+  - ingredient: celery
+    qty: 1
+    unit: stonek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: red_wine
+    qty: 100
+    unit: ml
+    optional: true
+  - ingredient: passata
+    qty: 500
+    unit: ml
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: butter
+    qty: 60
+    unit: g
+    note_cs: na bešamel
+    note_en: for the béchamel
+  - ingredient: flour_plain
+    qty: 60
+    unit: g
+    note_cs: na bešamel
+    note_en: for the béchamel
+  - ingredient: milk
+    qty: 800
+    unit: ml
+    note_cs: 700 ml na bešamel, 100 ml do omáčky
+    note_en: 700 ml for the béchamel, 100 ml for the sauce
+  - ingredient: nutmeg
+    qty: 1
+    unit: stipka
+  - ingredient: parmesan
+    qty: 100
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Lasagne alla bolognese
+  summary: Pravé boloňské lasagne s pomalu dušeným masovým ragú, bešamelem a parmazánem. Dají práci, ale nakrmí šest lidí.
+  steps:
+    - text: Cibuli, mrkev a celer nakrájej na drobné kostičky a na oleji je duš 8 minut, dokud nezměknou.
+      timer_sec: 480
+    - text: Přidej mleté maso a opékej ho asi 8 minut, rozdrobuj ho vařečkou, dokud úplně nezhnědne.
+      timer_sec: 480
+    - text: Vlij víno a nech ho 2 minuty vybublat. Přidej passatu, protlak, 100 ml mléka a 200 ml vody, osol a opepři.
+      timer_sec: 120
+    - text: Duš ragú pod pokličkou na mírném ohni hodinu, občas zamíchej. Má být husté; když se připaluje, přilij trochu vody.
+      timer_sec: 3600
+    - text: Na bešamel rozpusť v hrnci máslo, vmíchej mouku a minutu míchej. Pak za stálého míchání metličkou postupně přilévej 700 ml mléka.
+    - text: Vař bešamel 5 minut, dokud nezhoustne jako hustá smetana. Osol a přidej muškátový oříšek.
+      timer_sec: 300
+    - text: Předehřej troubu na 180 °C. Do zapékací mísy asi 20 × 30 cm rozetři trochu bešamelu.
+    - text: 'Skládej vrstvy: plát těstovin, ragú, bešamel a hrst parmazánu. Opakuj, dokud ti nedojdou suroviny, nahoře skonči bešamelem a parmazánem.'
+    - text: Peč 40 minut, dokud není povrch zlatohnědý a nebublá. Nožem zkus, jestli jsou těstoviny měkké.
+      timer_sec: 2400
+    - text: Nech lasagne 15 minut odpočinout, aby se při krájení nerozpadly.
+      timer_sec: 900
+  tips: Ragú je nejlepší uvařit den předem. Když použiješ těstoviny, které se mají předvařit, vař je podle obalu a slož lasagne hned.
+en:
+  title: Lasagne bolognese
+  summary: Proper lasagne from Bologna with slow-cooked meat ragù, béchamel and parmesan. It takes work, but it feeds six.
+  steps:
+    - text: Finely dice the onion, carrot and celery and cook them in the oil for 8 minutes until soft.
+      timer_sec: 480
+    - text: Add the ground meat and fry for about 8 minutes, breaking it up with a wooden spoon, until fully browned.
+      timer_sec: 480
+    - text: Pour in the wine and let it bubble for 2 minutes. Add the passata, tomato paste, 100 ml of milk and 200 ml of water and season with salt and pepper.
+      timer_sec: 120
+    - text: Simmer the ragù, covered, over low heat for an hour, stirring now and then. It should be thick; if it starts to catch, add a little water.
+      timer_sec: 3600
+    - text: For the béchamel, melt the butter in a pot, stir in the flour and stir for a minute. Then gradually whisk in 700 ml of milk, whisking all the time.
+    - text: Simmer the béchamel for 5 minutes until it is as thick as heavy cream. Season with salt and nutmeg.
+      timer_sec: 300
+    - text: Preheat the oven to 180 °C. Spread a little béchamel in a baking dish of about 20 × 30 cm.
+    - text: 'Build the layers: a sheet of pasta, ragù, béchamel and a handful of parmesan. Repeat until everything is used up, finishing with béchamel and parmesan.'
+    - text: Bake for 40 minutes, until the top is golden brown and bubbling. Check with a knife that the pasta is soft.
+      timer_sec: 2400
+    - text: Let the lasagne rest for 15 minutes so it does not fall apart when cut.
+      timer_sec: 900
+  tips: The ragù is best made a day ahead. If your pasta sheets need pre-cooking, cook them according to the packet and assemble the lasagne straight away.

@@ -1,0 +1,111 @@
+slug: arancini
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 3
+prep_min: 60
+cook_min: 50
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: Golden fried rice balls on a plate, one cut open to show rice, meat sauce and melted mozzarella inside.
+ingredients:
+  - ingredient: rice_arborio
+    qty: 300
+    unit: g
+  - ingredient: chicken_stock
+    qty: 900
+    unit: ml
+    note_cs: horký
+    note_en: hot
+  - ingredient: saffron
+    qty: 1
+    unit: stipka
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: malá, jemně nakrájená
+    note_en: small, finely chopped
+  - ingredient: ground_beef
+    qty: 200
+    unit: g
+  - ingredient: tomato_paste
+    qty: 2
+    unit: lzice
+  - ingredient: green_peas
+    qty: 80
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: mozzarella
+    qty: 125
+    unit: g
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: flour_plain
+    qty: 60
+    unit: g
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: breadcrumbs
+    qty: 150
+    unit: g
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: l
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Arancini
+  summary: Sicilské smažené rýžové koule se šafránem, plněné masovou omáčkou a mozzarellou. Dají práci, ale stojí za to.
+  steps:
+    - text: Rýži vař v horkém vývaru se šafránem asi 18 minut, dokud vývar nevsákne a rýže nezměkne. Občas zamíchej.
+      timer_sec: 1080
+    - text: Vmíchej máslo a parmazán, rozprostři rýži na plech a nech ji úplně vychladnout, nejlépe hodinu v lednici.
+      timer_sec: 3600
+    - text: Mezitím na lžíci oleje osmahni cibuli do sklovata, přidej mleté maso a opékej, dokud úplně nezhnědne a není v něm nic růžového.
+      timer_sec: 480
+    - text: Vmíchej protlak, hrášek, osol, opepři a duš 10 minut do husté omáčky. Nech ji vychladnout.
+      timer_sec: 600
+    - text: Nabrané kousky rýže velké jako mandarinka rozmačkej na dlani, doprostřed dej lžíci omáčky a kostku mozzarelly a uzavři do koule.
+    - text: Koule obal v mouce, pak v rozšlehaných vejcích a nakonec ve strouhance.
+    - text: V hlubokém hrnci rozehřej olej na 170 °C. Hotový je, když kolem vložené kostky chleba hned vyskakují bublinky.
+    - text: Smaž po dvou až třech kusech asi 4 minuty, dokud nejsou dozlatova. Do oleje je spouštěj opatrně naběračkou, olej stříká.
+      timer_sec: 240
+    - text: Vyndej je na papírovou utěrku, aby okapaly, a podávej teplé.
+  tips: Rýže musí být úplně studená, jinak se koule rozpadají. Horký olej nikdy nenechávej bez dozoru a nelij do něj vodu.
+en:
+  title: Arancini
+  summary: Sicilian fried saffron rice balls filled with meat sauce and mozzarella. They take some work, but they are worth it.
+  steps:
+    - text: Cook the rice in the hot stock with the saffron for about 18 minutes, until the stock is absorbed and the rice is soft. Stir now and then.
+      timer_sec: 1080
+    - text: Stir in the butter and parmesan, spread the rice on a tray and let it cool completely, ideally for an hour in the fridge.
+      timer_sec: 3600
+    - text: Meanwhile, fry the onion in a spoonful of oil until translucent, add the ground beef and cook until fully browned with no pink left.
+      timer_sec: 480
+    - text: Stir in the tomato paste and peas, season with salt and pepper and simmer for 10 minutes into a thick sauce. Let it cool.
+      timer_sec: 600
+    - text: Take a mandarin-sized piece of rice, flatten it in your palm, put a spoonful of sauce and a cube of mozzarella in the middle and close it into a ball.
+    - text: Roll the balls in flour, then in beaten egg and finally in breadcrumbs.
+    - text: Heat the oil in a deep pot to 170 °C. It is ready when a cube of bread dropped in bubbles right away.
+    - text: Fry two or three at a time for about 4 minutes, until golden. Lower them in carefully with a ladle; the oil spatters.
+      timer_sec: 240
+    - text: Drain them on paper towels and serve warm.
+  tips: The rice must be completely cold or the balls will fall apart. Never leave hot oil unattended and never pour water into it.

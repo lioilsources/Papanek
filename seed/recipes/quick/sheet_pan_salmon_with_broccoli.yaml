@@ -1,0 +1,66 @@
+slug: sheet_pan_salmon_with_broccoli
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+image_prompt: A plate with a golden roasted salmon fillet, roasted broccoli florets and a lemon wedge.
+ingredients:
+  - ingredient: salmon
+    qty: 4
+    unit: ks
+    note_cs: filety bez kůže, asi po 150 g
+    note_en: skinless fillets, about 150 g each
+  - ingredient: broccoli
+    qty: 600
+    unit: g
+    note_cs: rozdělená na růžičky
+    note_en: cut into florets
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    note_cs: nakrájený na měsíčky
+    note_en: cut into wedges
+cs:
+  title: Losos z trouby s brokolicí
+  summary: Losos a brokolice upečené spolu na jednom plechu. Večeře za půl hodiny s minimem nádobí.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Růžičky brokolice promíchej na plechu se 2 lžícemi oleje a česnekem, osol a opepři a rozlož je do jedné vrstvy.
+    - text: Brokolici peč 5 minut napřed, aby změkla.
+      timer_sec: 300
+    - text: Mezitím losos osuš papírovou utěrkou, potři zbylým olejem a z obou stran osol a opepři.
+    - text: Vyndej plech, odhrň brokolici ke krajům a lososa polož doprostřed.
+    - text: Peč dalších 12 minut. Losos je hotový, když se na nejsilnějším místě snadno rozpadá na lupínky a není uvnitř sklovitý.
+      timer_sec: 720
+    - text: Podávej s měsíčky citronu na pokapání.
+  tips: Tenčí filety stačí péct 10 minut, ať losos nevyschne. Brokolice smí mít na okrajích tmavší opečená místa, je pak chutnější.
+en:
+  title: Sheet-pan salmon with broccoli
+  summary: Salmon and broccoli roasted together on one tray. Dinner in half an hour with hardly any washing up.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Toss the broccoli florets on the tray with 2 tablespoons of oil and the garlic, season with salt and pepper and spread them in a single layer.
+    - text: Roast the broccoli for 5 minutes first so it softens.
+      timer_sec: 300
+    - text: Meanwhile, pat the salmon dry with a paper towel, brush it with the remaining oil and season both sides with salt and pepper.
+    - text: Take out the tray, push the broccoli to the edges and put the salmon in the middle.
+    - text: Roast for another 12 minutes. The salmon is done when it flakes easily at the thickest part and is no longer glassy inside.
+      timer_sec: 720
+    - text: Serve with lemon wedges for squeezing over.
+  tips: Thinner fillets need only 10 minutes so the salmon does not dry out. The broccoli may have darker roasted edges; it tastes better that way.

@@ -1,0 +1,66 @@
+slug: garlic_butter_pasta
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - vegetarian
+  - main
+  - budget
+image_prompt: A plate of spaghetti glossy with garlic butter and grated parmesan, sprinkled with chopped parsley.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+  - ingredient: butter
+    qty: 80
+    unit: g
+  - ingredient: garlic
+    qty: 4
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: parmesan
+    qty: 80
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: nasekaná najemno
+    note_en: finely chopped
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Těstoviny s česnekem a sýrem
+  summary: Rychlé špagety s voňavým česnekovým máslem a parmazánem. Hotové za čtvrt hodiny.
+  steps:
+    - text: Ve velkém hrnci přiveď k varu osolenou vodu a vař v ní špagety podle návodu na obalu, obvykle 9–10 minut. Mají zůstat na skus.
+      timer_sec: 540
+    - text: Dvě minuty před koncem rozpusť ve velké pánvi máslo na mírném plameni.
+    - text: Přidej česnek a smaž ho 1 minutu, dokud nezačne vonět. Nesmí zhnědnout, jinak zhořkne.
+      timer_sec: 60
+    - text: Před scezením odeber hrnkem asi 100 ml vody z vaření, pak špagety sceď.
+    - text: Špagety dej do pánve k česnekovému máslu a přilij trochu odložené vody.
+    - text: Přisyp parmazán a pořád míchej, dokud nevznikne krémová omáčka, která špagety obalí.
+    - text: Stáhni z plotny, vmíchej petrželku, opepři a hned podávej.
+  tips: Sýr přidávej jen k horkým těstovinám, ve studené pánvi by se slepil do hrudek. Škrobová voda z vaření omáčku spojí, proto ji nevylévej celou.
+en:
+  title: Garlic butter pasta
+  summary: Quick spaghetti with fragrant garlic butter and parmesan. Ready in fifteen minutes.
+  steps:
+    - text: Bring a large pot of salted water to a boil and cook the spaghetti according to the packet, usually 9–10 minutes. It should stay al dente.
+      timer_sec: 540
+    - text: Two minutes before the end, melt the butter in a large pan over low heat.
+    - text: Add the garlic and fry for 1 minute, until fragrant. It must not brown or it turns bitter.
+      timer_sec: 60
+    - text: Before draining, scoop out about 100 ml of the cooking water, then drain the spaghetti.
+    - text: Put the spaghetti in the pan with the garlic butter and add a splash of the reserved water.
+    - text: Add the parmesan and keep stirring until a creamy sauce forms and coats the spaghetti.
+    - text: Take off the heat, stir in the parsley, season with pepper and serve right away.
+  tips: Add the cheese only to hot pasta; in a cold pan it clumps. The starchy cooking water binds the sauce, so do not pour it all away.

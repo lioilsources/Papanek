@@ -1,0 +1,96 @@
+slug: pork_carnitas
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 2
+prep_min: 15
+cook_min: 145
+servings: 4
+tags:
+  - main
+  - meal_prep
+image_prompt: A plate of corn tortillas topped with crispy-edged shredded pork, diced onion, cilantro and lime wedges.
+ingredients:
+  - ingredient: pork_shoulder
+    qty: 1
+    unit: kg
+    note_cs: bez kosti
+    note_en: boneless
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 4
+    unit: strouzek
+  - ingredient: orange
+    qty: 1
+    unit: ks
+  - ingredient: lime
+    qty: 2
+    unit: ks
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: bay_leaf
+    qty: 2
+    unit: ks
+  - ingredient: salt
+    qty: 2
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: 0.5
+    unit: lzicka
+  - ingredient: water
+    qty: 600
+    unit: ml
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: tortilla_corn
+    qty: 12
+    unit: ks
+    note_cs: malé
+    note_en: small
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Carnitas
+  summary: Mexické vepřové z plece, pomalu dušené s pomerančem a kořením, pak natrhané a opečené do křupava. Ideální náplň do tacos.
+  steps:
+    - text: Maso nakrájej na kostky asi 5 cm velké. Cibuli rozkroj na čtvrtky a česnek oloupej.
+    - text: Do širokého hrnce dej maso, cibuli, česnek, šťávu z pomeranče a jedné limety, vymačkané půlky pomeranče, římský kmín, oregano, bobkový list, sůl a pepř.
+    - text: Zalij vodou tak, aby bylo maso skoro ponořené, a přiveď k varu.
+    - text: Přikryj pokličkou a duš na nejmenším plameni 2 hodiny. Občas promíchej, a když tekutina moc ubude, dolij trochu vody.
+      timer_sec: 7200
+    - text: Maso je hotové, když se po stisku vidličkou samo rozpadá. Vyndej ho na prkénko, cibuli, pomeranč a bobkový list vyhoď a šťávu si nech.
+    - text: Maso roztrhej dvěma vidličkami na větší vlákna.
+    - text: Ve velké pánvi rozehřej olej na vyšším plameni, přidej polovinu masa a 3 lžíce šťávy z hrnce.
+    - text: Opékej 5–7 minut bez častého míchání, dokud maso nemá zespodu hnědé křupavé okraje. Pak ho obrať a opékej ještě 2 minuty. Stejně opeč druhou polovinu.
+      timer_sec: 480
+    - text: Tortilly ohřej na suché pánvi asi 20 sekund z každé strany.
+      timer_sec: 40
+    - text: Podávej maso v tortillách s koriandrem a měsíčky druhé limety.
+  tips: Zbylé dušené maso vydrží v lednici 4 dny, opeč ho až před jídlem. Pánev nepřeplňuj, jinak se maso dusí a nezkřupavatí.
+en:
+  title: Pork carnitas
+  summary: Mexican pork shoulder slowly braised with orange and spices, then shredded and fried until crispy. The perfect taco filling.
+  steps:
+    - text: Cut the meat into chunks about 5 cm across. Quarter the onion and peel the garlic.
+    - text: Put the meat, onion, garlic, juice of the orange and one lime, the squeezed orange halves, cumin, oregano, bay leaves, salt and pepper into a wide pot.
+    - text: Pour in water so the meat is almost covered and bring to a boil.
+    - text: Cover and braise over the lowest heat for 2 hours. Stir now and then, and add a little water if the liquid gets low.
+      timer_sec: 7200
+    - text: The meat is done when it falls apart when pressed with a fork. Lift it onto a board, discard the onion, orange and bay leaves, and keep the liquid.
+    - text: Pull the meat into large shreds with two forks.
+    - text: Heat the oil in a large pan over medium-high heat and add half of the meat and 3 tablespoons of the cooking liquid.
+    - text: Fry for 5–7 minutes without stirring much, until the meat has brown crispy edges underneath. Then turn it and fry for 2 more minutes. Fry the second half the same way.
+      timer_sec: 480
+    - text: Warm the tortillas in a dry pan for about 20 seconds per side.
+      timer_sec: 40
+    - text: Serve the meat in tortillas with cilantro and wedges of the second lime.
+  tips: Leftover braised meat keeps in the fridge for 4 days; crisp it up just before eating. Do not crowd the pan, or the meat steams instead of crisping.

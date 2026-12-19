@@ -1,0 +1,86 @@
+slug: green_mango_salad
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 25
+cook_min: 0
+servings: 4
+tags:
+- side
+- quick
+- no_oven
+image_prompt: A plate of crunchy shredded green mango and carrot salad with mint, coriander, sliced shallot, chili and chopped roasted peanuts.
+ingredients:
+- ingredient: green_mango
+  qty: 2
+  unit: ks
+  note_cs: nezralé, tvrdé
+  note_en: unripe, hard
+- ingredient: carrot
+  qty: 1
+  unit: ks
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: na tenké plátky
+  note_en: thinly sliced
+- ingredient: fish_sauce
+  qty: 2
+  unit: lzice
+- ingredient: lime
+  qty: 1
+  unit: ks
+  note_cs: šťáva
+  note_en: juice
+- ingredient: sugar
+  qty: 1.5
+  unit: lzice
+- ingredient: garlic
+  qty: 1
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: birds_eye_chili
+  qty: 1
+  unit: ks
+  optional: true
+  note_cs: nasekaná
+  note_en: chopped
+- ingredient: fresh_mint
+  qty: 1
+  unit: hrst
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: peanuts
+  qty: 40
+  unit: g
+  note_cs: pražené, nahrubo nasekané
+  note_en: roasted, roughly chopped
+cs:
+  title: Salát ze zeleného manga
+  summary: Gỏi xoài, křupavý kyselý salát z nezralého manga a mrkve v dresinku z rybí omáčky a limetky, s bylinkami a praženými arašídy navrch.
+  steps:
+  - text: Mango oloupej škrabkou na zeleninu. Dužinu nastrouhej na struhadle na hrubé nudličky nebo ji nakrájej na tenké proužky až k pecce. Pozor, oloupané mango klouže.
+  - text: Mrkev oloupej a nastrouhej stejně jako mango.
+  - text: V misce smíchej rybí omáčku, limetkovou šťávu, cukr, česnek a chilli a míchej, až se cukr rozpustí.
+  - text: Mango, mrkev a šalotku dej do mísy, zalij dresinkem a promíchej.
+  - text: Nech salát 5 minut odležet, ať zelenina nasákne dresink.
+    timer_sec: 300
+  - text: Natrhej mátu a koriandr a vmíchej je do salátu.
+  - text: Přendej salát na talíř, posyp arašídy a podávej hned.
+  tips: Mango musí být tvrdé a uvnitř světlé, zralé by se rozmáčelo. Salát se hodí ke grilovanému masu nebo rybě, a když přidáš vařené krevety, je z něj lehký oběd.
+en:
+  title: Green mango salad
+  summary: Gỏi xoài, a crunchy, tangy salad of unripe mango and carrot in a fish sauce and lime dressing, with herbs and roasted peanuts on top.
+  steps:
+  - text: Peel the mango with a vegetable peeler. Grate the flesh coarsely into shreds or cut it into thin strips down to the stone. Careful, peeled mango is slippery.
+  - text: Peel the carrot and grate it the same way.
+  - text: In a small bowl, mix the fish sauce, lime juice, sugar, garlic and chili and stir until the sugar dissolves.
+  - text: Put the mango, carrot and shallot in a bowl, pour over the dressing and toss.
+  - text: Let the salad sit for 5 minutes so the vegetables soak up the dressing.
+    timer_sec: 300
+  - text: Tear the mint and coriander and toss them into the salad.
+  - text: Transfer the salad to a plate, sprinkle with peanuts and serve right away.
+  tips: The mango must be hard and pale inside; a ripe one turns mushy. The salad goes well with grilled meat or fish, and with some cooked shrimp added it makes a light lunch.

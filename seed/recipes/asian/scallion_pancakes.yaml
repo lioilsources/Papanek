@@ -1,0 +1,93 @@
+slug: scallion_pancakes
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - snack
+  - budget
+  - no_oven
+image_prompt: A golden crispy Korean pancake packed with long strips of spring onion, cut into squares on a plate, with a small bowl of soy dipping sauce.
+ingredients:
+  - ingredient: flour_plain
+    qty: 150
+    unit: g
+  - ingredient: cornstarch
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 0.5
+    unit: lzicka
+  - ingredient: water
+    qty: 200
+    unit: ml
+    note_cs: ledová
+    note_en: ice-cold
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: spring_onion
+    qty: 2
+    unit: svazek
+    note_cs: nakrájená na kousky 6 cm, silné části podélně rozpůlené
+    note_en: cut into 6 cm pieces, thick ones halved lengthwise
+  - ingredient: chili_pepper
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: sunflower_oil
+    qty: 4
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 3
+    unit: lzice
+    note_cs: na omáčku
+    note_en: for the dip
+  - ingredient: rice_vinegar
+    qty: 1
+    unit: lzice
+    note_cs: na omáčku
+    note_en: for the dip
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzicka
+    note_cs: na omáčku
+    note_en: for the dip
+cs:
+  title: Korejské placky s jarní cibulkou
+  summary: Pajeon, křupavé korejské placky plné jarní cibulky. Z mouky, vody a vejce, hotové za půl hodiny.
+  steps:
+    - text: Na omáčku smíchej sójovou omáčku, ocet a sezam a dej stranou.
+    - text: V míse rozmíchej mouku, škrob, sůl, ledovou vodu a vejce na hladké řídké těstíčko, asi jako na palačinky.
+    - text: Vmíchej jarní cibulku a chilli, aby byly celé obalené těstem.
+    - text: Ve velké pánvi rozehřej 2 lžíce oleje na středně vysokém plameni.
+    - text: Nalij polovinu směsi a rozprostři ji do placky silné asi 5 mm, cibulka by měla ležet v jedné vrstvě.
+    - text: Peč 4 minuty, dokud spodek nebude zlatohnědý a křupavý, a okraje nezačnou tuhnout.
+      timer_sec: 240
+    - text: Placku obrať obracečkou a peč další 4 minuty, přitom ji obracečkou přitlač, aby byla křupavá.
+      timer_sec: 240
+    - text: Přendej ji na prkénko a stejně upeč druhou placku se zbylým olejem.
+    - text: Placky nakrájej na čtverce a podávej s omáčkou na namáčení.
+  tips: Ledová voda dělá placky křupavější. Do těsta můžeš přidat i krevety nebo kousky kimchi.
+en:
+  title: Scallion pancakes
+  summary: Pajeon, crispy Korean pancakes packed with spring onion. Made from flour, water and egg, ready in half an hour.
+  steps:
+    - text: For the dip, mix the soy sauce, vinegar and sesame seeds and set aside.
+    - text: In a bowl, mix the flour, cornstarch, salt, ice-cold water and egg into a smooth thin batter, like pancake batter.
+    - text: Stir in the spring onion and chilli so they are fully coated in batter.
+    - text: Heat 2 tablespoons of oil in a large frying pan over medium-high heat.
+    - text: Pour in half the mixture and spread it into a pancake about 5 mm thick, with the spring onion in a single layer.
+    - text: Cook for 4 minutes until the underside is golden brown and crisp and the edges begin to set.
+      timer_sec: 240
+    - text: Flip the pancake with a spatula and cook for another 4 minutes, pressing it down with the spatula so it crisps.
+      timer_sec: 240
+    - text: Move it to a board and cook the second pancake the same way with the remaining oil.
+    - text: Cut the pancakes into squares and serve with the dipping sauce.
+  tips: Ice-cold water makes the pancakes crispier. You can also add shrimp or chopped kimchi to the batter.

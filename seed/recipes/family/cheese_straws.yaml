@@ -1,0 +1,74 @@
+slug: cheese_straws
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 12
+servings: 6
+tags:
+  - snack
+  - baking
+  - vegetarian
+  - kids
+image_prompt: Golden crisp cheese straws dusted with paprika piled on a white plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 150
+    unit: g
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: studené, nakrájené na kostičky
+    note_en: cold, cubed
+  - ingredient: cheddar
+    qty: 100
+    unit: g
+    note_cs: nastrouhaný najemno
+    note_en: finely grated
+  - ingredient: egg_yolk
+    qty: 1
+    unit: ks
+  - ingredient: water
+    qty: 2
+    unit: lzice
+    note_cs: ledová
+    note_en: ice-cold
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Sýrové tyčinky
+  summary: Křehké tyčinky z máslového těsta se sýrem, které děti chroupou místo chipsů. Těsto zvládnou mačkat i malé ruce.
+  steps:
+    - text: Do mísy dej mouku, sůl, polovinu papriky a studené máslo. Prsty máslo rozmělni s moukou na drobenku.
+    - text: Přidej sýr, žloutek a ledovou vodu a rychle spoj těsto do koule. Dlouho ho nehněť, máslo by se rozteklo.
+    - text: Těsto zabal do fólie a dej ho na 30 minut do lednice.
+      timer_sec: 1800
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Na pomoučené desce vyválej těsto na plát silný asi 5 mm.
+    - text: Nožem nebo radýlkem ho nakrájej na proužky široké 1 cm a dlouhé asi 10 cm. Rozlož je na plech a posyp zbylou paprikou.
+    - text: Peč 10–12 minut, dokud tyčinky nejsou zlatavé.
+      timer_sec: 720
+    - text: Nech je 5 minut vychladnout na plechu. Teplé jsou měkké a lámou se, křupavé budou po vychladnutí.
+      timer_sec: 300
+  tips: Místo čedaru můžeš použít eidam nebo parmazán. V uzavřené krabičce vydrží křupavé 3 dny.
+en:
+  title: Cheese straws
+  summary: Crumbly buttery cheese sticks that kids munch instead of crisps. Even small hands can help press the dough together.
+  steps:
+    - text: Put the flour, salt, half of the paprika and the cold butter in a bowl. Rub the butter into the flour with your fingertips until it looks like crumbs.
+    - text: Add the cheese, egg yolk and ice-cold water and quickly bring the dough together into a ball. Do not knead it for long or the butter will melt.
+    - text: Wrap the dough in cling film and chill it in the fridge for 30 minutes.
+      timer_sec: 1800
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: On a floured board, roll the dough out to a sheet about 5 mm thick.
+    - text: Cut it with a knife or pastry wheel into strips 1 cm wide and about 10 cm long. Lay them on the tray and sprinkle with the rest of the paprika.
+    - text: Bake for 10–12 minutes until the straws are golden.
+      timer_sec: 720
+    - text: Let them cool on the tray for 5 minutes. They are soft and break easily while warm and turn crisp as they cool.
+      timer_sec: 300
+  tips: You can use Edam or Parmesan instead of cheddar. They stay crisp in a closed container for 3 days.

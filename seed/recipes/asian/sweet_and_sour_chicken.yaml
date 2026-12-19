@@ -1,0 +1,90 @@
+slug: sweet_and_sour_chicken
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 20
+servings: 4
+tags:
+  - main
+  - kids
+  - no_oven
+image_prompt: Crispy chicken pieces with red and green pepper, onion and pineapple chunks in a glossy red sweet and sour sauce, next to white rice.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+    note_cs: nakrájená na kostky 2,5 cm
+    note_en: cut into 2.5 cm cubes
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: cornstarch
+    qty: 6
+    unit: lzice
+    note_cs: 5 na obalení, 1 do omáčky
+    note_en: 5 for coating, 1 for the sauce
+  - ingredient: sunflower_oil
+    qty: 5
+    unit: lzice
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na větší kousky
+    note_en: cut into chunks
+  - ingredient: bell_pepper
+    qty: 2
+    unit: ks
+    note_cs: červená a zelená, nakrájené na čtverečky
+    note_en: red and green, cut into squares
+  - ingredient: canned_pineapple
+    qty: 200
+    unit: g
+    note_cs: kousky, scezené; 100 ml šťávy si nech
+    note_en: chunks, drained; keep 100 ml of the juice
+  - ingredient: ketchup
+    qty: 4
+    unit: lzice
+  - ingredient: white_vinegar
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 3
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+cs:
+  title: Kuře na sladkokyselý způsob
+  summary: Křupavé kousky kuřete s paprikou a ananasem v lesklé sladkokyselé omáčce. Čínská klasika, kterou mají rádi i děti.
+  steps:
+    - text: Kuře osol, smíchej s rozšlehaným vejcem a pak ho obal v 5 lžících škrobu.
+    - text: V misce smíchej ananasovou šťávu, kečup, ocet, cukr, sójovou omáčku a lžíci škrobu.
+    - text: Ve velké pánvi rozpal 4 lžíce oleje na středně vysokém plameni. Opékej kuře po dávkách asi 6 minut, dokud nebude zlaté a křupavé a uvnitř bílé. Přendej ho na papírovou utěrku.
+      timer_sec: 360
+    - text: Z pánve slij přebytečný olej, nech jen lžíci. Opékej cibuli a papriku asi 3 minuty, aby změkly, ale zůstaly křupavé.
+      timer_sec: 180
+    - text: Přidej ananas a opékej minutu.
+      timer_sec: 60
+    - text: Omáčku v misce promíchej a vlij do pánve. Za stálého míchání ji vař asi minutu, než zhoustne a zleskne se.
+      timer_sec: 60
+    - text: Vrať do pánve kuře, rychle promíchej a hned podávej s rýží.
+  tips: Kuře vmíchej do omáčky až těsně před podáváním, zůstane křupavé. Ocet a cukr si dochuť podle sebe, omáčka má být zároveň sladká i kyselá.
+en:
+  title: Sweet and sour chicken
+  summary: Crispy chicken pieces with pepper and pineapple in a glossy sweet and sour sauce. A Chinese classic children love too.
+  steps:
+    - text: Salt the chicken, mix it with the beaten egg and then coat it in 5 tablespoons of cornstarch.
+    - text: In a bowl, mix the pineapple juice, ketchup, vinegar, sugar, soy sauce and a tablespoon of cornstarch.
+    - text: Heat 4 tablespoons of oil in a large frying pan over medium-high heat. Fry the chicken in batches for about 6 minutes until golden, crisp and white inside. Move it onto kitchen paper.
+      timer_sec: 360
+    - text: Pour off the excess oil, leaving just a tablespoon. Fry the onion and pepper for about 3 minutes so they soften but stay crisp.
+      timer_sec: 180
+    - text: Add the pineapple and fry for a minute.
+      timer_sec: 60
+    - text: Stir the sauce in the bowl and pour it into the pan. Cook for about a minute, stirring all the time, until it thickens and turns glossy.
+      timer_sec: 60
+    - text: Return the chicken to the pan, toss quickly and serve straight away with rice.
+  tips: Stir the chicken into the sauce only just before serving so it stays crisp. Adjust the vinegar and sugar to taste; the sauce should be both sweet and sour.

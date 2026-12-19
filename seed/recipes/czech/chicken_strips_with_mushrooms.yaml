@@ -1,0 +1,81 @@
+slug: chicken_strips_with_mushrooms
+pack: czech
+cuisine: czech
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+image_prompt: Strips of chicken breast with sliced button mushrooms in a creamy sauce next to rice on a plate, sprinkled with parsley.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+  - ingredient: button_mushroom
+    qty: 300
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: flour_plain
+    qty: 1
+    unit: lzice
+  - ingredient: cooking_cream
+    qty: 200
+    unit: ml
+  - ingredient: water
+    qty: 100
+    unit: ml
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Kuřecí nudličky na žampionech
+  summary: Kuřecí nudličky se žampiony ve smetanové omáčce. Rychlá večeře za půl hodiny, nejlépe s rýží.
+  steps:
+    - text: Kuřecí prsa osuš a nakrájej na nudličky široké asi 1 cm. Osol je a opepři.
+    - text: Žampiony očisti a nakrájej na plátky. Cibuli nakrájej nadrobno a česnek prolisuj.
+    - text: Na pánvi rozpal polovinu oleje a maso opékej 5 minut, až je ze všech stran bílé a místy zlaté. Vyndej ho na talíř.
+      timer_sec: 300
+    - text: Do pánve dej zbytek oleje a cibuli a smaž ji 3 minuty, až zesklovatí.
+      timer_sec: 180
+    - text: Přidej žampiony a opékej je asi 7 minut, dokud se z nich neodpaří voda a nezačnou hnědnout.
+      timer_sec: 420
+    - text: Přidej česnek, posyp vše moukou a krátce promíchej.
+    - text: Přilij smetanu a vodu a za stálého míchání přiveď k varu, až omáčka zhoustne.
+    - text: Vrať maso do pánve a vař 3 minuty. Hotové je, když je maso uvnitř bílé a není růžové.
+      timer_sec: 180
+    - text: Dochuť solí a pepřem, posyp petrželkou a podávej s rýží.
+  tips: Maso po vrácení do omáčky už dlouho nevař, jinak bude suché. Kdo má rád výraznější chuť, přidá k žampionům lžičku sladké papriky.
+en:
+  title: Chicken strips with mushrooms
+  summary: Chicken strips with button mushrooms in a creamy sauce. A quick dinner in half an hour, best with rice.
+  steps:
+    - text: Pat the chicken breasts dry and cut them into strips about 1 cm wide. Season with salt and pepper.
+    - text: Clean and slice the mushrooms. Finely chop the onion and crush the garlic.
+    - text: Heat half the oil in a pan and fry the meat for 5 minutes until white all over and golden in places. Set it aside on a plate.
+      timer_sec: 300
+    - text: Add the rest of the oil and the onion to the pan and fry for 3 minutes until translucent.
+      timer_sec: 180
+    - text: Add the mushrooms and fry for about 7 minutes until their water has evaporated and they start to brown.
+      timer_sec: 420
+    - text: Add the garlic, sprinkle in the flour and stir briefly.
+    - text: Pour in the cream and water and bring to a boil, stirring constantly, until the sauce thickens.
+    - text: Return the meat to the pan and simmer for 3 minutes. It is done when the meat is white inside and no longer pink.
+      timer_sec: 180
+    - text: Season with salt and pepper, sprinkle with parsley and serve with rice.
+  tips: Do not cook the meat long once it is back in the sauce or it will dry out. For more flavour, add a teaspoon of sweet paprika to the mushrooms.

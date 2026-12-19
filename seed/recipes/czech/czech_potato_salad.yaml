@@ -1,0 +1,90 @@
+slug: czech_potato_salad
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 40
+cook_min: 30
+servings: 6
+tags:
+  - side
+  - vegetarian
+  - meal_prep
+image_prompt: A generous portion of Czech potato salad with diced potatoes, carrot, pickles, egg and onion in mayonnaise, next to a breaded schnitzel on a plate.
+ingredients:
+  - ingredient: potato
+    qty: 1
+    unit: kg
+    note_cs: salátové, pevné po uvaření
+    note_en: waxy salad potatoes
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+  - ingredient: parsley_root
+    qty: 1
+    unit: ks
+  - ingredient: celeriac
+    qty: 80
+    unit: g
+    optional: true
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: pickles
+    qty: 5
+    unit: ks
+    note_cs: plus 4 lžíce nálevu
+    note_en: plus 4 tablespoons of the brine
+  - ingredient: green_peas
+    qty: 100
+    unit: g
+    optional: true
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: mayonnaise
+    qty: 200
+    unit: g
+  - ingredient: mustard
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Bramborový salát
+  summary: Český bramborový salát s kořenovou zeleninou, okurkami, vejcem a majonézou. Patří k řízku a o Vánocích ke kaprovi.
+  steps:
+    - text: Brambory omyj a uvař ve slupce v osolené vodě asi 25 minut. Hotové jsou, když do nich nůž vjede snadno, ale nerozpadají se.
+      timer_sec: 1500
+    - text: Mrkev, petržel a celer oloupej a vcelku je vař v osolené vodě 15 minut doměkka. Na poslední 3 minuty přidej hrášek.
+      timer_sec: 900
+    - text: Vejce vař 10 minut natvrdo a zchlaď je ve studené vodě.
+      timer_sec: 600
+    - text: Brambory nech vychladnout, oloupej je a nakrájej na kostičky asi 1 cm. Teplé by se rozpadly.
+    - text: Uvařenou zeleninu, okurky a vejce nakrájej na malé kostičky, cibuli nadrobno.
+    - text: Všechno dej do velké mísy, přidej nálev z okurek, sůl a pepř a promíchej.
+    - text: Vmíchej majonézu a hořčici a opatrně promíchej, aby se brambory nerozmačkaly.
+    - text: Ochutnej a dochuť solí, pepřem nebo nálevem.
+    - text: Salát přikryj a nech v lednici aspoň 2 hodiny, nejlépe přes noc, aby se chutě propojily.
+      timer_sec: 7200
+  tips: Nejlepší je salát uležený přes noc, tak ho dělej den předem. Když se ti zdá suchý, přidej lžíci nálevu nebo trochu mléka, ne další majonézu.
+en:
+  title: Czech potato salad
+  summary: Czech potato salad with root vegetables, pickles, egg and mayonnaise. It goes with schnitzel and, at Christmas, with fried carp.
+  steps:
+    - text: Wash the potatoes and boil them in their skins in salted water for about 25 minutes. They are done when a knife slides in easily but they do not fall apart.
+      timer_sec: 1500
+    - text: Peel the carrots, parsley root and celeriac and boil them whole in salted water for 15 minutes until soft. Add the peas for the last 3 minutes.
+      timer_sec: 900
+    - text: Boil the eggs for 10 minutes until hard and cool them in cold water.
+      timer_sec: 600
+    - text: Let the potatoes cool, then peel them and cut them into 1 cm cubes. Warm ones would fall apart.
+    - text: Cut the cooked vegetables, pickles and eggs into small cubes and the onion very finely.
+    - text: Put everything in a large bowl, add the pickle brine, salt and pepper and stir.
+    - text: Add the mayonnaise and mustard and fold gently so the potatoes do not get mashed.
+    - text: Taste and adjust with salt, pepper or brine.
+    - text: Cover the salad and leave it in the fridge for at least 2 hours, ideally overnight, so the flavours come together.
+      timer_sec: 7200
+  tips: The salad is best after a night in the fridge, so make it a day ahead. If it seems dry, add a spoonful of brine or a little milk rather than more mayonnaise.

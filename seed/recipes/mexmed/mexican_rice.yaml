@@ -1,0 +1,94 @@
+slug: mexican_rice
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - side
+  - vegetarian
+  - vegan
+  - meal_prep
+  - no_oven
+image_prompt: A plate of fluffy orange-red Mexican rice with a few peas and carrot cubes, sprinkled with chopped cilantro and a lime wedge.
+ingredients:
+  - ingredient: rice_white
+    qty: 200
+    unit: g
+    note_cs: dlouhozrnná
+    note_en: long-grain
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+  - ingredient: onion
+    qty: 0.5
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: tomato_paste
+    qty: 1
+    unit: lzice
+  - ingredient: water
+    qty: 350
+    unit: ml
+  - ingredient: stock_cube
+    qty: 1
+    unit: kostka
+    note_cs: zeleninový
+    note_en: vegetable
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+  - ingredient: cumin
+    qty: 0.5
+    unit: lzicka
+  - ingredient: green_peas
+    qty: 80
+    unit: g
+    optional: true
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: salt
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: lime
+    qty: 0.5
+    unit: ks
+    optional: true
+cs:
+  title: Mexická rýže
+  summary: Oranžová rýže opečená na oleji a uvařená v rajčatovém vývaru s cibulí a česnekem. Klasická příloha k tacos, burritu i fazolím.
+  steps:
+    - text: Rýži propláchni v sítku studenou vodou, dokud voda není skoro čirá, a nech ji okapat.
+    - text: Rajčata nakrájej nahrubo a s cibulí, česnekem, protlakem a vodou je rozmixuj do hladka. Rozdrob do toho kostku.
+    - text: V hrnci rozehřej olej na středním plameni, přidej rýži a míchej ji 4–5 minut, dokud zrna nezačnou zlátnout.
+      timer_sec: 270
+    - text: Přidej římský kmín a míchej ještě půl minuty.
+    - text: Opatrně vlij rajčatovou směs, bude syčet. Přidej hrášek, promíchej a přiveď k varu.
+    - text: Přikryj pokličkou, stáhni plamen na minimum a vař 18 minut. Nemíchej a pokličku nezvedej.
+      timer_sec: 1080
+    - text: Odstav z plotny a nech rýži 5 minut stát pod pokličkou.
+      timer_sec: 300
+    - text: Rýži načechrej vidličkou, ochutnej, případně dosol a posyp koriandrem. Podávej s měsíčkem limety.
+  tips: Opečení rýže na oleji je důležité, díky němu zůstanou zrnka sypká. Pokud nejsi vegan, místo vody s kostkou použij kuřecí vývar.
+en:
+  title: Mexican rice
+  summary: Orange rice toasted in oil and cooked in a tomato broth with onion and garlic. A classic side for tacos, burritos and beans.
+  steps:
+    - text: Rinse the rice in a sieve under cold water until the water runs almost clear, and let it drain.
+    - text: Roughly chop the tomatoes and blend them with the onion, garlic, tomato paste and water until smooth. Crumble in the stock cube.
+    - text: Heat the oil in a pot over medium heat, add the rice and stir for 4–5 minutes, until the grains start to turn golden.
+      timer_sec: 270
+    - text: Add the cumin and stir for another half minute.
+    - text: Carefully pour in the tomato mixture; it will sizzle. Add the peas, stir and bring to a boil.
+    - text: Cover, turn the heat to low and cook for 18 minutes. Do not stir or lift the lid.
+      timer_sec: 1080
+    - text: Take off the heat and let the rice stand covered for 5 minutes.
+      timer_sec: 300
+    - text: Fluff the rice with a fork, taste, add salt if needed and sprinkle with cilantro. Serve with a lime wedge.
+  tips: Toasting the rice in oil matters; it keeps the grains separate. If you are not vegan, use chicken stock instead of water with a cube.

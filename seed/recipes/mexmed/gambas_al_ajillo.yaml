@@ -1,0 +1,69 @@
+slug: gambas_al_ajillo
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 8
+servings: 4
+tags:
+  - quick
+  - one_pot
+  - main
+  - no_oven
+image_prompt: A plate with a small clay dish of pink garlic prawns sizzling in golden olive oil with chilli and parsley, and slices of crusty baguette.
+ingredients:
+  - ingredient: shrimp
+    qty: 500
+    unit: g
+    note_cs: syrové, oloupané
+    note_en: raw, peeled
+  - ingredient: olive_oil
+    qty: 100
+    unit: ml
+  - ingredient: garlic
+    qty: 6
+    unit: strouzek
+  - ingredient: dried_chilli
+    qty: 1
+    unit: ks
+    note_cs: nebo špetka chilli vloček
+    note_en: or a pinch of chilli flakes
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+  - ingredient: salt
+  - ingredient: baguette
+    qty: 1
+    unit: ks
+cs:
+  title: Krevety s česnekem po španělsku
+  summary: Španělské gambas al ajillo, krevety rychle opečené v olivovém oleji s česnekem a chilli. Voňavý olej vytři chlebem.
+  steps:
+    - text: Krevety osuš papírovou utěrkou a lehce osol.
+    - text: Česnek oloupej a nakrájej na tenké plátky. Petrželku nasekej a chilli nalámej na kousky.
+    - text: Do pánve nalij olej, přidej česnek a chilli a zahřívej na mírném plameni asi 2 minuty, dokud česnek nezačne lehce zlátnout.
+      timer_sec: 120
+    - text: Přidej krevety v jedné vrstvě a zvyš plamen na střední.
+    - text: Opékej je asi 1 minutu, pak je obrať a opékej ještě 1–2 minuty, dokud nejsou celé růžové a neprůsvitné.
+      timer_sec: 150
+    - text: Stáhni pánev z plotny, vmíchej petrželku a pokapej citronem.
+    - text: Podávej hned v pánvi nebo v misce s nakrájenou bagetou na vytírání oleje.
+  tips: Česnek nesmí zhnědnout, zhořkl by. Krevety jsou hotové během pár minut; když se pečou déle, jsou gumové.
+en:
+  title: Gambas al ajillo
+  summary: Spanish garlic prawns, quickly cooked in olive oil with garlic and chilli. Mop up the fragrant oil with bread.
+  steps:
+    - text: Pat the prawns dry with paper towel and salt them lightly.
+    - text: Peel the garlic and slice it thinly. Chop the parsley and break the chilli into pieces.
+    - text: Pour the oil into a pan, add the garlic and chilli and warm over low heat for about 2 minutes, until the garlic starts to turn lightly golden.
+      timer_sec: 120
+    - text: Add the prawns in a single layer and raise the heat to medium.
+    - text: Cook them for about 1 minute, then turn them and cook for another 1–2 minutes, until completely pink and opaque.
+      timer_sec: 150
+    - text: Take the pan off the heat, stir in the parsley and squeeze over the lemon.
+    - text: Serve straight away in the pan or a dish with sliced baguette for mopping up the oil.
+  tips: The garlic must not brown or it turns bitter. The prawns are done in a few minutes; cooked longer, they turn rubbery.

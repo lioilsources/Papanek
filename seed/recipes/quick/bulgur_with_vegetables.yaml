@@ -1,0 +1,86 @@
+slug: bulgur_with_vegetables
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - vegan
+  - vegetarian
+  - quick
+  - one_pot
+  - main
+  - budget
+image_prompt: A plate of fluffy bulgur mixed with diced carrot, red bell pepper and onion, sprinkled with fresh parsley.
+ingredients:
+  - ingredient: bulgur
+    qty: 200
+    unit: g
+  - ingredient: water
+    qty: 400
+    unit: ml
+  - ingredient: stock_cube
+    qty: 1
+    unit: kostka
+    note_cs: zeleninový
+    note_en: vegetable
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    qty: 1
+    unit: svazek
+    optional: true
+    note_cs: nasekaná
+    note_en: chopped
+cs:
+  title: Bulgur se zeleninou
+  summary: Rychlé a levné jídlo z bulguru a zeleniny v jednom hrnci. Hotovo za půl hodiny.
+  steps:
+    - text: Cibuli, mrkev a papriku nakrájej na malé kostičky.
+    - text: Ve větším hrnci rozehřej olej a smaž na něm zeleninu na středním plameni asi 5 minut, dokud nezměkne.
+      timer_sec: 300
+    - text: Přisyp bulgur a 1 minutu ho za míchání opékej se zeleninou.
+      timer_sec: 60
+    - text: Zalij vodou, rozdrob do ní bujon, trochu osol a opepři a přiveď k varu.
+    - text: Přikryj pokličkou, stáhni plamen na minimum a vař asi 12 minut, dokud se voda nevsákne a bulgur není měkký.
+      timer_sec: 720
+    - text: Vypni plamen a nech hrnec 5 minut stát pod pokličkou.
+      timer_sec: 300
+    - text: Bulgur načechraj vidličkou, ochutnej a podávej posypaný petrželkou.
+  tips: Kdo má rád výraznější chuť, přidá k zelenině lžičku uzené papriky. Zbytky jsou dobré i studené jako salát.
+en:
+  title: Bulgur with vegetables
+  summary: A quick and cheap one-pot dish of bulgur and vegetables. Ready in half an hour.
+  steps:
+    - text: Dice the onion, carrot and bell pepper into small cubes.
+    - text: Heat the oil in a large pot and fry the vegetables over medium heat for about 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the bulgur and toast it with the vegetables for 1 minute, stirring.
+      timer_sec: 60
+    - text: Pour in the water, crumble in the stock cube, season lightly with salt and pepper and bring to a boil.
+    - text: Cover with a lid, turn the heat down to the lowest setting and cook for about 12 minutes, until the water is absorbed and the bulgur is tender.
+      timer_sec: 720
+    - text: Turn off the heat and let the pot stand covered for 5 minutes.
+      timer_sec: 300
+    - text: Fluff the bulgur with a fork, taste and serve sprinkled with parsley.
+  tips: For a bolder flavour, add a teaspoon of smoked paprika to the vegetables. Leftovers are good cold as a salad.

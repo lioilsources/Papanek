@@ -1,0 +1,106 @@
+slug: butter_chicken
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 2
+prep_min: 20
+cook_min: 35
+servings: 4
+tags:
+  - main
+image_prompt: A bowl of butter chicken with tender chicken pieces in a creamy orange tomato sauce, garnished with coriander leaves, served with rice.
+ingredients:
+  - ingredient: chicken_thigh
+    qty: 700
+    unit: g
+    note_cs: vykostěná, nakrájená na kousky 3 cm
+    note_en: boneless, cut into 3 cm pieces
+  - ingredient: yoghurt
+    qty: 150
+    unit: g
+    note_cs: bílý
+    note_en: plain
+  - ingredient: garam_masala
+    qty: 2
+    unit: lzicka
+  - ingredient: turmeric
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_powder
+    qty: 0.5
+    unit: lzicka
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená nadrobno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: fresh_ginger
+    qty: 20
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: passata
+    qty: 400
+    unit: g
+  - ingredient: cooking_cream
+    qty: 200
+    unit: ml
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Máslové kuře
+  summary: Indické kuře v jemné rajčatové omáčce se smetanou a máslem. Kořeněné, ale ne pálivé, takže chutná i dětem.
+  steps:
+    - text: Kuře smíchej s jogurtem, lžičkou garam masaly, kurkumou, chilli a lžičkou soli. Nech marinovat aspoň 20 minut.
+      timer_sec: 1200
+    - text: Ve velké pánvi rozehřej olej a polovinu másla. Kuře vyjmi z marinády a opékej ho na středně vysokém plameni asi 6 minut, až zezlátne. Dej ho stranou.
+      timer_sec: 360
+    - text: Na stejné pánvi osmahni cibuli asi 5 minut do měkka.
+      timer_sec: 300
+    - text: Přidej česnek, zázvor a zbylou garam masalu a míchej minutu, až se rozvoní.
+      timer_sec: 60
+    - text: Vlij passatu a přidej cukr. Vař na mírném plameni 10 minut, aby omáčka zhoustla.
+      timer_sec: 600
+    - text: Vrať kuře do omáčky a dus ho 10 minut. Rozkrojený kousek musí být uvnitř bílý, bez růžové barvy.
+      timer_sec: 600
+    - text: Vmíchej smetanu a zbylé máslo a nech jen probublat 2 minuty.
+      timer_sec: 120
+    - text: Ochutnej, dosol a posyp koriandrem.
+  tips: Stehenní maso zůstane šťavnatější než prsa. Podávej s basmati rýží nebo s chlebem naan.
+en:
+  title: Butter chicken
+  summary: Indian chicken in a mellow tomato sauce with cream and butter. Spiced but not hot, so children like it too.
+  steps:
+    - text: Mix the chicken with the yoghurt, a teaspoon of garam masala, the turmeric, chilli and a teaspoon of salt. Leave to marinate for at least 20 minutes.
+      timer_sec: 1200
+    - text: Heat the oil and half the butter in a large frying pan. Lift the chicken out of the marinade and fry it over medium-high heat for about 6 minutes until golden. Set aside.
+      timer_sec: 360
+    - text: In the same pan, fry the onion for about 5 minutes until soft.
+      timer_sec: 300
+    - text: Add the garlic, ginger and the remaining garam masala and stir for a minute until fragrant.
+      timer_sec: 60
+    - text: Pour in the passata and add the sugar. Simmer over low heat for 10 minutes so the sauce thickens.
+      timer_sec: 600
+    - text: Return the chicken to the sauce and simmer for 10 minutes. A piece cut open must be white inside with no pink.
+      timer_sec: 600
+    - text: Stir in the cream and the remaining butter and let it bubble for just 2 minutes.
+      timer_sec: 120
+    - text: Taste, add salt and sprinkle with coriander.
+  tips: Thigh meat stays juicier than breast. Serve with basmati rice or naan bread.

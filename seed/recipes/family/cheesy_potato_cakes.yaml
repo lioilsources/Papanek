@@ -1,0 +1,79 @@
+slug: cheesy_potato_cakes
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 40
+servings: 4
+tags:
+  - vegetarian
+  - main
+  - budget
+  - kids
+  - no_oven
+image_prompt: Golden brown potato cakes flecked with melted cheese on a white plate with a dollop of sour cream.
+ingredients:
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: moučné
+    note_en: floury
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: flour_plain
+    qty: 60
+    unit: g
+  - ingredient: eidam
+    qty: 100
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: 1
+    unit: stipka
+  - ingredient: sunflower_oil
+    qty: 4
+    unit: lzice
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: sour_cream
+    qty: 150
+    unit: g
+    optional: true
+    note_cs: k podávání
+    note_en: to serve
+cs:
+  title: Bramborové placky se sýrem
+  summary: Placky z vařených brambor se sýrem, zvenku křupavé a uvnitř měkké. Skvělé k večeři se zakysanou smetanou a zeleninou.
+  steps:
+    - text: Brambory oloupej, nakrájej na stejně velké kusy a vař je v osolené vodě 15–20 minut, dokud nejsou měkké.
+      timer_sec: 1200
+    - text: Slij je, nech 10 minut odpařit a pak je v míse rozmačkej šťouchadlem na kaši.
+      timer_sec: 600
+    - text: Přidej vejce, mouku, sýr, sůl a pepř a promíchej na hladké těsto. Kdyby se moc lepilo, přidej lžíci mouky.
+    - text: Navlhčenýma rukama tvoř placky velké jako dlaň a silné asi 1 cm.
+    - text: Na pánvi rozehřej olej na středním plameni.
+    - text: Smaž placky po částech 3–4 minuty z každé strany, dokud nejsou zlatohnědé. Pozor, horký olej může prskat.
+      timer_sec: 420
+    - text: Hotové placky polož na papírovou utěrku, aby okapaly, a podávej se zakysanou smetanou.
+  tips: Těsto se dobře dělá i ze zbylé bramborové kaše. Placky obracej až ve chvíli, kdy jsou zespodu pěkně opečené, jinak se rozpadnou.
+en:
+  title: Cheesy potato cakes
+  summary: Cakes made from cooked potatoes and cheese, crispy outside and soft inside. Great for dinner with sour cream and vegetables.
+  steps:
+    - text: Peel the potatoes, cut them into even pieces and boil them in salted water for 15–20 minutes until soft.
+      timer_sec: 1200
+    - text: Drain them, let them steam dry for 10 minutes, then mash them in a bowl with a potato masher.
+      timer_sec: 600
+    - text: Add the egg, flour, cheese, salt and pepper and mix into a smooth dough. If it is too sticky, add a spoonful of flour.
+    - text: With wet hands, shape palm-sized cakes about 1 cm thick.
+    - text: Heat the oil in a frying pan over medium heat.
+    - text: Fry the cakes in batches for 3–4 minutes on each side until golden brown. Careful, hot oil can spit.
+      timer_sec: 420
+    - text: Drain the cakes on paper towel and serve with sour cream.
+  tips: The dough also works well with leftover mashed potatoes. Only turn the cakes once they are nicely browned underneath, or they will fall apart.

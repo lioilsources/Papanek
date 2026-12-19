@@ -1,0 +1,83 @@
+slug: onigiri_rice_balls
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 15
+servings: 4
+tags:
+  - snack
+  - kids
+  - budget
+  - no_oven
+image_prompt: Triangular Japanese rice balls with a strip of dark green seaweed at the bottom, arranged on a plate and sprinkled with sesame seeds.
+ingredients:
+  - ingredient: rice_sushi
+    qty: 300
+    unit: g
+    note_cs: nebo jiná kulatozrnná rýže
+    note_en: or other short-grain rice
+  - ingredient: water
+    qty: 360
+    unit: ml
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+    note_cs: na ruce
+    note_en: for your hands
+  - ingredient: canned_tuna
+    qty: 1
+    unit: plechovka
+    note_cs: scezený, na náplň
+    note_en: drained, for the filling
+  - ingredient: mayonnaise
+    qty: 2
+    unit: lzice
+  - ingredient: soy_sauce
+    qty: 1
+    unit: lzicka
+  - ingredient: sesame_seeds
+    qty: 1
+    unit: lzice
+    optional: true
+    note_cs: na posypání; k obalení se hodí i list mořské řasy nori, ten v seznamu surovin není
+    note_en: for sprinkling; a sheet of nori seaweed is also good for wrapping, it is not in the ingredient list
+cs:
+  title: Onigiri
+  summary: Japonské trojúhelníčky z lepivé rýže s tuňákovou náplní. Skvělá svačina do školy nebo na výlet.
+  steps:
+    - text: Rýži propláchni ve studené vodě, dokud voda nebude čirá, a slij ji.
+    - text: Dej rýži do hrnce, zalij 360 ml vody a nech 20 minut nabobtnat.
+      timer_sec: 1200
+    - text: Přiveď k varu, přikryj pokličkou a vař na nejmírnějším plameni 12 minut.
+      timer_sec: 720
+    - text: Odstav a nech rýži 10 minut odpočinout pod pokličkou. Neodkrývej ji.
+      timer_sec: 600
+    - text: Rýži vařečkou prohrň a nech 10 minut vychladnout, aby se dala vzít do ruky.
+      timer_sec: 600
+    - text: Mezitím smíchej tuňáka s majonézou a sójovou omáčkou.
+    - text: Připrav si misku s vodou a talířek se solí. Navlhči si dlaně a lehce je přejeď solí.
+    - text: Naber na dlaň asi 1/8 rýže, udělej v ní důlek a dej do něj lžičku tuňákové náplně. Rýži přes náplň uzavři.
+    - text: Rýži zmáčkni pevně, ale citlivě do trojúhelníku, otáčej ji v dlaních a tvaruj prsty. Stejně udělej dalších 7 kusů.
+    - text: Onigiri posyp sezamem a podávej, nebo je zabal do fólie na cestu.
+  tips: Rýže na onigiri musí být teplá, studená se k sobě nelepí. Do náplně se hodí i lososová pomazánka nebo jen sůl a sezam.
+en:
+  title: Onigiri rice balls
+  summary: Japanese triangles of sticky rice with a tuna filling. A great snack for school or a trip.
+  steps:
+    - text: Rinse the rice in cold water until the water runs clear, then drain.
+    - text: Put the rice in a pot, add 360 ml of water and leave to soak for 20 minutes.
+      timer_sec: 1200
+    - text: Bring to the boil, cover with a lid and cook over the lowest heat for 12 minutes.
+      timer_sec: 720
+    - text: Take off the heat and let the rice rest covered for 10 minutes. Do not lift the lid.
+      timer_sec: 600
+    - text: Fluff the rice with a spoon and let it cool for 10 minutes until you can handle it.
+      timer_sec: 600
+    - text: Meanwhile, mix the tuna with the mayonnaise and soy sauce.
+    - text: Set out a bowl of water and a saucer of salt. Wet your palms and rub a little salt on them.
+    - text: Take about 1/8 of the rice in your palm, make a dent in it and put a teaspoon of tuna filling inside. Close the rice over the filling.
+    - text: Press the rice firmly but gently into a triangle, turning it in your palms and shaping it with your fingers. Make 7 more the same way.
+    - text: Sprinkle the onigiri with sesame seeds and serve, or wrap them in cling film to take along.
+  tips: The rice for onigiri must be warm; cold rice does not stick together. Salmon spread or just salt and sesame also make a good filling.

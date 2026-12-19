@@ -1,0 +1,64 @@
+slug: garlic_stir_fried_greens
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 5
+servings: 4
+tags:
+- side
+- quick
+- vegan
+- vegetarian
+- no_oven
+image_prompt: A plate of glossy stir-fried water spinach with crisp stems and plenty of golden garlic.
+ingredients:
+- ingredient: water_spinach
+  qty: 500
+  unit: g
+- ingredient: garlic
+  qty: 6
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: sunflower_oil
+  qty: 2
+  unit: lzice
+- ingredient: soy_sauce
+  qty: 1
+  unit: lzice
+- ingredient: sugar
+  qty: 1
+  unit: stipka
+- ingredient: salt
+cs:
+  title: Restovaný vodní špenát s česnekem
+  summary: Rau muống xào tỏi, nejobyčejnější vietnamská zelenina k rýži. Vodní špenát prudce orestovaný se spoustou česneku, za pět minut je hotovo.
+  steps:
+  - text: Vodní špenát omyj a utrhni tvrdé konce stonků. Nakrájej ho na kousky dlouhé asi 6 cm a stonky dej zvlášť od listů.
+  - text: Nech ho pořádně okapat, mokrý by v pánvi syčel a dusil se.
+  - text: Ve woku nebo velké pánvi rozehřej olej na vysokém plameni. Přidej polovinu česneku a míchej 20 sekund, až zavoní.
+    timer_sec: 20
+  - text: Přidej stonky a za stálého míchání je opékej 1 minutu.
+    timer_sec: 60
+  - text: Přidej listy, sójovou omáčku a cukr a míchej ještě 1–2 minuty, až listy povadnou a stonky zůstanou křupavé.
+    timer_sec: 90
+  - text: Vmíchej zbytek česneku, ochutnej a případně dosol.
+  - text: Podávej hned, dokud je špenát jasně zelený.
+  tips: Vodní špenát koupíš v asijských obchodech. Kdo ho nesežene, použije listový špenát, ten stačí orestovat jen minutu.
+en:
+  title: Garlic stir-fried greens
+  summary: Rau muống xào tỏi, Vietnam's everyday greens with rice. Water spinach stir-fried over high heat with lots of garlic, ready in five minutes.
+  steps:
+  - text: Wash the water spinach and snap off the tough ends of the stems. Cut it into pieces about 6 cm long and keep the stems separate from the leaves.
+  - text: Let it drain well; wet greens spit in the pan and steam instead of frying.
+  - text: Heat the oil in a wok or large pan over high heat. Add half the garlic and stir for 20 seconds, until fragrant.
+    timer_sec: 20
+  - text: Add the stems and stir-fry for 1 minute.
+    timer_sec: 60
+  - text: Add the leaves, soy sauce and sugar and stir for another 1–2 minutes, until the leaves wilt and the stems are still crisp.
+    timer_sec: 90
+  - text: Stir in the rest of the garlic, taste and add salt if needed.
+  - text: Serve right away, while the greens are bright green.
+  tips: You can buy water spinach in Asian shops. If you cannot find it, use leaf spinach; it only needs a minute in the pan.

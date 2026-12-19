@@ -1,0 +1,95 @@
+slug: huevos_rancheros
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - breakfast
+  - main
+  - vegetarian
+  - no_oven
+image_prompt: A plate with two crisp corn tortillas topped with mashed black beans, two fried eggs with runny yolks, red ranchero sauce, crumbled cheese and cilantro.
+ingredients:
+  - ingredient: tortilla_corn
+    qty: 8
+    unit: ks
+    note_cs: malé
+    note_en: small
+  - ingredient: egg
+    qty: 8
+    unit: ks
+  - ingredient: beans_black_canned
+    qty: 1
+    unit: plechovka
+    note_cs: scezené
+    note_en: drained
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: jalapeno
+    qty: 1
+    unit: ks
+  - ingredient: cumin
+    qty: 0.5
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 5
+    unit: lzice
+  - ingredient: water
+    qty: 50
+    unit: ml
+  - ingredient: feta
+    qty: 80
+    unit: g
+    note_cs: místo mexického sýra queso fresco, který v ontologii nemáme
+    note_en: stands in for queso fresco
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+cs:
+  title: Huevos rancheros
+  summary: Mexická snídaně z opečených kukuřičných tortill s fazolemi, sázenými vejci a teplou rajčatovou omáčkou ranchera.
+  steps:
+    - text: Cibuli a česnek nasekej najemno, jalapeño zbav semínek a nasekej.
+    - text: V hrnci rozehřej 1 lžíci oleje a cibuli na něm smaž 5 minut, dokud nezměkne. Polovinu cibule pak přendej stranou do druhého hrnce.
+      timer_sec: 300
+    - text: K cibuli v prvním hrnci přidej česnek, jalapeño a rajčata, osol a vař 10 minut, dokud omáčka nezhoustne.
+      timer_sec: 600
+    - text: Do druhého hrnce s cibulí přidej fazole, římský kmín a vodu, prohřej 5 minut a rozmačkej je vidličkou na hrubou kaši. Osol.
+      timer_sec: 300
+    - text: Na pánvi rozehřej 2 lžíce oleje a tortilly v něm opékej asi 30 sekund z každé strany, dokud nezezlátnou. Nech je okapat na papírové utěrce.
+      timer_sec: 60
+    - text: Na stejnou pánev dej zbylý olej a rozklepni do ní 4 vejce. Smaž je asi 3 minuty, dokud bílek neztuhne a žloutek je ještě tekutý. Pak usmaž zbylá 4 vejce.
+      timer_sec: 180
+    - text: Na každý talíř dej dvě tortilly, potři je fazolemi a na každou polož vejce.
+    - text: Přelij teplou omáčkou, posyp rozdrobeným sýrem a koriandrem a hned podávej.
+  tips: Omáčku a fazole můžeš připravit den předem a ráno je jen ohřát. Pokud chceš omáčku hladkou, rozmixuj ji tyčovým mixérem.
+en:
+  title: Huevos rancheros
+  summary: A Mexican breakfast of crisp corn tortillas with beans, fried eggs and a warm ranchero tomato sauce.
+  steps:
+    - text: Finely chop the onion and garlic; seed and chop the jalapeño.
+    - text: Heat 1 tablespoon of oil in a pot and fry the onion for 5 minutes, until soft. Then move half of the onion to a second pot.
+      timer_sec: 300
+    - text: To the onion in the first pot add the garlic, jalapeño and tomatoes, season with salt and simmer for 10 minutes, until the sauce thickens.
+      timer_sec: 600
+    - text: To the second pot with onion add the beans, cumin and water, heat through for 5 minutes and mash with a fork into a coarse purée. Season with salt.
+      timer_sec: 300
+    - text: Heat 2 tablespoons of oil in a pan and fry the tortillas for about 30 seconds per side, until golden. Drain them on paper towel.
+      timer_sec: 60
+    - text: Add the remaining oil to the same pan and crack in 4 eggs. Fry for about 3 minutes, until the whites are set but the yolks are still runny. Then fry the other 4 eggs.
+      timer_sec: 180
+    - text: Put two tortillas on each plate, spread them with beans and top each with an egg.
+    - text: Spoon over the warm sauce, sprinkle with crumbled cheese and cilantro and serve right away.
+  tips: You can make the sauce and beans the day before and just reheat them in the morning. For a smooth sauce, blend it with a stick blender.

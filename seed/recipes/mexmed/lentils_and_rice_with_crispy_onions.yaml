@@ -1,0 +1,85 @@
+slug: lentils_and_rice_with_crispy_onions
+pack: mexmed
+cuisine: mediterranean
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 50
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - budget
+  - main
+  - no_oven
+image_prompt: A plate of mujaddara, brown lentils and rice speckled together, piled high with dark golden crispy fried onions, with a spoon of yoghurt and a cucumber salad.
+ingredients:
+  - ingredient: lentils_brown
+    qty: 200
+    unit: g
+    note_cs: nebo zelená čočka
+    note_en: or green lentils
+  - ingredient: rice_basmati
+    qty: 200
+    unit: g
+  - ingredient: onion
+    qty: 3
+    unit: ks
+    note_cs: velké
+    note_en: large
+  - ingredient: olive_oil
+    qty: 100
+    unit: ml
+  - ingredient: cumin
+    qty: 2
+    unit: lzicka
+  - ingredient: cinnamon
+    qty: 0.5
+    unit: lzicka
+  - ingredient: water
+    qty: 1.2
+    unit: l
+    note_cs: 800 ml na čočku, 400 ml na rýži
+    note_en: 800 ml for the lentils, 400 ml for the rice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Mujaddara
+  summary: Levné a syté blízkovýchodní jídlo z hnědé čočky a rýže s římským kmínem, posypané hromadou dozlatova osmažené cibule.
+  steps:
+    - text: Čočku propláchni, dej do hrnce s 800 ml vody a přiveď k varu. Vař 15 minut, dokud trochu nezměkne, ale je ještě pevná. Pak ji sceď.
+      timer_sec: 900
+    - text: Mezitím oloupej cibule a nakrájej je na tenká půlkolečka.
+    - text: V hrnci se silným dnem rozehřej olej na středním plameni a cibuli na něm smaž asi 20 minut. Často míchej, dokud není tmavě zlatá a na okrajích křupavá.
+      timer_sec: 1200
+    - text: Polovinu cibule vyndej děrovanou lžící na papírovou utěrku a osol ji. To je ozdoba navrch.
+    - text: Ke zbylé cibuli v hrnci přidej římský kmín a skořici a míchej půl minuty.
+    - text: Přidej propláchnutou rýži, scezenou čočku, 400 ml vody, lžičku soli a pepř. Přiveď k varu.
+    - text: Přikryj pokličkou a vař na nejmenším plameni 15 minut, dokud se voda nevsákne a rýže není měkká.
+      timer_sec: 900
+    - text: Odstav, nech 5 minut stát pod pokličkou a pak načechrej vidličkou.
+      timer_sec: 300
+    - text: Podávej posypané křupavou cibulí a nasekanou petrželkou.
+  tips: Cibule je na mujaddaře to nejdůležitější, nespěchej s ní; když hnědne moc rychle, ztlum plamen. Skvěle se k ní hodí bílý jogurt a okurkový salát.
+en:
+  title: Lentils and rice with crispy onions
+  summary: A cheap, filling Middle Eastern dish of brown lentils and rice with cumin, topped with a heap of golden fried onions.
+  steps:
+    - text: Rinse the lentils, put them in a pot with 800 ml of water and bring to a boil. Cook for 15 minutes, until slightly soft but still firm. Then drain them.
+      timer_sec: 900
+    - text: Meanwhile, peel the onions and slice them into thin half-moons.
+    - text: In a heavy-based pot, heat the oil over medium heat and fry the onions for about 20 minutes. Stir often, until they are deep golden and crisp at the edges.
+      timer_sec: 1200
+    - text: Lift half of the onions out with a slotted spoon onto paper towel and salt them. This is the topping.
+    - text: Add the cumin and cinnamon to the onions left in the pot and stir for half a minute.
+    - text: Add the rinsed rice, drained lentils, 400 ml of water, a teaspoon of salt and pepper. Bring to a boil.
+    - text: Cover and cook over the lowest heat for 15 minutes, until the water is absorbed and the rice is tender.
+      timer_sec: 900
+    - text: Take off the heat, leave covered for 5 minutes, then fluff with a fork.
+      timer_sec: 300
+    - text: Serve topped with the crispy onions and chopped parsley.
+  tips: The onions matter most in mujaddara, so do not rush them; if they brown too fast, turn down the heat. Plain yoghurt and a cucumber salad go great with it.

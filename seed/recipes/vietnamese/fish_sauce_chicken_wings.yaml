@@ -1,0 +1,90 @@
+slug: fish_sauce_chicken_wings
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 45
+servings: 4
+tags:
+  - main
+  - budget
+  - baking
+image_prompt: Crispy golden chicken wings glazed in a sticky caramelised fish sauce with fried garlic and sliced chili on a plate.
+ingredients:
+  - ingredient: chicken_wing
+    qty: 1
+    unit: kg
+  - ingredient: cornstarch
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: fish_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 3
+    unit: lzice
+  - ingredient: water
+    qty: 2
+    unit: lzice
+  - ingredient: garlic
+    qty: 5
+    unit: strouzek
+  - ingredient: chili_pepper
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: nakrájené na kolečka
+    note_en: sliced into rings
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: rice_jasmine
+    qty: 300
+    unit: g
+    optional: true
+    note_cs: na přílohu
+    note_en: to serve
+cs:
+  title: Kuřecí křidélka s rybí omáčkou
+  summary: Křupavá pečená křidélka obalená v lepkavé karamelové glazuře z rybí omáčky, cukru a česneku. Slaná, sladká a návyková vietnamská klasika.
+  steps:
+    - text: Předehřej troubu na 210 °C a plech vylož pečicím papírem.
+    - text: Křidélka důkladně osuš papírovou utěrkou. Čím sušší, tím křupavější budou.
+    - text: V míse je promíchej se solí, škrobem a 2 lžícemi oleje, aby byla ze všech stran tence obalená.
+    - text: Rozlož je na plech kůží nahoru s mezerami a peč 40–45 minut, v půlce je otoč. Hotová jsou, když jsou zlatohnědá, kůže je křupavá a u kosti už nejsou růžová.
+      timer_sec: 2700
+    - text: Mezitím nasekej česnek najemno. V misce smíchej rybí omáčku, cukr a vodu, ať se cukr rozpustí.
+    - text: Pár minut před koncem pečení rozehřej ve velké pánvi zbylý olej. Česnek a chilli v něm na středním ohni míchej, dokud česnek nezezlátne.
+      timer_sec: 60
+    - text: Přilij směs s rybí omáčkou a nech ji probublávat, dokud nezhoustne v lesklý sirup. Pozor, ať se nepřipálí.
+      timer_sec: 120
+    - text: Vsyp do pánve upečená křidélka a obracej je, dokud nejsou celá obalená v glazuře.
+      timer_sec: 60
+    - text: Posyp je koriandrem a podávej hned, třeba s rýží.
+  tips: Glazura se rychle zahustí a začne hořknout, takže od pánve neodcházej. Když chceš pálivější verzi, přidej druhé chilli.
+en:
+  title: Fish sauce chicken wings
+  summary: Crispy baked wings tossed in a sticky caramel glaze of fish sauce, sugar and garlic. A salty, sweet and addictive Vietnamese classic.
+  steps:
+    - text: Preheat the oven to 210 °C and line a baking tray with parchment paper.
+    - text: Pat the wings thoroughly dry with a paper towel. The drier they are, the crispier they get.
+    - text: In a bowl, toss them with the salt, cornstarch and 2 tablespoons of oil so they are thinly coated all over.
+    - text: Spread them on the tray skin side up with gaps between them and bake for 40–45 minutes, turning halfway. They are done when golden brown, the skin is crisp and there is no pink left at the bone.
+      timer_sec: 2700
+    - text: Meanwhile, finely chop the garlic. In a small bowl, mix the fish sauce, sugar and water until the sugar dissolves.
+    - text: A few minutes before the wings are done, heat the remaining oil in a large pan. Stir the garlic and chili in it over medium heat until the garlic turns golden.
+      timer_sec: 60
+    - text: Pour in the fish sauce mixture and let it bubble until it thickens into a glossy syrup. Watch it so it does not burn.
+      timer_sec: 120
+    - text: Tip the baked wings into the pan and turn them until fully coated in the glaze.
+      timer_sec: 60
+    - text: Sprinkle with coriander and serve right away, with rice if you like.
+  tips: The glaze thickens fast and turns bitter if it burns, so stay by the pan. For a hotter version, add a second chili.

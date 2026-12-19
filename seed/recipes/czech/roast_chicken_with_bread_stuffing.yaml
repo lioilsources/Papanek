@@ -1,0 +1,86 @@
+slug: roast_chicken_with_bread_stuffing
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 100
+servings: 4
+tags:
+  - main
+image_prompt: Pieces of golden roast chicken with a slice of herby bread-roll stuffing and boiled potatoes in pan juices on a plate.
+ingredients:
+  - ingredient: whole_chicken
+    qty: 1
+    unit: ks
+    note_cs: asi 1,5 kg
+    note_en: about 1.5 kg
+  - ingredient: rohlik
+    qty: 4
+    unit: ks
+    note_cs: starší
+    note_en: stale
+  - ingredient: milk
+    qty: 200
+    unit: ml
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: butter
+    qty: 80
+    unit: g
+    note_cs: 50 g do nádivky, 30 g na kuře
+    note_en: 50 g for the stuffing, 30 g for the chicken
+  - ingredient: parsley
+    qty: 1
+    unit: svazek
+  - ingredient: nutmeg
+    qty: 1
+    unit: stipka
+  - ingredient: water
+    qty: 200
+    unit: ml
+  - ingredient: potato
+    qty: 800
+    unit: g
+    optional: true
+    note_cs: vařené, k podávání
+    note_en: boiled, to serve
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Pečené kuře s nádivkou
+  summary: Celé kuře pečené dozlatova s jemnou nádivkou z rohlíků, vajec a petrželky. Sváteční nedělní oběd, který není tak těžký, jak vypadá.
+  steps:
+    - text: Předehřej troubu na 190 °C. Kuře opláchni zevnitř i zvenku, osuš ho papírovou utěrkou a osol zevnitř i zvenku.
+    - text: Rohlíky nakrájej na kostičky. Mléko rozšlehej s vejci a zalij jimi rohlíky.
+    - text: Přidej 50 g rozpuštěného másla, nasekanou petrželku, muškátový oříšek, sůl a pepř a promíchej. Nech 10 minut nasáknout.
+      timer_sec: 600
+    - text: Nádivkou volně naplň dutinu kuřete, neutlačuj ji, při pečení nabobtná. Otvor sepni párátky. Zbylou nádivku dej do vymazané zapékací misky.
+    - text: Kuře polož prsy nahoru do pekáče, potři ho 30 g rozpuštěného másla a ke dnu nalij vodu.
+    - text: Peč 50 minut, pak kuře polij výpekem. Zbylou nádivku v misce dej péct vedle.
+      timer_sec: 3000
+    - text: Peč dalších 40 minut, až je kůže zlatohnědá. Když se výpek vypeče, přilij trochu vody.
+      timer_sec: 2400
+    - text: Propíchni stehno u kosti. Kuře je hotové, když vytéká čirá šťáva a nádivka uprostřed je pevná a horká.
+    - text: Nech kuře 10 minut odpočinout, rozporcuj ho a podávej s nádivkou, bramborem a šťávou.
+      timer_sec: 600
+  tips: Teploměr ukáže jistotu, ve stehně i v nádivce musí být aspoň 75 °C. Nádivku můžeš zkusit dát pod kůži na prsou, maso zůstane šťavnatější.
+en:
+  title: Roast chicken with bread stuffing
+  summary: A whole chicken roasted until golden with a soft stuffing of bread rolls, eggs and parsley. A festive Sunday lunch that is easier than it looks.
+  steps:
+    - text: Preheat the oven to 190 °C. Rinse the chicken inside and out, pat it dry with a paper towel and salt it inside and out.
+    - text: Cut the rolls into cubes. Whisk the milk with the eggs and pour it over the rolls.
+    - text: Add 50 g of melted butter, the chopped parsley, nutmeg, salt and pepper and stir. Let it soak for 10 minutes.
+      timer_sec: 600
+    - text: Loosely fill the chicken cavity with the stuffing; do not pack it, as it swells while baking. Close the opening with toothpicks. Put the leftover stuffing in a greased baking dish.
+    - text: Place the chicken breast side up in a roasting pan, brush it with 30 g of melted butter and pour the water into the bottom.
+    - text: Roast for 50 minutes, then baste the chicken with the pan juices. Put the dish of leftover stuffing in the oven alongside.
+      timer_sec: 3000
+    - text: Roast for another 40 minutes until the skin is golden brown. If the juices dry up, add a little water.
+      timer_sec: 2400
+    - text: Pierce the thigh near the bone. The chicken is done when the juices run clear and the stuffing in the middle is firm and hot.
+    - text: Let the chicken rest for 10 minutes, carve it and serve with the stuffing, potatoes and pan juices.
+      timer_sec: 600
+  tips: A thermometer gives certainty; both the thigh and the stuffing must reach at least 75 °C. You can also push some stuffing under the breast skin to keep the meat juicier.

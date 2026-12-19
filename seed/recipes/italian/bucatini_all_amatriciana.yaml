@@ -1,0 +1,82 @@
+slug: bucatini_all_amatriciana
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - main
+  - quick
+image_prompt: A plate of thick spaghetti in red tomato sauce with crispy pork strips and grated pecorino.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+    note_cs: nejlépe bucatini (silné duté špagety)
+    note_en: ideally bucatini (thick hollow spaghetti)
+  - ingredient: pancetta
+    qty: 150
+    unit: g
+    note_cs: místo guanciale (vepřové líčko)
+    note_en: instead of guanciale (cured pork cheek)
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: loupaná, 400 g
+    note_en: peeled, 400 g
+  - ingredient: white_wine
+    qty: 50
+    unit: ml
+    optional: true
+  - ingredient: chilli_flakes
+    qty: 0.5
+    unit: lzicka
+  - ingredient: pecorino
+    qty: 60
+    unit: g
+    note_cs: nastrouhané
+    note_en: grated
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Amatriciana
+  summary: Římské těstoviny s křupavou vepřovou pancettou, rajčaty a pecorinem. Krátký seznam surovin, velká chuť.
+  steps:
+    - text: Pancettu nakrájej na proužky silné asi půl centimetru.
+    - text: Dej ji do studené pánve bez oleje a na středním ohni opékej asi 8 minut, dokud nepustí tuk a nezačne být křupavá.
+      timer_sec: 480
+    - text: Přidej chilli vločky a míchej 30 sekund.
+      timer_sec: 30
+    - text: Jestli máš víno, vlij ho a nech ho minutu vybublat.
+      timer_sec: 60
+    - text: Rajčata rozmačkej vidličkou přímo v plechovce, vlij je do pánve a vař 12 minut, dokud omáčka nezhoustne. Ochutnej a případně osol.
+      timer_sec: 720
+    - text: Mezitím uvař těstoviny v osolené vodě podle obalu doskusu, tedy aby uprostřed byly ještě lehce pevné. Odlij si hrnek vody z vaření.
+      timer_sec: 600
+    - text: Sceď je a vsyp do pánve s omáčkou. Promíchej, a když je směs moc hustá, přilij trochu vody z vaření.
+    - text: Stáhni pánev z ohně, vmíchej polovinu pecorina a zbytek posyp na talíře.
+  tips: Pancetta je slaná, proto omáčku sol až nakonec. Když seženeš guanciale, použij ho místo pancetty, je to původní verze.
+en:
+  title: Bucatini all'amatriciana
+  summary: Roman pasta with crispy pancetta, tomatoes and pecorino. A short ingredient list with big flavour.
+  steps:
+    - text: Cut the pancetta into strips about half a centimetre thick.
+    - text: Put it in a cold pan without oil and cook over medium heat for about 8 minutes, until it releases its fat and starts to crisp.
+      timer_sec: 480
+    - text: Add the chilli flakes and stir for 30 seconds.
+      timer_sec: 30
+    - text: If you are using wine, pour it in and let it bubble for a minute.
+      timer_sec: 60
+    - text: Crush the tomatoes with a fork right in the can, pour them into the pan and simmer for 12 minutes, until the sauce thickens. Taste and add salt if needed.
+      timer_sec: 720
+    - text: Meanwhile, cook the pasta in salted water until al dente, still slightly firm in the middle. Save a cup of the cooking water.
+      timer_sec: 600
+    - text: Drain it and tip it into the pan with the sauce. Toss, and if it is too thick, add a little cooking water.
+    - text: Take the pan off the heat, stir in half of the pecorino and sprinkle the rest over the plates.
+  tips: Pancetta is salty, so salt the sauce only at the end. If you can find guanciale, use it instead of pancetta; it is the original version.

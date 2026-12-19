@@ -1,0 +1,87 @@
+slug: egg_fried_rice
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - one_pot
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of golden egg fried rice with scrambled egg pieces, green peas and spring onion.
+ingredients:
+  - ingredient: rice_jasmine
+    qty: 300
+    unit: g
+    note_cs: syrová váha, uvařená den předem a vychlazená
+    note_en: uncooked weight, cooked the day before and chilled
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: green_peas
+    qty: 150
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: spring_onion
+    qty: 3
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: nasekaný
+    note_en: chopped
+  - ingredient: soy_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: rapeseed_oil
+    qty: 3
+    unit: lzice
+  - ingredient: salt
+  - ingredient: white_pepper
+    optional: true
+cs:
+  title: Smažená rýže s vejcem
+  summary: Čínská klasika z rýže od včerejška, vajec a hrášku. Rychlé jídlo, které zvládne každý.
+  steps:
+    - text: Rozšlehej vejce se špetkou soli.
+    - text: Ve woku nebo velké pánvi rozpal lžíci oleje na středně vysokém plameni.
+    - text: Vlij vejce a míchej asi minutu, dokud nezačnou tuhnout, ale budou ještě vláčná. Přendej je na talíř.
+      timer_sec: 60
+    - text: Do pánve dej zbylý olej, přidej česnek a bílou část jarní cibulky a míchej 30 sekund.
+      timer_sec: 30
+    - text: Vsyp studenou rýži a rozbij hrudky vařečkou.
+    - text: Smaž rýži na vysokém plameni asi 4 minuty za častého míchání, dokud nebude horká a zrnka se od sebe neoddělí.
+      timer_sec: 240
+    - text: Přidej hrášek a smaž ještě 2 minuty.
+      timer_sec: 120
+    - text: Vrať vejce, přilij sójovou omáčku a sezamový olej a vše promíchej.
+    - text: Ochutnej, případně dosol a opepři. Posyp zelenou částí jarní cibulky a podávej.
+  tips: Čerstvě uvařená rýže se lepí, proto ji uvař den předem a nech v lednici. Sójová omáčka je slaná, sůl přidávej až po ochutnání.
+en:
+  title: Egg fried rice
+  summary: A Chinese classic made from leftover rice, eggs and peas. A quick meal anyone can make.
+  steps:
+    - text: Beat the eggs with a pinch of salt.
+    - text: Heat a tablespoon of oil in a wok or large frying pan over medium-high heat.
+    - text: Pour in the eggs and stir for about a minute until they begin to set but are still soft. Move them to a plate.
+      timer_sec: 60
+    - text: Add the remaining oil to the pan, add the garlic and the white part of the spring onion and stir for 30 seconds.
+      timer_sec: 30
+    - text: Tip in the cold rice and break up any lumps with a spoon.
+    - text: Fry the rice over high heat for about 4 minutes, stirring often, until it is hot and the grains separate.
+      timer_sec: 240
+    - text: Add the peas and fry for 2 more minutes.
+      timer_sec: 120
+    - text: Return the eggs, pour in the soy sauce and sesame oil and mix everything.
+    - text: Taste, add salt and pepper if needed. Sprinkle with the green part of the spring onion and serve.
+  tips: Freshly cooked rice is sticky, so cook it the day before and keep it in the fridge. Soy sauce is salty, so add salt only after tasting.

@@ -1,0 +1,73 @@
+slug: egg_spread
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 10
+servings: 4
+tags:
+  - budget
+  - breakfast
+  - snack
+  - vegetarian
+  - no_oven
+image_prompt: Slices of rye bread spread thickly with pale yellow Czech egg spread and sprinkled with chopped chives on a plate.
+ingredients:
+  - ingredient: egg
+    qty: 6
+    unit: ks
+  - ingredient: butter
+    qty: 60
+    unit: g
+    note_cs: změklé
+    note_en: softened
+  - ingredient: mayonnaise
+    qty: 2
+    unit: lzice
+  - ingredient: mustard
+    qty: 1
+    unit: lzicka
+  - ingredient: onion
+    qty: 0.5
+    unit: ks
+    note_cs: malá
+    note_en: small
+  - ingredient: chives
+    qty: 1
+    unit: svazek
+  - ingredient: bread
+    qty: 8
+    unit: platek
+    note_cs: k podávání
+    note_en: to serve
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Vajíčková pomazánka
+  summary: Jemná pomazánka z vajec natvrdo s máslem, hořčicí a pažitkou. Klasika na chleba ke snídani i k večeři.
+  steps:
+    - text: Vejce dej do studené vody, přiveď k varu a vař 10 minut natvrdo.
+      timer_sec: 600
+    - text: Vejce slij, zalij studenou vodou a nech 5 minut vychladnout. Pak je oloupej.
+      timer_sec: 300
+    - text: Vejce nastrouhej najemno nebo rozmačkej vidličkou.
+    - text: Cibuli nakrájej co nejjemněji a pažitku nasekej.
+    - text: V míse vyšlehej změklé máslo s majonézou a hořčicí do hladka.
+    - text: Přidej vejce, cibuli a většinu pažitky, osol, opepři a dobře promíchej.
+    - text: Pomazánku rozetři na chleba a posyp zbytkem pažitky.
+  tips: Máslo nech předem změknout při pokojové teplotě, jinak se nespojí. V lednici vydrží pomazánka přikrytá dva dny.
+en:
+  title: Egg spread
+  summary: A smooth spread of hard-boiled eggs with butter, mustard and chives. A classic on bread for breakfast or supper.
+  steps:
+    - text: Put the eggs in cold water, bring to a boil and cook for 10 minutes until hard.
+      timer_sec: 600
+    - text: Drain the eggs, cover with cold water and let them cool for 5 minutes. Then peel them.
+      timer_sec: 300
+    - text: Grate the eggs finely or mash them with a fork.
+    - text: Chop the onion as finely as you can and chop the chives.
+    - text: In a bowl, beat the softened butter with the mayonnaise and mustard until smooth.
+    - text: Add the eggs, onion and most of the chives, season with salt and pepper and mix well.
+    - text: Spread on bread and sprinkle with the rest of the chives.
+  tips: Let the butter soften at room temperature first or it will not blend in. Covered in the fridge, the spread keeps for two days.

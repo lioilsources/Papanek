@@ -1,0 +1,54 @@
+# Balíček Mexická a středomořská, první vlna 50 jídel (10. 12. 2026). Bez jídel z free50.
+# level: 1 = zvládne každý, 2 = potřebuje trochu pozornosti, 3 = náročnější
+mexican:
+  - {cs: Kuřecí tacos, en: Chicken tacos, level: 1}
+  - {cs: Tacos s mletým hovězím, en: Ground beef tacos, level: 1}
+  - {cs: Rybí tacos, en: Fish tacos, level: 1}
+  - {cs: Vegetariánské tacos s fazolemi, en: Black bean tacos, level: 1}
+  - {cs: Enchiladas s kuřetem, en: Chicken enchiladas, level: 2}
+  - {cs: Kuřecí fajitas, en: Chicken fajitas, level: 1}
+  - {cs: Nachos se sýrem, en: Loaded nachos, level: 1}
+  - {cs: Guacamole, en: Guacamole, level: 1}
+  - {cs: Pico de gallo, en: Pico de gallo, level: 1}
+  - {cs: Mexická rýže, en: Mexican rice, level: 1}
+  - {cs: Refritos, en: Refried beans, level: 1}
+  - {cs: Huevos rancheros, en: Huevos rancheros, level: 1}
+  - {cs: Chilaquiles, en: Chilaquiles, level: 1}
+  - {cs: Tortillová polévka, en: Chicken tortilla soup, level: 1}
+  - {cs: Pozole s kuřetem, en: Chicken pozole, level: 2}
+  - {cs: Carnitas, en: Pork carnitas, level: 2}
+  - {cs: Kuře tinga, en: Chicken tinga, level: 1}
+  - {cs: Mexický kukuřičný salát, en: Mexican street corn salad, level: 1}
+  - {cs: Taco salát, en: Taco salad, level: 1}
+  - {cs: Churros, en: Churros, level: 2}
+  - {cs: Plněné papriky po mexicku, en: Mexican stuffed peppers, level: 1}
+  - {cs: Fazolové chilli, en: Vegetarian bean chili, level: 1}
+  - {cs: Burrito s fazolemi a rýží, en: Bean and rice burrito, level: 1}
+  - {cs: Snídaňové burrito, en: Breakfast burrito, level: 1}
+  - {cs: Rýžový nákyp arroz con leche, en: Arroz con leche, level: 1}
+mediterranean:
+  - {cs: Musaka, en: Moussaka, level: 3}
+  - {cs: Souvlaki s tzatziki, en: Chicken souvlaki with tzatziki, level: 1}
+  - {cs: Tzatziki, en: Tzatziki, level: 1}
+  - {cs: Spanakopita, en: Spinach and feta pie, level: 2}
+  - {cs: Řecká fazolová polévka, en: Greek white bean soup, level: 1}
+  - {cs: Avgolemono, en: Lemon chicken soup, level: 1}
+  - {cs: Pečená feta s rajčaty, en: Baked feta with tomatoes, level: 1}
+  - {cs: Gemista, en: Greek stuffed tomatoes, level: 2}
+  - {cs: Falafel, en: Falafel, level: 2}
+  - {cs: Tabbouleh, en: Tabbouleh, level: 1}
+  - {cs: Baba ganoush, en: Baba ganoush, level: 1}
+  - {cs: Fattoush, en: Fattoush salad, level: 1}
+  - {cs: Kuře s citronem a olivami, en: Chicken with lemon and olives, level: 1}
+  - {cs: Kofta s jogurtovou omáčkou, en: Lamb kofta with yogurt sauce, level: 1}
+  - {cs: Kuskus s kuřetem a meruňkami, en: Chicken tagine with apricots, level: 2}
+  - {cs: Mujaddara, en: Lentils and rice with crispy onions, level: 1}
+  - {cs: Paella s kuřetem, en: Chicken paella, level: 2}
+  - {cs: Tortilla española, en: Spanish omelette, level: 2}
+  - {cs: Gazpacho, en: Gazpacho, level: 1}
+  - {cs: Patatas bravas, en: Patatas bravas, level: 1}
+  - {cs: Krevety s česnekem po španělsku, en: Gambas al ajillo, level: 1}
+  - {cs: Ratatouille, en: Ratatouille, level: 1}
+  - {cs: Pečená ryba s fenyklem, en: Baked fish with fennel, level: 1}
+  - {cs: Čočkový salát s fetou, en: Lentil salad with feta, level: 1}
+  - {cs: Pita s halloumi, en: Halloumi pita, level: 1}

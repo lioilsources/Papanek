@@ -1,0 +1,111 @@
+slug: mexican_stuffed_peppers
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 50
+servings: 4
+tags:
+  - main
+  - baking
+image_prompt: A plate with two halved bell peppers stuffed with spiced beef, rice, black beans and corn, topped with bubbling melted cheddar and cilantro.
+ingredients:
+  - ingredient: bell_pepper
+    qty: 4
+    unit: ks
+    note_cs: velké
+    note_en: large
+  - ingredient: rice_white
+    qty: 100
+    unit: g
+  - ingredient: water
+    qty: 200
+    unit: ml
+  - ingredient: ground_beef
+    qty: 400
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: chilli_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: smoked_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: beans_black_canned
+    qty: 0.5
+    unit: plechovka
+    note_cs: propláchnuté
+    note_en: rinsed
+  - ingredient: canned_corn
+    qty: 0.5
+    unit: plechovka
+    note_cs: scezená
+    note_en: drained
+  - ingredient: cheddar
+    qty: 120
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Plněné papriky po mexicku
+  summary: Půlky paprik plněné kořeněným mletým hovězím, rýží, fazolemi a kukuřicí, zapečené s čedarem.
+  steps:
+    - text: Rýži propláchni, dej ji do hrnce s vodou a špetkou soli, přiveď k varu a pod pokličkou vař na mírném plameni 15 minut.
+      timer_sec: 900
+    - text: Předehřej troubu na 190 °C. Papriky podélně rozpul, vyřízni semínka a polož je do zapékací mísy řezem nahoru.
+    - text: Cibuli nakrájej na kostičky a česnek prolis. Na pánvi rozehřej olej a cibuli na něm smaž 4 minuty, dokud nezměkne.
+      timer_sec: 240
+    - text: Přidej maso, rozdrob ho vařečkou a smaž asi 7 minut, dokud není celé hnědé, bez růžových kousků.
+      timer_sec: 420
+    - text: Přidej česnek, římský kmín, chilli a uzenou papriku a půl minuty míchej. Pak přidej polovinu rajčat a vař 3 minuty.
+      timer_sec: 180
+    - text: Vmíchej uvařenou rýži, fazole a kukuřici, osol a opepři.
+    - text: Náplní pevně naplň půlky paprik. Zbylá rajčata nalij do mísy kolem paprik.
+    - text: Mísu zakryj alobalem a peč 25 minut, dokud papriky nezměknou.
+      timer_sec: 1500
+    - text: Sundej alobal, posyp papriky sýrem a peč dalších 10 minut, dokud se sýr nerozpustí a nezačne zlátnout.
+      timer_sec: 600
+    - text: Posyp koriandrem a podávej.
+  tips: Papriky by se v míse měly opírat jedna o druhou, aby se nepřevrhly. Masovou náplň můžeš nahradit dvojnásobkem fazolí a vznikne vegetariánská verze.
+en:
+  title: Mexican stuffed peppers
+  summary: Pepper halves stuffed with spiced ground beef, rice, beans and corn, baked with cheddar.
+  steps:
+    - text: Rinse the rice, put it in a pot with the water and a pinch of salt, bring to a boil and cook covered over low heat for 15 minutes.
+      timer_sec: 900
+    - text: Preheat the oven to 190 °C. Halve the peppers lengthwise, cut out the seeds and lay them in a baking dish cut side up.
+    - text: Dice the onion and crush the garlic. Heat the oil in a pan and fry the onion for 4 minutes, until soft.
+      timer_sec: 240
+    - text: Add the beef, break it up with a wooden spoon and fry for about 7 minutes, until it is all brown with no pink bits.
+      timer_sec: 420
+    - text: Add the garlic, cumin, chilli powder and smoked paprika and stir for half a minute. Then add half of the tomatoes and cook for 3 minutes.
+      timer_sec: 180
+    - text: Stir in the cooked rice, beans and corn and season with salt and pepper.
+    - text: Pack the filling firmly into the pepper halves. Pour the rest of the tomatoes into the dish around the peppers.
+    - text: Cover the dish with foil and bake for 25 minutes, until the peppers are soft.
+      timer_sec: 1500
+    - text: Remove the foil, sprinkle the peppers with cheese and bake for another 10 minutes, until the cheese melts and starts to brown.
+      timer_sec: 600
+    - text: Sprinkle with cilantro and serve.
+  tips: The peppers should lean against each other in the dish so they do not tip over. Swap the meat for double the beans to make it vegetarian.

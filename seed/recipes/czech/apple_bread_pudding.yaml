@@ -1,0 +1,85 @@
+slug: apple_bread_pudding
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 40
+servings: 4
+tags:
+  - dessert
+  - kids
+  - budget
+  - baking
+  - vegetarian
+image_prompt: A golden square of apple bread pudding with layers of soaked bread rolls and cinnamon apples on a plate.
+ingredients:
+  - ingredient: rohlik
+    qty: 8
+    unit: ks
+    note_cs: nejlépe den staré
+    note_en: preferably a day old
+  - ingredient: milk
+    qty: 400
+    unit: ml
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: sugar
+    qty: 60
+    unit: g
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+  - ingredient: apple
+    qty: 4
+    unit: ks
+  - ingredient: cinnamon
+    qty: 1
+    unit: lzicka
+  - ingredient: raisins
+    qty: 40
+    unit: g
+    optional: true
+  - ingredient: butter
+    qty: 40
+    unit: g
+    note_cs: na vymazání a na povrch
+    note_en: for greasing and for the top
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Žemlovka s jablky
+  summary: Vrstvy rohlíků namočených ve sladkém mléce a jablek se skořicí, upečené dozlatova. Levný a vděčný dezert, který chutná i dětem.
+  steps:
+    - text: Předehřej troubu na 180 °C a zapékací mísu vymaž máslem.
+    - text: Rohlíky nakrájej na tenká kolečka a dej je do velké mísy.
+    - text: V jiné míse rozšlehej vejce s mlékem, polovinou cukru, vanilkovým cukrem a špetkou soli.
+    - text: Směsí zalij rohlíky, promíchej a nech 10 minut nasáknout.
+      timer_sec: 600
+    - text: Jablka oloupej, vykroj jádřince a nastrouhej je nahrubo. Smíchej je se zbytkem cukru, skořicí a rozinkami.
+    - text: Do mísy dej třetinu rohlíků, na ně polovinu jablek, pak další třetinu rohlíků, zbytek jablek a navrch poslední rohlíky.
+    - text: Povrch poklaď kousky másla a zbytek mléčné směsi z mísy nalij navrch.
+    - text: Peč asi 40 minut. Hotová je, když je povrch zlatohnědý a křupavý a uprostřed už neteče tekutina.
+      timer_sec: 2400
+    - text: Nech žemlovku 10 minut odpočinout, ať se dá krájet, a podávej teplou.
+      timer_sec: 600
+  tips: Nejlepší je z rohlíků starých den nebo dva, čerstvé se rozmočí na kaši. Kdo má rád sníh, ušlehej bílky s cukrem a posledních 10 minut je peč navrchu.
+en:
+  title: Apple bread pudding
+  summary: Layers of bread rolls soaked in sweet milk and cinnamon apples, baked until golden. A cheap, crowd-pleasing dessert that kids love too.
+  steps:
+    - text: Preheat the oven to 180 °C and grease a baking dish with butter.
+    - text: Slice the bread rolls into thin rounds and put them in a large bowl.
+    - text: In another bowl, whisk the eggs with the milk, half the sugar, the vanilla sugar and a pinch of salt.
+    - text: Pour the mixture over the rolls, stir and let them soak for 10 minutes.
+      timer_sec: 600
+    - text: Peel the apples, cut out the cores and grate them coarsely. Mix them with the rest of the sugar, the cinnamon and the raisins.
+    - text: Put a third of the rolls in the dish, then half the apples, another third of the rolls, the rest of the apples and the last rolls on top.
+    - text: Dot the top with butter and pour the leftover milk mixture from the bowl over it.
+    - text: Bake for about 40 minutes. It is done when the top is golden brown and crisp and no liquid runs out in the middle.
+      timer_sec: 2400
+    - text: Let it rest for 10 minutes so it slices well, and serve warm.
+      timer_sec: 600
+  tips: Rolls a day or two old work best; fresh ones turn to mush. If you like meringue, whip the egg whites with sugar and bake them on top for the last 10 minutes.

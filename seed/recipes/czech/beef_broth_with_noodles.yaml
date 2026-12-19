@@ -1,0 +1,92 @@
+slug: beef_broth_with_noodles
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 180
+servings: 4
+tags:
+  - soup
+  - one_pot
+image_prompt: A bowl of clear golden beef broth with thin noodles, carrot slices, pieces of beef and chopped parsley.
+ingredients:
+  - ingredient: beef_shank
+    qty: 500
+    unit: g
+  - ingredient: beef_bones
+    qty: 500
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: neloupaná, rozpůlená
+    note_en: unpeeled, halved
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+  - ingredient: parsley_root
+    qty: 1
+    unit: ks
+  - ingredient: celeriac
+    qty: 100
+    unit: g
+  - ingredient: black_pepper
+    qty: 10
+    unit: ks
+    note_cs: celá zrnka
+    note_en: whole peppercorns
+  - ingredient: allspice
+    qty: 3
+    unit: ks
+    note_cs: celé kuličky
+    note_en: whole berries
+  - ingredient: bay_leaf
+    qty: 2
+    unit: ks
+  - ingredient: water
+    qty: 3
+    unit: l
+  - ingredient: soup_noodles
+    qty: 100
+    unit: g
+  - ingredient: parsley
+    qty: 1
+    unit: hrst
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+cs:
+  title: Hovězí vývar s nudlemi
+  summary: Čirý hovězí vývar z kližky a kostí s kořenovou zeleninou a tenkými nudlemi. Chce hlavně čas, práce je s ním málo.
+  steps:
+    - text: Maso a kosti opláchni, dej je do velkého hrnce a zalij 3 litry studené vody.
+    - text: Rozpůlenou cibuli polož řeznou stranou na suchou pánev a opékej 5 minut, až je spodek tmavě hnědý. Vývar díky tomu dostane zlatou barvu.
+      timer_sec: 300
+    - text: Hrnec dej na střední oheň. Než se voda začne vařit, vystoupá na hladinu šedá pěna, tu sbírej lžící.
+    - text: Přidej cibuli, pepř, nové koření a bobkový list. Stáhni plamen, aby vývar jen lehce probublával, a vař pod pootevřenou pokličkou 2 hodiny.
+      timer_sec: 7200
+    - text: Mrkev, petržel a celer oloupej a vcelku je přidej do vývaru. Osol a vař další hodinu. Maso je hotové, když se dá snadno propíchnout vidličkou.
+      timer_sec: 3600
+    - text: Vývar sceď přes jemné sítko do čistého hrnce. Maso nakrájej na kousky, mrkev na kolečka, ostatní zeleninu a kosti vyhoď.
+    - text: Nudle uvař zvlášť v osolené vodě podle návodu na obalu a sceď je, jinak by vývar zakalily.
+      timer_sec: 300
+    - text: Do talířů rozděl nudle, maso a mrkev, zalij horkým vývarem a posyp petrželkou.
+  tips: Vývar nikdy nenech prudce vařit, zakalil by se. Zbylý vývar zamraz, hodí se do omáček i rizota.
+en:
+  title: Beef broth with noodles
+  summary: A clear beef broth made from shank and bones with root vegetables and thin noodles. It mostly needs time, not work.
+  steps:
+    - text: Rinse the meat and bones, put them in a large pot and cover with 3 litres of cold water.
+    - text: Place the halved onion cut side down in a dry pan and cook for 5 minutes until the bottom is dark brown. This gives the broth a golden colour.
+      timer_sec: 300
+    - text: Put the pot over medium heat. Before the water boils, grey foam rises to the surface; skim it off with a spoon.
+    - text: Add the onion, peppercorns, allspice and bay leaves. Lower the heat so the broth only bubbles gently and simmer with the lid ajar for 2 hours.
+      timer_sec: 7200
+    - text: Peel the carrots, parsley root and celeriac and add them whole to the broth. Salt and simmer for another hour. The meat is done when a fork goes in easily.
+      timer_sec: 3600
+    - text: Strain the broth through a fine sieve into a clean pot. Cut the meat into pieces and the carrots into rounds; discard the other vegetables and the bones.
+    - text: Cook the noodles separately in salted water according to the packet and drain them, otherwise they would cloud the broth.
+      timer_sec: 300
+    - text: Divide the noodles, meat and carrot between bowls, pour over the hot broth and sprinkle with parsley.
+  tips: Never let the broth boil hard or it will turn cloudy. Freeze leftover broth; it is great for sauces and risotto.

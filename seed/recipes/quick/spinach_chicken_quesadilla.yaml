@@ -1,0 +1,82 @@
+slug: spinach_chicken_quesadilla
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+image_prompt: Golden crispy chicken and spinach quesadillas with melted cheese, cut into triangles on a plate with lime wedges.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+    note_cs: nakrájená na malé kostičky
+    note_en: cut into small cubes
+  - ingredient: spinach
+    qty: 200
+    unit: g
+    note_cs: čerstvý
+    note_en: fresh
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: tortilla_wheat
+    qty: 8
+    unit: ks
+  - ingredient: cheddar
+    qty: 200
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: sweet_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: lime
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: nakrájená na měsíčky
+    note_en: cut into wedges
+cs:
+  title: Kuřecí quesadilla se špenátem
+  summary: Opečené tortilly plněné kuřetem, špenátem a rozpuštěným sýrem. Rychlá večeře, která se jí rukama.
+  steps:
+    - text: Kuřecí kostičky osol, opepři a posyp paprikou.
+    - text: Na pánvi rozehřej olej a kuře opékej na středním plameni 6–7 minut, dokud není zlatavé a uvnitř bílé, bez růžové barvy.
+      timer_sec: 420
+    - text: Přidej česnek a špenát a míchej asi 2 minuty, dokud špenát nezvadne.
+      timer_sec: 120
+    - text: Náplň přendej do misky a pánev vytři papírovou utěrkou.
+    - text: Na suchou pánev na středním plameni polož tortillu a jednu její polovinu posyp trochou sýra.
+    - text: Na sýr dej osminu náplně, posyp ještě trochou sýra a druhou polovinu tortilly přelož přes náplň. Lehce přimáčkni.
+    - text: Opékej asi 2 minuty z každé strany, dokud tortilla není zlatavá a sýr uvnitř rozpuštěný.
+      timer_sec: 240
+    - text: Stejně připrav zbylé quesadilly. Nakrájej je na trojúhelníky a podávej s limetkou.
+  tips: Sýr dávej pod i nad náplň, slepí quesadillu dohromady. Hotové quesadilly drž v teple v troubě na 80 °C, než dopečeš ostatní.
+en:
+  title: Spinach chicken quesadilla
+  summary: Toasted tortillas filled with chicken, spinach and melted cheese. A quick dinner you eat with your hands.
+  steps:
+    - text: Season the chicken cubes with salt, pepper and paprika.
+    - text: Heat the oil in a pan and fry the chicken over medium heat for 6–7 minutes, until golden and white inside with no pink.
+      timer_sec: 420
+    - text: Add the garlic and spinach and stir for about 2 minutes, until the spinach wilts.
+      timer_sec: 120
+    - text: Move the filling to a bowl and wipe out the pan with a paper towel.
+    - text: Put a tortilla in the dry pan over medium heat and sprinkle a little cheese over one half.
+    - text: Add an eighth of the filling, sprinkle with a little more cheese and fold the other half of the tortilla over the filling. Press lightly.
+    - text: Toast for about 2 minutes on each side, until the tortilla is golden and the cheese inside has melted.
+      timer_sec: 240
+    - text: Make the remaining quesadillas the same way. Cut them into triangles and serve with lime.
+  tips: Put cheese both under and over the filling; it glues the quesadilla together. Keep the finished quesadillas warm in the oven at 80 °C while you make the rest.

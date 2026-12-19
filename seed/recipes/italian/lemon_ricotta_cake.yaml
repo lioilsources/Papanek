@@ -1,0 +1,80 @@
+slug: lemon_ricotta_cake
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 45
+servings: 8
+tags:
+  - dessert
+  - baking
+  - vegetarian
+image_prompt: A slice of moist golden lemon ricotta cake dusted with powdered sugar on a plate.
+ingredients:
+  - ingredient: ricotta
+    qty: 250
+    unit: g
+  - ingredient: butter
+    qty: 100
+    unit: g
+    note_cs: rozpuštěné a vychladlé, plus na vymazání formy
+    note_en: melted and cooled, plus extra for the tin
+  - ingredient: sugar
+    qty: 150
+    unit: g
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: lemon
+    qty: 2
+    unit: ks
+    note_cs: nastrouhaná kůra a šťáva z jednoho
+    note_en: zest of both, juice of one
+  - ingredient: flour_plain
+    qty: 180
+    unit: g
+  - ingredient: baking_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: powdered_sugar
+    qty: 1
+    unit: lzice
+    optional: true
+    note_cs: na posypání
+    note_en: for dusting
+cs:
+  title: Citronový koláč s ricottou
+  summary: Vláčný italský koláč s ricottou a citronovou kůrou. Vše se jen smíchá v jedné míse.
+  steps:
+    - text: Předehřej troubu na 175 °C. Dortovou formu o průměru 22 cm vymaž máslem a dno vylož pečicím papírem.
+    - text: Citrony omyj horkou vodou, nastrouhej z nich kůru a z jednoho vymačkej šťávu.
+    - text: V míse metličkou prošlehej vejce s cukrem asi 2 minuty, dokud nezesvětlí.
+    - text: Vmíchej ricottu, rozpuštěné máslo, citronovou kůru a šťávu, aby byla hmota hladká.
+    - text: Přisyp mouku smíchanou s kypřicím práškem a solí a míchej jen tak dlouho, než zmizí suchá mouka.
+    - text: Těsto vlij do formy a uhlaď povrch.
+    - text: Peč 40–45 minut. Hotový je, když je zlatý a špejle zapíchnutá doprostřed vyjde suchá.
+      timer_sec: 2700
+    - text: Nech koláč 15 minut ve formě, pak ho vyndej na mřížku a nech úplně vychladnout.
+      timer_sec: 900
+    - text: Před podáváním ho posyp moučkovým cukrem.
+  tips: Když je ricotta hodně vodnatá, nech ji předem 15 minut okapat na sítku. Koláč je druhý den ještě vláčnější.
+en:
+  title: Lemon ricotta cake
+  summary: A moist Italian cake with ricotta and lemon zest. Everything is simply mixed in one bowl.
+  steps:
+    - text: Preheat the oven to 175 °C. Grease a 22 cm round cake tin with butter and line the base with parchment paper.
+    - text: Wash the lemons in hot water, grate the zest of both and squeeze the juice of one.
+    - text: In a bowl, whisk the eggs with the sugar for about 2 minutes until pale.
+    - text: Stir in the ricotta, melted butter, lemon zest and juice until smooth.
+    - text: Add the flour mixed with the baking powder and salt and stir only until no dry flour is left.
+    - text: Pour the batter into the tin and smooth the top.
+    - text: Bake for 40–45 minutes. It is done when golden and a skewer pushed into the middle comes out dry.
+      timer_sec: 2700
+    - text: Leave the cake in the tin for 15 minutes, then turn it out onto a rack to cool completely.
+      timer_sec: 900
+    - text: Dust it with powdered sugar before serving.
+  tips: If the ricotta is very watery, let it drain in a sieve for 15 minutes first. The cake is even moister the next day.

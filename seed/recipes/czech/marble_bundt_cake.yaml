@@ -1,0 +1,91 @@
+slug: marble_bundt_cake
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 50
+servings: 12
+tags:
+  - baking
+  - dessert
+  - vegetarian
+  - kids
+image_prompt: A slice of marble bundt cake with light and cocoa swirls, dusted with powdered sugar, on a plate.
+ingredients:
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: sugar
+    qty: 200
+    unit: g
+  - ingredient: vanilla_sugar
+    qty: 1
+    unit: balicek
+  - ingredient: sunflower_oil
+    qty: 120
+    unit: ml
+  - ingredient: milk
+    qty: 200
+    unit: ml
+  - ingredient: flour_semi
+    qty: 300
+    unit: g
+  - ingredient: baking_powder
+    qty: 1
+    unit: balicek
+  - ingredient: cocoa_powder
+    qty: 2
+    unit: lzice
+  - ingredient: butter
+    qty: 10
+    unit: g
+    note_cs: na vymazání formy
+    note_en: for greasing the tin
+  - ingredient: breadcrumbs
+    qty: 2
+    unit: lzice
+    note_cs: na vysypání formy
+    note_en: for dusting the tin
+  - ingredient: powdered_sugar
+    qty: 1
+    unit: lzice
+    note_cs: na posypání
+    note_en: for dusting
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Bábovka
+  summary: Vláčná mramorová bábovka ze světlého a kakaového těsta. Nedělní klasika ke kávě, kterou zvládneš na první pokus.
+  steps:
+    - text: Předehřej troubu na 170 °C. Formu na bábovku vymaž máslem a vysyp strouhankou, aby se těsto nepřichytilo.
+    - text: Vejce, cukr, vanilkový cukr a sůl šlehej mixérem asi 5 minut, až je směs světlá a hustá.
+      timer_sec: 300
+    - text: Za stálého šlehání pomalu přilévej olej a pak mléko.
+    - text: Mouku smíchej s kypřicím práškem a vařečkou ji vmíchej do těsta jen tak, aby nebyly hrudky.
+    - text: Asi třetinu těsta dej do jiné mísy a vmíchej do ní kakao.
+    - text: Do formy nalij polovinu světlého těsta, na něj kakaové a navrch zbytek světlého. Vidličkou těsto párkrát krouživě promíchej, vznikne mramor.
+    - text: Peč asi 50 minut. Hotová je, když špejle zapíchnutá doprostřed vyjde suchá.
+      timer_sec: 3000
+    - text: Nech bábovku 10 minut ve formě, pak ji vyklop na mřížku.
+      timer_sec: 600
+    - text: Po vychladnutí ji posyp moučkovým cukrem.
+  tips: Prvních 30 minut troubu neotvírej, bábovka by mohla spadnout. Když povrch tmavne moc rychle, přikryj ji alobalem.
+en:
+  title: Marble bundt cake
+  summary: A soft marble bundt cake of plain and cocoa batter. A Sunday classic with coffee that you can nail on the first try.
+  steps:
+    - text: Preheat the oven to 170 °C. Grease the bundt tin with butter and dust it with breadcrumbs so the batter does not stick.
+    - text: Beat the eggs, sugar, vanilla sugar and salt with a mixer for about 5 minutes until pale and thick.
+      timer_sec: 300
+    - text: Keep beating while you slowly pour in the oil and then the milk.
+    - text: Mix the flour with the baking powder and stir it into the batter with a wooden spoon just until there are no lumps.
+    - text: Put about a third of the batter in another bowl and stir in the cocoa.
+    - text: Pour half the plain batter into the tin, then the cocoa batter and the rest of the plain batter on top. Swirl a fork through it a few times to make a marble pattern.
+    - text: Bake for about 50 minutes. It is done when a skewer pushed into the middle comes out dry.
+      timer_sec: 3000
+    - text: Leave the cake in the tin for 10 minutes, then turn it out onto a rack.
+      timer_sec: 600
+    - text: Once cool, dust it with powdered sugar.
+  tips: Do not open the oven for the first 30 minutes or the cake may sink. If the top darkens too fast, cover it with foil.

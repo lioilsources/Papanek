@@ -1,0 +1,95 @@
+slug: beef_and_broccoli
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 10
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of thin beef strips and bright green broccoli florets in a glossy brown sauce, served with white rice.
+ingredients:
+  - ingredient: beef_sirloin
+    qty: 500
+    unit: g
+    note_cs: nakrájený napříč vláken na tenké plátky
+    note_en: thinly sliced across the grain
+  - ingredient: broccoli
+    qty: 1
+    unit: hlava
+    note_cs: rozebraná na menší růžičky
+    note_en: cut into small florets
+  - ingredient: soy_sauce
+    qty: 3
+    unit: lzice
+    note_cs: 1 na maso, 2 do omáčky
+    note_en: 1 for the beef, 2 for the sauce
+  - ingredient: oyster_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: cornstarch
+    qty: 4
+    unit: lzicka
+    note_cs: 3 na maso, 1 do omáčky
+    note_en: 3 for the beef, 1 for the sauce
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: water
+    qty: 120
+    unit: ml
+    note_cs: 60 ml do omáčky, 60 ml na brokolici
+    note_en: 60 ml for the sauce, 60 ml for the broccoli
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: nasekaný
+    note_en: chopped
+  - ingredient: fresh_ginger
+    qty: 1
+    unit: lzicka
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: sesame_oil
+    qty: 1
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 2
+    unit: lzice
+cs:
+  title: Hovězí s brokolicí
+  summary: Čínská klasika z tenkých plátků hovězího a křupavé brokolice v lesklé ústřicové omáčce. Hotová za půl hodiny.
+  steps:
+    - text: Maso smíchej se lžící sójové omáčky a 3 lžičkami škrobu a nech 10 minut odležet.
+      timer_sec: 600
+    - text: V misce smíchej zbylou sójovou omáčku, ústřicovou omáčku, cukr, 60 ml vody a lžičku škrobu.
+    - text: Ve woku nebo velké pánvi rozpal lžíci oleje na vysokém plameni. Opékej maso v jedné vrstvě asi 2 minuty, až zhnědne a nebude růžové. Dej ho stranou.
+      timer_sec: 120
+    - text: Do pánve dej brokolici a 60 ml vody, přikryj a nech 3 minuty dusit, až brokolice zjasní a trochu změkne.
+      timer_sec: 180
+    - text: Odkryj, přidej zbylý olej, česnek a zázvor a míchej 30 sekund.
+      timer_sec: 30
+    - text: Omáčku v misce promíchej a vlij do pánve. Vrať maso a míchej asi minutu, než omáčka zhoustne a zleskne se.
+      timer_sec: 60
+    - text: Pokap sezamovým olejem a hned podávej s rýží.
+  tips: Maso krájej napříč vláken, bude měkčí. Krátce ho předem zamraz, nakrájíš ho tenčeji.
+en:
+  title: Beef and broccoli
+  summary: A Chinese classic of thin beef slices and crisp broccoli in a glossy oyster sauce. Ready in half an hour.
+  steps:
+    - text: Mix the beef with a tablespoon of soy sauce and 3 teaspoons of cornstarch and leave for 10 minutes.
+      timer_sec: 600
+    - text: In a bowl, mix the remaining soy sauce, the oyster sauce, sugar, 60 ml of water and a teaspoon of cornstarch.
+    - text: Heat a tablespoon of oil in a wok or large frying pan over high heat. Fry the beef in a single layer for about 2 minutes until browned and no longer pink. Set aside.
+      timer_sec: 120
+    - text: Add the broccoli and 60 ml of water to the pan, cover and steam for 3 minutes until the broccoli turns bright green and softens a little.
+      timer_sec: 180
+    - text: Uncover, add the remaining oil, the garlic and ginger and stir for 30 seconds.
+      timer_sec: 30
+    - text: Stir the sauce in the bowl and pour it into the pan. Return the beef and stir for about a minute until the sauce thickens and turns glossy.
+      timer_sec: 60
+    - text: Drizzle with sesame oil and serve straight away with rice.
+  tips: Slice the beef across the grain so it is more tender. Freezing it briefly first makes thin slicing easier.

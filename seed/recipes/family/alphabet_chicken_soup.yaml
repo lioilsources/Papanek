@@ -1,0 +1,78 @@
+slug: alphabet_chicken_soup
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - soup
+  - main
+  - kids
+image_prompt: A bowl of clear golden chicken soup with alphabet pasta, small pieces of chicken, carrot slices and chopped parsley.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 300
+    unit: g
+  - ingredient: chicken_stock
+    qty: 1.2
+    unit: l
+  - ingredient: carrot
+    qty: 2
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced into rounds
+  - ingredient: celery
+    qty: 1
+    unit: stonek
+    note_cs: nakrájený na kousky
+    note_en: chopped
+  - ingredient: pasta
+    qty: 80
+    unit: g
+    note_cs: polévková písmenka
+    note_en: alphabet soup pasta
+  - ingredient: salt
+  - ingredient: black_pepper
+    optional: true
+  - ingredient: parsley
+    qty: 2
+    unit: lzice
+    optional: true
+    note_cs: nasekaná, na posypání
+    note_en: chopped, for garnish
+cs:
+  title: Kuřecí polévka s písmenky
+  summary: Jednoduchá polévka s kuřecím masem, mrkví a písmenky, kterou děti rády loví lžící. Hotová je za půl hodiny.
+  steps:
+    - text: Do hrnce nalij vývar a přiveď ho k varu.
+    - text: Vlož do vývaru celá kuřecí prsa, stáhni plamen na mírný a lžící sbírej pěnu, která se objeví na hladině.
+    - text: Vař prsa pod pokličkou 15 minut. Maso je hotové, když je po rozkrojení v nejsilnějším místě celé bílé, bez růžové barvy.
+      timer_sec: 900
+    - text: Prsa vytáhni na prkénko a nech je chvíli vychladnout.
+    - text: Do vývaru přidej mrkev a celer a vař 10 minut, dokud mrkev nezměkne.
+      timer_sec: 600
+    - text: Mezitím maso natrhej vidličkou nebo nakrájej na malé kousky.
+    - text: Do polévky vsyp písmenka a vař je podle návodu na obalu, obvykle 5 minut. Občas zamíchej, aby se nepřilepila ke dnu.
+      timer_sec: 300
+    - text: Vrať maso do polévky, osol a podle chuti opepři.
+    - text: Nalij polévku do talířů a posyp petrželkou.
+  tips: Písmenka v polévce dál nasávají vývar, proto je na druhý den přidej spíš čerstvě uvařená zvlášť. Místo prsou můžeš použít kuřecí stehna bez kosti, budou šťavnatější; vař je o 5 minut déle.
+en:
+  title: Alphabet chicken soup
+  summary: A simple soup with chicken, carrot and alphabet pasta that kids love fishing out with a spoon. Ready in half an hour.
+  steps:
+    - text: Pour the stock into a pot and bring it to a boil.
+    - text: Add the whole chicken breasts, turn the heat down to low and skim off the foam that rises to the surface with a spoon.
+    - text: Simmer the breasts covered for 15 minutes. The chicken is done when it is completely white at its thickest point, with no pink left.
+      timer_sec: 900
+    - text: Lift the breasts out onto a board and let them cool a little.
+    - text: Add the carrot and celery to the stock and cook for 10 minutes until the carrot is soft.
+      timer_sec: 600
+    - text: Meanwhile, shred the chicken with a fork or cut it into small pieces.
+    - text: Add the alphabet pasta and cook it according to the packet, usually 5 minutes. Stir now and then so it does not stick to the bottom.
+      timer_sec: 300
+    - text: Return the chicken to the soup, season with salt and with pepper to taste.
+    - text: Ladle the soup into bowls and sprinkle with parsley.
+  tips: The pasta keeps soaking up the stock, so for leftovers the next day it is better to cook fresh pasta separately. You can use boneless chicken thighs instead of breasts for juicier meat; simmer them 5 minutes longer.

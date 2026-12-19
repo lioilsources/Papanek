@@ -1,0 +1,60 @@
+slug: ham_and_cheese_baguette
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 8
+servings: 4
+tags:
+  - quick
+  - snack
+  - kids
+image_prompt: Pieces of a toasted baguette filled with ham and melted cheese on a white plate.
+ingredients:
+  - ingredient: baguette
+    qty: 2
+    unit: ks
+  - ingredient: ham
+    qty: 200
+    unit: g
+    note_cs: plátková
+    note_en: sliced
+  - ingredient: eidam
+    qty: 150
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: butter
+    qty: 30
+    unit: g
+    note_cs: změklé
+    note_en: softened
+cs:
+  title: Bageta se sýrem a šunkou
+  summary: Teplá bageta se šunkou a roztaveným sýrem. Rychlá svačina nebo večeře za čtvrt hodiny.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Bagety rozkroj podélně napůl a vnitřní strany tence namaž máslem.
+    - text: Na spodní poloviny rovnoměrně rozlož plátky šunky.
+    - text: Šunku posyp nastrouhaným sýrem.
+    - text: Přiklop horními polovinami a bagety přendej na plech.
+    - text: Peč 6–8 minut, dokud se sýr nerozpustí a bageta není zlatavá a křupavá.
+      timer_sec: 480
+    - text: Bagety vyndej, nech je minutu zchladnout a nakrájej každou na dva až tři kusy.
+      timer_sec: 60
+  tips: Místo eidamu se hodí jakýkoli dobře tavitelný sýr, třeba gouda nebo ementál. Na šunku můžeš přidat plátky rajčete nebo okurky.
+en:
+  title: Ham and cheese baguette
+  summary: A warm baguette with ham and melted cheese. A quick snack or dinner in fifteen minutes.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Cut the baguettes in half lengthwise and thinly butter the cut sides.
+    - text: Lay the ham slices evenly over the bottom halves.
+    - text: Sprinkle the grated cheese over the ham.
+    - text: Cover with the top halves and move the baguettes to the tray.
+    - text: Bake for 6–8 minutes, until the cheese melts and the baguette is golden and crisp.
+      timer_sec: 480
+    - text: Take the baguettes out, let them cool for a minute and cut each into two or three pieces.
+      timer_sec: 60
+  tips: Any good melting cheese works instead of Edam, such as Gouda or Emmental. You can add slices of tomato or pickle on top of the ham.

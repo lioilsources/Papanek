@@ -1,0 +1,90 @@
+slug: broccoli_cheddar_soup
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - quick
+  - soup
+  - vegetarian
+  - one_pot
+image_prompt: A bowl of thick creamy broccoli cheddar soup topped with grated cheddar and a few small broccoli florets.
+ingredients:
+  - ingredient: broccoli
+    qty: 500
+    unit: g
+    note_cs: rozdělená na růžičky
+    note_en: cut into florets
+  - ingredient: potato
+    qty: 200
+    unit: g
+    note_cs: oloupané a nakrájené na kostičky
+    note_en: peeled and diced
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: nakrájená najemno
+    note_en: finely chopped
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+    note_cs: prolisovaný
+    note_en: crushed
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: water
+    qty: 800
+    unit: ml
+  - ingredient: stock_cube
+    qty: 1
+    unit: kostka
+    note_cs: zeleninový
+    note_en: vegetable
+  - ingredient: cooking_cream
+    qty: 200
+    unit: ml
+  - ingredient: cheddar
+    qty: 150
+    unit: g
+    note_cs: nastrouhaný nahrubo
+    note_en: coarsely grated
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Brokolicová polévka
+  summary: Krémová polévka z brokolice a brambor zjemněná smetanou a rozpuštěným čedarem. Hotová za půl hodiny.
+  steps:
+    - text: V hrnci rozpusť máslo a na středním plameni na něm asi 5 minut smaž cibuli, dokud nezesklovatí.
+      timer_sec: 300
+    - text: Přidej česnek a míchej asi 30 sekund, až začne vonět.
+      timer_sec: 30
+    - text: Přidej brambory a růžičky brokolice.
+    - text: Zalij vodou, rozdrob do ní bujon a přiveď k varu.
+    - text: Stáhni plamen, přikryj pokličkou a vař asi 15 minut, dokud brambory nejsou úplně měkké.
+      timer_sec: 900
+    - text: Hrnec stáhni z plotny a polévku rozmixuj tyčovým mixérem dohladka.
+    - text: Vrať polévku na mírný plamen, přilij smetanu a zahřívej, dokud se na okraji neobjeví první bublinky.
+    - text: Vypni plamen a po hrstech vmíchej čedar, dokud se úplně nerozpustí.
+    - text: Ochutnej, osol a opepři.
+  tips: Po přidání sýra už polévku nevař, sýr by se srazil. Když je polévka moc hustá, přilij trochu horké vody.
+en:
+  title: Broccoli cheddar soup
+  summary: A creamy broccoli and potato soup finished with cream and melted cheddar. Ready in half an hour.
+  steps:
+    - text: Melt the butter in a pot and fry the onion over medium heat for about 5 minutes, until translucent.
+      timer_sec: 300
+    - text: Add the garlic and stir for about 30 seconds, until fragrant.
+      timer_sec: 30
+    - text: Add the potatoes and broccoli florets.
+    - text: Pour in the water, crumble in the stock cube and bring to a boil.
+    - text: Turn the heat down, cover with a lid and simmer for about 15 minutes, until the potatoes are completely soft.
+      timer_sec: 900
+    - text: Take the pot off the heat and blend the soup with a stick blender until smooth.
+    - text: Put the soup back over low heat, pour in the cream and heat until the first bubbles appear at the edge.
+    - text: Turn off the heat and stir in the cheddar a handful at a time, until it has fully melted.
+    - text: Taste and season with salt and pepper.
+  tips: Do not boil the soup once the cheese is in, or the cheese will split. If the soup is too thick, add a little hot water.

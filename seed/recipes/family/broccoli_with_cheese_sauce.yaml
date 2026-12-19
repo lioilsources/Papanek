@@ -1,0 +1,71 @@
+slug: broccoli_with_cheese_sauce
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 15
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - side
+  - kids
+  - budget
+image_prompt: Bright green broccoli florets coated in a thick creamy yellow cheese sauce in a white bowl.
+ingredients:
+  - ingredient: broccoli
+    qty: 500
+    unit: g
+  - ingredient: butter
+    qty: 30
+    unit: g
+  - ingredient: flour_plain
+    qty: 30
+    unit: g
+  - ingredient: milk
+    qty: 400
+    unit: ml
+    note_cs: studené
+    note_en: cold
+  - ingredient: cheddar
+    qty: 120
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Domácí sýrová omáčka s brokolicí
+  summary: Krémová sýrová omáčka, která obalí každou růžičku brokolice. Takhle sní zeleninu i děti, které ji jinak nechtějí.
+  steps:
+    - text: Brokolici omyj a rozděl na menší růžičky. Silný košťál oloupej a nakrájej na kostičky, je taky dobrý.
+    - text: Uvař brokolici v osolené vroucí vodě 5–6 minut, dokud nejde snadno propíchnout vidličkou. Slij ji a nech okapat.
+      timer_sec: 360
+    - text: V hrnci rozpusť na mírném plameni máslo.
+    - text: Vsyp mouku a za stálého míchání ji 1 minutu opékej. Vznikne světlá jíška, nesmí zhnědnout.
+      timer_sec: 60
+    - text: Po troškách přilévej studené mléko a pořád míchej metličkou, aby se netvořily hrudky.
+    - text: Vař omáčku za stálého míchání 3–4 minuty, dokud nezhoustne a nezačne jemně bublat.
+      timer_sec: 240
+    - text: Stáhni hrnec z plamene, vsyp sýr a míchej, dokud se nerozpustí a omáčka nebude hladká.
+    - text: Omáčku osol a opepři.
+    - text: Přidej brokolici, opatrně promíchej, aby byla všude obalená, a hned podávej.
+  tips: Sýr přidávej až mimo plamen, jinak se může srazit a omáčka bude zrnitá. Pokud je omáčka moc hustá, přilij trochu mléka.
+en:
+  title: Broccoli with cheese sauce
+  summary: A creamy cheese sauce that coats every broccoli floret. Even kids who usually refuse vegetables will eat it this way.
+  steps:
+    - text: Wash the broccoli and divide it into small florets. Peel the thick stalk and dice it; it is good too.
+    - text: Cook the broccoli in salted boiling water for 5–6 minutes until it is easily pierced with a fork. Drain and let it drip dry.
+      timer_sec: 360
+    - text: Melt the butter in a saucepan over low heat.
+    - text: Add the flour and cook it for 1 minute, stirring constantly. This makes a pale roux; it must not brown.
+      timer_sec: 60
+    - text: Pour in the cold milk a little at a time, whisking all the time so no lumps form.
+    - text: Simmer the sauce for 3–4 minutes, stirring constantly, until it thickens and starts to bubble gently.
+      timer_sec: 240
+    - text: Take the pan off the heat, add the cheese and stir until it melts and the sauce is smooth.
+    - text: Season the sauce with salt and pepper.
+    - text: Add the broccoli, stir gently so it is coated all over and serve straight away.
+  tips: Add the cheese off the heat, otherwise it can split and the sauce turns grainy. If the sauce is too thick, add a splash of milk.

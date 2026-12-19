@@ -1,0 +1,84 @@
+slug: stuffed_mushrooms
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 25
+servings: 4
+tags:
+  - vegetarian
+  - snack
+  - side
+  - baking
+image_prompt: Golden baked mushroom caps filled with a crisp breadcrumb, parmesan and parsley stuffing on a plate.
+ingredients:
+  - ingredient: button_mushroom
+    qty: 16
+    unit: ks
+    note_cs: velké, s pevnými kloboučky
+    note_en: large, with firm caps
+  - ingredient: onion
+    qty: 1
+    unit: ks
+    note_cs: malá
+    note_en: small
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: breadcrumbs
+    qty: 50
+    unit: g
+  - ingredient: parmesan
+    qty: 40
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Plněné žampiony
+  summary: Žampionové kloboučky plněné křupavou náplní ze strouhanky, parmazánu, česneku a petrželky. Hodí se jako předkrm i příloha.
+  steps:
+    - text: Předehřej troubu na 200 °C a plech vylož pečicím papírem.
+    - text: Žampiony očisti vlhkým hadříkem a opatrně vylom nožičky. Nožičky nasekej nadrobno.
+    - text: Cibuli a česnek nasekej nadrobno a na lžíci oleje je osmahni asi 3 minuty do sklovata.
+      timer_sec: 180
+    - text: Přidej nasekané nožičky, osol a opékej 5 minut, dokud se neodpaří voda, kterou pustí.
+      timer_sec: 300
+    - text: Směs dej do misky, přidej strouhanku, parmazán, petrželku, 2 lžíce oleje a pepř a promíchej.
+    - text: Kloboučky polož na plech dutinou nahoru, lehce je osol a naplň je náplní. Pokapej je zbylým olejem.
+    - text: Peč 15–20 minut, dokud žampiony nezměknou a náplň není zlatá a křupavá.
+      timer_sec: 1080
+    - text: Nech je 5 minut vychladnout a podávej.
+      timer_sec: 300
+  tips: Žampiony neumývej pod tekoucí vodou, nasákly by. Do náplně můžeš přidat nadrobno nakrájenou šunku.
+en:
+  title: Stuffed mushrooms
+  summary: Mushroom caps filled with a crisp stuffing of breadcrumbs, parmesan, garlic and parsley. Good as a starter or a side.
+  steps:
+    - text: Preheat the oven to 200 °C and line a baking tray with parchment paper.
+    - text: Clean the mushrooms with a damp cloth and carefully snap out the stems. Finely chop the stems.
+    - text: Finely chop the onion and garlic and fry them in a tablespoon of oil for about 3 minutes until translucent.
+      timer_sec: 180
+    - text: Add the chopped stems, season with salt and fry for 5 minutes until the water they release has evaporated.
+      timer_sec: 300
+    - text: Put the mixture in a bowl, add the breadcrumbs, parmesan, parsley, 2 tablespoons of oil and pepper and mix.
+    - text: Place the caps on the tray hollow side up, salt them lightly and fill them with the stuffing. Drizzle with the rest of the oil.
+    - text: Bake for 15–20 minutes, until the mushrooms are soft and the stuffing is golden and crisp.
+      timer_sec: 1080
+    - text: Let them cool for 5 minutes and serve.
+      timer_sec: 300
+  tips: Do not wash the mushrooms under running water; they would soak it up. You can add finely chopped ham to the stuffing.

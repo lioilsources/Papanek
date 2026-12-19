@@ -1,0 +1,79 @@
+slug: pasta_bake_with_ham_and_cheese
+pack: family
+cuisine: family
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 40
+servings: 4
+tags:
+  - main
+  - kids
+  - budget
+image_prompt: A square portion of baked pasta casserole with ham and a golden melted cheese crust on a white plate.
+ingredients:
+  - ingredient: macaroni
+    qty: 300
+    unit: g
+  - ingredient: ham
+    qty: 200
+    unit: g
+    note_cs: nakrájená na kostičky
+    note_en: diced
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: milk
+    qty: 250
+    unit: ml
+  - ingredient: cooking_cream
+    qty: 200
+    unit: ml
+  - ingredient: eidam
+    qty: 120
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: butter
+    qty: 10
+    unit: g
+    note_cs: na vymazání mísy
+    note_en: for greasing the dish
+  - ingredient: salt
+  - ingredient: black_pepper
+    qty: 1
+    unit: stipka
+  - ingredient: nutmeg
+    qty: 1
+    unit: stipka
+    optional: true
+cs:
+  title: Těstovinový zapékaný nákyp
+  summary: Kolínka se šunkou zalitá vajíčky se smetanou a zapečená pod sýrovou kůrkou. Poctivé rodinné jídlo z obyčejných surovin.
+  steps:
+    - text: Předehřej troubu na 180 °C a zapékací mísu asi 20 × 30 cm vymaž máslem.
+    - text: Uvař kolínka v osolené vodě o 2 minuty kratší dobu, než je uvedeno na obalu. V troubě ještě změknou.
+    - text: Těstoviny sceď a nech je okapat.
+    - text: Ve velké míse rozšlehej vejce s mlékem, smetanou, špetkou soli, pepřem a muškátovým oříškem.
+    - text: Do mísy přidej těstoviny, šunku a polovinu sýra a promíchej.
+    - text: Přelij vše do zapékací mísy, uhlaď a posyp zbylým sýrem.
+    - text: Peč 30–35 minut, dokud vaječná směs neztuhne a sýr nahoře nezezlátne. Když mísou zatřeseš, střed se nesmí vlnit.
+      timer_sec: 2100
+    - text: Nech nákyp 5 minut odpočinout, pak ho nakrájej na porce.
+      timer_sec: 300
+  tips: Šunka a sýr jsou slané, proto vaječnou směs sol jen trochu. K nákypu se hodí okurkový nebo zeleninový salát.
+en:
+  title: Pasta bake with ham and cheese
+  summary: Macaroni with ham covered in eggs and cream and baked under a cheese crust. Honest family food from everyday ingredients.
+  steps:
+    - text: Preheat the oven to 180 °C and grease a baking dish of about 20 × 30 cm with butter.
+    - text: Cook the macaroni in salted water for 2 minutes less than the packet says. It softens further in the oven.
+    - text: Drain the pasta and let it drip dry.
+    - text: In a large bowl, whisk the eggs with the milk, cream, a pinch of salt, pepper and nutmeg.
+    - text: Add the pasta, ham and half of the cheese to the bowl and mix.
+    - text: Pour everything into the baking dish, level it and sprinkle with the rest of the cheese.
+    - text: Bake for 30–35 minutes until the egg mixture is set and the cheese on top is golden. When you shake the dish, the centre must not wobble.
+      timer_sec: 2100
+    - text: Let the bake rest for 5 minutes, then cut it into portions.
+      timer_sec: 300
+  tips: Ham and cheese are salty, so salt the egg mixture only lightly. A cucumber or mixed vegetable salad goes well with it.

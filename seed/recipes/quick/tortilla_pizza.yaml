@@ -1,0 +1,77 @@
+slug: tortilla_pizza
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - no_oven
+  - kids
+  - snack
+image_prompt: A crisp tortilla pizza with tomato sauce, melted mozzarella and fresh basil leaves, cut into wedges on a plate.
+ingredients:
+  - ingredient: tortilla_wheat
+    qty: 4
+    unit: ks
+  - ingredient: passata
+    qty: 8
+    unit: lzice
+  - ingredient: mozzarella
+    qty: 200
+    unit: g
+    note_cs: nastrouhaná
+    note_en: grated
+  - ingredient: ham
+    qty: 4
+    unit: platek
+    optional: true
+    note_cs: nakrájená na proužky
+    note_en: cut into strips
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+    note_cs: sušené
+    note_en: dried
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: basil
+    optional: true
+    note_cs: pár lístků na ozdobu
+    note_en: a few leaves to garnish
+cs:
+  title: Pizza z tortilly
+  summary: Tenká křupavá pizza z pšeničné tortilly upečená na pánvi pod pokličkou. Bez trouby za pár minut.
+  steps:
+    - text: Passatu smíchej se solí a oreganem.
+    - text: Pánev, do které se tortilla vejde naplocho, rozehřej na středním plameni a potři ji trochou oleje.
+    - text: Polož do ní tortillu a 1 minutu ji opékej, aby zespodu ztuhla.
+      timer_sec: 60
+    - text: Tortillu tence potři dvěma lžícemi omáčky, okraj nech volný.
+    - text: Posyp ji čtvrtinou sýra a přidej šunku.
+    - text: Stáhni plamen na mírný, přikryj pokličkou a peč 4–5 minut, dokud se sýr nerozpustí a spodek není zlatavý a křupavý.
+      timer_sec: 270
+    - text: Pizzu stěrkou přesuň na prkénko, nakrájej na dílky a ozdob bazalkou.
+    - text: Stejně upeč zbylé tři pizzy.
+  tips: Omáčky dávej jen tenkou vrstvu, jinak tortilla změkne. Když se spodek peče moc rychle, stáhni plamen ještě níž.
+en:
+  title: Tortilla pizza
+  summary: A thin, crisp pizza made from a wheat tortilla in a pan under a lid. No oven, ready in minutes.
+  steps:
+    - text: Mix the passata with the salt and oregano.
+    - text: Heat a pan that the tortilla fits flat in over medium heat and brush it with a little oil.
+    - text: Put the tortilla in and toast it for 1 minute so the underside firms up.
+      timer_sec: 60
+    - text: Spread the tortilla thinly with two spoonfuls of sauce, leaving the edge free.
+    - text: Sprinkle with a quarter of the cheese and add the ham.
+    - text: Turn the heat down to low, cover with a lid and cook for 4–5 minutes, until the cheese melts and the underside is golden and crisp.
+      timer_sec: 270
+    - text: Slide the pizza onto a board with a spatula, cut it into wedges and garnish with basil.
+    - text: Make the remaining three pizzas the same way.
+  tips: Use only a thin layer of sauce or the tortilla goes soft. If the underside browns too quickly, turn the heat down further.

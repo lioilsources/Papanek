@@ -1,0 +1,84 @@
+slug: fluffy_pancakes
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - breakfast
+  - kids
+  - budget
+  - vegetarian
+  - no_oven
+image_prompt: A stack of thick fluffy golden pancakes with a pat of butter and maple syrup dripping down the sides on a white plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 200
+    unit: g
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+  - ingredient: baking_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: milk
+    qty: 250
+    unit: ml
+  - ingredient: butter
+    qty: 30
+    unit: g
+    note_cs: rozpuštěné
+    note_en: melted
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzice
+    note_cs: na pánev
+    note_en: for the pan
+  - ingredient: maple_syrup
+    qty: 4
+    unit: lzice
+    optional: true
+    note_cs: k podávání
+    note_en: to serve
+cs:
+  title: Americké lívance
+  summary: Vysoké nadýchané lívance jako z amerického bistra. Podávej je s javorovým sirupem, medem nebo ovocem.
+  steps:
+    - text: Ve velké míse smíchej mouku, cukr, kypřicí prášek a sůl.
+    - text: V jiné misce rozšlehej vejce s mlékem a rozpuštěným máslem.
+    - text: Vlij tekutou směs do mouky a metličkou krátce promíchej. Pár hrudek nevadí, dlouhým mícháním by lívance ztvrdly.
+    - text: Nech těsto 5 minut odpočinout, kypřicí prášek začne pracovat.
+      timer_sec: 300
+    - text: Rozehřej pánev na středním plameni a papírovou utěrkou ji vytři tenkou vrstvou oleje.
+    - text: Nalij na pánev asi 3 lžíce těsta na jeden lívanec. Peč 2 minuty, dokud se na povrchu neudělají bublinky a okraje nezačnou matnět.
+      timer_sec: 120
+    - text: Obrať lívanec obracečkou a peč druhou stranu asi 1 minutu do zlatova.
+      timer_sec: 60
+    - text: Hotové lívance skládej na sebe na talíř, aby zůstaly teplé, a pokračuj se zbytkem těsta.
+    - text: Podávej teplé s javorovým sirupem.
+  tips: Když lívance zvenku hnědnou moc rychle a uvnitř jsou syrové, ztlum plamen. Do těsta na pánvi můžeš zatlačit pár borůvek nebo koleček banánu.
+en:
+  title: Fluffy pancakes
+  summary: Tall, fluffy pancakes like in an American diner. Serve them with maple syrup, honey or fruit.
+  steps:
+    - text: In a large bowl, mix the flour, sugar, baking powder and salt.
+    - text: In another bowl, whisk the eggs with the milk and melted butter.
+    - text: Pour the wet mixture into the flour and whisk briefly. A few lumps are fine; mixing too long makes the pancakes tough.
+    - text: Let the batter rest for 5 minutes so the baking powder starts working.
+      timer_sec: 300
+    - text: Heat a frying pan over medium heat and wipe it with a thin film of oil using paper towel.
+    - text: Pour about 3 tablespoons of batter into the pan for each pancake. Cook for 2 minutes until bubbles appear on top and the edges look dry.
+      timer_sec: 120
+    - text: Flip the pancake with a spatula and cook the other side for about 1 minute until golden.
+      timer_sec: 60
+    - text: Stack the finished pancakes on a plate so they stay warm, and carry on with the rest of the batter.
+    - text: Serve warm with maple syrup.
+  tips: If the pancakes brown too fast outside while still raw inside, turn the heat down. You can press a few blueberries or banana slices into the batter in the pan.

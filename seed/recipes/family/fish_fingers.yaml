@@ -1,0 +1,71 @@
+slug: fish_fingers
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - main
+  - kids
+  - no_oven
+image_prompt: Golden breaded fish fingers on a white plate with lemon wedges and green peas.
+ingredients:
+  - ingredient: fish_fillet
+    qty: 600
+    unit: g
+    note_cs: bílá ryba bez kostí, např. treska
+    note_en: boneless white fish, e.g. cod
+  - ingredient: flour_plain
+    qty: 60
+    unit: g
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: breadcrumbs
+    qty: 120
+    unit: g
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: 1
+    unit: stipka
+  - ingredient: sunflower_oil
+    qty: 150
+    unit: ml
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: na měsíčky
+    note_en: cut into wedges
+cs:
+  title: Rybí prsty
+  summary: Domácí rybí prsty z bílé ryby v křupavém trojobalu. Chutnají líp než mražené a víš přesně, co v nich je.
+  steps:
+    - text: Rybu osuš papírovou utěrkou a nakrájej na proužky široké asi 2 cm a dlouhé 8 cm. Prsty zkontroluj, jestli v rybě nezůstala kost.
+    - text: Proužky osol a opepři.
+    - text: 'Připrav si tři talíře: na první mouku, na druhý vejce rozšlehaná vidličkou a na třetí strouhanku.'
+    - text: Každý proužek obal v mouce, pak ve vejci a nakonec ve strouhance. Strouhanku lehce přitlač.
+    - text: Na pánvi rozehřej olej na středním plameni. Je dost horký, když kolem drobku strouhanky začne bublat.
+    - text: Smaž rybí prsty po částech 2–3 minuty z každé strany, dokud nejsou zlatohnědé. Ryba je hotová, když je uvnitř bílá a snadno se rozpadá na lupínky.
+      timer_sec: 300
+    - text: Hotové prsty polož na papírovou utěrku, aby okapaly, a podávej s citronem.
+  tips: Nedávej na pánev moc kusů najednou, olej by vychladl a obal by nasákl tukem. Zbylé obalené prsty můžeš zamrazit a smažit rovnou zmražené, jen o 2 minuty déle.
+en:
+  title: Fish fingers
+  summary: Homemade fish fingers from white fish in a crunchy breadcrumb coating. They taste better than frozen ones and you know exactly what is in them.
+  steps:
+    - text: Pat the fish dry with paper towel and cut it into strips about 2 cm wide and 8 cm long. Feel the fish with your fingers for any bones left in.
+    - text: Season the strips with salt and pepper.
+    - text: 'Set up three plates: flour on the first, eggs beaten with a fork on the second and breadcrumbs on the third.'
+    - text: Coat each strip in flour, then egg and finally breadcrumbs. Press the crumbs on lightly.
+    - text: Heat the oil in a frying pan over medium heat. It is hot enough when a breadcrumb starts to bubble.
+    - text: Fry the fish fingers in batches for 2–3 minutes on each side until golden brown. The fish is done when it is white inside and flakes easily.
+      timer_sec: 300
+    - text: Drain the fingers on paper towel and serve with lemon.
+  tips: Do not put too many pieces in the pan at once, or the oil cools and the coating soaks up fat. You can freeze leftover coated fingers and fry them straight from frozen, just 2 minutes longer.

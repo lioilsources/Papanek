@@ -1,0 +1,63 @@
+slug: chocolate_pudding
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 10
+servings: 4
+tags:
+  - dessert
+  - kids
+  - no_oven
+  - vegetarian
+image_prompt: Four small glasses of smooth dark chocolate pudding topped with a spoonful of whipped cream.
+ingredients:
+  - ingredient: milk
+    qty: 500
+    unit: ml
+    note_cs: studené
+    note_en: cold
+  - ingredient: sugar
+    qty: 60
+    unit: g
+  - ingredient: cocoa_powder
+    qty: 30
+    unit: g
+  - ingredient: cornstarch
+    qty: 35
+    unit: g
+  - ingredient: butter
+    qty: 20
+    unit: g
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+cs:
+  title: Čokoládový pudink
+  summary: Krémový čokoládový pudink uvařený z mléka, kakaa a škrobu, bez sáčku z obchodu. Vaří se 5 minut, pak už jen chladne.
+  steps:
+    - text: Do hrnce dej cukr, kakao, škrob a sůl a promíchej je nasucho.
+    - text: Přilij asi 100 ml studeného mléka a metličkou rozmíchej na hladkou pastu bez hrudek. Pak přilij zbytek mléka.
+    - text: Postav hrnec na střední plamen a za stálého míchání metličkou zahřívej. Míchej i u dna, jinak se pudink připálí.
+    - text: Jakmile směs začne bublat a zhoustne, vař ji za stálého míchání ještě 1 minutu.
+      timer_sec: 60
+    - text: Stáhni hrnec z plotny a vmíchej máslo, dokud se nerozpustí.
+    - text: Rozlij pudink do misek nebo skleniček. Aby se na něm neudělal škraloup, přikryj povrch fólií.
+    - text: Nech pudink vychladnout a pak ho dej aspoň na 2 hodiny do lednice ztuhnout.
+      timer_sec: 7200
+  tips: Pro výraznější čokoládovou chuť vmíchej s máslem 30 g nalámané hořké čokolády. Podávat ho můžeš i teplý, bude jen řidší.
+en:
+  title: Chocolate pudding
+  summary: Creamy chocolate pudding made from milk, cocoa and starch, no packet mix needed. It cooks for 5 minutes and then just sets.
+  steps:
+    - text: Put the sugar, cocoa, cornstarch and salt in a pot and stir them together dry.
+    - text: Add about 100 ml of the cold milk and whisk into a smooth paste with no lumps. Then pour in the rest of the milk.
+    - text: Set the pot over medium heat and warm it, whisking constantly. Reach the bottom too, or the pudding will burn.
+    - text: Once it starts to bubble and thickens, keep cooking it for 1 more minute, still whisking.
+      timer_sec: 60
+    - text: Take the pot off the heat and stir in the butter until it melts.
+    - text: Pour the pudding into bowls or small glasses. Cover the surface with cling film so no skin forms.
+    - text: Let the pudding cool, then chill it in the fridge for at least 2 hours to set.
+      timer_sec: 7200
+  tips: For a stronger chocolate flavour, stir 30 g of chopped dark chocolate in with the butter. You can also serve it warm; it will just be softer.

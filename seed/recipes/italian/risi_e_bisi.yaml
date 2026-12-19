@@ -1,0 +1,87 @@
+slug: risi_e_bisi
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - vegetarian
+  - one_pot
+  - main
+  - no_oven
+image_prompt: A bowl of loose creamy rice with plenty of green peas, parsley and grated parmesan.
+ingredients:
+  - ingredient: rice_arborio
+    qty: 250
+    unit: g
+  - ingredient: vegetable_stock
+    qty: 1.3
+    unit: l
+  - ingredient: green_peas
+    qty: 400
+    unit: g
+    note_cs: mražený
+    note_en: frozen
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+  - ingredient: parmesan
+    qty: 50
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Rizoto s hráškem
+  summary: Benátské risi e bisi, řidší rizoto s velkou porcí hrášku, napůl polévka a napůl rizoto. Míchat ho nemusíš tolik jako klasické rizoto.
+  steps:
+    - text: Vývar přiveď v hrnci k varu a nech ho na mírném ohni. Cibuli nasekej nadrobno.
+    - text: V širokém hrnci rozpusť polovinu másla s olejem a duš cibuli asi 5 minut, dokud nezměkne a nezesklovatí.
+      timer_sec: 300
+    - text: Přidej hrášek, osol a míchej 2 minuty.
+      timer_sec: 120
+    - text: Přisyp rýži a minutu ji opékej s hráškem.
+      timer_sec: 60
+    - text: Přilij asi dvě třetiny horkého vývaru, přiveď k varu a mírně vař 15 minut. Občas zamíchej.
+      timer_sec: 900
+    - text: Postupně přilévej zbytek vývaru a vař ještě asi 3–5 minut, dokud rýže není měkká, ale uprostřed ještě lehce pevná.
+      timer_sec: 240
+    - text: Stáhni hrnec z ohně a vmíchej zbylé máslo, parmazán a petrželku. Opepři a ochutnej.
+    - text: Podávej hned. Má být řidší než běžné rizoto, aby se dalo jíst lžící.
+  tips: Rýži neoplachuj, škrob dělá rizoto krémovým. Když máš čerstvý hrášek, z lusků uvař vývar, dodá jídlu sladkou chuť.
+en:
+  title: Risi e bisi
+  summary: Venetian rice and peas, a loose risotto with lots of peas, halfway between soup and risotto. It needs less stirring than a classic risotto.
+  steps:
+    - text: Bring the stock to a boil in a pot and keep it over low heat. Finely chop the onion.
+    - text: In a wide pot, melt half the butter with the oil and cook the onion for about 5 minutes until soft and translucent.
+      timer_sec: 300
+    - text: Add the peas, season with salt and stir for 2 minutes.
+      timer_sec: 120
+    - text: Add the rice and toast it with the peas for a minute.
+      timer_sec: 60
+    - text: Pour in about two thirds of the hot stock, bring to a boil and simmer gently for 15 minutes. Stir now and then.
+      timer_sec: 900
+    - text: Gradually add the rest of the stock and cook for another 3–5 minutes, until the rice is soft but still slightly firm in the middle.
+      timer_sec: 240
+    - text: Take the pot off the heat and stir in the rest of the butter, the parmesan and the parsley. Season with pepper and taste.
+    - text: Serve right away. It should be looser than a regular risotto, so you can eat it with a spoon.
+  tips: Do not rinse the rice; the starch makes it creamy. If you have fresh peas, make the stock from the pods for a sweeter flavour.

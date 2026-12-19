@@ -1,0 +1,67 @@
+slug: lemon_chicken_soup
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 35
+servings: 4
+tags:
+  - soup
+  - main
+  - no_oven
+image_prompt: A plate holding a bowl of creamy pale yellow Greek lemon chicken soup with rice and shredded chicken, topped with black pepper and dill.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+  - ingredient: chicken_stock
+    qty: 1.5
+    unit: l
+  - ingredient: rice_white
+    qty: 100
+    unit: g
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: lemon
+    qty: 2
+    unit: ks
+  - ingredient: dill
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Avgolemono
+  summary: Řecká kuřecí polévka s rýží, zahuštěná rozšlehanými vejci s citronovou šťávou. Je krémová, svěží a hřeje.
+  steps:
+    - text: Kuřecí prsa dej do hrnce s vývarem a přiveď k varu. Stáhni plamen a vař mírně 15 minut, dokud maso není uvnitř bílé, bez růžové barvy.
+      timer_sec: 900
+    - text: Maso vyndej na talíř a do vývaru vsyp rýži.
+    - text: Vař rýži 15 minut, dokud nezměkne.
+      timer_sec: 900
+    - text: Mezitím maso roztrhej dvěma vidličkami na nudličky. Citrony vymačkej, měla by být asi 80 ml šťávy.
+    - text: V míse rozšlehej vejce dopěnova a za stálého šlehání přilij citronovou šťávu.
+    - text: Stáhni plamen na minimum. Za stálého šlehání přilévej k vejcím po lžících dvě naběračky horkého vývaru, aby se vejce pomalu ohřála a nesrazila.
+    - text: Vejce s vývarem vlij zpátky do hrnce a míchej 2–3 minuty, dokud polévka nezhoustne. Už ji nevař, jinak se vejce srazí.
+      timer_sec: 150
+    - text: Vrať do polévky maso, osol, opepři a posyp nasekaným koprem.
+  tips: Po přidání vajec polévka nesmí bublat, jinak se vejce srazí na vločky. Když ji druhý den ohříváš, dělej to jen pomalu a za stálého míchání.
+en:
+  title: Lemon chicken soup
+  summary: Greek chicken and rice soup thickened with eggs whisked with lemon juice. Creamy, fresh and warming.
+  steps:
+    - text: Put the chicken in a pot with the stock and bring to a boil. Turn down the heat and simmer gently for 15 minutes, until the chicken is white inside with no pink left.
+      timer_sec: 900
+    - text: Lift the chicken onto a plate and add the rice to the stock.
+    - text: Cook the rice for 15 minutes, until tender.
+      timer_sec: 900
+    - text: Meanwhile, shred the chicken with two forks. Squeeze the lemons; you should have about 80 ml of juice.
+    - text: In a bowl, whisk the eggs until frothy and whisk in the lemon juice.
+    - text: Turn the heat to the lowest setting. Whisking constantly, add two ladlefuls of hot stock to the eggs a spoonful at a time, so they warm slowly and do not curdle.
+    - text: Pour the egg mixture back into the pot and stir for 2–3 minutes, until the soup thickens. Do not let it boil, or the eggs will curdle.
+      timer_sec: 150
+    - text: Return the chicken to the soup, season with salt and pepper and sprinkle with chopped dill.
+  tips: Once the eggs are in, the soup must not bubble or the eggs will curdle into flakes. When reheating it the next day, do it slowly while stirring.

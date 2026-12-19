@@ -1,0 +1,70 @@
+slug: fruit_salad
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - quick
+  - dessert
+  - snack
+  - kids
+  - no_oven
+image_prompt: A colourful bowl of fruit salad with apple cubes, banana slices, halved strawberries and grapes, topped with a mint leaf.
+ingredients:
+  - ingredient: apple
+    qty: 2
+    unit: ks
+  - ingredient: banana
+    qty: 2
+    unit: ks
+  - ingredient: strawberry
+    qty: 200
+    unit: g
+  - ingredient: grape
+    qty: 150
+    unit: g
+    note_cs: bez pecek
+    note_en: seedless
+  - ingredient: lemon
+    qty: 0.5
+    unit: ks
+  - ingredient: honey
+    qty: 1
+    unit: lzice
+    optional: true
+  - ingredient: fresh_mint
+    qty: 4
+    unit: ks
+    optional: true
+    note_cs: lístky
+    note_en: leaves
+cs:
+  title: Ovocný salát
+  summary: Barevný salát z čerstvého ovoce, hotový za čtvrt hodiny bez vaření. Krájet můžou pomáhat i děti s dětským nožem.
+  steps:
+    - text: Jablka, jahody a hroznové víno omyj pod studenou vodou a nech okapat.
+    - text: Do velké mísy vymačkej šťávu z půlky citronu a vmíchej do ní med.
+    - text: Jablka rozčtvrť, vykroj jádřinec a nakrájej je na malé kostky. Hned je dej do mísy a promíchej se šťávou, aby nezhnědla.
+    - text: Jahodám odstraň zelené lístky a podle velikosti je nakrájej na poloviny nebo čtvrtky.
+    - text: Hroznové víno otrhej ze stopek a velké kuličky rozkroj napůl. Malým dětem rozkrajuj všechny, celé kuličky jim můžou zaskočit.
+    - text: Banány oloupej a nakrájej na kolečka silná asi 1 cm.
+    - text: Všechno ovoce dej do mísy a opatrně promíchej.
+    - text: Ozdob lístky máty a podávej hned, nebo nejpozději do 2 hodin z lednice.
+  tips: Ovoce střídej podle sezóny, hodí se meruňky, borůvky, kiwi nebo pomeranč. Banán krájej až nakonec, nejrychleji hnědne.
+en:
+  title: Fruit salad
+  summary: A colourful salad of fresh fruit, ready in a quarter of an hour with no cooking. Kids can help with the chopping using a child-safe knife.
+  steps:
+    - text: Rinse the apples, strawberries and grapes under cold water and let them drain.
+    - text: Squeeze the juice from half a lemon into a large bowl and stir in the honey.
+    - text: Quarter the apples, cut out the cores and dice them. Put them straight into the bowl and toss with the juice so they do not turn brown.
+    - text: Remove the green tops from the strawberries and cut them in halves or quarters depending on size.
+    - text: Pick the grapes off the stems and cut large ones in half. For small kids, halve them all; whole grapes can be a choking hazard.
+    - text: Peel the bananas and slice them into rounds about 1 cm thick.
+    - text: Put all the fruit in the bowl and toss gently.
+    - text: Garnish with mint leaves and serve straight away, or within 2 hours from the fridge.
+  tips: Change the fruit with the seasons; apricots, blueberries, kiwi or orange all work well. Slice the banana last, as it browns fastest.

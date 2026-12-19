@@ -1,0 +1,80 @@
+slug: chicken_tacos
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - kids
+image_prompt: A plate of crispy taco shells filled with seasoned chicken, shredded lettuce, diced tomato and a dollop of sour cream.
+ingredients:
+  - ingredient: ground_chicken
+    qty: 500
+    unit: g
+  - ingredient: taco_shells
+    qty: 8
+    unit: ks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: taco_seasoning
+    qty: 1
+    unit: balicek
+  - ingredient: water
+    qty: 120
+    unit: ml
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+  - ingredient: tomato
+    qty: 2
+    unit: ks
+  - ingredient: iceberg_lettuce
+    qty: 0.5
+    unit: hlava
+  - ingredient: sour_cream
+    qty: 150
+    unit: g
+    optional: true
+  - ingredient: salt
+cs:
+  title: Kuřecí tacos
+  summary: Křupavé taco skořápky plněné kořeněným kuřecím masem, salátem a rajčaty. Hotové do půl hodiny.
+  steps:
+    - text: Cibuli oloupej a nakrájej na malé kostičky. Česnek prolis.
+    - text: Rajčata nakrájej na kostičky a salát na tenké nudličky.
+    - text: Na pánvi rozehřej olej na středním plameni a cibuli na něm smaž asi 3 minuty, dokud nezměkne.
+      timer_sec: 180
+    - text: Přidej maso a česnek. Maso rozdrob vařečkou a smaž asi 5 minut, dokud není všechno bílé, bez růžových kousků.
+      timer_sec: 300
+    - text: Vmíchej koření na tacos a vodu. Vař asi 5 minut, dokud se tekutina skoro nevyvaří a maso není šťavnaté, ale ne mokré.
+      timer_sec: 300
+    - text: Skořápky ohřej v troubě podle návodu na obalu, obvykle 3–5 minut při 180 °C, dokud nejsou křupavé.
+      timer_sec: 240
+    - text: Do každé skořápky dej lžíci masa, salát a rajčata.
+    - text: Navrch přidej lžičku zakysané smetany a hned podávej, než skořápky změknou.
+  tips: Koření na tacos bývá slané, proto maso dosol až na konci po ochutnání. Místo skořápek můžeš použít měkké tortilly ohřáté na suché pánvi.
+en:
+  title: Chicken tacos
+  summary: Crispy taco shells filled with seasoned chicken, lettuce and tomatoes. Ready in half an hour.
+  steps:
+    - text: Peel the onion and dice it finely. Crush the garlic.
+    - text: Dice the tomatoes and shred the lettuce into thin strips.
+    - text: Heat the oil in a pan over medium heat and fry the onion for about 3 minutes, until soft.
+      timer_sec: 180
+    - text: Add the chicken and garlic. Break up the meat with a wooden spoon and fry for about 5 minutes, until it is all white with no pink bits.
+      timer_sec: 300
+    - text: Stir in the taco seasoning and water. Cook for about 5 minutes, until the liquid has nearly cooked off and the meat is juicy but not wet.
+      timer_sec: 300
+    - text: Warm the shells in the oven according to the packet, usually 3–5 minutes at 180 °C, until crisp.
+      timer_sec: 240
+    - text: Fill each shell with a spoonful of meat, lettuce and tomatoes.
+    - text: Top with a spoonful of sour cream and serve right away, before the shells go soft.
+  tips: Taco seasoning is often salty, so only add salt at the end after tasting. Instead of shells, you can use soft tortillas warmed in a dry pan.

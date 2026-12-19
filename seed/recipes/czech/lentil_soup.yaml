@@ -1,0 +1,86 @@
+slug: lentil_soup
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 50
+servings: 4
+tags:
+  - soup
+  - budget
+  - vegan
+  - vegetarian
+  - one_pot
+image_prompt: A bowl of thick brown Czech lentil soup with potato cubes and a sprinkle of marjoram, with a slice of bread on the side.
+ingredients:
+  - ingredient: lentils_brown
+    qty: 200
+    unit: g
+  - ingredient: potato
+    qty: 2
+    unit: ks
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: sunflower_oil
+    qty: 3
+    unit: lzice
+  - ingredient: flour_plain
+    qty: 2
+    unit: lzice
+  - ingredient: bay_leaf
+    qty: 1
+    unit: ks
+  - ingredient: marjoram
+    qty: 1
+    unit: lzice
+  - ingredient: white_vinegar
+    qty: 1
+    unit: lzice
+  - ingredient: water
+    qty: 1.5
+    unit: l
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Čočková polévka
+  summary: Hustá česká polévka z hnědé čočky s bramborami, česnekem a majoránkou, dochucená kapkou octa. Levná, sytá a vegan.
+  steps:
+    - text: Čočku propláchni v sítku a dej ji do hrnce s 1,5 litru vody a bobkovým listem. Zatím nesol.
+    - text: Přiveď k varu a vař pod pokličkou na mírném ohni 25 minut.
+      timer_sec: 1500
+    - text: Mezitím oloupej brambory a nakrájej je na kostičky, cibuli nadrobno.
+    - text: Přidej brambory k čočce, osol a vař 15 minut, dokud brambory i čočka nezměknou.
+      timer_sec: 900
+    - text: Na pánvi rozehřej olej a cibuli na něm smaž 5 minut dozlatova.
+      timer_sec: 300
+    - text: Přisyp mouku a za stálého míchání ji opékej 2 minuty, až zezlátne.
+      timer_sec: 120
+    - text: Přilij naběračku polévky, rozmíchej zásmažku dohladka a vlij ji do hrnce.
+    - text: Přidej prolisovaný česnek a majoránku a vař 5 minut, aby polévka zhoustla.
+      timer_sec: 300
+    - text: Vylov bobkový list a dochuť octem, solí a pepřem.
+  tips: Hnědou čočku nemusíš namáčet, ale starší se vaří déle, tak ji zkoušej. Kdo má rád, přidá na posledních 5 minut nakrájený párek.
+en:
+  title: Lentil soup
+  summary: A thick Czech brown lentil soup with potatoes, garlic and marjoram, finished with a dash of vinegar. Cheap, filling and vegan.
+  steps:
+    - text: Rinse the lentils in a sieve and put them in a pot with 1.5 litres of water and the bay leaf. Do not salt yet.
+    - text: Bring to a boil and simmer covered over low heat for 25 minutes.
+      timer_sec: 1500
+    - text: Meanwhile, peel and dice the potatoes and finely chop the onion.
+    - text: Add the potatoes to the lentils, salt and cook for 15 minutes until both the potatoes and lentils are soft.
+      timer_sec: 900
+    - text: Heat the oil in a pan and fry the onion for 5 minutes until golden.
+      timer_sec: 300
+    - text: Add the flour and cook for 2 minutes, stirring constantly, until golden.
+      timer_sec: 120
+    - text: Add a ladle of soup, stir the roux until smooth and pour it into the pot.
+    - text: Add the crushed garlic and marjoram and simmer for 5 minutes to thicken the soup.
+      timer_sec: 300
+    - text: Remove the bay leaf and season with vinegar, salt and pepper.
+  tips: Brown lentils need no soaking, but older ones take longer, so keep testing. If you like, add a sliced frankfurter for the last 5 minutes.

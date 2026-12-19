@@ -1,0 +1,82 @@
+slug: pappa_al_pomodoro
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - vegan
+  - vegetarian
+  - soup
+  - one_pot
+  - budget
+  - no_oven
+image_prompt: A bowl of thick rustic tomato and bread soup drizzled with olive oil and topped with basil leaves.
+ingredients:
+  - ingredient: canned_tomatoes
+    qty: 2
+    unit: plechovka
+    note_cs: loupaná, 2 × 400 g
+    note_en: peeled, 2 × 400 g
+  - ingredient: bread
+    qty: 250
+    unit: g
+    note_cs: okoralý, bez kůrky
+    note_en: stale, crusts removed
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+    note_cs: plus na pokapání
+    note_en: plus extra for drizzling
+  - ingredient: vegetable_stock
+    qty: 700
+    unit: ml
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+  - ingredient: sugar
+    qty: 1
+    unit: stipka
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Rajčatová polévka s chlebem
+  summary: Hustá toskánská polévka z rajčat a starého chleba, voňavá česnekem a bazalkou. Levná, sytá a chutná teplá i vlažná.
+  steps:
+    - text: Česnek nakrájej na tenké plátky, chléb natrhej na kousky.
+    - text: V hrnci rozehřej 3 lžíce oleje na mírném ohni a míchej v něm česnek asi minutu, dokud nezavoní. Nesmí zhnědnout.
+      timer_sec: 60
+    - text: Přidej rajčata, rozmačkej je vařečkou, přidej cukr, polovinu bazalky a vař 10 minut.
+      timer_sec: 600
+    - text: Přilij vývar a přiveď k varu.
+    - text: Vmíchej chléb, ztlum oheň a vař 15 minut, občas zamíchej. Chléb se rozpadne a polévka zhoustne jako kaše.
+      timer_sec: 900
+    - text: Polévku rozšlehej metličkou, ať v ní nejsou velké kusy chleba. Když je moc hustá, přilij trochu vody.
+    - text: Ochutnej, osol a opepři.
+    - text: Podávej pokapanou olivovým olejem a posypanou zbylou bazalkou.
+  tips: Nejlepší je chléb dva tři dny starý, čerstvý se rozvaří na lepivou hmotu. V létě ji Italové jedí i vlažnou.
+en:
+  title: Pappa al pomodoro
+  summary: A thick Tuscan soup of tomatoes and stale bread, fragrant with garlic and basil. Cheap, filling and good hot or lukewarm.
+  steps:
+    - text: Thinly slice the garlic and tear the bread into pieces.
+    - text: Heat 3 tablespoons of oil in a pot over low heat and stir the garlic in it for about a minute until fragrant. It must not brown.
+      timer_sec: 60
+    - text: Add the tomatoes, crush them with a wooden spoon, add the sugar and half of the basil and simmer for 10 minutes.
+      timer_sec: 600
+    - text: Pour in the stock and bring to a boil.
+    - text: Stir in the bread, lower the heat and simmer for 15 minutes, stirring now and then. The bread breaks down and the soup thickens like porridge.
+      timer_sec: 900
+    - text: Whisk the soup so there are no large pieces of bread left. If it is too thick, add a little water.
+    - text: Taste and season with salt and pepper.
+    - text: Serve drizzled with olive oil and sprinkled with the remaining basil.
+  tips: Bread two or three days old works best; fresh bread turns into a sticky mass. In summer, Italians eat it lukewarm too.

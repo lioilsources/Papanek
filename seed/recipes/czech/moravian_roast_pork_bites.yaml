@@ -1,0 +1,69 @@
+slug: moravian_roast_pork_bites
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 90
+servings: 4
+tags:
+  - main
+image_prompt: Golden roasted pork chunks with caraway and onion in their juices, served with bread dumplings and red cabbage on a plate.
+ingredients:
+  - ingredient: pork_shoulder
+    qty: 800
+    unit: g
+    note_cs: nebo krkovice
+    note_en: or pork neck
+  - ingredient: garlic
+    qty: 4
+    unit: strouzek
+  - ingredient: caraway
+    qty: 2
+    unit: lzicka
+  - ingredient: lard
+    qty: 40
+    unit: g
+  - ingredient: onion
+    qty: 2
+    unit: ks
+  - ingredient: flour_plain
+    qty: 1
+    unit: lzice
+  - ingredient: water
+    qty: 300
+    unit: ml
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Moravský vrabec
+  summary: Kousky vepřového masa pečené s česnekem a kmínem do zlatova, s vlastní šťávou. Podává se s knedlíkem a zelím.
+  steps:
+    - text: Předehřej troubu na 180 °C.
+    - text: Maso nakrájej na kostky velké asi 4 cm. Česnek prolisuj.
+    - text: Maso v míse promíchej s česnekem, kmínem, solí a pepřem a popraš ho moukou, ať je obalené ze všech stran.
+    - text: Cibuli nakrájej na kolečka a rozlož ji na dno pekáče. Navrch dej maso a kousky sádla.
+    - text: Podlij 200 ml vody a pekáč přikryj poklicí nebo alobalem.
+    - text: Peč přikryté 45 minut.
+      timer_sec: 2700
+    - text: Odkryj, maso promíchej a podle potřeby podlij zbytkem vody. Peč odkryté ještě 40 minut a jednou ho otoč.
+      timer_sec: 2400
+    - text: Hotové je, když jsou kousky zlatohnědé a měkké a vidlička jimi projede bez odporu.
+    - text: Podávej s houskovým knedlíkem a dušeným zelím, polité šťávou z pekáče.
+  tips: Plec je šťavnatější než libová kýta, nevysuší se. Když šťávy zbývá málo, přilij na konci trochu horké vody a seškrab výpek ze dna.
+en:
+  title: Moravian roast pork bites
+  summary: Pork chunks roasted with garlic and caraway until golden, in their own juices. Served with dumplings and cabbage.
+  steps:
+    - text: Preheat the oven to 180 °C.
+    - text: Cut the meat into chunks about 4 cm in size. Crush the garlic.
+    - text: In a bowl, toss the meat with the garlic, caraway, salt and pepper and dust it with flour so it is coated on all sides.
+    - text: Slice the onions into rings and spread them on the bottom of a roasting pan. Put the meat on top with pieces of lard.
+    - text: Pour in 200 ml of water and cover the pan with a lid or foil.
+    - text: Roast covered for 45 minutes.
+      timer_sec: 2700
+    - text: Uncover, stir the meat and add the rest of the water if needed. Roast uncovered for another 40 minutes, turning once.
+      timer_sec: 2400
+    - text: It is done when the pieces are golden brown and tender and a fork slides in without resistance.
+    - text: Serve with bread dumplings and braised cabbage, with the pan juices poured over.
+  tips: Shoulder is juicier than lean leg and will not dry out. If little juice is left, add some hot water at the end and scrape up the browned bits from the bottom.

@@ -1,0 +1,92 @@
+slug: tofu_in_tomato_sauce
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+- main
+- vegan
+- vegetarian
+- budget
+- no_oven
+image_prompt: Golden fried tofu cubes in a glossy fresh tomato sauce sprinkled with spring onion, on a plate with steamed rice.
+ingredients:
+- ingredient: tofu
+  qty: 600
+  unit: g
+  note_cs: pevné
+  note_en: firm
+- ingredient: tomato
+  qty: 5
+  unit: ks
+  note_cs: zralá, asi 500 g, na kostičky
+  note_en: ripe, about 500 g, diced
+- ingredient: shallot
+  qty: 2
+  unit: ks
+  note_cs: nasekaná
+  note_en: chopped
+- ingredient: garlic
+  qty: 2
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: soy_sauce
+  qty: 2
+  unit: lzice
+- ingredient: sugar
+  qty: 1
+  unit: lzicka
+- ingredient: water
+  qty: 100
+  unit: ml
+- ingredient: sunflower_oil
+  qty: 4
+  unit: lzice
+- ingredient: salt
+- ingredient: black_pepper
+- ingredient: spring_onion
+  qty: 3
+  unit: ks
+  note_cs: na kolečka
+  note_en: sliced
+- ingredient: rice_jasmine
+  qty: 300
+  unit: g
+  note_cs: k podávání
+  note_en: for serving
+cs:
+  title: Tofu v rajčatové omáčce
+  summary: Đậu sốt cà chua, obyčejné vietnamské domácí jídlo. Opečené tofu dušené v omáčce z čerstvých rajčat s šalotkou a jarní cibulkou, k tomu rýže.
+  steps:
+  - text: Uvař rýži podle návodu na obalu. Tofu osuš papírovou utěrkou a nakrájej na kostky 3 cm.
+  - text: V pánvi rozehřej 3 lžíce oleje na středně vysoký plamen. Tofu opékej 8 minut a otáčej ho, až je ze všech stran zlatavé. Pozor, mokré tofu prská. Vyndej ho na talíř.
+    timer_sec: 480
+  - text: Do pánve přilij zbylý olej a na středním plameni osmahni šalotku a česnek, až zavoní, asi 1 minutu.
+    timer_sec: 60
+  - text: Přidej rajčata a špetku soli a duš 5 minut, rajčata přitom rozmačkej vařečkou, až se rozpadnou na omáčku.
+    timer_sec: 300
+  - text: Přilij vodu, sójovou omáčku a cukr a přiveď k varu.
+  - text: Vrať do pánve tofu a na mírném plameni ho 5 minut duš v omáčce, občas ho opatrně otoč.
+    timer_sec: 300
+  - text: Ochutnej, případně dosol a opepři. Vmíchej jarní cibulku a podávej s rýží.
+  tips: Zralá rajčata dají sladší a barevnější omáčku. Když jsou bledá, přidej lžíci rajčatového protlaku.
+en:
+  title: Tofu in tomato sauce
+  summary: Đậu sốt cà chua, an everyday Vietnamese home dish. Fried tofu simmered in a fresh tomato sauce with shallot and spring onion, served with rice.
+  steps:
+  - text: Cook the rice according to the package. Pat the tofu dry with paper towels and cut it into 3 cm cubes.
+  - text: Heat 3 tablespoons of oil in a pan over medium-high heat. Fry the tofu for 8 minutes, turning it, until golden on all sides. Careful, wet tofu spits. Lift it out onto a plate.
+    timer_sec: 480
+  - text: Add the rest of the oil to the pan and fry the shallot and garlic over medium heat until fragrant, about 1 minute.
+    timer_sec: 60
+  - text: Add the tomatoes and a pinch of salt and cook for 5 minutes, crushing the tomatoes with a wooden spoon until they break down into a sauce.
+    timer_sec: 300
+  - text: Pour in the water, soy sauce and sugar and bring to a boil.
+  - text: Return the tofu to the pan and simmer it in the sauce over low heat for 5 minutes, turning it gently now and then.
+    timer_sec: 300
+  - text: Taste and add salt and pepper if needed. Stir in the spring onion and serve with rice.
+  tips: Ripe tomatoes make a sweeter, more colourful sauce. If yours are pale, add a tablespoon of tomato paste.

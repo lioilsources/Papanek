@@ -1,0 +1,77 @@
+slug: chicken_souvlaki_with_tzatziki
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 40
+cook_min: 10
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: A plate of golden grilled chicken skewers with a bowl of creamy tzatziki, warm pita bread and lemon wedges.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: 2 do marinády, 1 do tzatziki
+    note_en: 2 for the marinade, 1 for the tzatziki
+  - ingredient: oregano
+    qty: 2
+    unit: lzicka
+  - ingredient: greek_yoghurt
+    qty: 250
+    unit: g
+  - ingredient: cucumber
+    qty: 0.5
+    unit: ks
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: pita
+    qty: 4
+    unit: ks
+cs:
+  title: Souvlaki s tzatziki
+  summary: Řecké špízy z kuřecího masa marinovaného v citronu, česneku a oreganu. Podávají se s chladivým jogurtovým tzatziki a teplou pitou.
+  steps:
+    - text: Kuřecí prsa osuš a nakrájej na kostky asi 3 cm velké.
+    - text: V míse smíchej 2 lžíce oleje, šťávu z poloviny citronu, 2 prolisované stroužky česneku, oregano, sůl a pepř.
+    - text: Vmíchej maso do marinády, přikryj a nech aspoň 30 minut v lednici.
+      timer_sec: 1800
+    - text: Mezitím nastrouhej okurku nahrubo, osol ji a nech 10 minut v sítku, aby pustila vodu. Pak ji v hrsti vymačkej.
+      timer_sec: 600
+    - text: Smíchej jogurt, okurku, 1 prolisovaný stroužek česneku, lžíci oleje a pár kapek citronu. Tzatziki dej do lednice.
+    - text: Maso napíchej na špejle. Dřevěné špejle předtím na 20 minut namoč do vody, aby nechytly.
+    - text: Rozpal grilovací nebo obyčejnou pánev na vyšší plamen a špízy opékej 8–10 minut, průběžně je obracej. Hotové jsou, když jsou zlatavé a maso je uvnitř bílé, bez růžové barvy.
+      timer_sec: 540
+    - text: Pity ohřej na suché pánvi asi 30 sekund z každé strany.
+      timer_sec: 60
+    - text: Podávej špízy s pitou, tzatziki a měsíčky ze zbylého citronu.
+  tips: Okurku vždycky pořádně vymačkej, jinak bude tzatziki vodnaté. Maso nemarinuj v citronu déle než přes noc, změklo by na kaši.
+en:
+  title: Chicken souvlaki with tzatziki
+  summary: Greek skewers of chicken marinated in lemon, garlic and oregano. Served with cooling yoghurt tzatziki and warm pita.
+  steps:
+    - text: Pat the chicken dry and cut it into cubes about 3 cm across.
+    - text: In a bowl, mix 2 tablespoons of oil, the juice of half the lemon, 2 crushed garlic cloves, the oregano, salt and pepper.
+    - text: Stir the chicken into the marinade, cover and leave in the fridge for at least 30 minutes.
+      timer_sec: 1800
+    - text: Meanwhile, coarsely grate the cucumber, salt it and leave it in a sieve for 10 minutes to release water. Then squeeze it out in your hand.
+      timer_sec: 600
+    - text: Mix the yoghurt, cucumber, 1 crushed garlic clove, a tablespoon of oil and a few drops of lemon. Put the tzatziki in the fridge.
+    - text: Thread the chicken onto skewers. Soak wooden skewers in water for 20 minutes beforehand so they do not burn.
+    - text: Heat a griddle or regular pan over medium-high heat and cook the skewers for 8–10 minutes, turning them often. They are done when golden and the meat is white inside with no pink left.
+      timer_sec: 540
+    - text: Warm the pitas in a dry pan for about 30 seconds per side.
+      timer_sec: 60
+    - text: Serve the skewers with pita, tzatziki and wedges of the remaining lemon.
+  tips: Always squeeze the cucumber well or the tzatziki will be watery. Do not marinate the chicken in lemon for longer than overnight or it turns mushy.

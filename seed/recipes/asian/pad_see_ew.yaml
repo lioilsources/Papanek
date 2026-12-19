@@ -1,0 +1,91 @@
+slug: pad_see_ew
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - main
+  - no_oven
+image_prompt: Wide stir-fried rice noodles with dark soy glaze, slices of chicken, scrambled egg and Chinese broccoli on a plate.
+ingredients:
+  - ingredient: rice_noodles
+    qty: 300
+    unit: g
+    note_cs: široké, sušené
+    note_en: wide, dried
+  - ingredient: chicken_thigh
+    qty: 400
+    unit: g
+    note_cs: bez kosti a kůže
+    note_en: boneless, skinless
+  - ingredient: gai_lan
+    qty: 300
+    unit: g
+    note_cs: nebo pak choi
+    note_en: or bok choy
+  - ingredient: garlic
+    qty: 4
+    unit: strouzek
+  - ingredient: egg
+    qty: 3
+    unit: ks
+  - ingredient: soy_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: kecap_manis
+    qty: 2
+    unit: lzice
+    note_cs: náhrada thajské tmavé sladké sójové omáčky
+    note_en: stands in for Thai dark sweet soy sauce
+  - ingredient: oyster_sauce
+    qty: 2
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: sunflower_oil
+    qty: 4
+    unit: lzice
+  - ingredient: white_pepper
+    optional: true
+cs:
+  title: Pad see ew
+  summary: Široké rýžové nudle orestované se sladkou sójovou omáčkou, kuřetem, vejcem a čínskou brokolicí. Thajská pouliční klasika s lehce opečenými, karamelovými okraji nudlí.
+  steps:
+    - text: Nudle namoč do teplé vody podle návodu na obalu, obvykle na 20–30 minut, dokud nezměknou, ale jsou ještě pružné. Sceď je a zakápni lžící oleje, aby se neslepily.
+      timer_sec: 1500
+    - text: V misce smíchej sójovou omáčku, kecap manis, ústřicovou omáčku a cukr.
+    - text: Kuře nakrájej na tenké plátky. Česnek nasekej najemno. U brokolice odděl stonky od listů, stonky nakrájej šikmo na kousky a listy natrhej.
+    - text: Ve woku nebo velké pánvi rozpal na vysokém ohni lžíci oleje. Opékej kuře za míchání, dokud není zvenku zlatavé a uvnitř bílé, bez růžové.
+      timer_sec: 300
+    - text: Přidej česnek a stonky brokolice a opékej minutu. Pak přidej listy a míchej, dokud nezvadnou. Vše vyndej na talíř.
+      timer_sec: 90
+    - text: Do pánve dej zbytek oleje a nudle. Přilij omáčku a promíchej. Nech nudle chvíli ležet bez míchání, ať se zespodu lehce opečou, pak je obrať.
+      timer_sec: 120
+    - text: Nudle odhrň na kraj, do volného místa rozklepni vejce a míchej je, dokud nezačnou tuhnout. Pak je promíchej s nudlemi.
+      timer_sec: 60
+    - text: Vrať do pánve kuře se zeleninou a vše krátce prohřej. Podle chuti opepři bílým pepřem a hned podávej.
+      timer_sec: 60
+  tips: Když máš malou pánev, smaž nudle na dvakrát, jinak se místo opečení jen dusí. Nudle neměkči ve vroucí vodě, při smažení by se rozpadly.
+en:
+  title: Pad see ew
+  summary: Wide rice noodles stir-fried with sweet soy sauce, chicken, egg and Chinese broccoli. A Thai street-food classic with lightly charred, caramelised noodle edges.
+  steps:
+    - text: Soak the noodles in warm water as the package says, usually 20–30 minutes, until soft but still springy. Drain them and toss with a spoonful of oil so they do not stick.
+      timer_sec: 1500
+    - text: In a bowl, mix the soy sauce, kecap manis, oyster sauce and sugar.
+    - text: Slice the chicken thinly. Finely chop the garlic. Separate the broccoli stems from the leaves, cut the stems diagonally into pieces and tear the leaves.
+    - text: Heat a spoonful of oil in a wok or large pan over high heat. Stir-fry the chicken until golden outside and white inside, with no pink.
+      timer_sec: 300
+    - text: Add the garlic and broccoli stems and fry for a minute. Then add the leaves and stir until wilted. Tip everything onto a plate.
+      timer_sec: 90
+    - text: Put the rest of the oil and the noodles in the pan. Pour in the sauce and toss. Let the noodles sit without stirring for a moment so they char lightly underneath, then turn them.
+      timer_sec: 120
+    - text: Push the noodles to one side, crack the eggs into the empty space and stir until they start to set. Then mix them into the noodles.
+      timer_sec: 60
+    - text: Return the chicken and vegetables to the pan and heat everything through briefly. Season with white pepper to taste and serve right away.
+      timer_sec: 60
+  tips: If your pan is small, fry the noodles in two batches, otherwise they steam instead of charring. Do not soften the noodles in boiling water; they would fall apart in the pan.

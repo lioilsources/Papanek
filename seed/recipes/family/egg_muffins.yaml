@@ -1,0 +1,80 @@
+slug: egg_muffins
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 25
+servings: 4
+tags:
+  - breakfast
+  - kids
+  - vegetarian
+  - meal_prep
+image_prompt: Golden baked egg muffins dotted with red pepper and melted cheese on a white plate.
+ingredients:
+  - ingredient: egg
+    qty: 8
+    unit: ks
+  - ingredient: milk
+    qty: 60
+    unit: ml
+  - ingredient: salt
+    qty: 2
+    unit: stipka
+  - ingredient: black_pepper
+    qty: 1
+    unit: stipka
+  - ingredient: bell_pepper
+    qty: 1
+    unit: ks
+    note_cs: nakrájená na malé kostičky
+    note_en: finely diced
+  - ingredient: onion
+    qty: 0.5
+    unit: ks
+    note_cs: nakrájená na malé kostičky
+    note_en: finely diced
+  - ingredient: eidam
+    qty: 50
+    unit: g
+    optional: true
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: olive_oil
+    qty: 1
+    unit: lzice
+    note_cs: na pánev a na formu
+    note_en: for the pan and the tin
+cs:
+  title: Vaječné muffiny
+  summary: Malé zapečené omelety se zeleninou upečené ve formě na muffiny. Hodí se ke snídani i do krabičky na svačinu.
+  steps:
+    - text: Předehřej troubu na 180 °C a 12 důlků formy na muffiny vytři olejem.
+    - text: Na pánvi rozehřej zbytek oleje a 3–4 minuty na něm opékej cibuli s paprikou, dokud nezměknou. Nech je trochu vychladnout.
+      timer_sec: 210
+    - text: Ve velké míse rozšlehej vejce s mlékem, solí a pepřem.
+    - text: Rozděl zeleninu lžící do důlků formy.
+    - text: Zalij ji vaječnou směsí do tří čtvrtin výšky, v troubě vejce nabydou.
+    - text: Posyp muffiny sýrem.
+    - text: Peč 18–20 minut, dokud vejce uprostřed neztuhne. Zapíchnutý nůž musí vyjít čistý.
+      timer_sec: 1200
+    - text: Nech muffiny 5 minut odpočinout ve formě a pak je vyjmi nožem objetým kolem okraje.
+      timer_sec: 300
+  tips: Muffiny vydrží v lednici 3 dny a ohřeješ je v mikrovlnce za půl minuty. Místo papriky můžeš přidat špenát, cuketu nebo kousky šunky.
+en:
+  title: Egg muffins
+  summary: Little baked omelettes with vegetables made in a muffin tin. Great for breakfast or a lunchbox snack.
+  steps:
+    - text: Preheat the oven to 180 °C and grease 12 cups of a muffin tin with oil.
+    - text: Heat the remaining oil in a pan and cook the onion and pepper for 3–4 minutes until soft. Let them cool a little.
+      timer_sec: 210
+    - text: In a large bowl, whisk the eggs with the milk, salt and pepper.
+    - text: Spoon the vegetables into the muffin cups.
+    - text: Pour the egg mixture over them to three quarters full; the eggs puff up in the oven.
+    - text: Sprinkle the muffins with cheese.
+    - text: Bake for 18–20 minutes until the egg is set in the middle. A knife inserted must come out clean.
+      timer_sec: 1200
+    - text: Let the muffins rest in the tin for 5 minutes, then lift them out by running a knife around the edge.
+      timer_sec: 300
+  tips: The muffins keep in the fridge for 3 days and reheat in the microwave in half a minute. Instead of pepper you can add spinach, courgette or bits of ham.

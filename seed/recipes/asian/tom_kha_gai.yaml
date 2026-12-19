@@ -1,0 +1,98 @@
+slug: tom_kha_gai
+pack: asian
+cuisine: asian
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 20
+servings: 4
+tags:
+  - soup
+  - main
+  - one_pot
+  - no_oven
+image_prompt: A bowl of creamy white Thai coconut soup with chicken slices, mushrooms, galangal and lemongrass pieces, red chilli and coriander leaves.
+ingredients:
+  - ingredient: coconut_milk
+    qty: 800
+    unit: ml
+    note_cs: 2 plechovky
+    note_en: 2 cans
+  - ingredient: chicken_stock
+    qty: 400
+    unit: ml
+  - ingredient: chicken_breast
+    qty: 400
+    unit: g
+    note_cs: nakrájená na tenké plátky
+    note_en: thinly sliced
+  - ingredient: galangal
+    qty: 30
+    unit: g
+    note_cs: nakrájený na tenké plátky, nebo zázvor
+    note_en: thinly sliced, or ginger
+  - ingredient: lemongrass
+    qty: 2
+    unit: stonek
+    note_cs: nakrájená na kousky 5 cm a rozmáčknutá
+    note_en: cut into 5 cm pieces and bruised
+  - ingredient: kaffir_lime_leaves
+    qty: 4
+    unit: ks
+    optional: true
+    note_cs: natrhané
+    note_en: torn
+  - ingredient: oyster_mushroom
+    qty: 150
+    unit: g
+    note_cs: natrhané na kousky
+    note_en: torn into pieces
+  - ingredient: chili_pepper
+    qty: 1
+    unit: ks
+    optional: true
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: fish_sauce
+    qty: 3
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+  - ingredient: lime
+    qty: 2
+    unit: ks
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+cs:
+  title: Polévka tom kha gai
+  summary: Thajská kokosová polévka s kuřetem a houbami, voňavá galangalem a citronovou trávou. Krémová, kyselkavá a jen mírně pálivá.
+  steps:
+    - text: Do hrnce nalij vývar a polovinu kokosového mléka, přidej galangal, citronovou trávu a limetkové listy a přiveď k varu.
+    - text: Stáhni plamen a nech 5 minut mírně probublávat, aby se koření rozvonělo.
+      timer_sec: 300
+    - text: Přidej kuře a vař na mírném plameni 6 minut. Rozkrojený plátek musí být uvnitř bílý.
+      timer_sec: 360
+    - text: Přidej houby, zbylé kokosové mléko a chilli a vař ještě 3 minuty. Polévka má jen jemně bublat, při prudkém varu se mléko srazí.
+      timer_sec: 180
+    - text: Odstav a vmíchej rybí omáčku, cukr a šťávu ze dvou limetek.
+    - text: Ochutnej, polévka má být slaná, kyselá i lehce sladká. Případně přidej rybí omáčku nebo limetku.
+    - text: Rozlij do misek a posyp koriandrem.
+  tips: Galangal, citronová tráva a limetkové listy se nejedí, jen dávají vůni. Můžeš je před podáváním vylovit.
+en:
+  title: Tom kha gai
+  summary: A Thai coconut soup with chicken and mushrooms, fragrant with galangal and lemongrass. Creamy, tangy and only mildly hot.
+  steps:
+    - text: Pour the stock and half the coconut milk into a pot, add the galangal, lemongrass and lime leaves and bring to the boil.
+    - text: Lower the heat and let it bubble gently for 5 minutes so the aromatics release their scent.
+      timer_sec: 300
+    - text: Add the chicken and simmer over low heat for 6 minutes. A slice cut open must be white inside.
+      timer_sec: 360
+    - text: Add the mushrooms, the remaining coconut milk and the chilli and simmer for 3 more minutes. The soup should only bubble gently; a hard boil makes the coconut milk split.
+      timer_sec: 180
+    - text: Take off the heat and stir in the fish sauce, sugar and the juice of two limes.
+    - text: Taste; the soup should be salty, sour and slightly sweet. Add more fish sauce or lime if needed.
+    - text: Ladle into bowls and sprinkle with coriander.
+  tips: Galangal, lemongrass and lime leaves are not eaten; they only add aroma. You can fish them out before serving.

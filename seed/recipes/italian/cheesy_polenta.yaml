@@ -1,0 +1,64 @@
+slug: cheesy_polenta
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 5
+cook_min: 30
+servings: 4
+tags:
+  - vegetarian
+  - side
+  - budget
+  - no_oven
+image_prompt: A plate of soft creamy yellow polenta with melted butter and grated parmesan on top.
+ingredients:
+  - ingredient: water
+    qty: 1
+    unit: l
+  - ingredient: milk
+    qty: 200
+    unit: ml
+  - ingredient: polenta
+    qty: 200
+    unit: g
+    note_cs: kukuřičná krupice
+    note_en: cornmeal
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: parmesan
+    qty: 80
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Polenta se sýrem
+  summary: Krémová kukuřičná kaše s máslem a parmazánem. Skvělá příloha k dušenému masu nebo samotná s houbami.
+  steps:
+    - text: V hrnci přiveď k varu vodu s mlékem a solí.
+    - text: Stáhni plamen na střední a za stálého míchání metličkou sypej polentu pomalým proudem, aby se neudělaly hrudky.
+    - text: Stáhni plamen na minimum a vař 25–30 minut, každých pár minut zamíchej vařečkou až ke dnu. Kaše bublá a může stříkat, drž se dál.
+      timer_sec: 1800
+    - text: Hotová je, když je hustá, hladká a zrníčka už nejsou tvrdá.
+    - text: Stáhni hrnec z ohně a vmíchej máslo a parmazán, dokud se nerozpustí.
+    - text: Opepři a hned podávej, dokud je polenta měkká a krémová.
+  tips: Instantní polenta je hotová za 5 minut, řiď se obalem. Když polenta moc zhoustne, vmíchej trochu horké vody nebo mléka.
+en:
+  title: Cheesy polenta
+  summary: Creamy cornmeal porridge with butter and parmesan. A great side for braised meat, or on its own with mushrooms.
+  steps:
+    - text: Bring the water, milk and salt to a boil in a pot.
+    - text: Turn the heat to medium and, whisking all the time, pour in the polenta in a slow stream so no lumps form.
+    - text: Turn the heat to low and cook for 25–30 minutes, stirring all the way to the bottom every few minutes. It bubbles and can spit, so keep your distance.
+      timer_sec: 1800
+    - text: It is done when it is thick and smooth and the grains are no longer hard.
+    - text: Take the pot off the heat and stir in the butter and parmesan until melted.
+    - text: Season with pepper and serve right away, while the polenta is soft and creamy.
+  tips: Instant polenta is ready in 5 minutes; follow the packet. If the polenta gets too thick, stir in a little hot water or milk.

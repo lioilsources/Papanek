@@ -1,0 +1,99 @@
+slug: pork_schnitzel_with_potato_salad
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 40
+cook_min: 40
+servings: 4
+tags:
+  - main
+image_prompt: A golden breaded pork schnitzel with a lemon wedge next to a mound of Czech potato salad with pickles and carrot on a plate.
+ingredients:
+  - ingredient: pork_loin
+    qty: 4
+    unit: platek
+    note_cs: asi 150 g, 1 cm silné
+    note_en: about 150 g each, 1 cm thick
+  - ingredient: flour_plain
+    qty: 60
+    unit: g
+  - ingredient: egg
+    qty: 4
+    unit: ks
+    note_cs: 2 na obalení, 2 do salátu
+    note_en: 2 for coating, 2 for the salad
+  - ingredient: milk
+    qty: 2
+    unit: lzice
+  - ingredient: breadcrumbs
+    qty: 120
+    unit: g
+  - ingredient: sunflower_oil
+    qty: 200
+    unit: ml
+    note_cs: na smažení
+    note_en: for frying
+  - ingredient: potato
+    qty: 800
+    unit: g
+    note_cs: salátové
+    note_en: waxy
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+  - ingredient: parsley_root
+    qty: 1
+    unit: ks
+  - ingredient: onion
+    qty: 0.5
+    unit: ks
+  - ingredient: pickles
+    qty: 4
+    unit: ks
+    note_cs: plus 3 lžíce nálevu
+    note_en: plus 3 tablespoons of the brine
+  - ingredient: mayonnaise
+    qty: 150
+    unit: g
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Vepřový řízek s bramborovým salátem
+  summary: Tenký vepřový řízek v křupavé strouhance a k němu bramborový salát s okurkou a majonézou. Nedělní oběd, jak má být.
+  steps:
+    - text: Brambory uvař ve slupce v osolené vodě asi 25 minut. Ve druhém hrnci uvař vcelku oloupanou mrkev a petržel 15 minut doměkka a 2 vejce 10 minut natvrdo.
+      timer_sec: 1500
+    - text: Brambory nech vychladnout a oloupej. Brambory, zeleninu, vejce a okurky nakrájej na kostičky, cibuli nadrobno.
+    - text: V míse vše smíchej s nálevem, solí, pepřem a majonézou. Salát přikryj a dej aspoň na hodinu do lednice.
+      timer_sec: 3600
+    - text: Plátky masa přikryj fólií a paličkou je naklepej na 4–5 mm. Okraje nařízni, ať se maso při smažení nekroutí. Z obou stran ho osol a opepři.
+    - text: Připrav tři talíře, na první dej mouku, na druhý 2 vejce rozšlehaná s mlékem a špetkou soli, na třetí strouhanku.
+    - text: Každý plátek obal v mouce, pak ve vejci a nakonec ve strouhance. Strouhanku jen lehce přitlač.
+    - text: Na velké pánvi rozpal olej, aby ho bylo asi 1 cm. Je dost horký, když kolem kousku strouhanky hned začne bublat.
+    - text: Řízky smaž na středním ohni 3–4 minuty z každé strany dozlatova. Pozor, olej prská, otáčej je obracečkou od sebe.
+      timer_sec: 420
+    - text: Řízek je hotový, když je kůrčička zlatohnědá a maso uvnitř bílé, bez růžové. Hotové dej na papírovou utěrku, ať okapou.
+    - text: Podávej řízky s bramborovým salátem a měsíčkem citronu.
+  tips: Salát je nejlepší udělaný den předem, chutě se propojí. Když se ti řízky v pánvi nevejdou, smaž je po dvou, ve studeném oleji by nasákly tukem.
+en:
+  title: Pork schnitzel with potato salad
+  summary: A thin pork schnitzel in crisp breadcrumbs with potato salad made with pickles and mayonnaise. A proper Czech Sunday lunch.
+  steps:
+    - text: Boil the potatoes in their skins in salted water for about 25 minutes. In a second pot, cook the peeled whole carrot and parsley root for 15 minutes until soft and hard-boil 2 eggs for 10 minutes.
+      timer_sec: 1500
+    - text: Let the potatoes cool and peel them. Dice the potatoes, vegetables, eggs and pickles and chop the onion finely.
+    - text: Mix everything in a bowl with the brine, salt, pepper and mayonnaise. Cover the salad and chill it for at least an hour.
+      timer_sec: 3600
+    - text: Cover the meat slices with cling film and pound them to 4–5 mm. Snip the edges so the meat does not curl while frying. Season both sides with salt and pepper.
+    - text: Set out three plates; put flour on the first, 2 eggs beaten with the milk and a pinch of salt on the second and breadcrumbs on the third.
+    - text: Coat each slice in flour, then egg and finally breadcrumbs. Press the crumbs on only lightly.
+    - text: Heat about 1 cm of oil in a large pan. It is hot enough when a crumb dropped in bubbles straight away.
+    - text: Fry the schnitzels over medium heat for 3–4 minutes on each side until golden. Careful, the oil spits; turn them away from you with a spatula.
+      timer_sec: 420
+    - text: A schnitzel is done when the crust is golden brown and the meat inside is white with no pink. Drain them on a paper towel.
+    - text: Serve the schnitzels with the potato salad and a lemon wedge.
+  tips: The salad is best made a day ahead so the flavours come together. If the schnitzels do not fit in the pan, fry them two at a time; in oil that is not hot enough they soak up fat.

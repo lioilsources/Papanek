@@ -1,0 +1,78 @@
+slug: tabbouleh
+pack: mexmed
+cuisine: mediterranean
+model: bench-qwen36
+difficulty: 1
+prep_min: 30
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - quick
+  - side
+  - no_oven
+image_prompt: A plate of bright green tabbouleh, mostly finely chopped parsley with a little bulgur, diced tomato and mint, with a lemon wedge.
+ingredients:
+  - ingredient: bulgur
+    qty: 60
+    unit: g
+    note_cs: jemný
+    note_en: fine
+  - ingredient: water
+    qty: 100
+    unit: ml
+    note_cs: vroucí
+    note_en: boiling
+  - ingredient: parsley
+    qty: 3
+    unit: svazek
+    note_cs: hladkolistá
+    note_en: flat-leaf
+  - ingredient: fresh_mint
+    qty: 1
+    unit: hrst
+  - ingredient: tomato
+    qty: 3
+    unit: ks
+  - ingredient: spring_onion
+    qty: 3
+    unit: ks
+  - ingredient: lemon
+    qty: 1.5
+    unit: ks
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+cs:
+  title: Tabbouleh
+  summary: Libanonský bylinkový salát, ve kterém hraje hlavní roli petrželka. Bulguru je jen trochu, k tomu rajčata, máta, citron a olivový olej.
+  steps:
+    - text: Bulgur zalij vroucí vodou, přikryj talířem a nech 15 minut nabobtnat. Pak ho načechrej vidličkou a nech vychladnout.
+      timer_sec: 900
+    - text: Petrželku a mátu omyj a důkladně osuš, mokré bylinky se při krájení slepují.
+    - text: Z petrželky odkroj silné stonky a listy nasekej ostrým nožem co nejjemněji. Nasekej i mátu.
+    - text: Rajčata nakrájej na malé kostičky a jarní cibulku na tenká kolečka.
+    - text: Vymačkej citrony a šťávu prošlehej s olejem, solí a pepřem.
+    - text: Ve velké míse smíchej bylinky, bulgur, rajčata a cibulku.
+    - text: Přelij zálivkou, promíchej a nech 10 minut odležet. Pak ochutnej a případně přidej citron nebo sůl.
+      timer_sec: 600
+  tips: Bylinky krájej nožem, ne v mixéru, jinak z nich bude kaše. Salát zalij až těsně před podáváním, ať petrželka nezvadne.
+en:
+  title: Tabbouleh
+  summary: A Lebanese herb salad where parsley is the star. Just a little bulgur, plus tomatoes, mint, lemon and olive oil.
+  steps:
+    - text: Pour the boiling water over the bulgur, cover with a plate and let it swell for 15 minutes. Then fluff it with a fork and let it cool.
+      timer_sec: 900
+    - text: Wash the parsley and mint and dry them thoroughly; wet herbs clump when you chop them.
+    - text: Cut the thick stems off the parsley and chop the leaves as finely as you can with a sharp knife. Chop the mint too.
+    - text: Dice the tomatoes small and slice the spring onions into thin rings.
+    - text: Squeeze the lemons and whisk the juice with the oil, salt and pepper.
+    - text: In a large bowl, combine the herbs, bulgur, tomatoes and spring onions.
+    - text: Pour over the dressing, toss and let it rest for 10 minutes. Then taste and add more lemon or salt if needed.
+      timer_sec: 600
+  tips: Chop the herbs with a knife, not in a blender, or they turn to mush. Dress the salad just before serving so the parsley does not wilt.

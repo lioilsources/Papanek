@@ -1,0 +1,82 @@
+slug: quick_tomato_soup
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 5
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - soup
+  - vegetarian
+  - vegan
+  - one_pot
+  - budget
+image_prompt: A bowl of smooth red tomato soup garnished with fresh basil leaves and a drizzle of olive oil.
+ingredients:
+  - ingredient: canned_tomatoes
+    qty: 2
+    unit: plechovka
+    note_cs: po 400 g
+    note_en: 400 g each
+  - ingredient: water
+    qty: 400
+    unit: ml
+  - ingredient: stock_cube
+    qty: 1
+    unit: kostka
+    note_cs: zeleninový
+    note_en: vegetable
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: sugar
+    qty: 1
+    unit: lzicka
+    note_cs: zjemní kyselost
+    note_en: balances the acidity
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: basil
+    optional: true
+    note_cs: pár lístků na ozdobu
+    note_en: a few leaves to garnish
+cs:
+  title: Rajčatová polévka z konzervy
+  summary: Hladká rajčatová polévka z plechovkových rajčat. Levná, rychlá a zvládne ji každý.
+  steps:
+    - text: Cibuli oloupej a nakrájej na malé kostičky, česnek oloupej a nasekej.
+    - text: V hrnci rozehřej olej a na středním plameni smaž cibuli asi 5 minut, dokud nezměkne.
+      timer_sec: 300
+    - text: Přidej česnek a míchej 30 sekund, až začne vonět. Nesmí zhnědnout, zhořkl by.
+      timer_sec: 30
+    - text: Přidej rajčata, vodu, rozdrobený bujon a cukr a přiveď k varu.
+    - text: Stáhni plamen, přikryj pokličkou a nech 10 minut mírně vařit.
+      timer_sec: 600
+    - text: Stáhni hrnec z plotny a polévku rozmixuj tyčovým mixérem dohladka.
+    - text: Ochutnej, osol a opepři. Když je moc kyselá, přidej ještě špetku cukru.
+    - text: Podávej horkou, ozdobenou lístky bazalky.
+  tips: Pro krémovější polévku vmíchej na konci lžíci smetany. K polévce se hodí opečený chleba se sýrem.
+en:
+  title: Quick tomato soup
+  summary: A smooth soup made from canned tomatoes. Cheap, quick and easy for anyone.
+  steps:
+    - text: Peel and finely dice the onion, and peel and chop the garlic.
+    - text: Heat the oil in a pot and fry the onion over medium heat for about 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic and stir for 30 seconds, until fragrant. It must not brown or it turns bitter.
+      timer_sec: 30
+    - text: Add the tomatoes, water, crumbled stock cube and sugar and bring to a boil.
+    - text: Turn the heat down, cover with a lid and simmer gently for 10 minutes.
+      timer_sec: 600
+    - text: Take the pot off the heat and blend the soup with a stick blender until smooth.
+    - text: Taste and season with salt and pepper. If it is too sour, add another pinch of sugar.
+    - text: Serve hot, garnished with basil leaves.
+  tips: For a creamier soup, stir in a spoonful of cream at the end. Toasted bread with cheese goes well with it.

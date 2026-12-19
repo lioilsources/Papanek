@@ -1,0 +1,64 @@
+slug: cheese_pinwheels
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 0
+servings: 4
+tags:
+  - snack
+  - vegetarian
+  - kids
+  - budget
+  - no_oven
+image_prompt: Spiral slices of tortilla rolled with cream cheese, grated cheddar and chives arranged on a white plate.
+ingredients:
+  - ingredient: tortilla_wheat
+    qty: 4
+    unit: ks
+    note_cs: velké
+    note_en: large
+  - ingredient: cream_cheese
+    qty: 150
+    unit: g
+    note_cs: změklý
+    note_en: softened
+  - ingredient: cheddar
+    qty: 60
+    unit: g
+    note_cs: nastrouhaný najemno
+    note_en: finely grated
+  - ingredient: chives
+    qty: 2
+    unit: lzice
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+    optional: true
+  - ingredient: black_pepper
+    optional: true
+cs:
+  title: Tortilla rolky se sýrem
+  summary: Rychlá svačina bez vaření. Tortilly potřeš sýrovou pomazánkou, sroluješ a nakrájíš na šneky.
+  steps:
+    - text: V misce smíchej smetanový sýr, čedar a pažitku. Podle chuti přidej špetku soli a pepře a promíchej do hladka.
+    - text: Rozlož tortilly na čistou pracovní desku a každou tenkou vrstvou potři sýrovou směsí až skoro k okrajům.
+    - text: Každou tortillu pevně sroluj do válečku.
+    - text: Válečky zabal do potravinové fólie a dej je na 30 minut do lednice. Ztuhlé se lépe krájí.
+      timer_sec: 1800
+    - text: Rozbal válečky, odřízni nerovné konce a nakrájej je na kolečka široká asi 2 cm.
+    - text: Rozlož rolky na talíř a podávej.
+  tips: Krájej ostrým nožem a čepel mezi řezy otírej. Do náplně můžeš přidat tenké plátky šunky nebo pár lístků špenátu.
+en:
+  title: Cheese pinwheels
+  summary: A quick no-cook snack. Spread tortillas with a cheese spread, roll them up and slice into spirals.
+  steps:
+    - text: In a small bowl, mix the cream cheese, cheddar and chives. Add a pinch of salt and pepper to taste and stir until smooth.
+    - text: Lay the tortillas on a clean work surface and spread each with a thin layer of the cheese mixture almost to the edges.
+    - text: Roll each tortilla up tightly into a log.
+    - text: Wrap the logs in cling film and chill them in the fridge for 30 minutes. Firm logs are easier to slice.
+      timer_sec: 1800
+    - text: Unwrap the logs, trim the uneven ends and cut them into slices about 2 cm wide.
+    - text: Arrange the pinwheels on a plate and serve.
+  tips: Use a sharp knife and wipe the blade between cuts. You can add thin slices of ham or a few spinach leaves to the filling.

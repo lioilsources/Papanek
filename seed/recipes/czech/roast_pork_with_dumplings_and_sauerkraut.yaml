@@ -1,0 +1,93 @@
+slug: roast_pork_with_dumplings_and_sauerkraut
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 150
+servings: 4
+tags:
+  - main
+image_prompt: Slices of roast pork with crisp edges, sliced bread dumplings and braised sauerkraut, all drizzled with pan juices on a plate.
+ingredients:
+  - ingredient: pork_shoulder
+    qty: 1
+    unit: kg
+    note_cs: vcelku, nebo bůček či krkovice
+    note_en: in one piece, or pork belly or neck
+  - ingredient: garlic
+    qty: 4
+    unit: strouzek
+  - ingredient: caraway
+    qty: 2
+    unit: lzicka
+    note_cs: 1 na maso, 1 do zelí
+    note_en: 1 for the meat, 1 for the sauerkraut
+  - ingredient: onion
+    qty: 2
+    unit: ks
+    note_cs: 1 pod maso, 1 do zelí
+    note_en: 1 under the meat, 1 for the sauerkraut
+  - ingredient: lard
+    qty: 40
+    unit: g
+  - ingredient: water
+    qty: 500
+    unit: ml
+  - ingredient: sauerkraut
+    qty: 600
+    unit: g
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+  - ingredient: flour_plain
+    qty: 1
+    unit: lzice
+  - ingredient: knedlik_houskovy
+    qty: 2
+    unit: ks
+    note_cs: kupované, nebo podle receptu na houskové knedlíky
+    note_en: store-bought, or made from the bread dumpling recipe
+  - ingredient: salt
+cs:
+  title: Vepřo knedlo zelo
+  summary: Vepřová pečeně s česnekem a kmínem, houskový knedlík a sladkokyselé dušené zelí. Nejčeštější z českých obědů.
+  steps:
+    - text: Předehřej troubu na 170 °C. Česnek prolisuj, smíchej ho s lžičkou kmínu a lžičkou soli a směsí maso ze všech stran potři.
+    - text: Jednu cibuli nakrájej na kolečka a rozlož ji do pekáče. Na ni polož maso tukem nahoru, přidej kousky sádla a podlij 300 ml vody.
+    - text: Pekáč přikryj a peč 1,5 hodiny. Každých 30 minut maso polij výpekem a podle potřeby přilij vodu.
+      timer_sec: 5400
+    - text: Odkryj, zvyš teplotu na 200 °C a peč ještě 30 minut, až je povrch zlatohnědý a křupavý.
+      timer_sec: 1800
+    - text: Mezitím na zelí nakrájej druhou cibuli nadrobno a v hrnci ji na lžíci sádla smaž 5 minut dozlatova.
+      timer_sec: 300
+    - text: Přidej zelí, lžičku kmínu a 200 ml vody, přikryj a duš 30 minut na mírném ohni.
+      timer_sec: 1800
+    - text: Mouku rozmíchej v trošce studené vody a vmíchej do zelí. Dochuť cukrem a solí, aby bylo sladkokyselé, a povař 3 minuty.
+      timer_sec: 180
+    - text: Knedlíky ohřej v páře nad hrncem s vroucí vodou nebo v mikrovlnce pod mokrou utěrkou a nakrájej je na plátky.
+    - text: Maso je hotové, když do něj vidlička vjede snadno a šťáva je čirá. Nech ho 10 minut odpočinout a nakrájej na plátky.
+      timer_sec: 600
+    - text: Na talíř dej maso, knedlíky a zelí a vše polij šťávou z pekáče.
+  tips: Kůži nebo tuk na povrchu nařízni do mřížky, bude křupavější. Zelí je ještě lepší uvařené den předem.
+en:
+  title: Roast pork with dumplings and sauerkraut
+  summary: Roast pork with garlic and caraway, bread dumplings and sweet-and-sour braised sauerkraut. The most Czech of all Czech lunches.
+  steps:
+    - text: Preheat the oven to 170 °C. Crush the garlic, mix it with a teaspoon of caraway and a teaspoon of salt and rub the mixture all over the meat.
+    - text: Slice one onion into rings and spread it in a roasting pan. Put the meat on top fat side up, add pieces of lard and pour in 300 ml of water.
+    - text: Cover the pan and roast for 1.5 hours. Baste the meat with the juices every 30 minutes and add water as needed.
+      timer_sec: 5400
+    - text: Uncover, raise the temperature to 200 °C and roast for another 30 minutes until the top is golden brown and crisp.
+      timer_sec: 1800
+    - text: Meanwhile, for the sauerkraut, finely chop the second onion and fry it in a pot in a spoonful of lard for 5 minutes until golden.
+      timer_sec: 300
+    - text: Add the sauerkraut, a teaspoon of caraway and 200 ml of water, cover and braise for 30 minutes over low heat.
+      timer_sec: 1800
+    - text: Mix the flour with a little cold water and stir it into the sauerkraut. Season with sugar and salt so it is sweet and sour and simmer for 3 minutes.
+      timer_sec: 180
+    - text: Reheat the dumplings over steam above a pot of boiling water or in the microwave under a damp towel, and slice them.
+    - text: The meat is done when a fork goes in easily and the juices run clear. Let it rest for 10 minutes, then slice it.
+      timer_sec: 600
+    - text: Put meat, dumplings and sauerkraut on each plate and pour the pan juices over everything.
+  tips: Score the skin or fat on top in a criss-cross pattern so it crisps up better. The sauerkraut is even better made a day ahead.

@@ -1,0 +1,98 @@
+slug: shrimp_summer_rolls
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 35
+cook_min: 10
+servings: 4
+tags:
+- snack
+- no_oven
+image_prompt: Translucent fresh rice paper rolls showing pink shrimp halves, noodles and green herbs on a plate with a small bowl of hoisin peanut sauce.
+ingredients:
+- ingredient: rice_paper
+  qty: 12
+  unit: ks
+  note_cs: kulaté, průměr 22 cm
+  note_en: round, 22 cm across
+- ingredient: shrimp
+  qty: 300
+  unit: g
+  note_cs: syrové, ve skořápce, asi 18 kusů
+  note_en: raw, shell-on, about 18
+- ingredient: rice_noodles
+  qty: 100
+  unit: g
+  note_cs: tenké nudle (vermicelli)
+  note_en: thin vermicelli
+- ingredient: butter_lettuce
+  qty: 1
+  unit: hlava
+- ingredient: fresh_mint
+  qty: 1
+  unit: hrst
+- ingredient: coriander_leaves
+  qty: 1
+  unit: hrst
+- ingredient: chinese_chives
+  qty: 12
+  unit: stonek
+  optional: true
+- ingredient: cucumber
+  qty: 0.5
+  unit: ks
+  note_cs: na tenké nudličky
+  note_en: cut into thin strips
+- ingredient: salt
+- ingredient: hoisin_sauce
+  qty: 4
+  unit: lzice
+- ingredient: peanut_butter
+  qty: 2
+  unit: lzice
+- ingredient: water
+  qty: 4
+  unit: lzice
+  note_cs: do omáčky
+  note_en: for the sauce
+- ingredient: garlic
+  qty: 1
+  unit: strouzek
+  note_cs: nasekaný
+  note_en: minced
+- ingredient: peanuts
+  qty: 1
+  unit: lzice
+  note_cs: pražené, nasekané
+  note_en: roasted, chopped
+cs:
+  title: Závitky s krevetami
+  summary: Gỏi cuốn, čerstvé nesmažené závitky z rýžového papíru s krevetami, nudlemi, salátem a bylinkami. Namáčejí se v omáčce z hoisinu a arašídového másla.
+  steps:
+  - text: V hrnci přiveď k varu osolenou vodu, vlož krevety a vař 2 minuty, až zrůžoví a zkroutí se. Sceď je a nech vychladnout.
+    timer_sec: 120
+  - text: Nudle uvař podle návodu na obalu, propláchni je studenou vodou a nech okapat.
+  - text: Krevety oloupej a každou podélně rozpůl. Salát natrhej na menší kusy.
+  - text: Na omáčku v malém hrnci prohřej hoisin, arašídové máslo, vodu a česnek a míchej, až je omáčka hladká, asi 1 minutu. Posyp arašídy.
+    timer_sec: 60
+  - text: Rýžový papír ponoř na 2–3 sekundy do vlažné vody a polož na prkénko. Na prkénku ještě změkne.
+  - text: Na papír blíž k sobě polož kousek salátu, hrstku nudlí, okurku, mátu a koriandr. Do prostředku papíru polož do řady 3 půlky krevet řeznou stranou nahoru.
+  - text: Spodní okraj přehni přes zeleninu, přelož boky a pevně zarol přes krevety. Pažitku můžeš zarolovat tak, aby trčela z boku.
+  - text: Hotové závitky přikryj vlhkou utěrkou, ať neoschnou. Podávej s omáčkou.
+  tips: Papír namáčej jen krátce, příliš mokrý se trhá. Závitky jsou nejlepší hned, po pár hodinách v lednici papír ztvrdne.
+en:
+  title: Shrimp summer rolls
+  summary: Gỏi cuốn, fresh unfried rice paper rolls with shrimp, noodles, lettuce and herbs. They are dipped in a hoisin and peanut butter sauce.
+  steps:
+  - text: Bring salted water to a boil in a pot, add the shrimp and cook for 2 minutes, until they turn pink and curl. Drain and let them cool.
+    timer_sec: 120
+  - text: Cook the noodles according to the package, rinse them with cold water and let them drain.
+  - text: Peel the shrimp and halve each one lengthwise. Tear the lettuce into smaller pieces.
+  - text: For the sauce, warm the hoisin, peanut butter, water and garlic in a small pan and stir until smooth, about 1 minute. Sprinkle with peanuts.
+    timer_sec: 60
+  - text: Dip a sheet of rice paper in lukewarm water for 2–3 seconds and lay it on a board. It keeps softening on the board.
+  - text: On the part of the paper nearest you, place some lettuce, a small handful of noodles, cucumber, mint and coriander. Lay 3 shrimp halves in a row across the middle, cut side up.
+  - text: Fold the bottom edge over the vegetables, fold in the sides and roll up tightly over the shrimp. You can roll in a chive so it sticks out of the side.
+  - text: Cover the finished rolls with a damp towel so they do not dry out. Serve with the sauce.
+  tips: Dip the paper only briefly; if it is too wet, it tears. The rolls are best straight away; after a few hours in the fridge the paper turns hard.

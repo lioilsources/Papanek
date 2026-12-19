@@ -1,0 +1,92 @@
+slug: czech_meatloaf
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 60
+servings: 6
+tags:
+  - main
+  - meal_prep
+image_prompt: Thick slices of Czech meatloaf with a browned crust in pan juices, served with mashed potatoes and a pickle on a plate.
+ingredients:
+  - ingredient: ground_mixed_meat
+    qty: 800
+    unit: g
+    note_cs: vepřové a hovězí
+    note_en: pork and beef
+  - ingredient: rohlik
+    qty: 2
+    unit: ks
+    note_cs: starší
+    note_en: stale
+  - ingredient: milk
+    qty: 150
+    unit: ml
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: egg
+    qty: 2
+    unit: ks
+  - ingredient: mustard
+    qty: 1
+    unit: lzice
+  - ingredient: marjoram
+    qty: 1
+    unit: lzice
+  - ingredient: breadcrumbs
+    qty: 3
+    unit: lzice
+    note_cs: na obalení
+    note_en: for coating
+  - ingredient: lard
+    qty: 30
+    unit: g
+    note_cs: nebo olej
+    note_en: or oil
+  - ingredient: water
+    qty: 200
+    unit: ml
+  - ingredient: salt
+    qty: 1.5
+    unit: lzicka
+  - ingredient: black_pepper
+cs:
+  title: Sekaná pečeně
+  summary: Poctivá sekaná z mletého masa s rohlíkem, česnekem a majoránkou, upečená v pekáči do křupavé kůrky. Výborná teplá s kaší i studená na chleba.
+  steps:
+    - text: Předehřej troubu na 180 °C. Rohlíky nakrájej na kostičky a zalij je mlékem.
+    - text: Cibuli nakrájej nadrobno a česnek prolisuj.
+    - text: V míse smíchej maso, nasáklé rohlíky, cibuli, česnek, vejce, hořčici, majoránku, sůl a pepř.
+    - text: Směs rukama důkladně propracuj aspoň 3 minuty, ať drží pohromadě a sekaná se při krájení nerozpadá.
+      timer_sec: 180
+    - text: Mokrýma rukama vytvaruj šišku a obal ji ve strouhance.
+    - text: Pekáč vymaž sádlem, vlož do něj sekanou a ke dnu nalij vodu.
+    - text: Peč asi hodinu, občas ji polij šťávou. Když se voda vypeče, přilij trochu další.
+      timer_sec: 3600
+    - text: Sekaná je hotová, když je zlatohnědá a po propíchnutí uprostřed vytéká čirá šťáva, ne růžová.
+    - text: Nech ji 10 minut odpočinout a pak krájej na plátky.
+      timer_sec: 600
+  tips: Do prostředku můžeš zabalit dvě vejce natvrdo, na řezu pak vypadá slavnostně. Zbytky jsou skvělé studené s chlebem a hořčicí.
+en:
+  title: Czech meatloaf
+  summary: An honest meatloaf of minced meat with bread roll, garlic and marjoram, roasted in a pan to a crisp crust. Great hot with mash or cold on bread.
+  steps:
+    - text: Preheat the oven to 180 °C. Cut the rolls into cubes and pour the milk over them.
+    - text: Finely chop the onion and crush the garlic.
+    - text: In a bowl, mix the meat, soaked rolls, onion, garlic, eggs, mustard, marjoram, salt and pepper.
+    - text: Work the mixture well with your hands for at least 3 minutes so it holds together and the loaf does not crumble when sliced.
+      timer_sec: 180
+    - text: With wet hands, shape it into a loaf and coat it in breadcrumbs.
+    - text: Grease a roasting pan with lard, put in the loaf and pour the water into the bottom.
+    - text: Roast for about an hour, basting it with the juices from time to time. If the water dries up, add a little more.
+      timer_sec: 3600
+    - text: The meatloaf is done when it is golden brown and clear juices, not pink, run out when you pierce the middle.
+    - text: Let it rest for 10 minutes, then slice.
+      timer_sec: 600
+  tips: You can wrap two hard-boiled eggs inside for a festive look when sliced. Leftovers are great cold with bread and mustard.

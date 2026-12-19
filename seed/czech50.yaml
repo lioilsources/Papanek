@@ -1,0 +1,53 @@
+# Balíček Česká, první vlna 50 jídel (10. 12. 2026). Bez jídel z free50 a christmas50.
+# level: 1 = zvládne každý, 2 = potřebuje trochu pozornosti, 3 = náročnější
+czech:
+  - {cs: Svíčková na smetaně, en: Beef sirloin in cream sauce, level: 3}
+  - {cs: Vepřo knedlo zelo, en: Roast pork with dumplings and sauerkraut, level: 2}
+  - {cs: Rajská omáčka s hovězím, en: Beef in tomato sauce, level: 2}
+  - {cs: Koprová omáčka s vejcem, en: Dill sauce with eggs, level: 1}
+  - {cs: Houbová smaženice, en: Mushroom and egg scramble, level: 1}
+  - {cs: Kulajda, en: Creamy dill mushroom soup, level: 2}
+  - {cs: Zelňačka, en: Sauerkraut soup, level: 1}
+  - {cs: Hovězí vývar s nudlemi, en: Beef broth with noodles, level: 1}
+  - {cs: Kuřecí vývar se zeleninou, en: Chicken soup with vegetables, level: 1}
+  - {cs: Dršťková polévka z hlívy, en: Oyster mushroom goulash soup, level: 1}
+  - {cs: Čočková polévka, en: Lentil soup, level: 1}
+  - {cs: Hrachová polévka, en: Split pea soup, level: 1}
+  - {cs: Fazolová polévka, en: Bean soup, level: 1}
+  - {cs: Květáková polévka, en: Cauliflower soup, level: 1}
+  - {cs: Rajská polévka s rýží, en: Tomato soup with rice, level: 1}
+  - {cs: Segedínský guláš, en: Szeged goulash, level: 2}
+  - {cs: Vepřový guláš, en: Pork goulash, level: 2}
+  - {cs: Moravský vrabec, en: Moravian roast pork bites, level: 1}
+  - {cs: Španělský ptáček, en: Beef roulade with rice, level: 3}
+  - {cs: Pečené kuře s nádivkou, en: Roast chicken with bread stuffing, level: 2}
+  - {cs: Kuřecí stehna na kmíně, en: Caraway chicken legs, level: 1}
+  - {cs: Vepřový řízek s bramborovým salátem, en: Pork schnitzel with potato salad, level: 2}
+  - {cs: Karbanátky s bramborovou kaší, en: Czech meat patties with mash, level: 1}
+  - {cs: Sekaná pečeně, en: Czech meatloaf, level: 1}
+  - {cs: Plněné papriky v rajské omáčce, en: Stuffed peppers in tomato sauce, level: 2}
+  - {cs: Znojemská pečeně, en: Beef with pickle sauce, level: 2}
+  - {cs: Přírodní vepřový plátek, en: Pan-fried pork steak with gravy, level: 1}
+  - {cs: Kuřecí nudličky na žampionech, en: Chicken strips with mushrooms, level: 1}
+  - {cs: Rybí filé s bramborem, en: Pan-fried fish fillet with potatoes, level: 1}
+  - {cs: Bramborové knedlíky, en: Potato dumplings, level: 2}
+  - {cs: Houskové knedlíky, en: Bread dumplings, level: 2}
+  - {cs: Dušené zelí, en: Braised red cabbage, level: 1}
+  - {cs: Bramborový salát, en: Czech potato salad, level: 1}
+  - {cs: Škubánky s mákem, en: Potato dumplings with poppy seeds, level: 1}
+  - {cs: Bramborové šišky s mákem, en: Potato gnocchi with poppy seeds, level: 1}
+  - {cs: Zapečené těstoviny s uzeným, en: Baked pasta with smoked pork, level: 1}
+  - {cs: Strapačky se zelím, en: Potato dumplings with sauerkraut and bacon, level: 2}
+  - {cs: Kynuté ovocné knedlíky, en: Fruit dumplings, level: 2}
+  - {cs: Tvarohové knedlíky s jahodami, en: Quark dumplings with strawberries, level: 1}
+  - {cs: Rýžový nákyp, en: Baked rice pudding, level: 1}
+  - {cs: Žemlovka s jablky, en: Apple bread pudding, level: 1}
+  - {cs: Ovocná bublanina, en: Fruit sponge traybake, level: 1}
+  - {cs: Jablečný závin, en: Apple strudel, level: 2}
+  - {cs: Buchty s povidly, en: Plum jam buns, level: 3}
+  - {cs: Bábovka, en: Marble bundt cake, level: 1}
+  - {cs: Krupicová kaše, en: Semolina porridge, level: 1}
+  - {cs: Chlebíčky, en: Czech open sandwiches, level: 1}
+  - {cs: Utopenci, en: Pickled sausages, level: 1}
+  - {cs: Pomazánka z tvarohu a pažitky, en: Quark and chive spread, level: 1}
+  - {cs: Vajíčková pomazánka, en: Egg spread, level: 1}

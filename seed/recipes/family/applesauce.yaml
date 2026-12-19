@@ -1,0 +1,67 @@
+slug: applesauce
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - no_oven
+  - kids
+  - dessert
+  - vegetarian
+  - vegan
+image_prompt: A small bowl of smooth pale golden applesauce with a spoon in it and a light dusting of cinnamon.
+ingredients:
+  - ingredient: apple
+    qty: 800
+    unit: g
+    note_cs: asi 6 jablek
+    note_en: about 6 apples
+  - ingredient: water
+    qty: 100
+    unit: ml
+  - ingredient: sugar
+    qty: 20
+    unit: g
+    optional: true
+    note_cs: jen u kyselých jablek
+    note_en: only for tart apples
+  - ingredient: cinnamon_stick
+    qty: 1
+    unit: ks
+    optional: true
+  - ingredient: lemon_juice_bottled
+    qty: 1
+    unit: lzice
+    optional: true
+    note_cs: aby pyré nezhnědlo
+    note_en: keeps the colour bright
+cs:
+  title: Jablečné pyré
+  summary: Hladké jablečné pyré z pár surovin, hotové za půl hodiny. Hodí se ke svačině, k lívancům i jako sladká příloha.
+  steps:
+    - text: Jablka oloupej, rozčtvrť, vykroj jádřinec a nakrájej je na menší kousky.
+    - text: Dej jablka do hrnce a zalij je vodou.
+    - text: Přidej cukr, skořici a citronovou šťávu.
+    - text: Přikryj hrnec pokličkou a vař na mírném plameni 15–20 minut. Občas zamíchej. Jablka jsou hotová, když se rozmáčknou o stěnu hrnce.
+      timer_sec: 1200
+    - text: Vyndej skořicovou tyčinku.
+    - text: Rozmixuj jablka tyčovým mixérem do hladka. Chceš-li hrubší pyré, jen je rozmačkej vidličkou.
+    - text: Nech pyré trochu vychladnout a podávej teplé nebo studené.
+  tips: Nejsladší pyré bez cukru je z jablek Golden Delicious nebo Gala. V uzavřené sklenici vydrží v lednici 4–5 dní.
+en:
+  title: Applesauce
+  summary: Smooth applesauce from a few ingredients, ready in half an hour. Great as a snack, with pancakes or as a sweet side.
+  steps:
+    - text: Peel the apples, quarter them, cut out the cores and chop them into smaller pieces.
+    - text: Put the apples in a pot and pour in the water.
+    - text: Add the sugar, cinnamon stick and lemon juice.
+    - text: Cover with a lid and simmer over low heat for 15–20 minutes, stirring now and then. The apples are done when they squash easily against the side of the pot.
+      timer_sec: 1200
+    - text: Take out the cinnamon stick.
+    - text: Blend the apples with a stick blender until smooth. For a chunkier sauce, just mash them with a fork.
+    - text: Let the sauce cool a little and serve it warm or cold.
+  tips: Golden Delicious or Gala apples make the sweetest sauce without sugar. It keeps in a closed jar in the fridge for 4–5 days.

@@ -1,0 +1,92 @@
+slug: pork_goulash
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 100
+servings: 4
+tags:
+  - main
+  - one_pot
+image_prompt: Tender pork chunks in a thick dark red paprika goulash sauce with sliced bread dumplings and raw onion rings on a plate.
+ingredients:
+  - ingredient: pork_shoulder
+    qty: 800
+    unit: g
+  - ingredient: onion
+    qty: 3
+    unit: ks
+  - ingredient: lard
+    qty: 40
+    unit: g
+    note_cs: nebo 3 lžíce oleje
+    note_en: or 3 tablespoons of oil
+  - ingredient: sweet_paprika
+    qty: 2
+    unit: lzice
+  - ingredient: hot_paprika
+    qty: 0.5
+    unit: lzicka
+    optional: true
+  - ingredient: tomato_paste
+    qty: 1
+    unit: lzice
+  - ingredient: caraway
+    qty: 1
+    unit: lzicka
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: marjoram
+    qty: 1
+    unit: lzice
+  - ingredient: flour_plain
+    qty: 1
+    unit: lzice
+  - ingredient: water
+    qty: 600
+    unit: ml
+  - ingredient: knedlik_houskovy
+    qty: 1
+    unit: ks
+    note_cs: k podávání
+    note_en: to serve
+  - ingredient: salt
+  - ingredient: black_pepper
+cs:
+  title: Vepřový guláš
+  summary: Kousky vepřové plece dušené doměkka s cibulí, paprikou a kmínem v husté tmavé šťávě. Patří k němu houskový knedlík nebo chleba.
+  steps:
+    - text: Maso nakrájej na kostky asi 3 cm. Cibuli nakrájej nadrobno.
+    - text: V hrnci rozpusť sádlo a cibuli na něm na středním ohni smaž asi 15 minut, až je zlatohnědá. Často míchej, ať se nepřipálí, právě z cibule je guláš hustý.
+      timer_sec: 900
+    - text: Přidej maso a opékej ho 5 minut, až ze všech stran zbělá.
+      timer_sec: 300
+    - text: Stáhni plamen na minimum, vmíchej papriku, protlak a kmín a hned podlij trochou vody, aby paprika nezhořkla.
+    - text: Osol, opepři, přilij vodu tak, aby bylo maso skoro ponořené, a přikryj pokličkou.
+    - text: Duš na mírném ohni asi 1 hodinu 15 minut za občasného míchání. Když se šťáva vyvaří, přilij trochu vody.
+      timer_sec: 4500
+    - text: Maso je hotové, když se dá snadno rozmáčknout vidličkou.
+    - text: Mouku rozmíchej v trošce studené vody a vmíchej ji do guláše. Přidej prolisovaný česnek a majoránku.
+    - text: Vař ještě 10 minut, až šťáva zhoustne. Dochuť solí a podávej s knedlíkem a nakrájenou syrovou cibulí.
+      timer_sec: 600
+  tips: Na cibuli nešetři a nespěchej, dlouho smažená dává guláši barvu i hustotu. Druhý den je guláš ještě lepší.
+en:
+  title: Pork goulash
+  summary: Chunks of pork shoulder braised until tender with onion, paprika and caraway in a thick dark sauce. Served with bread dumplings or bread.
+  steps:
+    - text: Cut the meat into 3 cm cubes. Finely chop the onions.
+    - text: Melt the lard in a pot and fry the onion over medium heat for about 15 minutes until golden brown. Stir often so it does not burn; the onion is what makes the goulash thick.
+      timer_sec: 900
+    - text: Add the meat and fry it for 5 minutes until white on all sides.
+      timer_sec: 300
+    - text: Turn the heat to the lowest setting, stir in the paprika, tomato paste and caraway and immediately add a little water so the paprika does not turn bitter.
+    - text: Season with salt and pepper, add water until the meat is almost covered and put the lid on.
+    - text: Braise over low heat for about 1 hour 15 minutes, stirring occasionally. If the sauce cooks away, add a little water.
+      timer_sec: 4500
+    - text: The meat is done when it squashes easily with a fork.
+    - text: Mix the flour with a little cold water and stir it into the goulash. Add the crushed garlic and marjoram.
+    - text: Simmer for another 10 minutes until the sauce thickens. Season with salt and serve with dumplings and sliced raw onion.
+      timer_sec: 600
+  tips: Be generous with the onion and do not rush it; long frying gives goulash its colour and body. Goulash is even better the next day.

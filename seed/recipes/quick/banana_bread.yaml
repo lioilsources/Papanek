@@ -1,0 +1,78 @@
+slug: banana_bread
+pack: quick
+cuisine: quick
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 45
+servings: 8
+tags:
+  - baking
+  - vegetarian
+  - breakfast
+  - snack
+  - kids
+image_prompt: Two thick slices of moist golden-brown banana bread on a white plate.
+ingredients:
+  - ingredient: banana
+    qty: 3
+    unit: ks
+    note_cs: hodně zralé, s hnědými skvrnami
+    note_en: very ripe, with brown spots
+  - ingredient: flour_plain
+    qty: 180
+    unit: g
+  - ingredient: sugar
+    qty: 80
+    unit: g
+  - ingredient: egg
+    qty: 1
+    unit: ks
+  - ingredient: butter
+    qty: 70
+    unit: g
+    note_cs: rozpuštěné
+    note_en: melted
+  - ingredient: baking_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: sunflower_oil
+    qty: 1
+    unit: lzicka
+    note_cs: na vymazání formy
+    note_en: for greasing the tin
+cs:
+  title: Banánový chlebík
+  summary: Jednoduchý a vlhký banánový chlebík z jedné mísy. Hodí se k snídani i jako svačina.
+  steps:
+    - text: Předehřej troubu na 180 °C.
+    - text: Formu na chlebík (asi 25 cm) vymaž olejem a vysyp trochou mouky.
+    - text: Banány oloupej a v míse je rozmačkej vidličkou na kaši.
+    - text: Přidej rozpuštěné máslo, vejce, cukr a sůl a vše dobře promíchej.
+    - text: Vsyp mouku s kypřicím práškem a míchej jen do chvíle, než zmizí suchá mouka. Těsto má být husté.
+    - text: Těsto nalij do formy a povrch uhlaď.
+    - text: Peč 40–45 minut, dokud není povrch zlatohnědý.
+      timer_sec: 2700
+    - text: Zapíchni do středu špejli. Když vyjde suchá, je chlebík hotový; když je na ní mokré těsto, peč ještě 5 minut.
+    - text: Nech chlebík 10 minut odpočinout ve formě, pak ho vyklop a nech úplně vychladnout na mřížce.
+      timer_sec: 600
+  tips: Čím zralejší banány, tím je chlebík sladší a vlhčí. Bez formy můžeš těsto rozdělit do muffinových košíčků a péct je jen 20–25 minut.
+en:
+  title: Banana bread
+  summary: A simple, moist one-bowl banana bread. Good for breakfast or as a snack.
+  steps:
+    - text: Preheat the oven to 180 °C.
+    - text: Grease a loaf tin (about 25 cm) with oil and dust it with a little flour.
+    - text: Peel the bananas and mash them with a fork in a bowl.
+    - text: Add the melted butter, egg, sugar and salt and mix well.
+    - text: Add the flour and baking powder and stir only until no dry flour is left. The batter should be thick.
+    - text: Pour the batter into the tin and smooth the top.
+    - text: Bake for 40–45 minutes, until the top is golden brown.
+      timer_sec: 2700
+    - text: Insert a skewer into the middle. If it comes out dry, the bread is done; if there is wet batter on it, bake for 5 more minutes.
+    - text: Let the bread rest in the tin for 10 minutes, then turn it out and let it cool completely on a wire rack.
+      timer_sec: 600
+  tips: The riper the bananas, the sweeter and moister the bread. Without a loaf tin, divide the batter into muffin cases and bake them for only 20–25 minutes.

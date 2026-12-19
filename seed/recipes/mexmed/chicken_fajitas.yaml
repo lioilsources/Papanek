@@ -1,0 +1,88 @@
+slug: chicken_fajitas
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of sizzling chicken strips with colourful pepper and onion strips, warm flour tortillas, sour cream and a lime wedge.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+  - ingredient: bell_pepper
+    qty: 2
+    unit: ks
+    note_cs: nejlépe dvě barvy
+    note_en: ideally two colours
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: tortilla_wheat
+    qty: 8
+    unit: ks
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: chilli_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: smoked_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: lime
+    qty: 1
+    unit: ks
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: sour_cream
+    qty: 150
+    unit: g
+    optional: true
+    note_cs: k podávání
+    note_en: for serving
+cs:
+  title: Kuřecí fajitas
+  summary: Rychlá mexická večeře z proužků kuřecího masa, papriky a cibule. Podávej v teplých tortillách se zakysanou smetanou.
+  steps:
+    - text: Kuřecí prsa nakrájej na tenké proužky. Česnek prolis a promíchej s masem, chilli, římským kmínem, uzenou paprikou, solí, pepřem, 1 lžící oleje a šťávou z poloviny limety.
+    - text: Papriky zbav semínek a nakrájej je i cibuli na proužky.
+    - text: Na velké pánvi rozehřej 1 lžíci oleje na vyšším plameni.
+    - text: Maso smaž 5–6 minut za občasného obracení, dokud není zlatavé a uvnitř bílé, bez růžové barvy. Přendej ho na talíř.
+      timer_sec: 330
+    - text: Do stejné pánve přidej zbylý olej, papriku a cibuli a smaž 5 minut, dokud nezměknou, ale jsou ještě trochu křupavé.
+      timer_sec: 300
+    - text: Vrať maso do pánve, promíchej a minutu prohřej.
+      timer_sec: 60
+    - text: Tortilly ohřej na suché pánvi asi 15 sekund z každé strany.
+      timer_sec: 30
+    - text: Druhou polovinu limety nakrájej na měsíčky. Náplň podávej v tortillách se zakysanou smetanou a limetou.
+  tips: Maso nesmaž déle, než je nutné, jinak vyschne. Pánev nepřeplňuj, maso by se dusilo místo opékání; když je ho moc, smaž ho na dvakrát.
+en:
+  title: Chicken fajitas
+  summary: A quick Mexican dinner of chicken strips, peppers and onion. Serve in warm tortillas with sour cream.
+  steps:
+    - text: Slice the chicken into thin strips. Crush the garlic and mix it with the chicken, chilli powder, cumin, smoked paprika, salt, pepper, 1 tablespoon of oil and the juice of half the lime.
+    - text: Seed the peppers and slice them and the onion into strips.
+    - text: Heat 1 tablespoon of oil in a large pan over medium-high heat.
+    - text: Fry the chicken for 5–6 minutes, turning now and then, until golden and white inside with no pink left. Move it to a plate.
+      timer_sec: 330
+    - text: Add the remaining oil, peppers and onion to the same pan and fry for 5 minutes, until softened but still a little crisp.
+      timer_sec: 300
+    - text: Return the chicken to the pan, stir and heat through for a minute.
+      timer_sec: 60
+    - text: Warm the tortillas in a dry pan for about 15 seconds per side.
+      timer_sec: 30
+    - text: Cut the other half of the lime into wedges. Serve the filling in the tortillas with sour cream and lime.
+  tips: Do not fry the chicken longer than needed or it dries out. Do not crowd the pan, or the meat will steam instead of browning; if there is a lot, fry it in two batches.

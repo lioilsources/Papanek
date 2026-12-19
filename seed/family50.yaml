@@ -1,0 +1,54 @@
+# Balíček Dětská a rodinná, první vlna 50 jídel (10. 12. 2026): jídla, která děti snědí
+# a u kterých můžou pomáhat. Bez jídel z free50 a ostatních balíčků.
+# level: 1 = zvládne každý, 2 = potřebuje trochu pozornosti, 3 = náročnější
+family:
+  - {cs: Kuřecí polévka s písmenky, en: Alphabet chicken soup, level: 1}
+  - {cs: Mrkvová polévka, en: Carrot soup, level: 1}
+  - {cs: Hrášková polévka, en: Pea soup, level: 1}
+  - {cs: Kuřecí řízečky v kukuřičných lupíncích, en: Cornflake chicken tenders, level: 1}
+  - {cs: Rybí prsty, en: Fish fingers, level: 1}
+  - {cs: Masové kuličky z trouby, en: Baked meatballs, level: 1}
+  - {cs: Mini karbanátky, en: Mini burgers, level: 1}
+  - {cs: Kuřecí stehna s medem, en: Honey chicken drumsticks, level: 1}
+  - {cs: Pečené kuře s bramborami, en: Roast chicken with potatoes, level: 1}
+  - {cs: Kuřecí špízy, en: Chicken skewers, level: 1}
+  - {cs: Těstoviny se schovanou zeleninou, en: Hidden veggie pasta sauce, level: 1}
+  - {cs: Domácí lasagne se zeleninou, en: Vegetable lasagne, level: 2}
+  - {cs: Těstovinový zapékaný nákyp, en: Pasta bake with ham and cheese, level: 1}
+  - {cs: Rizoto s kuřetem a hráškem, en: Chicken and pea risotto, level: 1}
+  - {cs: Rychlá pizza z jogurtového těsta, en: Quick yogurt dough pizza, level: 1}
+  - {cs: Mini pizzy z rohlíků, en: Mini bagel pizzas, level: 1}
+  - {cs: Rybí koláč s bramborovou kaší, en: Fish pie, level: 2}
+  - {cs: Pastýřský koláč, en: Shepherd's pie, level: 2}
+  - {cs: Domácí hranolky z trouby, en: Oven fries, level: 1}
+  - {cs: Batátové hranolky, en: Sweet potato fries, level: 1}
+  - {cs: Bramborové placky se sýrem, en: Cheesy potato cakes, level: 1}
+  - {cs: Cuketové placky, en: Zucchini fritters, level: 1}
+  - {cs: Zeleninové muffiny se sýrem, en: Savory veggie muffins, level: 1}
+  - {cs: Vaječné muffiny, en: Egg muffins, level: 1}
+  - {cs: Tortilla rolky se sýrem, en: Cheese pinwheels, level: 1}
+  - {cs: Sýrové tyčinky, en: Cheese straws, level: 1}
+  - {cs: Domácí sýrová omáčka s brokolicí, en: Broccoli with cheese sauce, level: 1}
+  - {cs: Kukuřice s máslem, en: Buttered corn on the cob, level: 1}
+  - {cs: Rýže s kuřetem a zeleninou pro děti, en: Kids chicken fried rice, level: 1}
+  - {cs: Kuřecí nudlová polévka, en: Chicken noodle soup, level: 1}
+  - {cs: Sloppy joes, en: Sloppy joes, level: 1}
+  - {cs: Párky v těstě, en: Pigs in a blanket, level: 1}
+  - {cs: Ovocný salát, en: Fruit salad, level: 1}
+  - {cs: Ovocné špízy s jogurtem, en: Fruit skewers with yogurt dip, level: 1}
+  - {cs: Domácí nanuky z jogurtu, en: Yogurt ice pops, level: 1}
+  - {cs: Banánová zmrzlina, en: Banana nice cream, level: 1}
+  - {cs: Jablečné pyré, en: Applesauce, level: 1}
+  - {cs: Pečená jablka, en: Baked apples, level: 1}
+  - {cs: Ovesné sušenky, en: Oatmeal cookies, level: 1}
+  - {cs: Čokoládové sušenky, en: Chocolate chip cookies, level: 1}
+  - {cs: Brownies, en: Brownies, level: 1}
+  - {cs: Mrkvový koláč, en: Carrot cake, level: 2}
+  - {cs: Jahodový koláč s drobenkou, en: Strawberry crumble, level: 1}
+  - {cs: Americké lívance, en: Fluffy pancakes, level: 1}
+  - {cs: Vafle, en: Waffles, level: 1}
+  - {cs: Tvarohové lívanečky, en: Cottage cheese pancakes, level: 1}
+  - {cs: Domácí granola, en: Homemade granola, level: 1}
+  - {cs: Granola tyčinky, en: Granola bars, level: 1}
+  - {cs: Čokoládový pudink, en: Chocolate pudding, level: 1}
+  - {cs: Jednoduchý narozeninový koláč z plechu, en: Easy birthday sheet cake, level: 1}

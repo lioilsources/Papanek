@@ -1,0 +1,80 @@
+slug: pickled_sausages
+pack: czech
+cuisine: czech
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 20
+cook_min: 5
+servings: 4
+tags:
+  - snack
+  - budget
+  - no_oven
+  - meal_prep
+image_prompt: Two Czech pickled sausages split lengthwise and stuffed with onion, with onion rings and chili, served with bread on a plate.
+ingredients:
+  - ingredient: spekacek
+    qty: 6
+    unit: ks
+  - ingredient: onion
+    qty: 3
+    unit: ks
+  - ingredient: water
+    qty: 500
+    unit: ml
+  - ingredient: white_vinegar
+    qty: 150
+    unit: ml
+    note_cs: 8%
+    note_en: 8%
+  - ingredient: sugar
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: bay_leaf
+    qty: 3
+    unit: ks
+  - ingredient: black_pepper
+    qty: 10
+    unit: ks
+    note_cs: celá zrnka
+    note_en: whole peppercorns
+  - ingredient: allspice
+    qty: 5
+    unit: ks
+  - ingredient: mustard
+    qty: 2
+    unit: lzice
+    optional: true
+  - ingredient: chili_pepper
+    qty: 1
+    unit: ks
+    optional: true
+cs:
+  title: Utopenci
+  summary: Špekáčky nadívané cibulí a naložené do sladkokyselého nálevu s kořením. Klasika k pivu, kterou připravíš za chvíli, jen musíš počkat pár dní.
+  steps:
+    - text: Do hrnce dej vodu, ocet, cukr, sůl, bobkový list, pepř a nové koření. Přiveď k varu, míchej, až se cukr a sůl rozpustí, a nech nálev úplně vychladnout.
+      timer_sec: 300
+    - text: Ze špekáčků stáhni slupku, pokud je umělá. Každý podélně nařízni do dvou třetin hloubky, ať vznikne kapsa.
+    - text: Cibuli oloupej a nakrájej na tenká kolečka. Chilli nakrájej na kolečka.
+    - text: Kapsy zevnitř tence potři hořčicí a naplň je kolečky cibule.
+    - text: Do čisté sklenice střídavě vrstvi špekáčky a zbylou cibuli s chilli. Skládej je těsně vedle sebe.
+    - text: Zalij je vychladlým nálevem i s kořením, aby byly celé ponořené, a sklenici zavři.
+    - text: Nech je v lednici 3 dny uležet. Pak jsou hotové a vydrží tam ještě asi týden.
+  tips: Podávej je s chlebem a cibulí ze sklenice. Kdo má rád ostré, přidá do sklenice víc chilli.
+en:
+  title: Pickled sausages
+  summary: Czech sausages stuffed with onion and pickled in a sweet-sour spiced brine. A classic beer snack that takes minutes to make, then a few days to wait.
+  steps:
+    - text: Put the water, vinegar, sugar, salt, bay leaves, peppercorns and allspice in a pot. Bring to a boil, stir until the sugar and salt dissolve and let the brine cool completely.
+      timer_sec: 300
+    - text: Peel the casing off the sausages if it is artificial. Cut each one lengthwise two thirds of the way through to make a pocket.
+    - text: Peel the onions and slice them into thin rings. Slice the chili into rings.
+    - text: Brush the inside of each pocket thinly with mustard and fill it with onion rings.
+    - text: Layer the sausages in a clean jar, alternating with the rest of the onion and chili. Pack them tightly side by side.
+    - text: Pour over the cooled brine with the spices so they are fully covered and close the jar.
+    - text: Leave them in the fridge for 3 days. Then they are ready and keep for about another week.
+  tips: Serve with bread and the onion from the jar. If you like it hot, add more chili to the jar.

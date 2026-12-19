@@ -1,0 +1,67 @@
+slug: pickled_carrot_and_daikon
+pack: vietnamese
+cuisine: vietnamese
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 30
+cook_min: 0
+servings: 8
+tags:
+- side
+- vegan
+- vegetarian
+- no_oven
+- budget
+- meal_prep
+image_prompt: A small plate of bright orange carrot and white daikon matchsticks pickled in sweet vinegar.
+ingredients:
+- ingredient: carrot
+  qty: 250
+  unit: g
+  note_cs: na nudličky asi 5 cm dlouhé
+  note_en: cut into matchsticks about 5 cm long
+- ingredient: daikon
+  qty: 300
+  unit: g
+  note_cs: na nudličky asi 5 cm dlouhé
+  note_en: cut into matchsticks about 5 cm long
+- ingredient: salt
+  qty: 1
+  unit: lzicka
+- ingredient: sugar
+  qty: 70
+  unit: g
+- ingredient: water
+  qty: 250
+  unit: ml
+  note_cs: teplá
+  note_en: warm
+- ingredient: rice_vinegar
+  qty: 125
+  unit: ml
+cs:
+  title: Nakládaná mrkev a ředkev
+  summary: Đồ chua, sladkokyselá nakládaná mrkev a bílá ředkev daikon. Patří do bánh mì, k bún chả i ke grilovanému masu s rýží.
+  steps:
+  - text: Mrkev a ředkev dej do mísy, posyp solí a promíchej. Nech 15 minut stát, zelenina pustí vodu a změkne.
+    timer_sec: 900
+  - text: Zeleninu propláchni studenou vodou a po hrstech ji pořádně vymačkej. Má se ohnout, ale nezlomit.
+  - text: V teplé vodě rozmíchej cukr, až se rozpustí, a přilij ocet.
+  - text: Zeleninu natlač do čisté sklenice a zalij ji nálevem, aby byla celá ponořená.
+  - text: Sklenici zavři a nech aspoň hodinu odležet při pokojové teplotě. Pak ji dej do lednice.
+    timer_sec: 3600
+  - text: Před podáváním zeleninu vidličkou vylov a nech okapat.
+  tips: Daikon může po pár dnech v lednici silně vonět, to je normální a chuť nezkazí. V lednici vydrží asi tři týdny.
+en:
+  title: Pickled carrot and daikon
+  summary: Đồ chua, sweet and sour pickled carrot and white daikon radish. It belongs in banh mi, with bun cha and with grilled meat and rice.
+  steps:
+  - text: Put the carrot and daikon in a bowl, sprinkle with the salt and toss. Leave for 15 minutes; the vegetables release water and soften.
+    timer_sec: 900
+  - text: Rinse the vegetables with cold water and squeeze them out well, a handful at a time. They should bend without snapping.
+  - text: Stir the sugar into the warm water until it dissolves, then add the vinegar.
+  - text: Pack the vegetables into a clean jar and pour in the brine so they are completely covered.
+  - text: Close the jar and let it stand for at least an hour at room temperature. Then put it in the fridge.
+    timer_sec: 3600
+  - text: Before serving, lift the vegetables out with a fork and let them drain.
+  tips: After a few days in the fridge, daikon can smell strong; that is normal and does not spoil the taste. It keeps in the fridge for about three weeks.

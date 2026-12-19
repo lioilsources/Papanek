@@ -1,0 +1,87 @@
+slug: spaghetti_puttanesca
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 10
+cook_min: 20
+servings: 4
+tags:
+  - quick
+  - main
+  - budget
+  - no_oven
+image_prompt: A plate of spaghetti in a rich tomato sauce with black olives, capers and chopped parsley.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+  - ingredient: canned_tomatoes
+    qty: 2
+    unit: plechovka
+    note_cs: loupaná, 2 × 400 g
+    note_en: peeled, 2 × 400 g
+  - ingredient: black_olives
+    qty: 100
+    unit: g
+    note_cs: bez pecek
+    note_en: pitted
+  - ingredient: capers
+    qty: 2
+    unit: lzice
+    note_cs: okapané
+    note_en: drained
+  - ingredient: anchovy
+    qty: 4
+    unit: ks
+    note_cs: filety; bez nich je jídlo vegetariánské
+    note_en: fillets; leave them out to keep it vegetarian
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: chilli_flakes
+    qty: 0.5
+    unit: lzicka
+  - ingredient: olive_oil
+    qty: 4
+    unit: lzice
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+    qty: null
+    unit: ""
+cs:
+  title: Puttanesca
+  summary: Neapolské špagety s výraznou omáčkou z rajčat, oliv, kaparů a ančoviček. Všechno máš ve spíži a hotové je to za půl hodiny.
+  steps:
+    - text: Česnek nakrájej na plátky, olivy rozkroj napůl. Postav vařit velký hrnec osolené vody.
+    - text: Na pánvi rozehřej olej na mírném ohni, přidej česnek, chilli a ančovičky a míchej asi 2 minuty, dokud se ančovičky nerozpadnou a česnek nezavoní.
+      timer_sec: 120
+    - text: Přidej rajčata a rozmačkej je vařečkou. Vmíchej olivy a kapary.
+    - text: Vař omáčku na středním ohni 12 minut, dokud nezhoustne. Ochutnej a sol až teď, ančovičky a kapary jsou slané.
+      timer_sec: 720
+    - text: Mezitím uvař špagety podle obalu doskusu, tedy aby uprostřed byly ještě lehce pevné. Odlij si hrnek vody z vaření.
+      timer_sec: 600
+    - text: Sceď špagety a vsyp je do pánve s omáčkou. Přilij trochu vody z vaření a minutu je na ohni promíchávej, aby se omáčka na těstoviny chytila.
+      timer_sec: 60
+    - text: Posyp petrželkou a hned podávej.
+  tips: Uvařené těstoviny neoplachuj, škrob na nich pomáhá omáčce držet. Ančovičky se v oleji úplně rozpustí, na rybu to chutnat nebude, jen to dodá hloubku.
+en:
+  title: Spaghetti puttanesca
+  summary: Neapolitan spaghetti with a bold sauce of tomatoes, olives, capers and anchovies. Everything comes from the pantry and it is ready in half an hour.
+  steps:
+    - text: Slice the garlic and halve the olives. Put a large pot of salted water on to boil.
+    - text: Heat the oil in a pan over low heat, add the garlic, chilli and anchovies and stir for about 2 minutes, until the anchovies melt and the garlic smells fragrant.
+      timer_sec: 120
+    - text: Add the tomatoes and crush them with a wooden spoon. Stir in the olives and capers.
+    - text: Simmer the sauce over medium heat for 12 minutes until it thickens. Taste and add salt only now, as the anchovies and capers are salty.
+      timer_sec: 720
+    - text: Meanwhile, cook the spaghetti according to the packet until al dente, still slightly firm in the middle. Save a cup of the cooking water.
+      timer_sec: 600
+    - text: Drain the spaghetti and tip it into the pan with the sauce. Add a little cooking water and toss over the heat for a minute so the sauce clings to the pasta.
+      timer_sec: 60
+    - text: Sprinkle with parsley and serve right away.
+  tips: Do not rinse cooked pasta; the starch helps the sauce cling. The anchovies melt completely into the oil; it will not taste fishy, it just adds depth.

@@ -1,0 +1,81 @@
+slug: spaghetti_with_clams
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 15
+servings: 4
+tags:
+  - quick
+  - main
+  - no_oven
+image_prompt: A plate of spaghetti tossed with open clams in their shells, garlic, olive oil and chopped parsley.
+ingredients:
+  - ingredient: spaghetti
+    qty: 400
+    unit: g
+  - ingredient: clams
+    qty: 1
+    unit: kg
+    note_cs: živé, s pevně zavřenými lasturami
+    note_en: live, with tightly closed shells
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+  - ingredient: chilli_flakes
+    qty: 1
+    unit: stipka
+    optional: true
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+  - ingredient: white_wine
+    qty: 100
+    unit: ml
+    note_cs: suché
+    note_en: dry
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: nasekaná
+    note_en: chopped
+  - ingredient: salt
+    qty: null
+    unit: ""
+cs:
+  title: Spaghetti alle vongole
+  summary: Neapolské špagety se škeblemi vongole, česnekem, bílým vínem a petrželkou. Škeble se otevřou v páře a pustí slanou šťávu, která je základem omáčky.
+  steps:
+    - text: Škeble namoč na 30 minut do studené osolené vody, aby vyplavily písek. Pak je propláchni.
+      timer_sec: 1800
+    - text: Prohlédni je. Otevřené škeble, které se po poklepání nezavřou, a škeble s prasklou lasturou vyhoď.
+    - text: Postav vařit velký hrnec vody a dej do ní jen málo soli, škeble jsou slané.
+    - text: Česnek nakrájej na plátky. Ve velké pánvi s pokličkou rozehřej olej na mírném ohni a míchej v něm česnek a chilli asi minutu, dokud česnek nezavoní.
+      timer_sec: 60
+    - text: Vsyp škeble, vlij víno, přikryj a vař na vysokém ohni 3–5 minut, dokud se škeble neotevřou. Neotevřené vyhoď.
+      timer_sec: 240
+    - text: Mezitím uvař špagety o 2 minuty kratší dobu, než píše obal, a odlij si hrnek vody z vaření.
+      timer_sec: 480
+    - text: Sceď špagety, vsyp je do pánve ke škeblím a jejich šťávě a 2 minuty je na ohni promíchávej, dokud nedovaří a omáčka se nezačne lesknout. Případně přilij vodu z vaření.
+      timer_sec: 120
+    - text: Vmíchej petrželku, ochutnej a podávej hned.
+  tips: Škeble kupuj živé a uvař je ještě ten den. Na talíř dej misku na prázdné lastury.
+en:
+  title: Spaghetti with clams
+  summary: Neapolitan spaghetti with vongole clams, garlic, white wine and parsley. The clams open in the steam and release a salty juice that makes the sauce.
+  steps:
+    - text: Soak the clams in cold salted water for 30 minutes so they spit out sand. Then rinse them.
+      timer_sec: 1800
+    - text: Check them. Throw away any open clams that do not close when tapped and any with cracked shells.
+    - text: Put a large pot of water on to boil and add only a little salt; the clams are salty.
+    - text: Slice the garlic. In a large pan with a lid, heat the oil over low heat and stir the garlic and chilli in it for about a minute until fragrant.
+      timer_sec: 60
+    - text: Add the clams, pour in the wine, cover and cook over high heat for 3–5 minutes until the clams open. Throw away any that stay closed.
+      timer_sec: 240
+    - text: Meanwhile, cook the spaghetti 2 minutes less than the packet says and save a cup of the cooking water.
+      timer_sec: 480
+    - text: Drain the spaghetti, tip it into the pan with the clams and their juices and toss over the heat for 2 minutes until it finishes cooking and the sauce turns glossy. Add cooking water if needed.
+      timer_sec: 120
+    - text: Stir in the parsley, taste and serve right away.
+  tips: Buy the clams live and cook them the same day. Put a bowl on the table for the empty shells.

@@ -1,0 +1,94 @@
+slug: chicken_tinga
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 15
+cook_min: 40
+servings: 4
+tags:
+  - main
+  - spicy
+  - no_oven
+image_prompt: A plate of corn tortillas topped with shredded chicken in smoky red tomato sauce, sliced onion, fresh cilantro and a dollop of sour cream.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 600
+    unit: g
+  - ingredient: onion
+    qty: 2
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+  - ingredient: smoked_paprika
+    qty: 2
+    unit: lzicka
+    note_cs: s chilli nahrazuje chipotle papričky, které v ontologii nemáme
+    note_en: with the chilli it stands in for chipotle peppers
+  - ingredient: chilli_powder
+    qty: 1
+    unit: lzicka
+  - ingredient: oregano
+    qty: 1
+    unit: lzicka
+  - ingredient: olive_oil
+    qty: 2
+    unit: lzice
+  - ingredient: salt
+  - ingredient: tortilla_corn
+    qty: 12
+    unit: ks
+    note_cs: malé
+    note_en: small
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: sour_cream
+    qty: 150
+    unit: g
+    optional: true
+cs:
+  title: Kuře tinga
+  summary: Mexické trhané kuřecí maso v kouřové pikantní rajčatové omáčce s cibulí. Podává se na kukuřičných tortillách.
+  steps:
+    - text: Kuřecí prsa dej do hrnce, zalij vodou tak, aby byla ponořená, osol a přiveď k varu.
+    - text: Vař mírně 15–20 minut, dokud maso není uvnitř bílé, bez růžové barvy. Pak ho vyndej a nech 5 minut zchladnout.
+      timer_sec: 1080
+    - text: Maso roztrhej dvěma vidličkami na tenké nudličky. Hrnek vývaru si nech stranou.
+    - text: Cibuli nakrájej na tenké půlkolečka a česnek nasekej.
+    - text: Na pánvi rozehřej olej a cibuli na něm smaž 5 minut, dokud nezměkne.
+      timer_sec: 300
+    - text: Přidej česnek, uzenou papriku, chilli a oregano a míchej půl minuty.
+    - text: Přidej rajčata a 100 ml odloženého vývaru. Rajčata rozmačkej vařečkou a vař 10 minut, dokud omáčka nezhoustne.
+      timer_sec: 600
+    - text: Vmíchej maso, osol a prohřej 5 minut, aby nasáklo omáčku.
+      timer_sec: 300
+    - text: Tortilly ohřej na suché pánvi asi 20 sekund z každé strany.
+      timer_sec: 40
+    - text: Maso dej na tortilly, posyp koriandrem a přidej lžíci zakysané smetany.
+  tips: Zbylý vývar se hodí do polévky nebo do mexické rýže. Tinga je stejně dobrá i jako náplň do burrita nebo na tostadas.
+en:
+  title: Chicken tinga
+  summary: Mexican shredded chicken in a smoky, spicy tomato and onion sauce. Served on corn tortillas.
+  steps:
+    - text: Put the chicken in a pot, cover it with water, add salt and bring to a boil.
+    - text: Simmer gently for 15–20 minutes, until the chicken is white inside with no pink left. Then lift it out and let it cool for 5 minutes.
+      timer_sec: 1080
+    - text: Shred the meat into thin strands with two forks. Set aside a cup of the broth.
+    - text: Slice the onions into thin half-moons and chop the garlic.
+    - text: Heat the oil in a pan and fry the onions for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic, smoked paprika, chilli powder and oregano and stir for half a minute.
+    - text: Add the tomatoes and 100 ml of the reserved broth. Crush the tomatoes with a wooden spoon and simmer for 10 minutes, until the sauce thickens.
+      timer_sec: 600
+    - text: Stir in the chicken, season with salt and heat through for 5 minutes so it soaks up the sauce.
+      timer_sec: 300
+    - text: Warm the tortillas in a dry pan for about 20 seconds per side.
+      timer_sec: 40
+    - text: Spoon the chicken onto the tortillas, sprinkle with cilantro and add a spoonful of sour cream.
+  tips: The leftover broth is great for soup or Mexican rice. Tinga is just as good as a burrito filling or on tostadas.

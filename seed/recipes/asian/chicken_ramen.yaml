@@ -1,0 +1,99 @@
+slug: chicken_ramen
+pack: asian
+cuisine: asian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 15
+cook_min: 35
+servings: 4
+tags:
+  - main
+  - soup
+image_prompt: A bowl of chicken ramen with wavy noodles in a golden broth, topped with sliced chicken, a halved soft-boiled egg with a jammy yolk and spring onion.
+ingredients:
+  - ingredient: chicken_thigh
+    qty: 500
+    unit: g
+    note_cs: vykostěná
+    note_en: boneless
+  - ingredient: chicken_stock
+    qty: 1.5
+    unit: l
+  - ingredient: soy_sauce
+    qty: 4
+    unit: lzice
+  - ingredient: mirin
+    qty: 2
+    unit: lzice
+    optional: true
+  - ingredient: fresh_ginger
+    qty: 20
+    unit: g
+    note_cs: nakrájený na plátky
+    note_en: sliced
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: rozmáčknutý
+    note_en: crushed
+  - ingredient: ramen
+    qty: 400
+    unit: g
+    note_cs: nudle
+    note_en: noodles
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: bok_choy
+    qty: 2
+    unit: ks
+    optional: true
+    note_cs: rozpůlený
+    note_en: halved
+  - ingredient: spring_onion
+    qty: 3
+    unit: ks
+    note_cs: nakrájená na kolečka
+    note_en: sliced
+  - ingredient: sesame_oil
+    qty: 2
+    unit: lzicka
+  - ingredient: salt
+cs:
+  title: Ramen s kuřetem
+  summary: Japonská nudlová polévka s voňavým vývarem, kuřetem a vejcem s krémovým žloutkem. Doma ji zvládneš za necelou hodinu.
+  steps:
+    - text: Do hrnce nalij vývar, přidej sójovou omáčku, mirin, zázvor a česnek a přiveď k varu.
+    - text: Vlož do vývaru kuřecí stehna, stáhni plamen a mírně vař 20 minut. Maso musí být propečené, po rozkrojení bez růžové barvy.
+      timer_sec: 1200
+    - text: Mezitím v malém hrnci uveď vodu k varu, opatrně do ní vlož vejce a vař přesně 7 minut.
+      timer_sec: 420
+    - text: Vejce hned přendej do misky se studenou vodou, nech je 5 minut vychladnout a oloupej je.
+      timer_sec: 300
+    - text: Kuře vyndej z vývaru a nakrájej na plátky. Z vývaru vylov zázvor a česnek a ochutnej, případně dosol.
+    - text: Do vývaru vlož pak choi a vař 2 minuty.
+      timer_sec: 120
+    - text: Nudle uvař v samostatném hrnci podle návodu na obalu, obvykle 3–4 minuty, a slij je.
+      timer_sec: 210
+    - text: Nudle rozděl do misek a zalij horkým vývarem s pak choi.
+    - text: Navrch polož kuře, rozpůlené vejce a jarní cibulku a pokap sezamovým olejem.
+  tips: Nudle vař zvlášť, ve vývaru by pustily škrob a polévka by zhoustla. Kdo má rád pálivé, přidá lžičku chilli oleje.
+en:
+  title: Chicken ramen
+  summary: A Japanese noodle soup with fragrant broth, chicken and an egg with a creamy yolk. You can make it at home in under an hour.
+  steps:
+    - text: Pour the stock into a pot, add the soy sauce, mirin, ginger and garlic and bring to the boil.
+    - text: Add the chicken thighs, lower the heat and simmer gently for 20 minutes. The meat must be cooked through, with no pink when cut.
+      timer_sec: 1200
+    - text: Meanwhile, bring water to the boil in a small pot, carefully lower in the eggs and boil for exactly 7 minutes.
+      timer_sec: 420
+    - text: Move the eggs straight into a bowl of cold water, let them cool for 5 minutes and peel them.
+      timer_sec: 300
+    - text: Take the chicken out of the broth and slice it. Fish out the ginger and garlic, taste the broth and add salt if needed.
+    - text: Add the bok choy to the broth and cook for 2 minutes.
+      timer_sec: 120
+    - text: Cook the noodles in a separate pot according to the packet, usually 3–4 minutes, and drain.
+      timer_sec: 210
+    - text: Divide the noodles between bowls and pour the hot broth with the bok choy over them.
+    - text: Top with the chicken, a halved egg and spring onion and drizzle with sesame oil.
+  tips: Cook the noodles separately; in the broth they would release starch and thicken the soup. If you like it hot, add a teaspoon of chilli oil.

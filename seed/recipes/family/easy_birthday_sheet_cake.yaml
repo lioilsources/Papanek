@@ -1,0 +1,83 @@
+slug: easy_birthday_sheet_cake
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 25
+cook_min: 30
+servings: 12
+tags:
+  - baking
+  - dessert
+  - kids
+  - vegetarian
+image_prompt: A square slice of vanilla sheet cake with a thick layer of whipped cream frosting and colourful sprinkles on a white plate.
+ingredients:
+  - ingredient: flour_plain
+    qty: 250
+    unit: g
+  - ingredient: sugar
+    qty: 200
+    unit: g
+  - ingredient: butter
+    qty: 200
+    unit: g
+    note_cs: změklé
+    note_en: softened
+  - ingredient: egg
+    qty: 4
+    unit: ks
+  - ingredient: milk
+    qty: 150
+    unit: ml
+  - ingredient: baking_powder
+    qty: 1
+    unit: balicek
+  - ingredient: vanilla_extract
+    qty: 1
+    unit: lzicka
+  - ingredient: salt
+    qty: 1
+    unit: stipka
+  - ingredient: whipping_cream
+    qty: 300
+    unit: ml
+    note_cs: na krém, dobře vychlazená, aspoň 33 %
+    note_en: for the frosting, well chilled, at least 33 % fat
+  - ingredient: powdered_sugar
+    qty: 50
+    unit: g
+    note_cs: na krém
+    note_en: for the frosting
+cs:
+  title: Jednoduchý narozeninový koláč z plechu
+  summary: Vláčný vanilkový koláč z jednoho plechu se šlehačkovým krémem. Ozdobíš ho čímkoli, co má oslavenec rád.
+  steps:
+    - text: Předehřej troubu na 180 °C. Plech asi 20 × 30 cm vylož pečicím papírem.
+    - text: Změklé máslo vyšlehej s cukrem do světlé nadýchané pěny, asi 3 minuty.
+    - text: Po jednom vmíchávej vejce, každé nech dobře zapracovat. Přidej vanilku a sůl.
+    - text: Mouku smíchej s kypřicím práškem. Do másla přidávej střídavě mouku a mléko a míchej jen do spojení.
+    - text: Nalij těsto na plech a rozetři ho do rovné vrstvy.
+    - text: Peč 25–30 minut. Koláč je hotový, když je zlatavý a špejle zapíchnutá doprostřed vyjde suchá.
+      timer_sec: 1800
+    - text: Nech koláč úplně vychladnout na mřížce, asi hodinu.
+      timer_sec: 3600
+    - text: Studenou smetanu šlehej s moučkovým cukrem, dokud nevytvoří pevné špičky. Nešlehej dál, jinak se z ní stane máslo.
+    - text: Rozetři krém na vychladlý koláč a dej ho do lednice, dokud nebudeš podávat.
+  tips: Těsně před podáváním ho posyp barevným cukrovým zdobením nebo ozdob ovocem. Krém se šlehá nejlépe, když je smetana i mísa vychlazená.
+en:
+  title: Easy birthday sheet cake
+  summary: A soft vanilla traybake with whipped cream frosting. Decorate it with whatever the birthday child loves.
+  steps:
+    - text: Preheat the oven to 180 °C. Line a roughly 20 × 30 cm baking tin with parchment paper.
+    - text: Beat the softened butter with the sugar until pale and fluffy, about 3 minutes.
+    - text: Beat in the eggs one at a time, letting each one mix in well. Add the vanilla and salt.
+    - text: Mix the flour with the baking powder. Add the flour and the milk to the butter alternately, stirring just until combined.
+    - text: Pour the batter into the tin and spread it level.
+    - text: Bake for 25–30 minutes. The cake is done when it is golden and a skewer in the centre comes out dry.
+      timer_sec: 1800
+    - text: Let the cake cool completely on a wire rack, about an hour.
+      timer_sec: 3600
+    - text: Whip the cold cream with the powdered sugar until it holds firm peaks. Do not keep whipping, or it turns into butter.
+    - text: Spread the frosting over the cooled cake and keep it in the fridge until serving.
+  tips: Just before serving, scatter colourful sprinkles over it or decorate it with fruit. Cream whips best when both the cream and the bowl are cold.

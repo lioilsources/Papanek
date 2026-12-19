@@ -1,0 +1,106 @@
+slug: chicken_enchiladas
+pack: mexmed
+cuisine: mexican
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 20
+cook_min: 40
+servings: 4
+tags:
+  - main
+  - baking
+image_prompt: A plate of two baked chicken enchiladas covered in red tomato sauce and bubbling melted cheese, garnished with cilantro and a spoon of sour cream.
+ingredients:
+  - ingredient: chicken_breast
+    qty: 500
+    unit: g
+  - ingredient: tortilla_wheat
+    qty: 8
+    unit: ks
+    note_cs: malé
+    note_en: small
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: drcená, 400 g
+    note_en: crushed, 400 g
+  - ingredient: water
+    qty: 150
+    unit: ml
+  - ingredient: chilli_powder
+    qty: 2
+    unit: lzicka
+  - ingredient: cumin
+    qty: 1
+    unit: lzicka
+  - ingredient: smoked_paprika
+    qty: 1
+    unit: lzicka
+  - ingredient: cheddar
+    qty: 200
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: salt
+  - ingredient: black_pepper
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+    optional: true
+  - ingredient: sour_cream
+    qty: 150
+    unit: g
+    optional: true
+    note_cs: k podávání
+    note_en: for serving
+cs:
+  title: Enchiladas s kuřetem
+  summary: Tortilly plněné kořeněným kuřecím masem a sýrem, zapečené v pikantní rajčatové omáčce. Mexická klasika, která zasytí celou rodinu.
+  steps:
+    - text: Předehřej troubu na 200 °C. Cibuli nakrájej na kostičky a česnek prolis.
+    - text: V hrnci rozehřej 2 lžíce oleje a cibuli na něm smaž 5 minut, dokud nezměkne.
+      timer_sec: 300
+    - text: Přidej česnek, chilli, římský kmín a uzenou papriku a míchej půl minuty, dokud koření nezavoní.
+    - text: Přilij rajčata a vodu, osol a vař bez pokličky 10 minut, dokud omáčka trochu nezhoustne.
+      timer_sec: 600
+    - text: Mezitím nakrájej kuřecí prsa na malé kostičky, osol a opepři. Na pánvi rozehřej zbylý olej a maso na něm smaž 6–8 minut, dokud uvnitř není bílé, bez růžové barvy.
+      timer_sec: 420
+    - text: K masu přimíchej třetinu omáčky a polovinu sýra.
+    - text: Na dno zapékací mísy rozetři 3 lžíce omáčky.
+    - text: Na každou tortillu dej osminu náplně, pevně ji sroluj a polož do mísy spojem dolů, těsně vedle sebe.
+    - text: Enchiladas přelij zbylou omáčkou a posyp zbytkem sýra.
+    - text: Peč 20 minut, dokud sýr nezezlátne a omáčka na krajích nebublá.
+      timer_sec: 1200
+    - text: Nech 5 minut odpočinout, posyp koriandrem a podávej se zakysanou smetanou.
+      timer_sec: 300
+  tips: Tortilly před plněním ohřej 10 sekund na suché pánvi, při rolování nebudou praskat. Tradičně se dělají z kukuřičných tortill, ty ale před plněním krátce osmahni na oleji.
+en:
+  title: Chicken enchiladas
+  summary: Tortillas filled with spiced chicken and cheese, baked in a spicy tomato sauce. A Mexican classic that feeds the whole family.
+  steps:
+    - text: Preheat the oven to 200 °C. Dice the onion and crush the garlic.
+    - text: Heat 2 tablespoons of oil in a pot and fry the onion for 5 minutes, until soft.
+      timer_sec: 300
+    - text: Add the garlic, chilli powder, cumin and smoked paprika and stir for half a minute, until the spices smell fragrant.
+    - text: Pour in the tomatoes and water, season with salt and simmer uncovered for 10 minutes, until the sauce thickens a little.
+      timer_sec: 600
+    - text: Meanwhile, cut the chicken into small cubes and season with salt and pepper. Heat the remaining oil in a pan and fry the chicken for 6–8 minutes, until it is white inside with no pink left.
+      timer_sec: 420
+    - text: Mix a third of the sauce and half of the cheese into the chicken.
+    - text: Spread 3 tablespoons of sauce over the bottom of a baking dish.
+    - text: Put an eighth of the filling on each tortilla, roll it up tightly and lay it seam side down in the dish, close together.
+    - text: Pour the remaining sauce over the enchiladas and sprinkle with the rest of the cheese.
+    - text: Bake for 20 minutes, until the cheese is golden and the sauce is bubbling at the edges.
+      timer_sec: 1200
+    - text: Let them rest for 5 minutes, sprinkle with cilantro and serve with sour cream.
+      timer_sec: 300
+  tips: Warm the tortillas for 10 seconds in a dry pan before filling so they do not crack when rolled. Traditional enchiladas use corn tortillas; if you use them, fry them briefly in oil first.

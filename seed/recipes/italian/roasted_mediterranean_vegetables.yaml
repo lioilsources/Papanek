@@ -1,0 +1,85 @@
+slug: roasted_mediterranean_vegetables
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 1
+prep_min: 15
+cook_min: 40
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - side
+  - baking
+  - budget
+image_prompt: A plate of roasted zucchini, eggplant, bell peppers, red onion and cherry tomatoes with browned edges and fresh herbs.
+ingredients:
+  - ingredient: zucchini
+    qty: 1
+    unit: ks
+  - ingredient: eggplant
+    qty: 1
+    unit: ks
+  - ingredient: bell_pepper
+    qty: 2
+    unit: ks
+    note_cs: červená a žlutá
+    note_en: red and yellow
+  - ingredient: red_onion
+    qty: 2
+    unit: ks
+  - ingredient: cherry_tomato
+    qty: 250
+    unit: g
+  - ingredient: garlic
+    qty: 4
+    unit: strouzek
+    note_cs: neloupané
+    note_en: unpeeled
+  - ingredient: olive_oil
+    qty: 5
+    unit: lzice
+  - ingredient: fresh_rosemary
+    qty: 2
+    unit: snitka
+  - ingredient: fresh_thyme
+    qty: 4
+    unit: snitka
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+  - ingredient: balsamic_vinegar
+    qty: 1
+    unit: lzice
+    optional: true
+cs:
+  title: Pečená zelenina s bylinkami
+  summary: Plech pestré středomořské zeleniny upečené s olivovým olejem, česnekem a rozmarýnem do sladka. Příloha k masu i samostatné jídlo s chlebem.
+  steps:
+    - text: Předehřej troubu na 220 °C.
+    - text: Cuketu, lilek a papriky nakrájej na kousky asi 3 cm, cibuli na měsíčky.
+    - text: Na plechu zeleninu promíchej s olejem, solí, pepřem, česnekem a lístky bylinek. Rozlož ji v jedné vrstvě; když se nevejde, použij dva plechy.
+    - text: Peč 25 minut.
+      timer_sec: 1500
+    - text: Zeleninu obrať, přidej cherry rajčata a peč ještě 15 minut.
+      timer_sec: 900
+    - text: Hotová je, když je měkká a na okrajích opečená do hněda.
+    - text: Z česneku vymáčkni měkkou dužinu, promíchej ji se zeleninou a pokapej balzamikem.
+  tips: Zeleninu na plechu nepřeplňuj, jinak se dusí a nezhnědne. Zbytky jsou výborné druhý den studené nebo s těstovinami.
+en:
+  title: Roasted Mediterranean vegetables
+  summary: A tray of colourful Mediterranean vegetables roasted with olive oil, garlic and rosemary until sweet. A side for meat, or a meal on its own with bread.
+  steps:
+    - text: Preheat the oven to 220 °C.
+    - text: Cut the zucchini, eggplant and peppers into pieces of about 3 cm and the onions into wedges.
+    - text: On a baking tray, toss the vegetables with the oil, salt, pepper, garlic and herb leaves. Spread them in a single layer; if they do not fit, use two trays.
+    - text: Roast for 25 minutes.
+      timer_sec: 1500
+    - text: Turn the vegetables, add the cherry tomatoes and roast for another 15 minutes.
+      timer_sec: 900
+    - text: They are done when soft and browned at the edges.
+    - text: Squeeze the soft flesh out of the garlic, toss it with the vegetables and drizzle with balsamic vinegar.
+  tips: Do not crowd the tray, or the vegetables steam and do not brown. Leftovers are great cold the next day or with pasta.

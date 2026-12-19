@@ -1,0 +1,66 @@
+slug: baked_apples
+pack: family
+cuisine: family
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 30
+servings: 4
+tags:
+  - vegetarian
+  - dessert
+  - kids
+  - budget
+image_prompt: Four soft baked apples with wrinkled golden skins, filled with raisins and cinnamon sugar, in a white dish with their buttery juices.
+ingredients:
+  - ingredient: apple
+    qty: 4
+    unit: ks
+    note_cs: pevné, například Golden nebo Jonagold
+    note_en: firm, e.g. Golden Delicious or Jonagold
+  - ingredient: sugar
+    qty: 4
+    unit: lzicka
+  - ingredient: cinnamon
+    qty: 1
+    unit: lzicka
+  - ingredient: raisins
+    qty: 40
+    unit: g
+    optional: true
+  - ingredient: butter
+    qty: 20
+    unit: g
+  - ingredient: water
+    qty: 100
+    unit: ml
+cs:
+  title: Pečená jablka
+  summary: Měkká jablka plněná skořicovým cukrem a rozinkami, která provoní celý byt. Jednoduchý zimní dezert.
+  steps:
+    - text: Předehřej troubu na 190 °C.
+    - text: Jablka omyj a vykrajovačem nebo malou lžičkou vydlabej jádřinec tak, aby jablko zůstalo celé. Dno nepropíchni.
+    - text: V misce smíchej cukr se skořicí.
+    - text: Do každého jablka nasyp lžičku skořicového cukru a pár rozinek.
+    - text: Máslo rozděl na čtyři kousky a na každé jablko polož jeden.
+    - text: Postav jablka do zapékací mísy a na dno nalij vodu.
+    - text: Peč 25–30 minut. Hotová jsou, když slupka popraská a nožem projedeš jablkem bez odporu.
+      timer_sec: 1800
+    - text: Nech jablka 5 minut zchladnout, náplň je velmi horká. Podávej je přelitá šťávou z mísy.
+      timer_sec: 300
+  tips: Před pečením můžeš vnitřek jablek pokapat citronovou šťávou, aby nezhnědl. Skvělá jsou s kopečkem vanilkové zmrzliny.
+en:
+  title: Baked apples
+  summary: Soft apples filled with cinnamon sugar and raisins that make the whole home smell wonderful. A simple winter dessert.
+  steps:
+    - text: Preheat the oven to 190 °C.
+    - text: Wash the apples and hollow out the cores with an apple corer or a small spoon, keeping the apples whole. Do not pierce the bottom.
+    - text: Mix the sugar and cinnamon in a small bowl.
+    - text: Spoon a teaspoon of the cinnamon sugar and a few raisins into each apple.
+    - text: Divide the butter into four pieces and place one on top of each apple.
+    - text: Stand the apples in a baking dish and pour the water into the bottom.
+    - text: Bake for 25–30 minutes. They are done when the skin cracks and a knife slides through the apple with no resistance.
+      timer_sec: 1800
+    - text: Let the apples cool for 5 minutes, as the filling is very hot. Serve them with the juices from the dish poured over.
+      timer_sec: 300
+  tips: You can sprinkle the inside of the apples with lemon juice before baking so they do not turn brown. They are great with a scoop of vanilla ice cream.

@@ -1,0 +1,111 @@
+slug: ossobuco
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 3
+prep_min: 30
+cook_min: 150
+servings: 4
+tags:
+  - main
+  - baking
+image_prompt: A thick braised veal shank with its marrow bone in rich tomato sauce, topped with parsley and lemon zest gremolata, on a plate.
+ingredients:
+  - ingredient: veal
+    qty: 4
+    unit: ks
+    note_cs: telecí kližka nakrájená napříč s kostí na plátky silné 3–4 cm, celkem asi 1,2 kg
+    note_en: veal shank cross-cut with the bone into 3–4 cm slices, about 1.2 kg in total
+  - ingredient: flour_plain
+    qty: 40
+    unit: g
+    note_cs: na obalení
+    note_en: for coating
+  - ingredient: olive_oil
+    qty: 3
+    unit: lzice
+  - ingredient: butter
+    qty: 40
+    unit: g
+  - ingredient: onion
+    qty: 1
+    unit: ks
+  - ingredient: carrot
+    qty: 1
+    unit: ks
+  - ingredient: celery
+    qty: 1
+    unit: stonek
+  - ingredient: garlic
+    qty: 3
+    unit: strouzek
+    note_cs: 2 do omáčky, 1 do gremolaty
+    note_en: 2 for the sauce, 1 for the gremolata
+  - ingredient: white_wine
+    qty: 200
+    unit: ml
+  - ingredient: canned_tomatoes
+    qty: 1
+    unit: plechovka
+    note_cs: krájená, 400 g
+    note_en: chopped, 400 g
+  - ingredient: beef_stock
+    qty: 300
+    unit: ml
+  - ingredient: bay_leaf
+    qty: 2
+    unit: ks
+  - ingredient: parsley
+    qty: 0.5
+    unit: svazek
+    note_cs: na gremolatu
+    note_en: for the gremolata
+  - ingredient: lemon
+    qty: 1
+    unit: ks
+    note_cs: kůra na gremolatu
+    note_en: zest for the gremolata
+  - ingredient: salt
+    qty: null
+    unit: ""
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Ossobuco
+  summary: Milánská telecí kližka s kostí a morkem, pomalu dušená ve víně a rajčatech, posypaná svěží gremolatou z petrželky a citronové kůry.
+  steps:
+    - text: Předehřej troubu na 160 °C. Na okrajích masa nařízni blánu na 2–3 místech, aby se plátky při dušení nekroutily.
+    - text: Maso osol, opepři a obal v mouce, přebytek oklepej.
+    - text: V hrnci, který jde do trouby, rozehřej olej s polovinou másla a opékej maso asi 4 minuty z každé strany dozlatova. Dej ho na talíř.
+      timer_sec: 480
+    - text: Ve zbylém másle duš nadrobno nakrájenou cibuli, mrkev a celer 6 minut doměkka, pak přidej 2 nasekané stroužky česneku na 30 sekund.
+      timer_sec: 390
+    - text: Vlij víno, seškrab ze dna opečené zbytky a nech 3 minuty bublat.
+      timer_sec: 180
+    - text: Přidej rajčata, vývar a bobkový list a vrať maso do hrnce v jedné vrstvě. Tekutina má sahat asi do dvou třetin masa.
+    - text: Přikryj hrnec pokličkou a duš v troubě 2 hodiny. Po hodině maso otoč.
+      timer_sec: 7200
+    - text: Maso je hotové, když se dá vidličkou snadno oddělit od kosti. Když není, duš ho ještě 30 minut.
+    - text: 'Připrav gremolatu: najemno nasekej petrželku a zbylý stroužek česneku a smíchej je s nastrouhanou kůrou z citronu.'
+    - text: Vyndej bobkové listy, maso podávej s omáčkou a navrch posyp gremolatu.
+  tips: Telecí kližku si objednej u řezníka, ať ti ji nakrájí napříč s kostí. Klasická příloha je šafránové rizoto nebo polenta; morek z kosti vydlab lžičkou, je to pochoutka.
+en:
+  title: Ossobuco
+  summary: Milanese cross-cut veal shank with its marrow bone, slowly braised in wine and tomatoes and topped with a fresh gremolata of parsley and lemon zest.
+  steps:
+    - text: Preheat the oven to 160 °C. Snip the membrane around the edge of the meat in 2–3 places so the slices do not curl while braising.
+    - text: Season the meat with salt and pepper, coat it in flour and shake off the excess.
+    - text: In an ovenproof pot, heat the oil with half the butter and brown the meat for about 4 minutes per side until golden. Set it on a plate.
+      timer_sec: 480
+    - text: In the remaining butter, cook the finely chopped onion, carrot and celery for 6 minutes until soft, then add 2 chopped garlic cloves for 30 seconds.
+      timer_sec: 390
+    - text: Pour in the wine, scrape up the browned bits from the bottom and let it bubble for 3 minutes.
+      timer_sec: 180
+    - text: Add the tomatoes, stock and bay leaves and return the meat to the pot in a single layer. The liquid should come about two thirds up the meat.
+    - text: Cover with a lid and braise in the oven for 2 hours. Turn the meat after an hour.
+      timer_sec: 7200
+    - text: The meat is done when it comes away from the bone easily with a fork. If it does not, braise it for another 30 minutes.
+    - text: 'Make the gremolata: finely chop the parsley and the last garlic clove and mix them with the grated lemon zest.'
+    - text: Remove the bay leaves, serve the meat with the sauce and sprinkle the gremolata on top.
+  tips: Ask your butcher for veal shank cut across with the bone. The classic side is saffron risotto or polenta; scoop out the marrow with a teaspoon, it is a treat.

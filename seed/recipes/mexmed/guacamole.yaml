@@ -1,0 +1,63 @@
+slug: guacamole
+pack: mexmed
+cuisine: mexican
+model: bench-qwen36
+difficulty: 1
+prep_min: 10
+cook_min: 0
+servings: 4
+tags:
+  - vegetarian
+  - vegan
+  - quick
+  - side
+  - snack
+  - no_oven
+image_prompt: A plate with a bowl of chunky green guacamole with diced tomato and cilantro, surrounded by tortilla chips and a lime wedge.
+ingredients:
+  - ingredient: avocado
+    qty: 3
+    unit: ks
+    note_cs: zralá
+    note_en: ripe
+  - ingredient: red_onion
+    qty: 0.25
+    unit: ks
+  - ingredient: tomato
+    qty: 1
+    unit: ks
+  - ingredient: lime
+    qty: 1
+    unit: ks
+  - ingredient: coriander_leaves
+    qty: 1
+    unit: hrst
+  - ingredient: chili_pepper
+    qty: 0.5
+    unit: ks
+    optional: true
+  - ingredient: salt
+cs:
+  title: Guacamole
+  summary: Mexický dip z rozmačkaného avokáda s limetou, cibulí, rajčetem a koriandrem. Hotový za deset minut, skvělý k chipsům i do tacos.
+  steps:
+    - text: Cibuli nakrájej najemno. Rajčeti vydlab semínka a dužinu nakrájej na malé kostičky. Chilli zbav semínek a najemno nasekej.
+    - text: Koriandr nasekej a limetu vymačkej.
+    - text: Avokáda podélně rozkroj kolem pecky, rozevři je a pecku vyndej lžící.
+    - text: Dužinu vydlab lžící do mísy, hned ji pokapej limetovou šťávou a osol.
+    - text: Rozmačkej ji vidličkou, aby zůstaly menší kousky.
+    - text: Vmíchej cibuli, rajče, chilli a koriandr.
+    - text: Ochutnej a podle potřeby přidej sůl nebo limetu. Podávej hned.
+  tips: Zralé avokádo po lehkém stisku trochu povolí. Pokud guacamole chceš uchovat, přitiskni fólii přímo na povrch, aby nezhnědlo.
+en:
+  title: Guacamole
+  summary: A Mexican dip of mashed avocado with lime, onion, tomato and cilantro. Ready in ten minutes, great with chips or in tacos.
+  steps:
+    - text: Finely chop the onion. Scoop the seeds out of the tomato and dice the flesh small. Seed the chilli and chop it finely.
+    - text: Chop the cilantro and squeeze the lime.
+    - text: Cut the avocados lengthwise around the stone, twist them open and lift out the stone with a spoon.
+    - text: Scoop the flesh into a bowl, sprinkle it straight away with lime juice and salt it.
+    - text: Mash it with a fork, leaving some small chunks.
+    - text: Stir in the onion, tomato, chilli and cilantro.
+    - text: Taste and add more salt or lime if needed. Serve right away.
+  tips: A ripe avocado gives slightly when gently pressed. To keep guacamole, press cling film directly onto the surface so it does not turn brown.

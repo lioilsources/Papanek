@@ -1,0 +1,83 @@
+slug: eggplant_parmigiana
+pack: italian
+cuisine: italian
+model: claude-opus-5-5
+difficulty: 2
+prep_min: 30
+cook_min: 60
+servings: 4
+tags:
+  - main
+  - vegetarian
+  - baking
+image_prompt: A square portion of layered baked eggplant with tomato sauce and melted golden cheese on a plate with basil.
+ingredients:
+  - ingredient: eggplant
+    qty: 2
+    unit: ks
+    note_cs: velké, asi 800 g
+    note_en: large, about 800 g
+  - ingredient: salt
+    qty: 1
+    unit: lzicka
+  - ingredient: olive_oil
+    qty: 6
+    unit: lzice
+  - ingredient: garlic
+    qty: 2
+    unit: strouzek
+  - ingredient: passata
+    qty: 700
+    unit: ml
+  - ingredient: basil
+    qty: 1
+    unit: hrst
+  - ingredient: mozzarella
+    qty: 250
+    unit: g
+    note_cs: nakrájená na plátky
+    note_en: sliced
+  - ingredient: parmesan
+    qty: 80
+    unit: g
+    note_cs: nastrouhaný
+    note_en: grated
+  - ingredient: black_pepper
+    qty: null
+    unit: ""
+cs:
+  title: Lilek alla parmigiana
+  summary: Vrstvy opečeného lilku, rajčatové omáčky, mozzarelly a parmazánu zapečené dozlatova. Klasika z jihu Itálie.
+  steps:
+    - text: Lilky nakrájej podélně na plátky silné asi 1 cm, posyp je solí a nech 20 minut odpočinout. Pak je osuš papírovou utěrkou.
+      timer_sec: 1200
+    - text: Na 2 lžících oleje krátce osmahni nasekaný česnek, vlij passatu, přidej pár lístků bazalky, opepři a vař 15 minut.
+      timer_sec: 900
+    - text: Předehřej troubu na 200 °C.
+    - text: Na pánvi rozehřej zbylý olej a opékej plátky lilku po dávkách asi 3 minuty z každé strany, dokud nejsou zlatavé a měkké. Dej je na papírovou utěrku.
+      timer_sec: 360
+    - text: Do zapékací mísy rozetři trochu omáčky a poskládej na ni vrstvu lilku.
+    - text: Na lilek dej omáčku, pár plátků mozzarelly, parmazán a lístky bazalky. Vrstvy opakuj, nahoře skonči omáčkou a parmazánem.
+    - text: Peč 35 minut, dokud omáčka na okrajích nebublá a vršek nezezlátne.
+      timer_sec: 2100
+    - text: Nech 15 minut odpočinout, aby vrstvy ztuhly a šly krájet.
+      timer_sec: 900
+  tips: Lilek můžeš místo opékání potřít olejem a upéct na plechu 20 minut při 200 °C, ušetříš olej. Druhý den je parmigiana ještě lepší.
+en:
+  title: Eggplant parmigiana
+  summary: Layers of fried eggplant, tomato sauce, mozzarella and parmesan baked until golden. A classic from southern Italy.
+  steps:
+    - text: Slice the eggplants lengthwise about 1 cm thick, sprinkle with salt and let them rest for 20 minutes. Then pat them dry with paper towels.
+      timer_sec: 1200
+    - text: Fry the chopped garlic briefly in 2 tablespoons of oil, pour in the passata, add a few basil leaves, season with pepper and simmer for 15 minutes.
+      timer_sec: 900
+    - text: Preheat the oven to 200 °C.
+    - text: Heat the rest of the oil in a pan and fry the eggplant slices in batches for about 3 minutes per side, until golden and soft. Drain them on paper towels.
+      timer_sec: 360
+    - text: Spread a little sauce in a baking dish and lay a layer of eggplant on top.
+    - text: Top the eggplant with sauce, a few mozzarella slices, parmesan and basil leaves. Repeat the layers, finishing with sauce and parmesan.
+    - text: Bake for 35 minutes, until the sauce bubbles at the edges and the top is golden.
+      timer_sec: 2100
+    - text: Let it rest for 15 minutes so the layers set and can be cut.
+      timer_sec: 900
+  tips: Instead of frying, you can brush the eggplant with oil and roast it on a tray for 20 minutes at 200 °C to use less oil. Parmigiana is even better the next day.
