@@ -7,6 +7,7 @@ import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import '../data/content.dart';
 import '../l10n/app_localizations.dart';
 import '../main.dart';
+import '../telemetry/app_liveops.dart';
 import 'widgets.dart';
 
 /// Režim vaření (§12.3): krok po kroku, velké písmo, časovač u kroku.
@@ -70,6 +71,7 @@ class _CookingScreenState extends State<CookingScreen> {
   Future<void> finish() async {
     flow?.end('ok', flowProps);
     Telemetry.activation();
+    recipeCooked();
     final l = AppLocalizations.of(context);
     final s = Scope.of(context);
     final used = widget.recipe.required.map((x) => x.ingredient.id).where(s.pantry.contains).toList();
@@ -93,7 +95,9 @@ class _CookingScreenState extends State<CookingScreen> {
         }
       }
     }
-    if (mounted) Navigator.pop(context);
+    if (!mounted) return;
+    Navigator.pop(context);
+    recipeCookedMoment();
   }
 
   @override

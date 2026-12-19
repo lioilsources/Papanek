@@ -342,4 +342,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get christmasBannerBody => 'ચેક પરંપરાગત મીઠાઈઓ અને દુનિયાભરની કૂકીઝ';
+
+  @override
+  String get rateApp => 'ઍપને રેટ કરો';
 }

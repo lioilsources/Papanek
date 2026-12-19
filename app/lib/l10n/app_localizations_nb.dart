@@ -343,4 +343,7 @@ class AppLocalizationsNb extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Tsjekkiske klassikere og småkaker fra hele verden';
+
+  @override
+  String get rateApp => 'Vurder appen';
 }

@@ -344,4 +344,7 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'செக் பாரம்பரிய இனிப்புகளும் உலகெங்குமிருந்து குக்கீகளும்';
+
+  @override
+  String get rateApp => 'ஆப்பை மதிப்பிடுங்கள்';
 }

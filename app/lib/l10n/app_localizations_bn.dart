@@ -343,4 +343,7 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'চেক ঐতিহ্যবাহী মিষ্টি আর সারা বিশ্বের কুকিজ';
+
+  @override
+  String get rateApp => 'অ্যাপটি রেট করুন';
 }

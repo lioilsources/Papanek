@@ -338,4 +338,7 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Kue klasik Ceko dan kue kering dari seluruh dunia';
+
+  @override
+  String get rateApp => 'Beri rating aplikasi';
 }

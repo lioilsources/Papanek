@@ -344,4 +344,7 @@ class AppLocalizationsFi extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Tšekkiläisiä klassikoita ja pikkuleipiä ympäri maailmaa';
+
+  @override
+  String get rateApp => 'Arvioi sovellus';
 }

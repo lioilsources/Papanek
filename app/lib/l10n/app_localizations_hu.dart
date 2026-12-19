@@ -343,4 +343,7 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Cseh klasszikusok és sütemények a világ minden tájáról';
+
+  @override
+  String get rateApp => 'Értékeld az appot';
 }

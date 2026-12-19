@@ -343,4 +343,7 @@ class AppLocalizationsMr extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'चेक पारंपरिक गोड पदार्थ आणि जगभरातील कुकीज';
+
+  @override
+  String get rateApp => 'ॲपला रेटिंग द्या';
 }

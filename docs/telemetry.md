@@ -115,6 +115,11 @@ Question: does a new user come back (2nd, 3rd, 6th, 11th session; day 1, 2,
 | `start` | enum | `cold`, `resume` |
 | `session_band_first` | bool | the first session of this install in its `session_band` |
 | `days_band_first` | bool | the first session of this install in its `days_band` |
+| `day_first` | bool | the first `app_open` of this device on its local calendar day (DAU) |
+| `week_first` | bool | the first `app_open` of this device in its local week, from Monday (WAU) |
+| `month_first` | bool | the first `app_open` of this device in its local month (MAU) |
+| `install_week` | int | optional, only with `day_first`; the week measuring began on this device (`TelemetryCalendar.week`), for weekly retention cohorts |
+| `day_index` | int | optional, only with `day_first`; days since measuring began on this device, capped at 400 |
 | `campaign` | campaign | optional; QR campaign of a new install, `^[a-z0-9-]{1,24}$` (not sent by Papánek yet) |
 
 ### `screen_view`
@@ -295,6 +300,42 @@ how long they take?
 |---|---|---|
 | `result` | enum | `ok`, `cancel`, `error`, `background`, `restored` (the store reported an earlier purchase instead) |
 | `secs` | int | foreground seconds |
+
+### `core_action`
+
+A recipe was cooked to the end ("Done" in cooking mode). Sent by
+`ol1n_liveops` (`Ol1nLiveOps.coreAction`). Question: how many cooks a week,
+the app's core action across all ol1n apps (LIVEOPS plan §6.2).
+
+| Property | Type | Values |
+|---|---|---|
+| `action` | enum | `recipe_cooked` |
+
+### `paywall_view`
+
+The shop came into view (tab or page). Sent by `ol1n_liveops`. Question: how
+often is the offer seen compared to `purchase_start`?
+
+| Property | Type | Values |
+|---|---|---|
+
+### `review_requested`
+
+After a cooked recipe, `ol1n_liveops` asked the store for its native rating
+dialog (all its rules agreed). The store decides whether the dialog shows;
+the app never learns the rating. Question: how often do we ask?
+
+| Property | Type | Values |
+|---|---|---|
+| `moment` | enum | `recipe_cooked` |
+
+### `store_review_link`
+
+"Rate the app" was tapped in Settings (opens the store page). Sent by
+`ol1n_liveops`. Question: is the row used?
+
+| Property | Type | Values |
+|---|---|---|
 
 ## Reading the data
 

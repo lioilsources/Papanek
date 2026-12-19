@@ -340,4 +340,7 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get christmasBannerBody =>
       'Czeskie klasyki i ciasteczka z całego świata';
+
+  @override
+  String get rateApp => 'Oceń aplikację';
 }
