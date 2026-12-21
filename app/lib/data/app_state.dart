@@ -7,6 +7,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:sqflite/sqflite.dart';
 
 import 'content.dart';
+import 'pass_access.dart';
 import 'photos.dart';
 import 'store.dart';
 
@@ -64,6 +65,7 @@ class AppState extends ChangeNotifier {
       ..comic = (await db.query('settings', where: 'key = ?', whereArgs: ['comic'])).isNotEmpty;
     state.shop = Shop(content.packs, state.grant)..addListener(state.notifyListeners);
     unawaited(state.shop!.init()); // start appky nečeká na store
+    PassAccess.attach(state);
     return state;
   }
 
@@ -71,7 +73,22 @@ class AppState extends ChangeNotifier {
   @visibleForTesting
   AppState.memory(this.content, {this.lang = 'cs'}) : _db = null, pantry = {}, shopping = {}, owned = {};
 
-  bool ownsPack(String pack) => pack == freePack || owned.contains(pack) || owned.contains(allPack);
+  bool ownsPack(String pack) => pack == freePack || hasPass || owned.contains(pack) || owned.contains(allPack);
+
+  ValueListenable<bool>? _pass;
+
+  /// Ol1n Pass: every pack while it lasts. Never written to user.db: the Pass
+  /// package keeps its own cache, and a refunded Pass takes the packs back.
+  bool get hasPass => _pass?.value ?? false;
+
+  /// Makes Ol1n Pass a second way to own every pack, and [restore] part of
+  /// „Obnovit nákupy“.
+  void attachPass(ValueListenable<bool> hasPass, {Future<void> Function()? restore}) {
+    _pass?.removeListener(notifyListeners);
+    _pass = hasPass..addListener(notifyListeners);
+    shop?.restorePass = restore;
+    notifyListeners();
+  }
   bool unlocked(Recipe r) => ownsPack(r.pack);
 
   /// Odemkne balíček po nákupu nebo obnovení. Idempotentní.

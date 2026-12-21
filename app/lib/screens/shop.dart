@@ -4,6 +4,7 @@ import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../data/app_state.dart';
 import '../data/content.dart';
+import '../data/pass_access.dart';
 import '../data/store.dart';
 import '../l10n/app_localizations.dart';
 import '../main.dart';
@@ -32,11 +33,12 @@ class _ShopScreenState extends State<ShopScreen> {
       });
     }
     final paid = s.content.packsForSale;
-    final ownsAll = s.owned.contains(allPack) || paid.every((p) => s.owned.contains(p.id));
+    final ownsAll = s.ownsPack(allPack) || paid.every((p) => s.owned.contains(p.id));
     return Scaffold(
       appBar: AppBar(
         title: Text(l.tabShop),
         actions: [
+          PassButton(state: s),
           if (shop != null && shop.available)
             TextButton(
               onPressed: () {
