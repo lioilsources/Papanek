@@ -7,6 +7,7 @@ import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import 'data/app_state.dart';
+import 'data/pass_access.dart';
 import 'l10n/app_localizations.dart';
 import 'screens/cook_list.dart';
 import 'screens/pack.dart';
@@ -20,6 +21,7 @@ import 'telemetry/telemetry_dictionary.dart';
 Future<void> main() async {
   final launchedAt = DateTime.now();
   WidgetsFlutterBinding.ensureInitialized();
+  unawaited(PassAccess.init()); // purchases follow the Pass whenever it arrives
   telemetryUiLocale = resolveLocale(ui.PlatformDispatcher.instance.locales, AppLocalizations.supportedLocales);
   final state = await AppState.load(ui.PlatformDispatcher.instance.locale.languageCode);
   final readyMs = DateTime.now().difference(launchedAt).inMilliseconds;

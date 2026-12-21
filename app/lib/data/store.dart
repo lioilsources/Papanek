@@ -92,10 +92,24 @@ class Shop extends ChangeNotifier {
     }
   }
 
-  Future<void> restore() => _iap.restorePurchases();
+  /// Ol1n Pass restore, set by [AppState.attachPass].
+  Future<void> Function()? restorePass;
+
+  Future<void> restore() async {
+    try {
+      await restorePass?.call();
+    } catch (e) {
+      debugPrint('Pass restore: $e');
+    }
+    await _iap.restorePurchases();
+  }
+
+  /// Ol1n Pass products belong to RevenueCat, which finishes their transactions.
+  static bool isPassProduct(String id) => id.startsWith('com.ol1n.pass.') || id.startsWith('pass_');
 
   Future<void> _onPurchases(List<PurchaseDetails> list) async {
     for (final d in list) {
+      if (isPassProduct(d.productID)) continue;
       final pack = _packOf(d.productID);
       switch (d.status) {
         case PurchaseStatus.pending:
