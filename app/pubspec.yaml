@@ -1,7 +1,7 @@
 name: papanek
 description: "Papánek — offline kuchařka pro začátečníky."
 publish_to: 'none'
-version: 1.0.7+1
+version: 1.1.0+2
 
 environment:
   sdk: ^3.12.2
