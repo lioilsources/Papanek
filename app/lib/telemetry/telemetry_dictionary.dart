@@ -8,7 +8,7 @@ import 'app_liveops.dart';
 /// The app version this build reports; test/telemetry_test.dart keeps it
 /// equal to `version:` in pubspec.yaml, and the release workflows rewrite
 /// both from the tag.
-const kAppVersion = '1.0.7';
+const kAppVersion = '1.1.0';
 
 /// The id of this app in StoreMetrics (`apps.yaml`).
 const kTelemetryApp = 'papanek';
